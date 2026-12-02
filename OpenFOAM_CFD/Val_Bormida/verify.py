@@ -26,7 +26,7 @@ def main():
         with sqlite3.connect(dbfile) as db:
             assert db.execute('SELECT COUNT(*) FROM wind').fetchone()==(957,)
             assert db.execute("SELECT calm_without_bearing FROM station_coverage WHERE code='325'").fetchone()==(13,)
-    independent_comparison()
+    independent_comparison(ROOT/"reference/wind-checks.json")
     current=json.loads((ROOT/'derived/independent.json').read_bytes())
     original=json.loads((ROOT/'reference/independent.json').read_bytes())
     for new,ref in zip(current['stations'],original['stations'],strict=True):

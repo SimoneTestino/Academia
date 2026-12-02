@@ -5,6 +5,9 @@ import hashlib
 import json
 from pathlib import Path
 import sqlite3
+import ssl
+from tempfile import TemporaryDirectory
+import certifi
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent
@@ -50,11 +53,21 @@ def catalogue(target):
         db.close()
 
 def capture(target):
-    target.mkdir(parents=True, exist_ok=False)
+    if target.exists():
+        raise FileExistsError(target)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix='.capture-',dir=target.parent) as temp_dir:
+        stage=Path(temp_dir)/'snapshot'
+        stage.mkdir()
+        _capture_into(stage)
+        stage.rename(target)
+
+def _capture_into(target):
+    verified_tls=ssl.create_default_context(cafile=certifi.where())
     endpoints = {'opas-1043':OPAS, 'omirl-wind':OMIRL, **{f'pi-{code}':PI.format(code) for code in PI_CODES}}
     manifest = []
     for key, url in endpoints.items():
-        with urlopen(url, timeout=30) as response:
+        with urlopen(url, timeout=30, context=verified_tls) as response:
             data = response.read()
         content = json.loads(data)
         rows = content['data'] if key.startswith('pi-') else content

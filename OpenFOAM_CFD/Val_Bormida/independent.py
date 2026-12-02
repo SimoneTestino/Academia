@@ -5,14 +5,20 @@ from collections import Counter
 import numpy as np
 from weather import CAP,ROOT,SECTORS
 from analyse import save
-def main():
+def main(qa_file=None):
     directory=CAP
     records=json.loads((CAP/"1043.json").read_text())
     op={datetime.strptime(r["STR_DATA_OSSERVAZIONE"],"%d-%m-%Y %H"): (float(r["VEL. VENTO"]),float(r["DIR. VENTO"])) for r in records
         if r["VALIDAZIONE"]=="OPERATORE_PRIMO_LIVELLO" and r["VEL. VENTO"] is not None and r["DIR. VENTO"] is not None}
-    qa_file=ROOT/"derived/wind-checks.json"
-    if not qa_file.exists(): qa_file=ROOT/"reference/wind-checks.json"
+    if qa_file is None:
+        local=ROOT/"derived/wind-checks.json"
+        if local.exists():
+            qa_file=local
+        else:
+            qa_file=ROOT/"reference/wind-checks.json"
     qa=json.loads(qa_file.read_bytes())
+    if not {"NW_60","SE_60"}.issubset(qa["station_samples"]):
+        raise ValueError("Both primary sectors are required. Complete both runs or call main() with a complete reference report.")
     allresults=[]
     for sid,label,alt in [("325","Bergalli",385),("116","Mombarcaro",896),("127","Bric Bertòn",773)]:
         path=directory/f"wind-{sid}.json";docs=json.loads(path.read_bytes());rows=docs["data"]

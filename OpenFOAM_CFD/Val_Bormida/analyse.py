@@ -14,6 +14,7 @@ def numeric(path,vector=False):
     return np.fromstring(s[s.index("(")+1:s.index(")")],sep=" ")
 
 def save(path,data):
+    path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(data,ensure_ascii=False,allow_nan=False,separators=(",",":"))+"\n")
 
 def directions(u,v,conv):
