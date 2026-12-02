@@ -13,25 +13,31 @@ from scipy.interpolate import RegularGridInterpolator
 from solve import FRACTIONS,TOP
 from terrain import HERE, WEST,SOUTH,EAST,NORTH,STEP
 
+LAYER_CENTRES = (FRACTIONS[:-1] + FRACTIONS[1:]) / 2
+
+def native_field(case):
+    """Read the same cell-centred terrain-following field for all publication views."""
+    ground=np.load(HERE/'terrain.npz')['ground_m']
+    gy=np.arange(SOUTH,NORTH+STEP,STEP);gx=np.arange(WEST,EAST+STEP,STEP)
+    terrain=RegularGridInterpolator((gy,gx),ground,bounds_error=False,fill_value=np.nan)
+    raw=(case/'0/U').read_bytes()
+    body=re.search(rb'internalField\s+nonuniform\s+List<vector>\s+\d+\s*\((.*?)\)\s*;',raw,re.S)[1]
+    a=np.fromstring(body.translate(None,b'()'),sep=' ').reshape(len(FRACTIONS)-1,len(gy)-1,len(gx)-1,3)
+    y=gy[:-1]+STEP/2;x=gx[:-1]+STEP/2
+    interp=RegularGridInterpolator((LAYER_CENTRES,y,x),a,bounds_error=False,fill_value=np.nan)
+    def sample(points):
+        zz=terrain(points[:,[1,0]])
+        sig=(points[:,2]-zz)/(TOP-zz)
+        return interp(np.column_stack([sig,points[:,1],points[:,0]]))
+    return terrain,sample,raw
+
 def export(case,outline_file):
     origin=np.array([445000,4910000])
     convert=Transformer.from_crs(4326,32632,always_xy=True).transform
     shapes=[transform(convert,shape(x['geometry'])) for x in json.loads(outline_file.read_text())['features']]
     domain=unary_union(shapes);extent=box(WEST,SOUTH,EAST,NORTH)
     assert extent.covers(domain)
-    ground=np.load(HERE/'terrain.npz')['ground_m']
-    gy=np.arange(SOUTH,NORTH+STEP,STEP);gx=np.arange(WEST,EAST+STEP,STEP)
-    terrain=RegularGridInterpolator((gy,gx),ground)
-    raw=(case/'0/U').read_bytes()
-    body=re.search(rb'internalField\s+nonuniform\s+List<vector>\s+\d+\s*\((.*?)\)\s*;',raw,re.S)[1]
-    a=np.fromstring(body.translate(None,b'()'),sep=' ').reshape(len(FRACTIONS)-1,len(gy)-1,len(gx)-1,3)
-    y=gy[:-1]+STEP/2;x=gx[:-1]+STEP/2
-    zeta=(FRACTIONS[:-1]+FRACTIONS[1:])/2
-    interp=RegularGridInterpolator((zeta,y,x),a,bounds_error=False,fill_value=np.nan)
-    def sample(points):
-        zz=terrain(points[:,[1,0]])
-        sig=(points[:,2]-zz)/(TOP-zz)
-        return interp(np.column_stack([sig,points[:,1],points[:,0]]))
+    terrain,sample,raw=native_field(case)
     geometry=domain.simplify(100,preserve_topology=True)
     lo,so,hi,no=geometry.bounds
     verts=[];indices={};faces=[]
@@ -77,11 +83,11 @@ def export(case,outline_file):
     receipt=json.loads((HERE/'result.json').read_text());sh=hashlib.sha256(raw).hexdigest()
     station=convert(8.33939,44.45176);h=terrain([[station[1],station[0]]])[0]
     # The lowest model velocity is at its native vertical cell centre, not at a mast.
-    v=sample(np.array([[*station,h+(TOP-h)*zeta[0]+1e-4]]))[0]
+    v=sample(np.array([[*station,h+(TOP-h)*LAYER_CENTRES[0]+1e-4]]))[0]
     check=dict(domain_area_km2=extent.area/1e6,hydrographic_area_km2=domain.area/1e6,
         hydrographic_units_km2=[g.area/1e6 for g in shapes],fraction_covered=[extent.intersection(g).area/g.area for g in shapes],
         visible_triangles=len(faces),paths=len(paths),hydrographic_simplification_m=100,display_ground_step_m=1000,
-        near_ground_at_dego={'native_first_layer_agl_m':round((TOP-h)*zeta[0],2),'horizontal_speed_m_s':round(float(np.hypot(*v[:2])),4)},
+        near_ground_at_dego={'native_first_layer_agl_m':round((TOP-h)*LAYER_CENTRES[0],2),'horizontal_speed_m_s':round(float(np.hypot(*v[:2])),4)},
         station_wind_takeoff_height='Uniform inflow uses the Cadibona wind; Dego sampling is above the local surface, at a different height from an unverified mast.',
         velocity_sha256=sh,outline_sha256=hashlib.sha256(outline_file.read_bytes()).hexdigest())
     # Input points geometrically defined in the first two 2km DTM diagnostic tiles, not stacks.
