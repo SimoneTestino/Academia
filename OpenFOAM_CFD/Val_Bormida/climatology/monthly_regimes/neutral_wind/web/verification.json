@@ -1,0 +1,15 @@
+{
+  "solved": 36,
+  "missing": 0,
+  "total_regime_rows": 36,
+  "native_terrain_vertices": 3721,
+  "total_streamlines": 1584,
+  "max_path_speed_m_s": 19.405,
+  "dego_mean_signed_difference_m_s": 2.6009444444444445,
+  "dego_mean_absolute_difference_m_s": 2.662283333333333,
+  "dego_rmse_m_s": 3.248655875298446,
+  "dego_median_absolute_difference_m_s": 2.00765,
+  "weighting": "One selected regime-hour per eligible monthly class, equally weighted. This is not a continuous-period validation statistic.",
+  "pressure_target_met": 0,
+  "maximum_net_flux_relative": 8.225310583145355e-09
+}

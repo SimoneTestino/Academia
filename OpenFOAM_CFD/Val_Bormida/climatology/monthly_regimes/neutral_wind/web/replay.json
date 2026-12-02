@@ -1,0 +1,13 @@
+{
+  "case": "M12-R1",
+  "iteration": 1300,
+  "comparison": "Independent clean build from public backend on the same macOS OpenCFD v2512 installation. Native field bytes match for each entry.",
+  "sha256": {
+    "U": "975f289c62f935d17e83f5b38bde25ab27bb35854114bde58d58e083e6fde869",
+    "p": "5929a2d7f3ea11545b4da223f89dac04783d5f2c1ff43c1d5cbcc431aebef06b",
+    "phi": "a93e9a6534486f595228030cecfbc9a0b941088835f8a4e4911e1582e321ee47",
+    "k": "0768c665691d02e983d0717cc5c1be459cde1f731bb384b407ebe7953361b966",
+    "epsilon": "cd1c37224c5c196ad43e9d4bd97dde003fb50e30c05c4915c9838f508d7717fd",
+    "nut": "9f039cb97ce32693abb17ab52cd62eec64e3d137ef456d633974e0eaaa5dc7ba"
+  }
+}

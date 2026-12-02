@@ -74,3 +74,5 @@ The [ARPAL climatology module](climatology/README.md) aggregates the 2021–2025
 The monthly table contains observed input candidates. Laboratory fields and the two source-free November valley winds have their own distinct geometries, boundary conditions and reference periods.
 
 The [continuous-inlet ambient-temperature sensitivity](thermal/flat_jet/continuous_operation/) holds the laboratory wind and inlet temperature fixed, exports three late-time native 3D fields, and reports convergence diagnostics.
+
+The [36 monthly neutral wind calculations](climatology/monthly_regimes/neutral_wind) include observations paired to individual solutions, a clean-replay receipt and numerical verification. At Dego, the equally weighted selection has a mean absolute horizontal wind-speed difference of 2.66 m/s. All 36 retained cases reached the iteration cap before the specified pressure criterion.

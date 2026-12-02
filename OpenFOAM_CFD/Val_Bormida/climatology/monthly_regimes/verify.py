@@ -29,13 +29,14 @@ def audit(doc, cache):
     assert len(doc["source_sha256"]) == 15
     groups = Counter()
     observations = {}
+    pass_obs = {}
     if cache:
         for name, expected in doc["source_sha256"].items():
             data = cache / name
             assert hashlib.sha256(data.read_bytes()).hexdigest() == expected
-            if not name.startswith("ME00200"):
-                for kind, values in observed(data).items():
-                    observations.setdefault(kind, {}).update(values)
+            target = pass_obs if name.startswith("ME00200") else observations
+            for kind, values in observed(data).items():
+                target.setdefault(kind, {}).update(values)
         angles = "N NE E SE S SW W NW".split()
         speeds = next(v for k,v in observations.items() if k.startswith("INTENSIT"))
         bearings = next(v for k,v in observations.items() if k.startswith("DIREZIONE"))
@@ -66,6 +67,25 @@ def audit(doc, cache):
                 assert rep["from_deg"] is None or rep["from_deg"] == bearings[when]
                 assert rep["temperature_C"] == observations["TEMPERATURA"][when]
                 assert rep["irradiance_W_m2"] == observations["RADIAZIONE SOLARE"][when]
+            if cache:
+                for sample in [rep]+([record["forcing_alternative"]] if "forcing_alternative" in record else []):
+                    at=datetime.fromisoformat(sample["utc_start"][:-1])
+                    assert sample["speed_m_s"]==speeds[at] and sample["temperature_C"]==observations["TEMPERATURA"][at]
+                    assert sample["irradiance_W_m2"]==observations["RADIAZIONE SOLARE"][at] and at.month==m["month"]
+                    ps=next(v for k,v in pass_obs.items() if k.startswith("INTENSIT")).get(at)
+                    pd=pass_obs["DIREZIONE"].get(at)
+                    assert sample["cadibona_speed_m_s"]==ps
+                    assert sample["cadibona_from_deg"]==(pd if ps is not None and ps>=.5 and pd is not None and 0<pd<=360 else None)
+                    if sample["from_deg"] is not None:
+                        assert sample["from_deg"]==bearings[at]
+                        assert angles[math.floor((sample["from_deg"]+22.5)/45)%8]==record["wind_class"]
+                    else:
+                        assert record["wind_class"]=="CALM" and sample["speed_m_s"]<.5
+            if "forcing_alternative" in record:
+                alt=record["forcing_alternative"]
+                assert rep["cadibona_from_deg"] is None and alt["cadibona_from_deg"] is not None
+                assert alt["utc_start"]!=rep["utc_start"] and alt["rank_within_joint_sample"]>=2
+                assert alt["alternative_score"]>=alt["primary_score"]
     totals = {k:sum(m[k] for m in doc["months"]) for k in ("expected_hours","valid_speed_hours",
         "classified_wind_hours","temperature_hours","irradiance_hours")}
     assert totals["expected_hours"] == 43824

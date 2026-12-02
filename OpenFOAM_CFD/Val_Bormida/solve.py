@@ -64,11 +64,19 @@ def float_list(values,arity):
         rows=["("+" ".join(f"{n:.9g}" for n in row)+")" for row in values]
     else:rows=[f"{v:.9g}" for v in values]
     return "nonuniform List<"+("vector" if arity==3 else "scalar")+f">\n{len(values)}\n(\n"+"\n".join(rows)+"\n)"
-def setup(case,n,sector,z0,flat,iterations):
-    obs=weather()
-    speed=obs["sectors"][sector]["speed_median"]
-    deg=obs["sectors"][sector]["from_circular_mean_deg"]
-    bearing=np.radians(deg-obs["grid_convergence_at_station_deg"])
+def setup(case,n,sector,z0,flat,iterations,forcing=None):
+    if forcing is None:
+        obs = weather()
+        speed = obs["sectors"][sector]["speed_median"]
+        deg = obs["sectors"][sector]["from_circular_mean_deg"]
+        convergence = obs["grid_convergence_at_station_deg"]
+    else:
+        speed = forcing["speed_m_s"]
+        deg = forcing["from_deg"]
+        convergence = forcing["grid_convergence_deg"]
+        if not (math.isfinite(speed) and speed >= 0.5 and 0 < deg <= 360 and math.isfinite(convergence)):
+            raise ValueError("A valid non-calm measured forcing is required")
+    bearing=np.radians(deg-convergence)
     direction=np.array([-np.sin(bearing),-np.cos(bearing),0])
     ust=speed*KAPPA/np.log((10+z0)/z0)
     ground,receipt=heights(n,flat)
@@ -146,6 +154,8 @@ relaxationFactors {fields {p 0.25;} equations {U 0.6;k 0.5;epsilon 0.5;}}""")
     config={"sector":sector,"wind_from_deg":deg,"speed_m_s":speed,"ustar":ust,"roughness_m":z0,"reference_height_m":10,
             "grid":[n,n,LAYERS],"cell_m":WIDTH/n,"bounds_m":[WEST,SOUTH,EAST,NORTH],"lid_absolute_m":TOP,"solver":"simpleFoam v2512",
             "model":"steady dry neutral incompressible RANS k-epsilon, no emissions","ground":receipt,"inlet_sides":sorted(inlets)}
+    if forcing is not None:
+        config["forcing"] = forcing
     (case/"input.json").write_text(json.dumps(config,indent=2)+"\n")
     native(case,["simpleFoam"])
     native(case,["postProcess","-func","writeCellCentres","-latestTime"])

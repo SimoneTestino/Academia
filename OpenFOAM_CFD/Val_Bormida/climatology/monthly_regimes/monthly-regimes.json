@@ -799,6 +799,18 @@
             "cadibona_speed_m_s": null,
             "cadibona_from_deg": null
           },
+          "forcing_alternative": {
+            "utc_start": "2021-07-28T17:00Z",
+            "speed_m_s": 3.3,
+            "from_deg": 135.0,
+            "temperature_C": 24.4,
+            "irradiance_W_m2": 140.0,
+            "cadibona_speed_m_s": 4.6,
+            "cadibona_from_deg": 90.0,
+            "rank_within_joint_sample": 2,
+            "primary_score": 0.0037948103939087355,
+            "alternative_score": 0.015656664810198485
+          },
           "rank": 1,
           "share_of_classified": 0.380098
         },
@@ -832,6 +844,18 @@
             "cadibona_speed_m_s": null,
             "cadibona_from_deg": null
           },
+          "forcing_alternative": {
+            "utc_start": "2023-07-24T09:00Z",
+            "speed_m_s": 1.7,
+            "from_deg": 360.0,
+            "temperature_C": 24.2,
+            "irradiance_W_m2": 329.0,
+            "cadibona_speed_m_s": 4.3,
+            "cadibona_from_deg": 113.0,
+            "rank_within_joint_sample": 2,
+            "primary_score": 0.007553864543379625,
+            "alternative_score": 0.013932125304618369
+          },
           "rank": 2,
           "share_of_classified": 0.132774
         },
@@ -864,6 +888,18 @@
             "irradiance_W_m2": 0.0,
             "cadibona_speed_m_s": 0.1,
             "cadibona_from_deg": null
+          },
+          "forcing_alternative": {
+            "utc_start": "2022-07-29T23:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 19.3,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 6.5,
+            "cadibona_from_deg": 315.0,
+            "rank_within_joint_sample": 2,
+            "primary_score": 0.0,
+            "alternative_score": 0.0009614806802475417
           },
           "rank": 3,
           "share_of_classified": 0.124675

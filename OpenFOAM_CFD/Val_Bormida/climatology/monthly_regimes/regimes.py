@@ -71,17 +71,28 @@ def describe(hours, label, valley, cross, weather):
     arr = np.column_stack(features)
     q25, q50, q75 = np.percentile(arr, [25, 50, 75], axis=0)
     dist = np.square((arr-q50)/np.maximum(q75-q25, min_scales)).sum(axis=1)
-    idx = int(np.argmin(dist))
-    t = complete[idx]
-    pass_speed = cross["speed"].get(t)
-    pass_bearing = cross["direction"].get(t)
-    if pass_speed is None or wind_class(pass_speed, pass_bearing) in ("CALM", None):
-        pass_bearing = None
-    return dict(wind_class=label, wind_hours=len(hours), joint_weather_hours=len(complete),
-        conditional_q25_q50_q75=dict(speed_m_s=quartiles(speed), temperature_C=quartiles(temp), irradiance_W_m2=quartiles(radiation)),
-        representative=dict(utc_start=t.isoformat(timespec="minutes")+"Z", speed_m_s=valley["speed"][t],
+    order = np.argsort(dist, kind="stable")
+    def record(idx):
+        t = complete[idx]
+        pass_speed = cross["speed"].get(t)
+        pass_bearing = cross["direction"].get(t)
+        if pass_speed is None or wind_class(pass_speed, pass_bearing) in ("CALM", None):
+            pass_bearing = None
+        return dict(utc_start=t.isoformat(timespec="minutes")+"Z", speed_m_s=valley["speed"][t],
             from_deg=None if label=="CALM" else valley["direction"][t], temperature_C=float(temp[idx]),
-            irradiance_W_m2=float(radiation[idx]), cadibona_speed_m_s=pass_speed, cadibona_from_deg=pass_bearing))
+            irradiance_W_m2=float(radiation[idx]), cadibona_speed_m_s=pass_speed, cadibona_from_deg=pass_bearing)
+    primary = record(order[0])
+    result = dict(wind_class=label, wind_hours=len(hours), joint_weather_hours=len(complete),
+        conditional_q25_q50_q75=dict(speed_m_s=quartiles(speed), temperature_C=quartiles(temp), irradiance_W_m2=quartiles(radiation)),
+        representative=primary)
+    if primary["cadibona_from_deg"] is None:
+        for rank,idx in enumerate(order[1:],2):
+            alternative=record(idx)
+            if alternative["cadibona_from_deg"] is not None:
+                result["forcing_alternative"] = {**alternative, "rank_within_joint_sample":rank,
+                    "primary_score":float(dist[order[0]]),"alternative_score":float(dist[idx])}
+                break
+    return result
 
 def build(cache):
     series = {code: {"speed": {}, "direction": {}} for code in (VALLEY, PASS)}
