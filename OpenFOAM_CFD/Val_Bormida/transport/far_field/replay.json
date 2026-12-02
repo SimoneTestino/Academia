@@ -1,0 +1,12 @@
+{
+  "grid": "coarse",
+  "public_source": "6e13b84",
+  "decompressed_T_sha256_by_distance_km": {
+    "1": "60f20f041cf6f6e7327d4d807ac49ab5603f4d177dad657198d51fcd0ab40a62",
+    "5": "e201b6c6493b7f10e53055b60a8a4ee936aebe559bf48210c22c76c81bae1689",
+    "20": "cb4dc1dd50a4a8de68bc9a8235788ffba26fcf9d769c0bc02818a6510903a1e0",
+    "30": "7853321e622e6ebc92619016eb370469737a9200cdf6ba81468531b1d2a8a06c",
+    "50": "559502a145a87255545601e9e79b18c0503e6ec96eee6268f5b5afd6c5b5463a"
+  },
+  "matched": "independent clean replay, same Mac and OpenCFD v2512"
+}

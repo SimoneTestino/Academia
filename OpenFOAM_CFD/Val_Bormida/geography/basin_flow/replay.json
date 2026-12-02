@@ -1,0 +1,8 @@
+{
+  "public_source": "6e13b84",
+  "native_field_sha256": {
+    "U": "c9cc6be1c50062ee8c46f17cfe55dd1642c7192f9bc35e9ea761ef41b7465734",
+    "phi": "31e2d0f926ce3854c7064d4b72648ecfbb131c3a12e411c5c68710dcc049094e"
+  },
+  "matched": "independent clean replay, same Mac and OpenCFD v2512"
+}
