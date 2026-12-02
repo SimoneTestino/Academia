@@ -10,4 +10,6 @@
 
 The optional new capture reads OMIRL wind metadata including its published station identifiers and observation timestamp. OMIRL responses are downloaded locally on request. Check the provider's distribution terms for further reuse. [OMIRL portal](https://omirl.regione.liguria.it/).
 
+The [historical ARPAL / OMIRL archive](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp) is a separate service. Its published guidance permits consultation and automated processing and recommends acknowledging ARPAL. No specific Creative Commons licence was established for these series. The climatology module contains original code and a compact derived reference with source digests. It retrieves the source time series directly from the provider. [ARPAL user guidance](https://www.arpal.liguria.it/tematiche/meteo/servizi-agli-utenti.html).
+
 The original code and accompanying technical explanations use the MIT licence in `LICENCE-CODE`. It grants no additional rights over provider data. No OpenFOAM source or binaries are redistributed. Install OpenFOAM separately under its own GPL terms. [OpenFOAM licence](https://www.openfoam.com/legal/open-source).

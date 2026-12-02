@@ -1,0 +1,348 @@
+{
+  "period_utc": [
+    "2021-01-01T00:00Z",
+    "2026-01-01T00:00Z"
+  ],
+  "sectors": [
+    "N",
+    "NNE",
+    "NE",
+    "ENE",
+    "E",
+    "ESE",
+    "SE",
+    "SSE",
+    "S",
+    "SSW",
+    "SW",
+    "WSW",
+    "W",
+    "WNW",
+    "NW",
+    "NNW"
+  ],
+  "stations": {
+    "ME00338": {
+      "name": "DEGO - GIRINI",
+      "ground_elevation_m": 450,
+      "overall": {
+        "expected": 43824,
+        "valid_speed": 43673,
+        "valid_speed_fraction": 0.9965543994158452,
+        "calm_below_0p5": 6834,
+        "eligible_speed": 36839,
+        "eligible_direction": 33492,
+        "above_threshold_missing_direction": 0,
+        "above_threshold_zero_direction": 437,
+        "above_threshold_negative_direction": 2910,
+        "above_threshold_direction_over_360": 0,
+        "speed_median_m_s": 1.2,
+        "reported_raw_direction_codes": 43715,
+        "sector_hours": [
+          5722,
+          1510,
+          1117,
+          491,
+          4298,
+          4627,
+          5696,
+          1754,
+          891,
+          148,
+          413,
+          493,
+          1137,
+          532,
+          2283,
+          2380
+        ],
+        "sector_speed_bin_hours": [
+          [
+            2524,
+            2692,
+            506,
+            0
+          ],
+          [
+            994,
+            496,
+            20,
+            0
+          ],
+          [
+            783,
+            319,
+            15,
+            0
+          ],
+          [
+            444,
+            47,
+            0,
+            0
+          ],
+          [
+            3994,
+            270,
+            34,
+            0
+          ],
+          [
+            3151,
+            781,
+            688,
+            7
+          ],
+          [
+            1527,
+            1630,
+            2395,
+            144
+          ],
+          [
+            387,
+            592,
+            647,
+            128
+          ],
+          [
+            398,
+            350,
+            132,
+            11
+          ],
+          [
+            117,
+            30,
+            1,
+            0
+          ],
+          [
+            367,
+            46,
+            0,
+            0
+          ],
+          [
+            448,
+            45,
+            0,
+            0
+          ],
+          [
+            1002,
+            131,
+            4,
+            0
+          ],
+          [
+            447,
+            75,
+            9,
+            1
+          ],
+          [
+            1443,
+            729,
+            103,
+            8
+          ],
+          [
+            1154,
+            995,
+            225,
+            6
+          ]
+        ]
+      },
+      "annual_source_sha256": {
+        "2016": "8b20cacbb8b1fa5bd0dc4297d69b0842afa3fc7ff5aa1b30066fefea8a7baedd",
+        "2017": "8b20cacbb8b1fa5bd0dc4297d69b0842afa3fc7ff5aa1b30066fefea8a7baedd",
+        "2018": "8b20cacbb8b1fa5bd0dc4297d69b0842afa3fc7ff5aa1b30066fefea8a7baedd",
+        "2019": "8b20cacbb8b1fa5bd0dc4297d69b0842afa3fc7ff5aa1b30066fefea8a7baedd",
+        "2020": "a606544fd34cadbad6b8c42234e1bbf0c691473406c2e3963d11523cbc42399d",
+        "2021": "e4372845cdd7a18c142f7907d3fdfce3bfd85755e8836e1ca7967fc2f74f31b7",
+        "2022": "bdf1dec10234b50159d76860ef9a10323911d0025054e167a47f4fcbfbe5dff5",
+        "2023": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+        "2024": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+        "2025": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a"
+      },
+      "november_csv_sha256": "1e0468bddfe024cce756381608aa3b3d2916789035e8412c83d16b8332f1b378",
+      "november_model_m_s": {
+        "NW": 1.5741167492687909,
+        "SE": 1.6518132168105102
+      },
+      "november_observed_under_CET": {
+        "NW": {
+          "n": 393,
+          "median_m_s": 1.4
+        },
+        "SE": {
+          "n": 50,
+          "median_m_s": 1.45
+        }
+      }
+    },
+    "ME00200": {
+      "name": "COLLE DI CADIBONA",
+      "ground_elevation_m": 385,
+      "overall": {
+        "expected": 43824,
+        "valid_speed": 43016,
+        "valid_speed_fraction": 0.9815626140927346,
+        "calm_below_0p5": 858,
+        "eligible_speed": 42158,
+        "eligible_direction": 41438,
+        "above_threshold_missing_direction": 0,
+        "above_threshold_zero_direction": 114,
+        "above_threshold_negative_direction": 606,
+        "above_threshold_direction_over_360": 0,
+        "speed_median_m_s": 4.7,
+        "reported_raw_direction_codes": 43061,
+        "sector_hours": [
+          1017,
+          148,
+          208,
+          405,
+          6382,
+          4771,
+          2858,
+          938,
+          453,
+          10,
+          49,
+          147,
+          3230,
+          11499,
+          7237,
+          2086
+        ],
+        "sector_speed_bin_hours": [
+          [
+            371,
+            423,
+            209,
+            14
+          ],
+          [
+            119,
+            29,
+            0,
+            0
+          ],
+          [
+            143,
+            65,
+            0,
+            0
+          ],
+          [
+            174,
+            213,
+            18,
+            0
+          ],
+          [
+            902,
+            2985,
+            2469,
+            26
+          ],
+          [
+            550,
+            2006,
+            2129,
+            86
+          ],
+          [
+            472,
+            1040,
+            1216,
+            130
+          ],
+          [
+            222,
+            481,
+            202,
+            33
+          ],
+          [
+            199,
+            210,
+            43,
+            1
+          ],
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            24,
+            23,
+            2,
+            0
+          ],
+          [
+            45,
+            75,
+            27,
+            0
+          ],
+          [
+            154,
+            567,
+            2204,
+            305
+          ],
+          [
+            123,
+            778,
+            8750,
+            1848
+          ],
+          [
+            379,
+            1363,
+            5165,
+            330
+          ],
+          [
+            266,
+            651,
+            1088,
+            81
+          ]
+        ]
+      },
+      "annual_source_sha256": {
+        "2016": "7c53ffb4c4f04e4d5da730bd4a1975ed69a6f29272220cbf1e37f365bd044a44",
+        "2017": "33674e1f5ede53345f3b824137988bbd361cf453a9d0a47143c349ff9b9f33f8",
+        "2018": "3802843680b9b370d0538fc5082da78861d13b618fa77c6398a7e8b65f3d57cd",
+        "2019": "20089d26ba0201890cbd8ff624ca6130fdc8edda63b013280d2c0e47ef3a2d8e",
+        "2020": "820bd38f2c0e61eb5287d63b156e7e7efbff5fc3c637d6b01784f2a35dcdf781",
+        "2021": "94c37f9f1c57a270d997d7d36289ea3be140fddf47b2fa27b1b86bddb69b6a94",
+        "2022": "8e59e653731ba87b43c7d040af1bdeb07d1eb584104553d1b0559f5d9e49ec4a",
+        "2023": "a190a30763f020c8a1458b370d2f37fb4c85363ee3240b8ebdbb3c7a826166ad",
+        "2024": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+        "2025": "cedeb0af6c652dd2a6195f8db37d2c474da5a8c6bedbd2a1bff4b874c2dfff9a"
+      },
+      "november_csv_sha256": "3943b8840987a68b2bf01afa3bed2a804a1ec6dfda0c47b6efd9b679123f6111",
+      "november_model_m_s": {
+        "NW": 1.6865755256556803,
+        "SE": 2.0926361951033186
+      },
+      "november_observed_under_CET": {
+        "NW": {
+          "n": 393,
+          "median_m_s": 6.4
+        },
+        "SE": {
+          "n": 50,
+          "median_m_s": 2.7
+        }
+      }
+    }
+  }
+}

@@ -13,3 +13,5 @@ geography/snapshots/
 geography/build/
 geography/tiles/
 geography/imagery/
+climatology/cache/
+climatology/figures/
