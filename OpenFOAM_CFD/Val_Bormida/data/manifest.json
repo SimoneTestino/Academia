@@ -1,0 +1,95 @@
+{
+  "crs": "EPSG:32632",
+  "bounds_m": [
+    425000,
+    4906000,
+    455000,
+    4936000
+  ],
+  "inputs": {
+    "data/overview_100m.tif": {
+      "sha256": "6465a0f6642c061d6506a58643a4dce6c5f06d7cf3be39bc92b1725cb241eea0",
+      "processing": "Regional 100 m service grids reprojected to WGS 84 / UTM 32N; Liguria priority at overlap, NoData retained. See DATA-LICENCES.md. The model samples only its declared window and halo.",
+      "source_requests": [
+        {
+          "file": "liguria_overview.tif",
+          "request": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1413000.00000%2C4881000.00000%2C1484000.00000%2C4947000.00000&width=710&height=660",
+          "sha256": "f8596720506e6a25998541af059563c4032cb8a9944b74a03b0f0c9bd3f4aeae"
+        },
+        {
+          "file": "piemonte_overview.tif",
+          "request": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=414000.00000%2C4882000.00000%2C483000.00000%2C4983000.00000&width=690&height=1010",
+          "sha256": "7b52efcddd255d473b0f8339602c26b4898b0ce79e789eed1e6fa840ee0a0959"
+        }
+      ]
+    },
+    "data/1043.json": {
+      "sha256": "5c0c00058e8b0c943005cae5a07887102689115f0504df2b5c37c1ce7d103543",
+      "original_response_sha256": "475c8cdc64d569724536f2115a7a033719d97ee93fdee701b758d0cdc160927f",
+      "period": [
+        "2026-11-01",
+        "2026-11-30"
+      ],
+      "station": "ARPAL OPAS 1043 Mazzucca",
+      "licence": "IODL 2.0",
+      "source_url": "https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json",
+      "transformation": "Four provider fields retained; original hour labels, values, missing data and validation status preserved."
+    },
+    "data/stations.json": {
+      "sha256": "a52205bae1fa53bffec187d4816d7f1ebbe2725172fa6e24de84fa3d58d9a43f",
+      "columns": [
+        "name",
+        "longitude_deg",
+        "latitude_deg",
+        "provider_id",
+        "network"
+      ],
+      "description": "Selected public monitoring stations; meteorological station numbers are ARPA Piemonte real-time service IDs."
+    },
+    "data/wind-325.json": {
+      "sha256": "fcd139307d5030b06caa57813b9f596091a3b692c91cdc5a31a10068a78c9ccf",
+      "original_response_sha256": "e73e899d35e76c3096766926e8127b064b6b8ba268175e72406994364cd87587",
+      "provider": "Arpa Piemonte",
+      "source_url": "https://utility.arpa.piemonte.it/api_realtime/data_pie?station_code=325&page_size=2000",
+      "fields": [
+        "date (ISO timestamp including offset)",
+        "wind (km/h)",
+        "wind_direction (deg from north)"
+      ],
+      "licence": "CC BY 4.0",
+      "records": 79,
+      "status": "unvalidated real-time observations",
+      "transformation": "Only wind fields and original timestamps retained; zero speeds with null direction preserved."
+    },
+    "data/wind-116.json": {
+      "sha256": "ef1fa4ec5de528b122c9bb686d8028b44b1595447f02c1ab19802dd43802a99b",
+      "original_response_sha256": "f4c1ca9dde1dee2a3826826b5e355a30d1b591233487f049e9b7bb06b534674a",
+      "provider": "Arpa Piemonte",
+      "source_url": "https://utility.arpa.piemonte.it/api_realtime/data_pie?station_code=116&page_size=2000",
+      "fields": [
+        "date (ISO timestamp including offset)",
+        "wind (km/h)",
+        "wind_direction (deg from north)"
+      ],
+      "licence": "CC BY 4.0",
+      "records": 79,
+      "status": "unvalidated real-time observations",
+      "transformation": "Only wind fields and original timestamps retained; zero speeds with null direction preserved."
+    },
+    "data/wind-127.json": {
+      "sha256": "11f6780de75345a642ea7553add0b2630c7a3a3f333395758a792f4a1a068b19",
+      "original_response_sha256": "e226e0d78b522e4f8c2de0108c95f593b9eaba863d9111007e640c0d4dcfdab3",
+      "provider": "Arpa Piemonte",
+      "source_url": "https://utility.arpa.piemonte.it/api_realtime/data_pie?station_code=127&page_size=2000",
+      "fields": [
+        "date (ISO timestamp including offset)",
+        "wind (km/h)",
+        "wind_direction (deg from north)"
+      ],
+      "licence": "CC BY 4.0",
+      "records": 79,
+      "status": "unvalidated real-time observations",
+      "transformation": "Only wind fields and original timestamps retained; zero speeds with null direction preserved."
+    }
+  }
+}
