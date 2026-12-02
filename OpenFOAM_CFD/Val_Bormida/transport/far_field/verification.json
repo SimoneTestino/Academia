@@ -1,0 +1,182 @@
+{
+  "equation": "U dS/dx = K(d2S/dy2+d2S/dz2)",
+  "quantity": "S=UC/Q [m^-2], section integral unity",
+  "grids": {
+    "coarse": {
+      "grid": "coarse",
+      "dy_m": 40,
+      "dz_m": 20,
+      "x_step_m": 100.0,
+      "native_planes": 51,
+      "transverse_cells": 16800,
+      "mixed_source_centre_m": 120.0,
+      "wind_m_s": 4.0,
+      "diffusivity_m2_s": 10.0,
+      "width_m": 5600.0,
+      "height_m": 2400.0,
+      "inflow_sigma_m": [
+        60.0,
+        20.0
+      ],
+      "physical_end_m": 50000,
+      "cross_sections": {
+        "1": {
+          "section_integral": 1.00000000001665,
+          "relative_L1": 0.01641374675171249,
+          "near_ground_axis_m_minus2": 1.2090969772e-05,
+          "sha256": "714cbfd6a0d9c66d5ea72420436476402cba6bde28d36df198a2cb1c8b819019"
+        },
+        "5": {
+          "section_integral": 1.0000000000110325,
+          "relative_L1": 0.0059171755580502165,
+          "near_ground_axis_m_minus2": 8.85641260575e-06,
+          "sha256": "0b6c2e0bed4c22854d1f33a97cf65901f3969309d5f83f1993bf440447b6b0dd"
+        },
+        "20": {
+          "section_integral": 0.9999999992389553,
+          "relative_L1": 0.0017832513196807433,
+          "near_ground_axis_m_minus2": 2.9024300707e-06,
+          "sha256": "2a85e07af8728c64c5cd0d9200587a2e92bebe4dcf6ee87ffa4729460309b16b"
+        },
+        "30": {
+          "section_integral": 0.9999999989593158,
+          "relative_L1": 0.0012194711877258515,
+          "near_ground_axis_m_minus2": 1.9951824498e-06,
+          "sha256": "1991a82dfb0a6a47f019f5b902602fd33d35de04e212e65b690b8fab0cff5b6f"
+        },
+        "50": {
+          "section_integral": 0.9999999986593509,
+          "relative_L1": 0.0007462587668637908,
+          "near_ground_axis_m_minus2": 1.2269305638e-06,
+          "sha256": "b57e61f35f6891c1785260772545a507da3f4c4f13675bf2753d694153bb7833"
+        }
+      },
+      "max_abs_mass_error": 1.340649147252293e-09,
+      "max_L1_over_51_planes": 0.01641374675171249
+    },
+    "medium": {
+      "grid": "medium",
+      "dy_m": 20,
+      "dz_m": 10,
+      "x_step_m": 50.0,
+      "native_planes": 51,
+      "transverse_cells": 67200,
+      "mixed_source_centre_m": 120.0,
+      "wind_m_s": 4.0,
+      "diffusivity_m2_s": 10.0,
+      "width_m": 5600.0,
+      "height_m": 2400.0,
+      "inflow_sigma_m": [
+        60.0,
+        20.0
+      ],
+      "physical_end_m": 50000,
+      "cross_sections": {
+        "1": {
+          "section_integral": 1.0000000000300333,
+          "relative_L1": 0.004191834531908781,
+          "near_ground_axis_m_minus2": 1.2256543399e-05,
+          "sha256": "2f9f87dc389db01c681e5c2dc971d2effd2119fb2d2ce3c35ce40fe76d05eb95"
+        },
+        "5": {
+          "section_integral": 0.9999999998793019,
+          "relative_L1": 0.0014716196790301086,
+          "near_ground_axis_m_minus2": 8.88539369405e-06,
+          "sha256": "e737aa3d42cb072c2f3b0433c2d4f7c1112a2461f2ecf6920da5b067e19ddf09"
+        },
+        "20": {
+          "section_integral": 0.9999999993516929,
+          "relative_L1": 0.00044603904903418314,
+          "near_ground_axis_m_minus2": 2.904422401e-06,
+          "sha256": "3ee147c3c4688afd4dfd222ddc2fcd69e8151db2e4f01ba6f5f43a86d1efab1c"
+        },
+        "30": {
+          "section_integral": 0.9999999992056974,
+          "relative_L1": 0.0003046893124179572,
+          "near_ground_axis_m_minus2": 1.9960696667e-06,
+          "sha256": "5093b050c43d7dfc75b7750108a0e41e673cbfd51b5665583bb80fa65dcdffed"
+        },
+        "50": {
+          "section_integral": 0.999999999048369,
+          "relative_L1": 0.0001865270345276471,
+          "near_ground_axis_m_minus2": 1.2272499238e-06,
+          "sha256": "6f007011978f094ed12485f6752519ac25d6cc386be60fed3588e20b343bc9fd"
+        }
+      },
+      "max_abs_mass_error": 9.516309962265268e-10,
+      "max_L1_over_51_planes": 0.004191834531908781
+    },
+    "fine": {
+      "grid": "fine",
+      "dy_m": 10,
+      "dz_m": 5,
+      "x_step_m": 25.0,
+      "native_planes": 51,
+      "transverse_cells": 268800,
+      "mixed_source_centre_m": 120.0,
+      "wind_m_s": 4.0,
+      "diffusivity_m2_s": 10.0,
+      "width_m": 5600.0,
+      "height_m": 2400.0,
+      "inflow_sigma_m": [
+        60.0,
+        20.0
+      ],
+      "physical_end_m": 50000,
+      "cross_sections": {
+        "1": {
+          "section_integral": 1.0000000000762919,
+          "relative_L1": 0.0010558541315781652,
+          "near_ground_axis_m_minus2": 1.2298360859e-05,
+          "sha256": "0b16b6c31d62e3e378c6636ecb5c6610c6cc844029ed079df6e5e229c713e1e4"
+        },
+        "5": {
+          "section_integral": 0.9999999999268582,
+          "relative_L1": 0.00036815822117156435,
+          "near_ground_axis_m_minus2": 8.89256062615e-06,
+          "sha256": "b55e8151f085011065ca3159ef3e2149a504059895850b11750ddf2d0da2e49b"
+        },
+        "20": {
+          "section_integral": 0.9999999991669818,
+          "relative_L1": 0.00011148078278076388,
+          "near_ground_axis_m_minus2": 2.9049190725e-06,
+          "sha256": "1bf896faaacc15bc2fc4148968cf299813be14d9acec6a060a14e886cfd9aa01"
+        },
+        "30": {
+          "section_integral": 0.9999999970476945,
+          "relative_L1": 7.616010735512512e-05,
+          "near_ground_axis_m_minus2": 1.99629104635e-06,
+          "sha256": "cfe293144ce0569dd396d1733ce166f3b2868a70ff34f534fa8e5d009ab34930"
+        },
+        "50": {
+          "section_integral": 0.9999999931560313,
+          "relative_L1": 4.662845387968898e-05,
+          "near_ground_axis_m_minus2": 1.2273296697e-06,
+          "sha256": "7c6cefac165a9b313a1a0bc7402b209f63c76eb70b577cbaecd6296ae77faefc"
+        }
+      },
+      "max_abs_mass_error": 6.843968725078753e-09,
+      "max_L1_over_51_planes": 0.0010558541315781652
+    }
+  },
+  "sections_km": [
+    1,
+    5,
+    20,
+    30,
+    50
+  ],
+  "view": {
+    "shape_x_z_y": [
+      51,
+      120,
+      140
+    ],
+    "grid_m": [
+      1000,
+      20,
+      40
+    ],
+    "method": "Cell-average 4 x 4 blocks of the fine native plane; 51 stored sections. Linear drawing between saved sections. The transport solver advanced 25 m per integration step."
+  }
+}

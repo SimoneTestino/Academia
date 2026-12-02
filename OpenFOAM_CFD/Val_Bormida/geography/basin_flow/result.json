@@ -1,0 +1,48 @@
+{
+  "grid": [
+    242,
+    260,
+    12
+  ],
+  "cell_count": 755040,
+  "forcing": {
+    "station": "ME00200",
+    "name": "Colle di Cadibona",
+    "utc": "2022-01-10T16:00Z",
+    "from_deg": 315.0,
+    "speed_m_s": 4.3,
+    "latitude": 44.33297,
+    "longitude": 8.38289,
+    "grid_convergence_deg": -0.4312617534358992,
+    "reference_height": "10 m assumed; mast height not verified",
+    "scope": "Measured pass wind applied to domain inflow under neutral stratification; air temperature and solar irradiance were observed, thermodynamic forcing excluded."
+  },
+  "velocity_vector_m_s": [
+    3.0175871456278927,
+    -3.063358911153132,
+    0
+  ],
+  "solver": "OpenCFD v2512 potentialFoam",
+  "scope": "Source-free inviscid irrotational terrain response; no surface drag, buoyancy, turbulence or chemical transport.",
+  "metrics": {
+    "Continuity error": 1.40663331e-12,
+    "Interpolated velocity error": 3.17899495e-06
+  },
+  "terrain": "Copernicus GLO-90 averaged to 500 m, EGM2008.",
+  "lid_m": 4500,
+  "vertical_fractions": [
+    0.0,
+    0.007,
+    0.018,
+    0.036,
+    0.065,
+    0.105,
+    0.165,
+    0.245,
+    0.35,
+    0.48,
+    0.64,
+    0.82,
+    1.0
+  ]
+}

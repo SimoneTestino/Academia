@@ -1,0 +1,77 @@
+{
+  "domain_area_km2": 15730.0,
+  "hydrographic_area_km2": 2526.977211141575,
+  "hydrographic_units_km2": [
+    1750.783724778278,
+    776.1934863632982
+  ],
+  "fraction_covered": [
+    0.9999999999999978,
+    0.9999999999999987
+  ],
+  "visible_triangles": 5701,
+  "paths": 440,
+  "hydrographic_simplification_m": 100,
+  "display_ground_step_m": 1000,
+  "near_ground_at_dego": {
+    "native_first_layer_agl_m": 14.25,
+    "horizontal_speed_m_s": 3.3983
+  },
+  "station_wind_takeoff_height": "Uniform inflow uses the Cadibona wind; Dego sampling is above the local surface, at a different height from an unverified mast.",
+  "velocity_sha256": "c9cc6be1c50062ee8c46f17cfe55dd1642c7192f9bc35e9ea761ef41b7465734",
+  "outline_sha256": "9303900be9c2d7d59b5f63629569d2cfa8965d9d37fb7827c157b514633e38d7",
+  "ferrania": {
+    "point_role": "centre of 2 km terrain diagnostic tile in EPSG:3003, not an actual or proposed stack",
+    "minimum_extended_domain_clearance_km": 55.10698609799449,
+    "minimum_inner_domain_clearance_km": 6.191418744008056,
+    "geometric_circle_coverage": {
+      "1": {
+        "old": 1.0000000000000009,
+        "extended": 1.0000000000000009
+      },
+      "5": {
+        "old": 0.9999999999999983,
+        "extended": 0.9999999999999983
+      },
+      "20": {
+        "old": 0.5315769119997371,
+        "extended": 1.0000000000000007
+      },
+      "30": {
+        "old": 0.3172872424807202,
+        "extended": 1.000000000000001
+      },
+      "50": {
+        "old": 0.11459164992878047,
+        "extended": 1.0
+      }
+    }
+  },
+  "cengio": {
+    "point_role": "centre of 2 km terrain diagnostic tile in EPSG:3003, not an actual or proposed stack",
+    "minimum_extended_domain_clearance_km": 56.998168164129126,
+    "minimum_inner_domain_clearance_km": 9.606316639534198,
+    "geometric_circle_coverage": {
+      "1": {
+        "old": 1.0000000000000009,
+        "extended": 1.0000000000000009
+      },
+      "5": {
+        "old": 0.9999999999999983,
+        "extended": 0.9999999999999983
+      },
+      "20": {
+        "old": 0.6486278866726578,
+        "extended": 1.0000000000000007
+      },
+      "30": {
+        "old": 0.31831013869105684,
+        "extended": 1.000000000000001
+      },
+      "50": {
+        "old": 0.11459164992878047,
+        "extended": 1.0
+      }
+    }
+  }
+}

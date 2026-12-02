@@ -1,0 +1,14 @@
+{
+  "forcing": {
+    "station": "ME00200",
+    "name": "Colle di Cadibona",
+    "utc": "2022-01-10T16:00Z",
+    "from_deg": 315.0,
+    "speed_m_s": 4.3,
+    "latitude": 44.33297,
+    "longitude": 8.38289,
+    "grid_convergence_deg": -0.4312617534358992,
+    "reference_height": "10 m assumed; mast height not verified",
+    "scope": "Measured pass wind applied to domain inflow under neutral stratification; air temperature and solar irradiance were observed, thermodynamic forcing excluded."
+  }
+}
