@@ -1,0 +1,245 @@
+{
+  "cells": 131072,
+  "grid": [
+    64,
+    32,
+    64
+  ],
+  "cell_m": 0.15625,
+  "domain_m": [
+    10,
+    5,
+    10
+  ],
+  "gravity_Foam": "negative y",
+  "warm_patch_m2": 6.25,
+  "temperature_walls_K": [
+    300,
+    312
+  ],
+  "Boussinesq_beta_deltaT": 0.036,
+  "max_observed_courant": 0.171349,
+  "solver_sha256": "7f0faddda5653036abf56573e0449fdc7de40deaa49650628cb4a0154cb75819",
+  "series": [
+    {
+      "time_s": 2,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 300.645,
+      "warm_anomaly_centroid_m": 0.1908474236765256,
+      "top_0_1K_m": 0.234375,
+      "top_0_5K_m": 0.078125,
+      "max_updraft_m_s": 0.00112111,
+      "min_vertical_m_s": -0.0007276,
+      "volume_integral_K_m3": 0.9766235351560872
+    },
+    {
+      "time_s": 4,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 300.835,
+      "warm_anomaly_centroid_m": 0.2871916605348516,
+      "top_0_1K_m": 0.546875,
+      "top_0_5K_m": 0.078125,
+      "max_updraft_m_s": 0.00235419,
+      "min_vertical_m_s": -0.0012743,
+      "volume_integral_K_m3": 1.6341400146481544
+    },
+    {
+      "time_s": 6,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 300.945,
+      "warm_anomaly_centroid_m": 0.37187946790491255,
+      "top_0_1K_m": 0.703125,
+      "top_0_5K_m": 0.078125,
+      "max_updraft_m_s": 0.003536,
+      "min_vertical_m_s": -0.00171498,
+      "volume_integral_K_m3": 2.2012329101557677
+    },
+    {
+      "time_s": 8,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.025,
+      "warm_anomaly_centroid_m": 0.4474738106674632,
+      "top_0_1K_m": 0.859375,
+      "top_0_5K_m": 0.234375,
+      "max_updraft_m_s": 0.00469162,
+      "min_vertical_m_s": -0.0020719,
+      "volume_integral_K_m3": 2.713756561278647
+    },
+    {
+      "time_s": 10,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.089,
+      "warm_anomaly_centroid_m": 0.5153790323558924,
+      "top_0_1K_m": 1.01562,
+      "top_0_5K_m": 0.234375,
+      "max_updraft_m_s": 0.00575784,
+      "min_vertical_m_s": -0.00236895,
+      "volume_integral_K_m3": 3.1827392578116447
+    },
+    {
+      "time_s": 12,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.143,
+      "warm_anomaly_centroid_m": 0.5781620200359928,
+      "top_0_1K_m": 1.01562,
+      "top_0_5K_m": 0.234375,
+      "max_updraft_m_s": 0.00723985,
+      "min_vertical_m_s": -0.00258033,
+      "volume_integral_K_m3": 3.6204223632802157
+    },
+    {
+      "time_s": 14,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.19,
+      "warm_anomaly_centroid_m": 0.6357114292307908,
+      "top_0_1K_m": 1.17188,
+      "top_0_5K_m": 0.234375,
+      "max_updraft_m_s": 0.00918907,
+      "min_vertical_m_s": -0.00273055,
+      "volume_integral_K_m3": 4.03038024902219
+    },
+    {
+      "time_s": 16,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.234,
+      "warm_anomaly_centroid_m": 0.6901198866349002,
+      "top_0_1K_m": 1.32812,
+      "top_0_5K_m": 0.234375,
+      "max_updraft_m_s": 0.0115,
+      "min_vertical_m_s": -0.00283841,
+      "volume_integral_K_m3": 4.418220520018112
+    },
+    {
+      "time_s": 18,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.276,
+      "warm_anomaly_centroid_m": 0.7410440784931533,
+      "top_0_1K_m": 1.32812,
+      "top_0_5K_m": 0.390625,
+      "max_updraft_m_s": 0.0139858,
+      "min_vertical_m_s": -0.0029162,
+      "volume_integral_K_m3": 4.786201477049245
+    },
+    {
+      "time_s": 20,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.318,
+      "warm_anomaly_centroid_m": 0.788783346386403,
+      "top_0_1K_m": 1.32812,
+      "top_0_5K_m": 0.390625,
+      "max_updraft_m_s": 0.0166594,
+      "min_vertical_m_s": -0.00297294,
+      "volume_integral_K_m3": 5.135498046873272
+    },
+    {
+      "time_s": 22,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.36,
+      "warm_anomaly_centroid_m": 0.8337479705523658,
+      "top_0_1K_m": 1.48438,
+      "top_0_5K_m": 0.390625,
+      "max_updraft_m_s": 0.0195439,
+      "min_vertical_m_s": -0.00301465,
+      "volume_integral_K_m3": 5.469360351560596
+    },
+    {
+      "time_s": 24,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.404,
+      "warm_anomaly_centroid_m": 0.8766064647119125,
+      "top_0_1K_m": 1.48438,
+      "top_0_5K_m": 0.390625,
+      "max_updraft_m_s": 0.0226718,
+      "min_vertical_m_s": -0.00304459,
+      "volume_integral_K_m3": 5.788825988767532
+    },
+    {
+      "time_s": 26,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.45,
+      "warm_anomaly_centroid_m": 0.9174590588379687,
+      "top_0_1K_m": 1.64062,
+      "top_0_5K_m": 0.390625,
+      "max_updraft_m_s": 0.0260848,
+      "min_vertical_m_s": -0.00306867,
+      "volume_integral_K_m3": 6.096145629880672
+    },
+    {
+      "time_s": 28,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.499,
+      "warm_anomaly_centroid_m": 0.9562764056450159,
+      "top_0_1K_m": 1.64062,
+      "top_0_5K_m": 0.546875,
+      "max_updraft_m_s": 0.0298345,
+      "min_vertical_m_s": -0.00308609,
+      "volume_integral_K_m3": 6.388298034665767
+    },
+    {
+      "time_s": 30,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.551,
+      "warm_anomaly_centroid_m": 0.9945685287984641,
+      "top_0_1K_m": 1.64062,
+      "top_0_5K_m": 0.546875,
+      "max_updraft_m_s": 0.0339845,
+      "min_vertical_m_s": -0.00309116,
+      "volume_integral_K_m3": 6.67224121093522
+    },
+    {
+      "time_s": 32,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.606,
+      "warm_anomaly_centroid_m": 1.0311037418605937,
+      "top_0_1K_m": 1.79688,
+      "top_0_5K_m": 0.546875,
+      "max_updraft_m_s": 0.0387953,
+      "min_vertical_m_s": -0.0031062,
+      "volume_integral_K_m3": 6.9461364746070435
+    },
+    {
+      "time_s": 34,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.663,
+      "warm_anomaly_centroid_m": 1.0670268017207918,
+      "top_0_1K_m": 1.79688,
+      "top_0_5K_m": 0.546875,
+      "max_updraft_m_s": 0.0442623,
+      "min_vertical_m_s": -0.00315752,
+      "volume_integral_K_m3": 7.209686279294485
+    },
+    {
+      "time_s": 36,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.719,
+      "warm_anomaly_centroid_m": 1.1019423285810364,
+      "top_0_1K_m": 1.79688,
+      "top_0_5K_m": 0.703125,
+      "max_updraft_m_s": 0.0505102,
+      "min_vertical_m_s": -0.00334716,
+      "volume_integral_K_m3": 7.463504791257425
+    },
+    {
+      "time_s": 38,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.772,
+      "warm_anomaly_centroid_m": 1.1368677949086419,
+      "top_0_1K_m": 1.95312,
+      "top_0_5K_m": 0.703125,
+      "max_updraft_m_s": 0.0576864,
+      "min_vertical_m_s": -0.00372836,
+      "volume_integral_K_m3": 7.708969116208596
+    },
+    {
+      "time_s": 40,
+      "temperature_min_K": 300.0,
+      "temperature_max_K": 301.817,
+      "warm_anomaly_centroid_m": 1.1714232693086575,
+      "top_0_1K_m": 1.95312,
+      "top_0_5K_m": 0.703125,
+      "max_updraft_m_s": 0.0659475,
+      "min_vertical_m_s": -0.0041266,
+      "volume_integral_K_m3": 7.952320098874612
+    }
+  ]
+}

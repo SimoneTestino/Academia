@@ -52,3 +52,7 @@ The 500 m horizontal mesh has 46,800 cells over 13 vertical layers. The final re
 The [regional exploratory notice](https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf) describes waste-treatment alternatives. Annual waste throughput is distinct from stack gas flow. The [EU BAT conclusions](https://eur-lex.europa.eu/eli/dec_impl/2019/2010/oj) use their own reference conditions and averaging periods. No operator-specific emissions are assumed here.
 
 Simone Testino defined the research scope and reviewed the terrain geometry, with SKEC BIM. Design, implementation, drafting and executable checks were AI-assisted, including GPT‑6.2 Astra at Ultra reasoning effort. Numerical checks document the results actually tested. Independent scientific review remains open. See [data attribution and terms](DATA-LICENCES.md).
+
+## Separate convection exercise
+
+The [thermal demonstration](thermal/README.md) reproduces warm air rising from a heated floor patch in a closed cavity. It contains original scripts to use an installed OpenFOAM tutorial, compact checks for three grids and optional Blender volume rendering. Its temperatures and coordinates belong to that cavity.

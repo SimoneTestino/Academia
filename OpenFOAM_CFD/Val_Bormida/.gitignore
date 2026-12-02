@@ -4,3 +4,8 @@ derived/
 runs/
 captures/
 *.sqlite
+thermal/checks/
+thermal/volume/
+thermal/figures/
+thermal/frames/
+thermal/*.blend*
