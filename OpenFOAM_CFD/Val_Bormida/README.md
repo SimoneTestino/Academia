@@ -51,7 +51,7 @@ The 500 m horizontal mesh has 46,800 cells over 13 vertical layers. The final re
 
 The [regional exploratory notice](https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf) describes waste-treatment alternatives. Annual waste throughput is distinct from stack gas flow. The [EU BAT conclusions](https://eur-lex.europa.eu/eli/dec_impl/2019/2010/oj) use their own reference conditions and averaging periods. No operator-specific emissions are assumed here.
 
-Simone Testino defined the research scope and reviewed the terrain geometry, with SKEC BIM. Design, implementation, drafting and executable checks were AI-assisted, including GPT‑6.2 Astra at Ultra reasoning effort. Numerical checks document the results actually tested. Independent scientific review remains open. See [data attribution and terms](DATA-LICENCES.md).
+Simone Testino defined the research scope and reviewed the terrain geometry, with SKEC BIM. Design, implementation, drafting and executable checks were AI-assisted, including GPT‑6.2 Astra. Numerical checks document the results actually tested. Independent scientific review remains open. See [data attribution and terms](DATA-LICENCES.md).
 
 ## Separate convection exercise
 
@@ -64,3 +64,13 @@ The [cartography module](geography/README.md) fetches public station and census 
 ## Historical hourly winds
 
 The [ARPAL climatology module](climatology/README.md) aggregates the 2021–2025 hourly observations at Dego–Girini and Colle di Cadibona. A held-out November 2026 comparison tests the two unchanged wind fields at these instruments using three explicit interpretations of the OPAS timestamps.
+
+## Continuous laboratory source and monthly observations
+
+- [Dilute gas transport in four wind and temperature cases](thermal/flat_jet/gas_transport/)
+- [Controlled comparison of thermal buoyancy at the same inlet momentum](thermal/flat_jet/buoyancy_control/)
+- [Three measured wind regimes per calendar month and their simultaneous weather](climatology/monthly_regimes/)
+
+The monthly table contains observed input candidates. Laboratory fields and the two source-free November valley winds have their own distinct geometries, boundary conditions and reference periods.
+
+The [continuous-inlet ambient-temperature sensitivity](thermal/flat_jet/continuous_operation/) holds the laboratory wind and inlet temperature fixed, exports three late-time native 3D fields, and reports convergence diagnostics.

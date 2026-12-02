@@ -15,3 +15,12 @@ geography/tiles/
 geography/imagery/
 climatology/cache/
 climatology/figures/
+thermal/flat_jet/cases/
+thermal/flat_jet/gas-cases/
+thermal/flat_jet/vdb/
+thermal/flat_jet/gas-vdb/
+thermal/flat_jet/frames/
+thermal/flat_jet/*.blend*
+thermal/flat_jet/continuous_operation/vdb/
+observations/bolzano_profiles/*.zip
+observations/bolzano_profiles/*.private.*

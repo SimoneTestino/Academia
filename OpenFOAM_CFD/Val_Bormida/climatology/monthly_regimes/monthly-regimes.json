@@ -1,0 +1,1496 @@
+{
+  "schema_version": 1,
+  "period_UTC": [
+    2021,
+    2025
+  ],
+  "station": "ME00338",
+  "corroborating_station": "ME00200",
+  "wind_class_width_deg": 45,
+  "calm_below_m_s": 0.5,
+  "frequency_denominator": "Hours with valid wind class, including calm. Same denominator for all classes in each month.",
+  "representative": "Actual joint UTC hour closest to conditional marginal medians in IQR-scaled squared Euclidean distance. Minimum scales: 0.1 m/s, 1 degree C, 25 W/m2, 5 bearing degrees. Ties: earliest UTC.",
+  "source": "ARPAL / Regione Liguria OMIRL; hourly observations, UTC start; classifiable winds and coincident weather at Dego\u2013Girini; cross-check wind at Colle di Cadibona.",
+  "candidate_areas": [
+    "Ferrania",
+    "Cengio"
+  ],
+  "study_design": {
+    "regimes_per_month": 3,
+    "weather_records": 36,
+    "area_weather_combinations": 72,
+    "completed_monthly_dispersion_runs": 0,
+    "status": "observed meteorological inputs only"
+  },
+  "months": [
+    {
+      "month": 1,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3388,
+      "valid_speed_hours": 3694,
+      "rejected_direction_hours": 306,
+      "temperature_hours": 3694,
+      "irradiance_hours": 2950,
+      "class_counts": {
+        "N": 857,
+        "CALM": 800,
+        "SE": 532,
+        "E": 359,
+        "NW": 317,
+        "NE": 256,
+        "W": 116,
+        "S": 109,
+        "SW": 42
+      },
+      "regimes": [
+        {
+          "wind_class": "N",
+          "wind_hours": 857,
+          "joint_weather_hours": 731,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.1,
+              2.0,
+              3.0
+            ],
+            "temperature_C": [
+              2.5,
+              4.9,
+              6.6
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              8.0,
+              113.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-01-10T16:00Z",
+            "speed_m_s": 2.0,
+            "from_deg": 360.0,
+            "temperature_C": 4.8,
+            "irradiance_W_m2": 1.0,
+            "cadibona_speed_m_s": 4.3,
+            "cadibona_from_deg": 315.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.252952
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 800,
+          "joint_weather_hours": 578,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.3
+            ],
+            "temperature_C": [
+              0.5,
+              2.8,
+              5.9
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              2.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-01-20T00:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 2.8,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 7.5,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.236128
+        },
+        {
+          "wind_class": "SE",
+          "wind_hours": 532,
+          "joint_weather_hours": 473,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.8,
+              1.1,
+              1.9
+            ],
+            "temperature_C": [
+              1.4,
+              4.3,
+              8.4
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              53.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2025-01-09T01:00Z",
+            "speed_m_s": 1.1,
+            "from_deg": 113.0,
+            "temperature_C": 4.4,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 6.7,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.157025
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "expected_hours": 3384,
+      "classified_wind_hours": 3031,
+      "valid_speed_hours": 3315,
+      "rejected_direction_hours": 284,
+      "temperature_hours": 3384,
+      "irradiance_hours": 2712,
+      "class_counts": {
+        "N": 741,
+        "CALM": 583,
+        "SE": 554,
+        "E": 280,
+        "S": 265,
+        "NW": 256,
+        "NE": 162,
+        "W": 135,
+        "SW": 55
+      },
+      "regimes": [
+        {
+          "wind_class": "N",
+          "wind_hours": 741,
+          "joint_weather_hours": 617,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.4,
+              2.2,
+              3.3
+            ],
+            "temperature_C": [
+              2.2,
+              6.1,
+              9.2
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              29.0,
+              203.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-02-13T16:00Z",
+            "speed_m_s": 2.1,
+            "from_deg": 360.0,
+            "temperature_C": 6.5,
+            "irradiance_W_m2": 27.0,
+            "cadibona_speed_m_s": 2.6,
+            "cadibona_from_deg": 338.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.244474
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 583,
+          "joint_weather_hours": 411,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.3
+            ],
+            "temperature_C": [
+              2.15,
+              4.9,
+              6.9
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              9.5
+            ]
+          },
+          "representative": {
+            "utc_start": "2023-02-14T20:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 4.9,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 1.3,
+            "cadibona_from_deg": 113.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.192346
+        },
+        {
+          "wind_class": "SE",
+          "wind_hours": 554,
+          "joint_weather_hours": 486,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.9,
+              2.0,
+              3.9
+            ],
+            "temperature_C": [
+              4.3,
+              8.7,
+              11.1
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.5,
+              161.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-02-06T20:00Z",
+            "speed_m_s": 2.2,
+            "from_deg": 135.0,
+            "temperature_C": 8.7,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 5.1,
+            "cadibona_from_deg": 135.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.182778
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3484,
+      "valid_speed_hours": 3720,
+      "rejected_direction_hours": 236,
+      "temperature_hours": 3720,
+      "irradiance_hours": 2976,
+      "class_counts": {
+        "N": 845,
+        "SE": 786,
+        "CALM": 583,
+        "E": 364,
+        "S": 276,
+        "NW": 233,
+        "NE": 185,
+        "W": 152,
+        "SW": 60
+      },
+      "regimes": [
+        {
+          "wind_class": "N",
+          "wind_hours": 845,
+          "joint_weather_hours": 691,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.7,
+              2.7,
+              3.6
+            ],
+            "temperature_C": [
+              7.4,
+              9.5,
+              13.95
+            ],
+            "irradiance_W_m2": [
+              0.5,
+              122.0,
+              444.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-03-18T07:00Z",
+            "speed_m_s": 2.7,
+            "from_deg": 360.0,
+            "temperature_C": 9.4,
+            "irradiance_W_m2": 59.0,
+            "cadibona_speed_m_s": 8.2,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.242537
+        },
+        {
+          "wind_class": "SE",
+          "wind_hours": 786,
+          "joint_weather_hours": 620,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.1,
+              2.7,
+              4.6
+            ],
+            "temperature_C": [
+              6.475,
+              10.0,
+              12.6
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              17.5,
+              322.25
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-03-30T03:00Z",
+            "speed_m_s": 2.7,
+            "from_deg": 135.0,
+            "temperature_C": 10.0,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 4.3,
+            "cadibona_from_deg": 90.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.225603
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 583,
+          "joint_weather_hours": 457,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.3
+            ],
+            "temperature_C": [
+              3.1,
+              5.6,
+              7.7
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              12.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2024-03-13T01:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 5.6,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 1.7,
+            "cadibona_from_deg": 113.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.167336
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "expected_hours": 3600,
+      "classified_wind_hours": 3395,
+      "valid_speed_hours": 3597,
+      "rejected_direction_hours": 202,
+      "temperature_hours": 3596,
+      "irradiance_hours": 2876,
+      "class_counts": {
+        "SE": 902,
+        "N": 796,
+        "CALM": 518,
+        "E": 270,
+        "S": 246,
+        "NW": 225,
+        "W": 201,
+        "NE": 192,
+        "SW": 45
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 902,
+          "joint_weather_hours": 755,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.3,
+              3.8,
+              5.5
+            ],
+            "temperature_C": [
+              9.85,
+              12.2,
+              14.0
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              60.0,
+              356.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-04-19T17:00Z",
+            "speed_m_s": 3.5,
+            "from_deg": 135.0,
+            "temperature_C": 12.2,
+            "irradiance_W_m2": 52.0,
+            "cadibona_speed_m_s": 4.7,
+            "cadibona_from_deg": 113.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.265685
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 796,
+          "joint_weather_hours": 638,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.8,
+              2.7,
+              3.6
+            ],
+            "temperature_C": [
+              9.6,
+              13.35,
+              18.2
+            ],
+            "irradiance_W_m2": [
+              6.25,
+              227.5,
+              587.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-04-20T11:00Z",
+            "speed_m_s": 2.7,
+            "from_deg": 360.0,
+            "temperature_C": 14.0,
+            "irradiance_W_m2": 190.0,
+            "cadibona_speed_m_s": 1.7,
+            "cadibona_from_deg": 90.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.234462
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 518,
+          "joint_weather_hours": 385,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.3
+            ],
+            "temperature_C": [
+              6.5,
+              8.5,
+              10.5
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              13.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-04-21T02:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 8.5,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 4.8,
+            "cadibona_from_deg": 315.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.152577
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3393,
+      "valid_speed_hours": 3674,
+      "rejected_direction_hours": 281,
+      "temperature_hours": 3670,
+      "irradiance_hours": 2971,
+      "class_counts": {
+        "SE": 1106,
+        "N": 684,
+        "CALM": 485,
+        "E": 279,
+        "S": 243,
+        "NE": 199,
+        "NW": 199,
+        "W": 150,
+        "SW": 48
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 1106,
+          "joint_weather_hours": 819,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.2,
+              3.0,
+              4.6
+            ],
+            "temperature_C": [
+              13.25,
+              16.5,
+              19.75
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              111.0,
+              492.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-05-13T17:00Z",
+            "speed_m_s": 3.0,
+            "from_deg": 135.0,
+            "temperature_C": 16.8,
+            "irradiance_W_m2": 79.0,
+            "cadibona_speed_m_s": 4.9,
+            "cadibona_from_deg": 101.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.325965
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 684,
+          "joint_weather_hours": 642,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.5,
+              2.3,
+              3.0
+            ],
+            "temperature_C": [
+              12.9,
+              16.2,
+              20.9
+            ],
+            "irradiance_W_m2": [
+              10.0,
+              190.0,
+              588.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-05-30T10:00Z",
+            "speed_m_s": 2.5,
+            "from_deg": 360.0,
+            "temperature_C": 16.6,
+            "irradiance_W_m2": 224.0,
+            "cadibona_speed_m_s": 3.3,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.201592
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 485,
+          "joint_weather_hours": 383,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.3,
+              0.4
+            ],
+            "temperature_C": [
+              10.3,
+              11.9,
+              13.95
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              40.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-05-13T02:00Z",
+            "speed_m_s": 0.3,
+            "from_deg": null,
+            "temperature_C": 11.9,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 3.1,
+            "cadibona_from_deg": 113.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.142941
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "expected_hours": 3600,
+      "classified_wind_hours": 3357,
+      "valid_speed_hours": 3598,
+      "rejected_direction_hours": 241,
+      "temperature_hours": 3597,
+      "irradiance_hours": 2877,
+      "class_counts": {
+        "SE": 1182,
+        "CALM": 481,
+        "N": 441,
+        "S": 342,
+        "E": 312,
+        "W": 213,
+        "NW": 187,
+        "NE": 149,
+        "SW": 50
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 1182,
+          "joint_weather_hours": 922,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.3,
+              3.3,
+              4.8
+            ],
+            "temperature_C": [
+              18.1,
+              21.0,
+              24.3
+            ],
+            "irradiance_W_m2": [
+              1.0,
+              203.5,
+              554.75
+            ]
+          },
+          "representative": {
+            "utc_start": "2025-06-08T17:00Z",
+            "speed_m_s": 3.5,
+            "from_deg": 135.0,
+            "temperature_C": 21.1,
+            "irradiance_W_m2": 172.0,
+            "cadibona_speed_m_s": 4.4,
+            "cadibona_from_deg": 113.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.3521
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 481,
+          "joint_weather_hours": 345,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.3,
+              0.3
+            ],
+            "temperature_C": [
+              14.6,
+              16.4,
+              18.3
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              1.0,
+              61.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2023-06-24T02:00Z",
+            "speed_m_s": 0.3,
+            "from_deg": null,
+            "temperature_C": 16.4,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 6.3,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.143283
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 441,
+          "joint_weather_hours": 397,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.1,
+              1.7,
+              2.4
+            ],
+            "temperature_C": [
+              17.6,
+              22.9,
+              27.7
+            ],
+            "irradiance_W_m2": [
+              16.0,
+              304.0,
+              715.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2024-06-21T10:00Z",
+            "speed_m_s": 1.9,
+            "from_deg": 360.0,
+            "temperature_C": 21.9,
+            "irradiance_W_m2": 198.0,
+            "cadibona_speed_m_s": 5.0,
+            "cadibona_from_deg": 281.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.131367
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3457,
+      "valid_speed_hours": 3720,
+      "rejected_direction_hours": 263,
+      "temperature_hours": 3719,
+      "irradiance_hours": 3201,
+      "class_counts": {
+        "SE": 1314,
+        "N": 459,
+        "CALM": 431,
+        "E": 405,
+        "S": 300,
+        "NW": 181,
+        "NE": 163,
+        "W": 144,
+        "SW": 60
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 1314,
+          "joint_weather_hours": 1139,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.3,
+              3.2,
+              4.8
+            ],
+            "temperature_C": [
+              20.45,
+              24.2,
+              27.0
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              213.0,
+              619.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2025-07-19T10:00Z",
+            "speed_m_s": 3.1,
+            "from_deg": 135.0,
+            "temperature_C": 24.4,
+            "irradiance_W_m2": 185.0,
+            "cadibona_speed_m_s": null,
+            "cadibona_from_deg": null
+          },
+          "rank": 1,
+          "share_of_classified": 0.380098
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 459,
+          "joint_weather_hours": 426,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.1,
+              1.6,
+              2.4
+            ],
+            "temperature_C": [
+              20.325,
+              24.9,
+              29.0
+            ],
+            "irradiance_W_m2": [
+              1.0,
+              356.0,
+              697.25
+            ]
+          },
+          "representative": {
+            "utc_start": "2025-07-30T14:00Z",
+            "speed_m_s": 1.5,
+            "from_deg": 360.0,
+            "temperature_C": 24.8,
+            "irradiance_W_m2": 329.0,
+            "cadibona_speed_m_s": null,
+            "cadibona_from_deg": null
+          },
+          "rank": 2,
+          "share_of_classified": 0.132774
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 431,
+          "joint_weather_hours": 340,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.3
+            ],
+            "temperature_C": [
+              17.975,
+              19.4,
+              21.2
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              37.5
+            ]
+          },
+          "representative": {
+            "utc_start": "2023-07-14T02:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 19.4,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 0.1,
+            "cadibona_from_deg": null
+          },
+          "rank": 3,
+          "share_of_classified": 0.124675
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3420,
+      "valid_speed_hours": 3720,
+      "rejected_direction_hours": 300,
+      "temperature_hours": 3720,
+      "irradiance_hours": 3720,
+      "class_counts": {
+        "SE": 1053,
+        "E": 587,
+        "N": 521,
+        "CALM": 392,
+        "S": 234,
+        "NE": 232,
+        "NW": 226,
+        "W": 115,
+        "SW": 60
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 1053,
+          "joint_weather_hours": 1053,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.0,
+              2.4,
+              4.5
+            ],
+            "temperature_C": [
+              19.3,
+              22.6,
+              26.5
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              79.0,
+              506.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2021-08-01T17:00Z",
+            "speed_m_s": 2.2,
+            "from_deg": 113.0,
+            "temperature_C": 22.2,
+            "irradiance_W_m2": 45.0,
+            "cadibona_speed_m_s": 3.5,
+            "cadibona_from_deg": 45.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.307895
+        },
+        {
+          "wind_class": "E",
+          "wind_hours": 587,
+          "joint_weather_hours": 587,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.9,
+              1.1,
+              1.4
+            ],
+            "temperature_C": [
+              17.9,
+              19.9,
+              22.9
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              10.5
+            ]
+          },
+          "representative": {
+            "utc_start": "2024-08-31T23:00Z",
+            "speed_m_s": 1.1,
+            "from_deg": 90.0,
+            "temperature_C": 19.9,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 7.8,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.171637
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 521,
+          "joint_weather_hours": 521,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.5,
+              2.2,
+              2.8
+            ],
+            "temperature_C": [
+              22.2,
+              26.8,
+              30.7
+            ],
+            "irradiance_W_m2": [
+              79.0,
+              469.0,
+              738.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-08-10T08:00Z",
+            "speed_m_s": 2.4,
+            "from_deg": 360.0,
+            "temperature_C": 27.7,
+            "irradiance_W_m2": 530.0,
+            "cadibona_speed_m_s": 4.7,
+            "cadibona_from_deg": 338.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.152339
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "expected_hours": 3600,
+      "classified_wind_hours": 3323,
+      "valid_speed_hours": 3600,
+      "rejected_direction_hours": 277,
+      "temperature_hours": 3600,
+      "irradiance_hours": 3600,
+      "class_counts": {
+        "SE": 1041,
+        "E": 507,
+        "N": 497,
+        "CALM": 432,
+        "NE": 260,
+        "S": 224,
+        "NW": 198,
+        "W": 122,
+        "SW": 42
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 1041,
+          "joint_weather_hours": 1041,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.0,
+              2.1,
+              4.4
+            ],
+            "temperature_C": [
+              15.2,
+              19.0,
+              22.4
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              23.0,
+              330.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2024-09-12T01:00Z",
+            "speed_m_s": 2.3,
+            "from_deg": 124.0,
+            "temperature_C": 18.9,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 3.2,
+            "cadibona_from_deg": 90.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.313271
+        },
+        {
+          "wind_class": "E",
+          "wind_hours": 507,
+          "joint_weather_hours": 507,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.8,
+              1.0,
+              1.3
+            ],
+            "temperature_C": [
+              12.95,
+              15.4,
+              19.1
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              22.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2025-09-17T21:00Z",
+            "speed_m_s": 1.0,
+            "from_deg": 90.0,
+            "temperature_C": 15.5,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 6.7,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.152573
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 497,
+          "joint_weather_hours": 497,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.4,
+              2.1,
+              2.9
+            ],
+            "temperature_C": [
+              17.2,
+              20.1,
+              24.5
+            ],
+            "irradiance_W_m2": [
+              32.0,
+              275.0,
+              585.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2023-09-23T15:00Z",
+            "speed_m_s": 2.1,
+            "from_deg": 360.0,
+            "temperature_C": 20.1,
+            "irradiance_W_m2": 265.0,
+            "cadibona_speed_m_s": 3.1,
+            "cadibona_from_deg": 315.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.149564
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3382,
+      "valid_speed_hours": 3720,
+      "rejected_direction_hours": 338,
+      "temperature_hours": 3720,
+      "irradiance_hours": 3720,
+      "class_counts": {
+        "SE": 692,
+        "N": 684,
+        "CALM": 647,
+        "E": 495,
+        "NE": 275,
+        "NW": 243,
+        "S": 188,
+        "W": 112,
+        "SW": 46
+      },
+      "regimes": [
+        {
+          "wind_class": "SE",
+          "wind_hours": 692,
+          "joint_weather_hours": 692,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.9,
+              1.3,
+              3.3
+            ],
+            "temperature_C": [
+              10.975,
+              14.5,
+              18.4
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              1.0,
+              153.75
+            ]
+          },
+          "representative": {
+            "utc_start": "2024-10-14T22:00Z",
+            "speed_m_s": 1.3,
+            "from_deg": 113.0,
+            "temperature_C": 14.6,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 2.9,
+            "cadibona_from_deg": 315.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.204613
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 684,
+          "joint_weather_hours": 684,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.2,
+              1.9,
+              2.6
+            ],
+            "temperature_C": [
+              13.1,
+              15.3,
+              17.7
+            ],
+            "irradiance_W_m2": [
+              1.0,
+              108.0,
+              368.5
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-10-09T08:00Z",
+            "speed_m_s": 2.0,
+            "from_deg": 360.0,
+            "temperature_C": 15.4,
+            "irradiance_W_m2": 116.0,
+            "cadibona_speed_m_s": 4.3,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.202247
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 647,
+          "joint_weather_hours": 647,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.4
+            ],
+            "temperature_C": [
+              10.25,
+              12.6,
+              14.75
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              16.5
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-10-28T00:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 12.7,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 6.5,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.191307
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "expected_hours": 3600,
+      "classified_wind_hours": 3289,
+      "valid_speed_hours": 3595,
+      "rejected_direction_hours": 306,
+      "temperature_hours": 3594,
+      "irradiance_hours": 3594,
+      "class_counts": {
+        "N": 859,
+        "SE": 592,
+        "CALM": 565,
+        "E": 503,
+        "NE": 295,
+        "NW": 269,
+        "S": 107,
+        "W": 72,
+        "SW": 27
+      },
+      "regimes": [
+        {
+          "wind_class": "N",
+          "wind_hours": 859,
+          "joint_weather_hours": 858,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.3,
+              1.9,
+              2.8
+            ],
+            "temperature_C": [
+              6.4,
+              8.6,
+              11.4
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              23.0,
+              164.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-11-15T14:00Z",
+            "speed_m_s": 1.8,
+            "from_deg": 360.0,
+            "temperature_C": 8.4,
+            "irradiance_W_m2": 25.0,
+            "cadibona_speed_m_s": 6.6,
+            "cadibona_from_deg": 338.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.261174
+        },
+        {
+          "wind_class": "SE",
+          "wind_hours": 592,
+          "joint_weather_hours": 592,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.8,
+              1.0,
+              1.5
+            ],
+            "temperature_C": [
+              3.775,
+              7.0,
+              10.7
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              49.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-11-22T16:00Z",
+            "speed_m_s": 1.0,
+            "from_deg": 113.0,
+            "temperature_C": 7.2,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 4.1,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.179994
+        },
+        {
+          "wind_class": "CALM",
+          "wind_hours": 565,
+          "joint_weather_hours": 565,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.4
+            ],
+            "temperature_C": [
+              3.8,
+              6.2,
+              8.6
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2023-11-06T04:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 6.2,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 1.7,
+            "cadibona_from_deg": 113.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.171785
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "expected_hours": 3720,
+      "classified_wind_hours": 3407,
+      "valid_speed_hours": 3720,
+      "rejected_direction_hours": 313,
+      "temperature_hours": 3720,
+      "irradiance_hours": 3720,
+      "class_counts": {
+        "CALM": 917,
+        "N": 718,
+        "SE": 569,
+        "E": 428,
+        "NW": 281,
+        "NE": 259,
+        "S": 111,
+        "W": 98,
+        "SW": 26
+      },
+      "regimes": [
+        {
+          "wind_class": "CALM",
+          "wind_hours": 917,
+          "joint_weather_hours": 917,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.1,
+              0.2,
+              0.3
+            ],
+            "temperature_C": [
+              0.9,
+              3.3,
+              6.0
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              10.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2022-12-04T04:00Z",
+            "speed_m_s": 0.2,
+            "from_deg": null,
+            "temperature_C": 3.3,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 5.2,
+            "cadibona_from_deg": 304.0
+          },
+          "rank": 1,
+          "share_of_classified": 0.269152
+        },
+        {
+          "wind_class": "N",
+          "wind_hours": 718,
+          "joint_weather_hours": 718,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              1.1,
+              1.7,
+              2.6
+            ],
+            "temperature_C": [
+              3.1,
+              5.8,
+              8.275
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              12.0,
+              122.75
+            ]
+          },
+          "representative": {
+            "utc_start": "2023-12-14T00:00Z",
+            "speed_m_s": 1.6,
+            "from_deg": 360.0,
+            "temperature_C": 5.7,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 8.0,
+            "cadibona_from_deg": 293.0
+          },
+          "rank": 2,
+          "share_of_classified": 0.210743
+        },
+        {
+          "wind_class": "SE",
+          "wind_hours": 569,
+          "joint_weather_hours": 569,
+          "conditional_q25_q50_q75": {
+            "speed_m_s": [
+              0.8,
+              1.0,
+              1.4
+            ],
+            "temperature_C": [
+              1.2,
+              3.3,
+              6.8
+            ],
+            "irradiance_W_m2": [
+              0.0,
+              0.0,
+              17.0
+            ]
+          },
+          "representative": {
+            "utc_start": "2021-12-26T20:00Z",
+            "speed_m_s": 1.0,
+            "from_deg": 113.0,
+            "temperature_C": 3.3,
+            "irradiance_W_m2": 0.0,
+            "cadibona_speed_m_s": 7.0,
+            "cadibona_from_deg": 304.0
+          },
+          "rank": 3,
+          "share_of_classified": 0.167009
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "ME00338_2021.csv": "e4372845cdd7a18c142f7907d3fdfce3bfd85755e8836e1ca7967fc2f74f31b7",
+    "ME00200_2021.csv": "94c37f9f1c57a270d997d7d36289ea3be140fddf47b2fa27b1b86bddb69b6a94",
+    "weather-ME00338-2021.csv": "85d6698806867ac2bdf280bcfdd463ffe9627dd5e8c37332e61cb11d8bce9616",
+    "ME00338_2022.csv": "bdf1dec10234b50159d76860ef9a10323911d0025054e167a47f4fcbfbe5dff5",
+    "ME00200_2022.csv": "8e59e653731ba87b43c7d040af1bdeb07d1eb584104553d1b0559f5d9e49ec4a",
+    "weather-ME00338-2022.csv": "bf3bbce4822a370a55d739be90a0bbadb80b527aa6ae0ae1e23c2ef39e8b983d",
+    "ME00338_2023.csv": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+    "ME00200_2023.csv": "a190a30763f020c8a1458b370d2f37fb4c85363ee3240b8ebdbb3c7a826166ad",
+    "weather-ME00338-2023.csv": "cd08b298ad7522001e20147b85523cd30abe38e385dc0f30e9ae5aff89bd3a3a",
+    "ME00338_2024.csv": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+    "ME00200_2024.csv": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+    "weather-ME00338-2024.csv": "b35a98fbdd08d536b834afbc0b9b79e94b2c107516967a51172c835f93a0fd9c",
+    "ME00338_2025.csv": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+    "ME00200_2025.csv": "cedeb0af6c652dd2a6195f8db37d2c474da5a8c6bedbd2a1bff4b874c2dfff9a",
+    "weather-ME00338-2025.csv": "203bd9b5bd51c062e574541ca5d94ce197776bffc11bb398e04fe9078ea9deac"
+  }
+}

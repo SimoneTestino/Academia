@@ -1,0 +1,202 @@
+{
+  "native_cells": 47976,
+  "late_times_s": [
+    90,
+    100,
+    110,
+    120
+  ],
+  "criterion": "For each of three 10 s intervals: relative L1 change in marker and temperature excess <= 0.02 and relative sum of vector velocity differences <= 0.01. The denominator is the preceding field norm. Engineering repeatability diagnostic for this finite window, not a proof of stationarity.",
+  "cases": [
+    {
+      "id": "A294",
+      "beta_per_K": 0.003401360544217687,
+      "max_relative_temperature_contrast": 0.061224489795918366,
+      "late_window_pass": true,
+      "samples": [
+        {
+          "t_s": 90,
+          "marker_inventory_m3": 10.229900360440965,
+          "integrated_excess_K_m3": 184.12664250060035,
+          "marker_centroid_z_m_at_x10p5": 4.833314021080719,
+          "heat_centroid_z_m_at_x10p5": 4.845443536703124
+        },
+        {
+          "t_s": 100,
+          "marker_inventory_m3": 10.229928476986162,
+          "integrated_excess_K_m3": 184.12715368080035,
+          "marker_centroid_z_m_at_x10p5": 4.833322529892343,
+          "heat_centroid_z_m_at_x10p5": 4.845451367219265
+        },
+        {
+          "t_s": 110,
+          "marker_inventory_m3": 10.229928476986162,
+          "integrated_excess_K_m3": 184.12715368080035,
+          "marker_centroid_z_m_at_x10p5": 4.833322529892343,
+          "heat_centroid_z_m_at_x10p5": 4.845451367219265
+        },
+        {
+          "t_s": 120,
+          "marker_inventory_m3": 10.229928476986162,
+          "integrated_excess_K_m3": 184.12715368080035,
+          "marker_centroid_z_m_at_x10p5": 4.833322529892343,
+          "heat_centroid_z_m_at_x10p5": 4.845451367219265
+        }
+      ],
+      "interval_changes": [
+        {
+          "t_s": 100,
+          "relative_L1_marker": 1.2815025424989444e-05,
+          "relative_L1_excess": 1.2873191885031065e-05,
+          "relative_velocity_change": 6.4153950075429945e-06
+        },
+        {
+          "t_s": 110,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 1.272369087884237e-06
+        },
+        {
+          "t_s": 120,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 2.350248897492543e-07
+        }
+      ],
+      "max_Courant": 0.45385365,
+      "native_field_sha256": {
+        "marker": "15a627249b998d328f317f96a2793735624bbadd95d7f7b3c29f2f47a8c00c93",
+        "T": "509f506ce32d9139b4ebc30f205f012303c063ed1bef5f2b38ec61e94f5298d4",
+        "U": "38c9c1c713e9093c796f9d0d2781c3b18771eb06b668db5505d6ae948331eaff",
+        "phi": "0991bda9b783d942751fb224ed8d7b27d1665983d5cac575c6e5ac4d39c140ea"
+      }
+    },
+    {
+      "id": "A300",
+      "beta_per_K": 0.0033333333333333335,
+      "max_relative_temperature_contrast": 0.04,
+      "late_window_pass": true,
+      "samples": [
+        {
+          "t_s": 90,
+          "marker_inventory_m3": 10.556719530094579,
+          "integrated_excess_K_m3": 126.69662382840036,
+          "marker_centroid_z_m_at_x10p5": 4.527652766746093,
+          "heat_centroid_z_m_at_x10p5": 4.538474242632461
+        },
+        {
+          "t_s": 100,
+          "marker_inventory_m3": 10.556719530094579,
+          "integrated_excess_K_m3": 126.69662382840036,
+          "marker_centroid_z_m_at_x10p5": 4.527652766746093,
+          "heat_centroid_z_m_at_x10p5": 4.538474242632461
+        },
+        {
+          "t_s": 110,
+          "marker_inventory_m3": 10.556719530094579,
+          "integrated_excess_K_m3": 126.69662382840036,
+          "marker_centroid_z_m_at_x10p5": 4.527652766746093,
+          "heat_centroid_z_m_at_x10p5": 4.538474242632461
+        },
+        {
+          "t_s": 120,
+          "marker_inventory_m3": 10.556719530094579,
+          "integrated_excess_K_m3": 126.69662382840036,
+          "marker_centroid_z_m_at_x10p5": 4.527652766746093,
+          "heat_centroid_z_m_at_x10p5": 4.538474242632461
+        }
+      ],
+      "interval_changes": [
+        {
+          "t_s": 100,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 5.347064495818593e-07
+        },
+        {
+          "t_s": 110,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 9.918770017873846e-08
+        },
+        {
+          "t_s": 120,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 1.8960914151967613e-08
+        }
+      ],
+      "max_Courant": 0.453635691,
+      "native_field_sha256": {
+        "marker": "426e34f9ccf54f043c6e0313695e6eec6df9a9253b6fdfa993b30486152ddb28",
+        "T": "4136e451bf24ca86b7495f03c8af6f8e75545e12aee5880a7c43d4e51e78dfb3",
+        "U": "15519c2e9c918fb2bdcd8fafe08eac7ee7f33ba3794c244c88e35967aac3609b",
+        "phi": "b78c373c582e7586d269583a7c9e6fa03aa47d6866eaeb95b4e6034eb302fc16"
+      }
+    },
+    {
+      "id": "A306",
+      "beta_per_K": 0.0032679738562091504,
+      "max_relative_temperature_contrast": 0.0196078431372549,
+      "late_window_pass": true,
+      "samples": [
+        {
+          "t_s": 90,
+          "marker_inventory_m3": 10.994954072043464,
+          "integrated_excess_K_m3": 66.00019893480021,
+          "marker_centroid_z_m_at_x10p5": 4.174833965903847,
+          "heat_centroid_z_m_at_x10p5": 4.184162349091952
+        },
+        {
+          "t_s": 100,
+          "marker_inventory_m3": 10.994954072043464,
+          "integrated_excess_K_m3": 66.00019893480021,
+          "marker_centroid_z_m_at_x10p5": 4.174833965903847,
+          "heat_centroid_z_m_at_x10p5": 4.184162349091952
+        },
+        {
+          "t_s": 110,
+          "marker_inventory_m3": 10.994954072043464,
+          "integrated_excess_K_m3": 66.00019893480021,
+          "marker_centroid_z_m_at_x10p5": 4.174833965903847,
+          "heat_centroid_z_m_at_x10p5": 4.184162349091952
+        },
+        {
+          "t_s": 120,
+          "marker_inventory_m3": 10.994954072043464,
+          "integrated_excess_K_m3": 66.00019893480021,
+          "marker_centroid_z_m_at_x10p5": 4.174833965903847,
+          "heat_centroid_z_m_at_x10p5": 4.184162349091952
+        }
+      ],
+      "interval_changes": [
+        {
+          "t_s": 100,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 2.8317121666797402e-08
+        },
+        {
+          "t_s": 110,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 2.6246827842828807e-09
+        },
+        {
+          "t_s": 120,
+          "relative_L1_marker": 0.0,
+          "relative_L1_excess": 0.0,
+          "relative_velocity_change": 4.832786334152812e-10
+        }
+      ],
+      "max_Courant": 0.4536285268,
+      "native_field_sha256": {
+        "marker": "c908e91b18154ca2f3ac8318cd9a9c1383aed942e379955f11dd75456193b322",
+        "T": "f6f52dc8529967478952d4d67e75d2b8d2f3b3417abed049b83eab3578fe3738",
+        "U": "d37c2867613064ae3733641c55a9fcc0227eccdef9ae1c3945337426d8094504",
+        "phi": "c9670fc1748dd2d1a8c7cf27ac430db12c820d831391f02b08e62687a455c5ac"
+      }
+    }
+  ],
+  "explorer_sha256": "fffd5d22f2435183355d6b95822495f1dd0a31690cb6e35fb808953b13fe217d"
+}

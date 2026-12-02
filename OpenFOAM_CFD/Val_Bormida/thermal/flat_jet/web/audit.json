@@ -1,0 +1,473 @@
+{
+  "cases": [
+    {
+      "id": "W04-T312",
+      "cells": 191808,
+      "max_Courant": 0.902949947,
+      "frames": [
+        {
+          "t_s": 3,
+          "min_T_K": 300.0,
+          "max_T_K": 311.991232,
+          "min_c": 1.505349224e-80,
+          "max_c": 0.9990712984,
+          "max_speed": 1.580821939044138,
+          "tracer_volume_integral_m3": 1.6238207166207925,
+          "net_phi_m3_s": -1.5169954181715184e-09
+        },
+        {
+          "t_s": 6,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9900542,
+          "min_c": 3.234818149e-65,
+          "max_c": 0.9989790561,
+          "max_speed": 1.5717797397870978,
+          "tracer_volume_integral_m3": 3.2469720221349565,
+          "net_phi_m3_s": 2.3590045472587917e-09,
+          "temperature_max_quant_error": 0.023622043011812366,
+          "tracer_max_quant_error": 0.001967978159422245,
+          "speed_max_quant_error": 0.00492033121220925
+        },
+        {
+          "t_s": 9,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9899714,
+          "min_c": 8.320757621e-57,
+          "max_c": 0.9989749517,
+          "max_speed": 1.5706942446035215,
+          "tracer_volume_integral_m3": 4.869471388564313,
+          "net_phi_m3_s": -1.1449960979348361e-09
+        },
+        {
+          "t_s": 12,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9900123,
+          "min_c": 1.138440367e-51,
+          "max_c": 0.998979383,
+          "max_speed": 1.5699188770844368,
+          "tracer_volume_integral_m3": 6.491552901883301,
+          "net_phi_m3_s": -1.4079946097922402e-09
+        },
+        {
+          "t_s": 15,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9901246,
+          "min_c": 1.446251061e-48,
+          "max_c": 0.9989891965,
+          "max_speed": 1.5693692210625954,
+          "tracer_volume_integral_m3": 8.113678508158138,
+          "net_phi_m3_s": 8.650067329085687e-10,
+          "temperature_max_quant_error": 0.023621905511845398,
+          "tracer_max_quant_error": 0.0019682937218405555,
+          "speed_max_quant_error": 0.0049209697097263305
+        },
+        {
+          "t_s": 18,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9902478,
+          "min_c": 1.041357965e-46,
+          "max_c": 0.9989994891,
+          "max_speed": 1.5691230636463116,
+          "tracer_volume_integral_m3": 9.735724375306905,
+          "net_phi_m3_s": -1.4028993966519465e-08
+        },
+        {
+          "t_s": 21,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9903374,
+          "min_c": 3.87762273e-46,
+          "max_c": 0.9990067602,
+          "max_speed": 1.5690083542686488,
+          "tracer_volume_integral_m3": 11.356498166512456,
+          "net_phi_m3_s": 1.023004791989024e-09
+        },
+        {
+          "t_s": 24,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9904018,
+          "min_c": 2.063117395e-46,
+          "max_c": 0.9990119915,
+          "max_speed": 1.5689471806563844,
+          "tracer_volume_integral_m3": 12.879278396448207,
+          "net_phi_m3_s": 1.3532004849992063e-08
+        },
+        {
+          "t_s": 27,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9904521,
+          "min_c": 1.379004728e-46,
+          "max_c": 0.9990161405,
+          "max_speed": 1.5689133080153994,
+          "tracer_volume_integral_m3": 13.95218899996794,
+          "net_phi_m3_s": 1.8374005428256623e-08
+        },
+        {
+          "t_s": 30,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9904908,
+          "min_c": 1.320502754e-46,
+          "max_c": 0.9990193841,
+          "max_speed": 1.5688999045384608,
+          "tracer_volume_integral_m3": 14.813160712703977,
+          "net_phi_m3_s": 1.560058748850679e-10,
+          "temperature_max_quant_error": 0.023620933464599148,
+          "tracer_max_quant_error": 0.0019683342981444835,
+          "speed_max_quant_error": 0.004921137173101553
+        }
+      ],
+      "final_scalar_sha256": "84d4938a7a77e3385dc0ba09cdbb713f0513719617f4af11b73810f0f735074c"
+    },
+    {
+      "id": "W07-T312",
+      "cells": 191808,
+      "max_Courant": 0.872842317,
+      "frames": [
+        {
+          "t_s": 3,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9825152,
+          "min_c": 2.590833716e-69,
+          "max_c": 0.9983297351,
+          "max_speed": 1.5085427669838143,
+          "tracer_volume_integral_m3": 1.627939891139678,
+          "net_phi_m3_s": 1.8600081475028674e-09
+        },
+        {
+          "t_s": 6,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9827781,
+          "min_c": 2.510798503e-57,
+          "max_c": 0.9983543039,
+          "max_speed": 1.506915988684209,
+          "tracer_volume_integral_m3": 3.2508467512370207,
+          "net_phi_m3_s": 2.6000064323739025e-09,
+          "temperature_max_quant_error": 0.023615595964599834,
+          "tracer_max_quant_error": 0.001964719031875,
+          "speed_max_quant_error": 0.0049203477327950385
+        },
+        {
+          "t_s": 9,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9828085,
+          "min_c": 2.294117526e-52,
+          "max_c": 0.9983603917,
+          "max_speed": 1.5068183922502472,
+          "tracer_volume_integral_m3": 4.87347132030263,
+          "net_phi_m3_s": 2.070005500343086e-09
+        },
+        {
+          "t_s": 12,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9828211,
+          "min_c": 3.011225987e-50,
+          "max_c": 0.9983627943,
+          "max_speed": 1.506965651069281,
+          "tracer_volume_integral_m3": 6.49557159484841,
+          "net_phi_m3_s": 4.710009271491344e-09
+        },
+        {
+          "t_s": 15,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9828306,
+          "min_c": 1.430409387e-49,
+          "max_c": 0.9983640195,
+          "max_speed": 1.5069130277923255,
+          "tracer_volume_integral_m3": 8.102552469696132,
+          "net_phi_m3_s": -1.4319991414879496e-08,
+          "temperature_max_quant_error": 0.023618947440922966,
+          "tracer_max_quant_error": 0.0019684132719389805,
+          "speed_max_quant_error": 0.0049209488929237155
+        },
+        {
+          "t_s": 18,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9828398,
+          "min_c": 1.537899947e-49,
+          "max_c": 0.9983649076,
+          "max_speed": 1.5068486490305302,
+          "tracer_volume_integral_m3": 9.489365181205075,
+          "net_phi_m3_s": -1.9469990952813987e-08
+        },
+        {
+          "t_s": 21,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9828467,
+          "min_c": 1.254117024e-49,
+          "max_c": 0.9983655314,
+          "max_speed": 1.5067988343759968,
+          "tracer_volume_integral_m3": 10.196798378613655,
+          "net_phi_m3_s": -4.074999271352908e-08
+        },
+        {
+          "t_s": 24,
+          "min_T_K": 300.0,
+          "max_T_K": 311.982851,
+          "min_c": 1.120886765e-49,
+          "max_c": 0.9983659152,
+          "max_speed": 1.5067662197829528,
+          "tracer_volume_integral_m3": 10.419268608599937,
+          "net_phi_m3_s": -3.925999170206751e-08
+        },
+        {
+          "t_s": 27,
+          "min_T_K": 300.0,
+          "max_T_K": 311.982854,
+          "min_c": 1.086476631e-49,
+          "max_c": 0.9983661692,
+          "max_speed": 1.5067485375622407,
+          "tracer_volume_integral_m3": 10.433593126897975,
+          "net_phi_m3_s": 9.230009645477821e-09
+        },
+        {
+          "t_s": 30,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9828559,
+          "min_c": 1.08248608e-49,
+          "max_c": 0.9983663292,
+          "max_speed": 1.5067394104793606,
+          "tracer_volume_integral_m3": 10.413013550673542,
+          "net_phi_m3_s": -3.239994050829864e-09,
+          "temperature_max_quant_error": 0.023614106988190997,
+          "tracer_max_quant_error": 0.0019684567026377886,
+          "speed_max_quant_error": 0.004921181005077768
+        }
+      ],
+      "final_scalar_sha256": "cc85093696605cb0ea60742df32c6b61dcdf4228c5942a9e069db02741e22b1e"
+    },
+    {
+      "id": "W12-T312",
+      "cells": 191808,
+      "max_Courant": 0.7778531515,
+      "frames": [
+        {
+          "t_s": 3,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9292212,
+          "min_c": 1.353752997e-60,
+          "max_c": 0.9936919263,
+          "max_speed": 1.508195608497606,
+          "tracer_volume_integral_m3": 1.6265806585204452,
+          "net_phi_m3_s": 1.4699912398441484e-09
+        },
+        {
+          "t_s": 6,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9329921,
+          "min_c": 1.27656008e-52,
+          "max_c": 0.9940094501,
+          "max_speed": 1.507727997130095,
+          "tracer_volume_integral_m3": 3.248775694341281,
+          "net_phi_m3_s": 1.9899877301554625e-09,
+          "temperature_max_quant_error": 0.02361474744094494,
+          "tracer_max_quant_error": 0.001967828832240748,
+          "speed_max_quant_error": 0.0049210410562050555
+        },
+        {
+          "t_s": 9,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9337869,
+          "min_c": 4.596543833e-51,
+          "max_c": 0.9940767181,
+          "max_speed": 1.50761140770406,
+          "tracer_volume_integral_m3": 4.853531837013459,
+          "net_phi_m3_s": 6.789988127309243e-09
+        },
+        {
+          "t_s": 12,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339465,
+          "min_c": 7.808821457e-51,
+          "max_c": 0.9940900616,
+          "max_speed": 1.5075819001612336,
+          "tracer_volume_integral_m3": 6.1095705841222605,
+          "net_phi_m3_s": 1.01299937327326e-08
+        },
+        {
+          "t_s": 15,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339758,
+          "min_c": 8.64235094e-51,
+          "max_c": 0.9940925011,
+          "max_speed": 1.507572345638318,
+          "tracer_volume_integral_m3": 6.683977501444522,
+          "net_phi_m3_s": 2.5999886688055085e-09,
+          "temperature_max_quant_error": 0.023613605511854985,
+          "tracer_max_quant_error": 0.0019684932541249997,
+          "speed_max_quant_error": 0.004920860429209917
+        },
+        {
+          "t_s": 18,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339619,
+          "min_c": 8.913284204e-51,
+          "max_c": 0.9940913059,
+          "max_speed": 1.5075584520696748,
+          "tracer_volume_integral_m3": 6.798355063735771,
+          "net_phi_m3_s": 5.489993348817279e-09
+        },
+        {
+          "t_s": 21,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339616,
+          "min_c": 8.993262374e-51,
+          "max_c": 0.9940912738,
+          "max_speed": 1.507557682457368,
+          "tracer_volume_integral_m3": 6.841123001582484,
+          "net_phi_m3_s": 1.2779991287459325e-08
+        },
+        {
+          "t_s": 24,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339607,
+          "min_c": 9.006658994e-51,
+          "max_c": 0.9940911944,
+          "max_speed": 1.5075576428674478,
+          "tracer_volume_integral_m3": 6.85983714977743,
+          "net_phi_m3_s": -4.570012812621371e-09
+        },
+        {
+          "t_s": 27,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339601,
+          "min_c": 9.006307796e-51,
+          "max_c": 0.9940911447,
+          "max_speed": 1.507557704516284,
+          "tracer_volume_integral_m3": 6.865075456365628,
+          "net_phi_m3_s": 2.1199886290901304e-09
+        },
+        {
+          "t_s": 30,
+          "min_T_K": 300.0,
+          "max_T_K": 311.9339599,
+          "min_c": 9.005619646e-51,
+          "max_c": 0.9940911262,
+          "max_speed": 1.5075577557673538,
+          "tracer_volume_integral_m3": 6.865712395347974,
+          "net_phi_m3_s": -3.8800118673520956e-09,
+          "temperature_max_quant_error": 0.02361944448819031,
+          "tracer_max_quant_error": 0.001968410111328738,
+          "speed_max_quant_error": 0.004920455385434952
+        }
+      ],
+      "final_scalar_sha256": "79079af6b5b1746a7dac4267ffedb77b855eb827f9a055eba143db8731d709f7"
+    },
+    {
+      "id": "W07-T300",
+      "cells": 191808,
+      "max_Courant": 0.8729648986,
+      "frames": [
+        {
+          "t_s": 3,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 2.946641381e-69,
+          "max_c": 0.9987738451,
+          "max_speed": 1.4975285947869268,
+          "tracer_volume_integral_m3": 1.627928973653438,
+          "net_phi_m3_s": 8.900071790662878e-10
+        },
+        {
+          "t_s": 6,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 2.796903732e-57,
+          "max_c": 0.9988407992,
+          "max_speed": 1.4970137658897575,
+          "tracer_volume_integral_m3": 3.24988704746291,
+          "net_phi_m3_s": 9.900089636971643e-10,
+          "temperature_max_quant_error": 0.0,
+          "tracer_max_quant_error": 0.0019671060028740167,
+          "speed_max_quant_error": 0.004920081441859403
+        },
+        {
+          "t_s": 9,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 2.404126225e-52,
+          "max_c": 0.9988715635,
+          "max_speed": 1.4969114687748764,
+          "tracer_volume_integral_m3": 4.871479635136748,
+          "net_phi_m3_s": 2.330007298212422e-09
+        },
+        {
+          "t_s": 12,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 3.145987194e-50,
+          "max_c": 0.9988842352,
+          "max_speed": 1.4968767018744007,
+          "tracer_volume_integral_m3": 6.492779080086583,
+          "net_phi_m3_s": 4.200080283567331e-10
+        },
+        {
+          "t_s": 15,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 1.815369069e-49,
+          "max_c": 0.9988896391,
+          "max_speed": 1.4968696793700154,
+          "tracer_volume_integral_m3": 8.09794069434393,
+          "net_phi_m3_s": 1.650003689235291e-09,
+          "temperature_max_quant_error": 0.0,
+          "tracer_max_quant_error": 0.00196813964575,
+          "speed_max_quant_error": 0.0049210167981161845
+        },
+        {
+          "t_s": 18,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 3.011255705e-49,
+          "max_c": 0.9988921855,
+          "max_speed": 1.4968689082592344,
+          "tracer_volume_integral_m3": 9.529724740352183,
+          "net_phi_m3_s": 2.830009115939447e-09
+        },
+        {
+          "t_s": 21,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 3.443981488e-49,
+          "max_c": 0.9988934356,
+          "max_speed": 1.4968689556189996,
+          "tracer_volume_integral_m3": 10.53586585056423,
+          "net_phi_m3_s": 5.650007572910454e-09
+        },
+        {
+          "t_s": 24,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 3.577040931e-49,
+          "max_c": 0.9988940054,
+          "max_speed": 1.4968687209983365,
+          "tracer_volume_integral_m3": 11.096874935777546,
+          "net_phi_m3_s": 1.0740008882237362e-08
+        },
+        {
+          "t_s": 27,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 3.666454473e-49,
+          "max_c": 0.9988942292,
+          "max_speed": 1.4968682928425572,
+          "tracer_volume_integral_m3": 11.320086810725332,
+          "net_phi_m3_s": 4.100071393509097e-10
+        },
+        {
+          "t_s": 30,
+          "min_T_K": 300.0,
+          "max_T_K": 300.0,
+          "min_c": 3.7309957e-49,
+          "max_c": 0.9988942902,
+          "max_speed": 1.4968680163049357,
+          "tracer_volume_integral_m3": 11.385803046041628,
+          "net_phi_m3_s": -2.4399939846375673e-09,
+          "temperature_max_quant_error": 0.0,
+          "tracer_max_quant_error": 0.001968339371909447,
+          "speed_max_quant_error": 0.004921138708155581
+        }
+      ],
+      "final_scalar_sha256": "060e8283ac02a181e828ba8c0d69af29fa94a96be9dbf866505ea7007659f539"
+    }
+  ],
+  "explorer_sha256": "1b86145aba647444533adb980018ec8ff4f741abef57a683bb06f51ac8f61691"
+}
