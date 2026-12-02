@@ -1,0 +1,32 @@
+{
+  "ferrania": {
+    "bounds": [
+      1444919.19189,
+      4911209.40548,
+      1446919.19189,
+      4913209.40548
+    ],
+    "crs": "EPSG:3003",
+    "sha256": "8d36368fbb5eb439f5a9c3bc418f6e0fac2990d8874087cc57e8ce54483aa78e",
+    "request": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1444919.19189%2C4911209.40548%2C1446919.19189%2C4913209.40548&width=400&height=400",
+    "pixel_m": [
+      5.0,
+      5.0
+    ]
+  },
+  "cengio": {
+    "bounds": [
+      1436024.19189,
+      4914624.40548,
+      1438024.19189,
+      4916624.40548
+    ],
+    "crs": "EPSG:3003",
+    "sha256": "4c692f216e75e5ef8bb5dca14e9e093c87f2292da759d2be39181e502b60d501",
+    "request": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1436024.19189%2C4914624.40548%2C1438024.19189%2C4916624.40548&width=400&height=400",
+    "pixel_m": [
+      5.0,
+      5.0
+    ]
+  }
+}

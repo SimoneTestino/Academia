@@ -65,6 +65,8 @@ The [cartography module](geography/README.md) fetches public station and census 
 
 The [ARPAL climatology module](climatology/README.md) aggregates the 2021–2025 hourly observations at Dego–Girini and Colle di Cadibona. A held-out November 2026 comparison tests the two unchanged wind fields at these instruments using three explicit interpretations of the OPAS timestamps.
 
+The [Cairo station comparisons](observations/cairo_stations) check whether the two transport grids contain the monitoring stations and reproduce the urban diesel mass comparisons from the original ISPRA workbook.
+
 ## Continuous laboratory source and monthly observations
 
 - [Dilute gas transport in four wind and temperature cases](thermal/flat_jet/gas_transport/)
