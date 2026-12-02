@@ -1,0 +1,36 @@
+{
+  "solver": "OpenCFD v2512 potentialFoam conservative face flux; explicit finite-volume sensible-heat equation, upwind advection, vertical exchange, SSP-RK2",
+  "cases": {
+    "ferrania": {
+      "native_subset_cells_per_frame": 1728,
+      "four_frame_values": 6912,
+      "maxima_degC": [
+        0.0,
+        0.1526736319065094,
+        0.21477051079273224,
+        0.23322466015815735
+      ],
+      "lowest_layer_centre_height_agl_m": [
+        13.811001464843798,
+        14.522005615234377
+      ]
+    },
+    "cengio": {
+      "native_subset_cells_per_frame": 1728,
+      "four_frame_values": 6912,
+      "maxima_degC": [
+        0.0,
+        0.15184757113456726,
+        0.21080704033374786,
+        0.22583501040935516
+      ],
+      "lowest_layer_centre_height_agl_m": [
+        13.664014648437501,
+        14.259000488281231
+      ]
+    }
+  },
+  "largest_relative_energy_error": 2.066051123030551e-14,
+  "max_change_in_peak_on_halving_dt_degC": 1.0167373965308535e-05,
+  "analytic_closed_cell_error_degC": 8.826087555258155e-06
+}

@@ -1,0 +1,542 @@
+{
+  "schema": 1,
+  "crs": "EPSG:32632",
+  "elevation": "Copernicus GLO-90 DSM, EGM2008 orthometric metres",
+  "quantity": "Air temperature anomaly relative to initially uniform air and unheated ground, degree Celsius",
+  "solver": "OpenCFD v2512 potentialFoam conservative face flux; explicit finite-volume sensible-heat equation, upwind advection, vertical exchange, SSP-RK2",
+  "physical_scope": "Idealised broad 4 km x 4 km ground warming. No elevated outlet, airborne substance or emissions. Fixed-wind, one-way response.",
+  "common_colour_scale_degC": [
+    0,
+    0.3
+  ],
+  "times_s": [
+    0,
+    600,
+    1200,
+    1800
+  ],
+  "initial_air_anomaly_degC": 0,
+  "surface_anomaly_degC": 2.0,
+  "surface_exchange_W_m2_K": 8.0,
+  "air_volumetric_heat_capacity_J_m3_K": 1206.0,
+  "vertical_eddy_diffusivity_m2_s": 3.0,
+  "wind_utc": "2022-01-10T16:00Z",
+  "wind_from_true_deg": 315.0,
+  "wind_ref_m_s": 4.3,
+  "native_face_flux_sha256": "31e2d0f926ce3854c7064d4b72648ecfbb131c3a12e411c5c68710dcc049094e",
+  "native_cells": 755040,
+  "wind_domain_bounds_epsg32632_m": [
+    380000,
+    4855000,
+    501000,
+    4985000
+  ],
+  "geometry": "Full domain 500 m × 12 terrain-following layers; each delivered local 3D subset spans 6 × 6 km and all 12 layers.",
+  "assumptions": "Illustrative exchange coefficient and mixing, unmeasured surface temperatures, uniform neutral wind idealisation; horizontal momentum does not respond to surface heating.",
+  "cases": {
+    "ferrania": {
+      "sha256": "8da8940759265a0b3c35a0eeb0eaf889fea06f2e413a1a3f483fa320ee3f3769",
+      "native_shape_zyx": [
+        12,
+        12,
+        12
+      ],
+      "bounds_epsg32632_m": [
+        443000,
+        4909000,
+        449000,
+        4915000
+      ],
+      "heated_plan_area_m2": 16000000,
+      "heated_surface_area_m2": 16023146.0,
+      "regenerated_web_file": "ferrania.json"
+    },
+    "cengio": {
+      "sha256": "640ff058953b6d23b885dfb9157d32cda257da95df3dde0e88ee01892da5f51e",
+      "native_shape_zyx": [
+        12,
+        12,
+        12
+      ],
+      "bounds_epsg32632_m": [
+        434000,
+        4912500,
+        440000,
+        4918500
+      ],
+      "heated_plan_area_m2": 16000000,
+      "heated_surface_area_m2": 16030779.0,
+      "regenerated_web_file": "cengio.json"
+    }
+  },
+  "primary": {
+    "h_W_m2_K": 8.0,
+    "Kvertical_m2_s": 3.0,
+    "dt_s": 19.35483870967742,
+    "total_steps": 93,
+    "positivity_number": 0.7091705194784773,
+    "checkpoints": [
+      {
+        "t_s": 0,
+        "peak_delta_degC": [
+          0.0,
+          0.0
+        ],
+        "stored_J": [
+          0.0,
+          0.0
+        ],
+        "supplied_surface_J": [
+          0.0,
+          0.0
+        ],
+        "returned_to_ground_J": [
+          0.0,
+          0.0
+        ],
+        "outward_air_J": [
+          0.0,
+          0.0
+        ],
+        "relative_energy_error": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "t_s": 600,
+        "peak_delta_degC": [
+          0.15267362965160397,
+          0.15184757260131165
+        ],
+        "stored_J": [
+          146919914044.0354,
+          146948360633.513
+        ],
+        "supplied_surface_J": [
+          148155365520.08292,
+          148262040246.01266
+        ],
+        "returned_to_ground_J": [
+          1235451476.046993,
+          1313679612.4990122
+        ],
+        "outward_air_J": [
+          0.0,
+          0.0
+        ],
+        "relative_energy_error": [
+          -3.501721495565243e-15,
+          -4.322543650158864e-15
+        ]
+      },
+      {
+        "t_s": 1200,
+        "peak_delta_degC": [
+          0.21477050880069304,
+          0.2108070362475001
+        ],
+        "stored_J": [
+          286072327058.9141,
+          286113391183.4949
+        ],
+        "supplied_surface_J": [
+          292492327087.3358,
+          292891109454.37146
+        ],
+        "returned_to_ground_J": [
+          6420000028.419829,
+          6777718270.874099
+        ],
+        "outward_air_J": [
+          5.3621953720595475e-104,
+          6.254162037230595e-121
+        ],
+        "relative_energy_error": [
+          -6.468852918610195e-15,
+          -8.543930919964804e-15
+        ]
+      },
+      {
+        "t_s": 1800,
+        "peak_delta_degC": [
+          0.23322465425434205,
+          0.22583501587128463
+        ],
+        "stored_J": [
+          420512626223.2408,
+          420541972750.3053
+        ],
+        "supplied_surface_J": [
+          436214810336.6327,
+          437000160822.0812
+        ],
+        "returned_to_ground_J": [
+          15702184113.386875,
+          16458188071.767923
+        ],
+        "outward_air_J": [
+          2.266397797859532e-76,
+          1.4323181806514722e-85
+        ],
+        "relative_energy_error": [
+          -1.147343623807194e-14,
+          -1.8156904788258087e-14
+        ]
+      }
+    ]
+  },
+  "sensitivity": {
+    "half_exchange": {
+      "h_W_m2_K": 4.0,
+      "Kvertical_m2_s": 3.0,
+      "dt_s": 19.35483870967742,
+      "total_steps": 93,
+      "positivity_number": 0.7091705194784773,
+      "checkpoints": [
+        {
+          "t_s": 0,
+          "peak_delta_degC": [
+            0.0,
+            0.0
+          ],
+          "stored_J": [
+            0.0,
+            0.0
+          ],
+          "supplied_surface_J": [
+            0.0,
+            0.0
+          ],
+          "returned_to_ground_J": [
+            0.0,
+            0.0
+          ],
+          "outward_air_J": [
+            0.0,
+            0.0
+          ],
+          "relative_energy_error": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t_s": 600,
+          "peak_delta_degC": [
+            0.07833878770929059,
+            0.07791802749041436
+          ],
+          "stored_J": [
+            75154643102.38486,
+            75179587031.89711
+          ],
+          "supplied_surface_J": [
+            75472258427.70622,
+            75517395409.24313
+          ],
+          "returned_to_ground_J": [
+            317615325.32109696,
+            337808377.3457922
+          ],
+          "outward_air_J": [
+            0.0,
+            0.0
+          ],
+          "relative_energy_error": [
+            -3.63919417342057e-15,
+            -3.030849179810106e-15
+          ]
+        },
+        {
+          "t_s": 1200,
+          "peak_delta_degC": [
+            0.11170133355664198,
+            0.10959290817813815
+          ],
+          "stored_J": [
+            148269338059.4151,
+            148314312469.78336
+          ],
+          "supplied_surface_J": [
+            149949514720.46228,
+            150088401915.76535
+          ],
+          "returned_to_ground_J": [
+            1680176661.0463376,
+            1774089445.9808443
+          ],
+          "outward_air_J": [
+            2.7465616705686786e-104,
+            3.1622543339302228e-121
+          ],
+          "relative_energy_error": [
+            -5.6985325300515626e-15,
+            -7.726566169988568e-15
+          ]
+        },
+        {
+          "t_s": 1800,
+          "peak_delta_degC": [
+            0.12188971050255315,
+            0.11788371777996001
+          ],
+          "stored_J": [
+            220098880012.93362,
+            220156763433.7912
+          ],
+          "supplied_surface_J": [
+            224260451541.54495,
+            224518736409.38007
+          ],
+          "returned_to_ground_J": [
+            4161571528.6078157,
+            4361972975.584215
+          ],
+          "outward_air_J": [
+            1.1995917350494888e-76,
+            7.574647278265678e-86
+          ],
+          "relative_energy_error": [
+            -1.564931070213622e-14,
+            -2.066051123030551e-14
+          ]
+        }
+      ]
+    },
+    "double_vertical_mixing": {
+      "h_W_m2_K": 8.0,
+      "Kvertical_m2_s": 6.0,
+      "dt_s": 15.384615384615385,
+      "total_steps": 117,
+      "positivity_number": 0.7024951044309751,
+      "checkpoints": [
+        {
+          "t_s": 0,
+          "peak_delta_degC": [
+            0.0,
+            0.0
+          ],
+          "stored_J": [
+            0.0,
+            0.0
+          ],
+          "supplied_surface_J": [
+            0.0,
+            0.0
+          ],
+          "returned_to_ground_J": [
+            0.0,
+            0.0
+          ],
+          "outward_air_J": [
+            0.0,
+            0.0
+          ],
+          "relative_energy_error": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t_s": 600,
+          "peak_delta_degC": [
+            0.1192577022060577,
+            0.11852726713744546
+          ],
+          "stored_J": [
+            148228615762.28882,
+            148275658288.7008
+          ],
+          "supplied_surface_J": [
+            149161533306.23868,
+            149266913087.0583
+          ],
+          "returned_to_ground_J": [
+            932917543.9492539,
+            991254798.3570473
+          ],
+          "outward_air_J": [
+            0.0,
+            0.0
+          ],
+          "relative_energy_error": [
+            -4.09188313482208e-15,
+            -2.8622960367701407e-15
+          ]
+        },
+        {
+          "t_s": 1200,
+          "peak_delta_degC": [
+            0.16507040970249864,
+            0.16205520774263937
+          ],
+          "stored_J": [
+            290710159528.1308,
+            290792402353.3548
+          ],
+          "supplied_surface_J": [
+            295479324773.11365,
+            295827931342.1221
+          ],
+          "returned_to_ground_J": [
+            4769165244.980817,
+            5035528988.7654295
+          ],
+          "outward_air_J": [
+            3.0913708720186534e-97,
+            1.4173956932586867e-109
+          ],
+          "relative_energy_error": [
+            -6.816585755353916e-15,
+            -6.189593657342664e-15
+          ]
+        },
+        {
+          "t_s": 1800,
+          "peak_delta_degC": [
+            0.17886450680020805,
+            0.17329451249141703
+          ],
+          "stored_J": [
+            429689757318.89606,
+            429787962588.65607
+          ],
+          "supplied_surface_J": [
+            441341521897.2342,
+            442003345963.46484
+          ],
+          "returned_to_ground_J": [
+            11651764578.33285,
+            12215383374.804346
+          ],
+          "outward_air_J": [
+            3.0039844876830084e-74,
+            1.1869710931280372e-82
+          ],
+          "relative_energy_error": [
+            -1.2031631583004421e-14,
+            -1.008039067337352e-14
+          ]
+        }
+      ]
+    },
+    "half_time_step": {
+      "h_W_m2_K": 8.0,
+      "Kvertical_m2_s": 3.0,
+      "dt_s": 9.67741935483871,
+      "total_steps": 186,
+      "positivity_number": 0.35458525973923866,
+      "checkpoints": [
+        {
+          "t_s": 0,
+          "peak_delta_degC": [
+            0.0,
+            0.0
+          ],
+          "stored_J": [
+            0.0,
+            0.0
+          ],
+          "supplied_surface_J": [
+            0.0,
+            0.0
+          ],
+          "returned_to_ground_J": [
+            0.0,
+            0.0
+          ],
+          "outward_air_J": [
+            0.0,
+            0.0
+          ],
+          "relative_energy_error": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "t_s": 600,
+          "peak_delta_degC": [
+            0.1526826869680421,
+            0.1518563003604721
+          ],
+          "stored_J": [
+            146920485461.5141,
+            146948922265.83896
+          ],
+          "supplied_surface_J": [
+            148156038879.43588,
+            148262702123.84103
+          ],
+          "returned_to_ground_J": [
+            1235553417.9208953,
+            1313779858.001233
+          ],
+          "outward_air_J": [
+            3.891696078358908e-136,
+            1.346815531607064e-156
+          ],
+          "relative_energy_error": [
+            -5.973497754925734e-15,
+            -5.763365804477641e-15
+          ]
+        },
+        {
+          "t_s": 1200,
+          "peak_delta_degC": [
+            0.21477670384722258,
+            0.21081543910612993
+          ],
+          "stored_J": [
+            286072727899.8985,
+            286113796408.4576
+          ],
+          "supplied_surface_J": [
+            292492591839.0503,
+            292891343546.82733
+          ],
+          "returned_to_ground_J": [
+            6419863939.149071,
+            6777547138.367643
+          ],
+          "outward_air_J": [
+            9.445402008373491e-92,
+            7.037981822259573e-102
+          ],
+          "relative_energy_error": [
+            -9.390261866055603e-15,
+            -7.293593736437829e-15
+          ]
+        },
+        {
+          "t_s": 1800,
+          "peak_delta_degC": [
+            0.23323482162830736,
+            0.2258444370665994
+          ],
+          "stored_J": [
+            420512959948.6375,
+            420542296732.97534
+          ],
+          "supplied_surface_J": [
+            436214857309.9519,
+            437000193797.87244
+          ],
+          "returned_to_ground_J": [
+            15701897361.308569,
+            16457897064.891352
+          ],
+          "outward_air_J": [
+            4.0336198140208815e-72,
+            8.460504097199371e-80
+          ],
+          "relative_energy_error": [
+            -1.3292394210291643e-14,
+            -1.3128837856199441e-14
+          ]
+        }
+      ]
+    }
+  }
+}

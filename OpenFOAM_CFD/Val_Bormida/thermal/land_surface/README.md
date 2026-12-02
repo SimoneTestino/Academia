@@ -1,0 +1,21 @@
+# Scambio di calore tra suolo e aria su due superfici estese
+
+Due prove indipendenti confrontano l’effetto locale della stessa differenza ipotetica di temperatura del suolo sul rilievo di due settori. Ogni superficie riscaldata copre 64 facce inferiori adiacenti, 4 × 4 km in pianta. Le posizioni delle tessere sono state arrotondate al passo della griglia di 500 m. Il marcatore fisico è l’aumento della temperatura dell’aria in °C, riferito a un fondo inizialmente uniforme. La superficie attiva è tenuta 2 °C sopra tale riferimento per 1.800 s. Sul restante suolo una legge identica consente all’aria di cedere calore alla temperatura di riferimento. Queste ipotesi rappresentano un esperimento di scambio termico al suolo e non identificano un impianto.
+
+Il campo di velocità è quello del calcolo potenziale OpenCFD v2512 già archiviato. Il vento del Colle di Cadibona del 10 gennaio 2022 alle 16 UTC è imposto come unico ingresso meccanico. L’integratore di energia è un codice a volumi finiti indipendente che rilegge direttamente flussi, proprietari e vicini delle facce OpenFOAM, volumi nativi e centri nativi. Per ciascuna cella integra la variazione di energia sensibile, con capacità termica volumetrica dell’aria di 1.206 J/(m³ K). Su ciascuna faccia al suolo la potenza scambiata è il prodotto tra superficie inclinata, coefficiente di scambio e differenza tra temperatura prescritta e temperatura del primo volume d’aria. Nel caso principale il coefficiente vale 8 W/(m² K); la diffusività efficace verticale è 3 m²/s. Sono valori di prova per l’analisi di sensibilità. Lo schema usa advezione upwind per i flussi nativi, scambio diffusivo tra strati della medesima colonna e SSP-RK2. Conserva gli scambi interni con segno opposto sulle due celle, contabilizzando inoltre ingresso, raffreddamento al suolo ed efflusso atmosferico.
+
+I file in `web/` contengono le letture a 0, 10, 20 e 30 minuti. Ogni sottoinsieme copre 6 × 6 km ed espone tutte le dodici celle verticali di ciascuna colonna, nelle posizioni native. La superficie e la quota delle celle usano EPSG:32632 e riferimento altimetrico EGM2008 del DSM Copernicus GLO-90. Le due superfici inclinate riscaldate misurano rispettivamente 16,023 e 16,031 km². A 30 minuti i massimi calcolati nei due campi sono 0,2332 °C e 0,2258 °C. Dimezzando lo scambio diventano 0,1219 °C e 0,1179 °C. Con diffusività verticale raddoppiata sono più piccoli. La differenza fra i casi è sensibile al modello di scambio non misurato e non esprime una differenza osservata fra i paesi.
+
+L’orizzonte è un transitorio di mezz’ora. Il campo potenziale e la chiusura termica omettono stabilità reale, turbolenza tridimensionale, risposta della quantità di moto al riscaldamento e variabilità del suolo. La discretizzazione upwind introduce diffusione numerica orizzontale. La temperatura della superficie è imposta e non deriva da un bilancio radiativo misurato. Il riscaldamento manca di un confronto sperimentale indipendente. La parte elevata dell’atmosfera contiene strati molto spessi. Le letture vicino al suolo sono medie del primo volume d’aria.
+
+## Riproduzione
+
+Ricostruire il vento di bacino con lo script della sua directory. Impostare `FOAM_BASHRC` alla distribuzione OpenCFD v2512 e usare Python con NumPy e SciPy.
+
+    bash geometry.sh
+    OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 run.py
+    python3 verify.py
+
+`verification.json` contiene la verifica dei campioni distribuiti, la differenza al dimezzamento del passo temporale, il bilancio di energia e il test analitico indipendente su cella a scambio termico. `web/index.json` documenta tre sensibilità separate. Le temperature Float32 inviate alle figure sono accompagnate dagli hash SHA-256 dei file.
+
+Nel backend pubblico il progetto del vento si trova in [geography/basin_flow](../../geography/basin_flow). Da tale cartella eseguire `./run.sh native forcing.json` in una directory pulita con `FOAM_BASHRC` e `WIND_PYTHON` impostati. Tornare quindi a questa cartella e seguire i tre comandi sopra. Le librerie della mesh potenziale forniscono gli input da cui il codice ricrea i volumi 3D locali. Il file [statistics.json](statistics.json) conserva i risultati attesi e gli hash dei volumi rigenerabili. Le condizioni di fonte seguono [le licenze dei dati del progetto](../../DATA-LICENCES.md).

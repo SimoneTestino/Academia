@@ -1,0 +1,7 @@
+{
+  "repeat_identical_complete_float32_files": {
+    "ferrania": true,
+    "cengio": true
+  },
+  "all_comparisons_and_energies_identical_except_wall_clock": true
+}
