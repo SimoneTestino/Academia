@@ -14,6 +14,9 @@ Use the Python dependencies for terrain and regional wind plus Shapely 2.1 or la
 python terrain.py raw-glo90
 ./run.sh native forcing.json
 python view.py native ARPA_Bormida_Orba.geojson
+python overview_paths.py view.json
 ```
+
+The opening 3D view selects 44 of the 440 exported streamlines. The selection favours paths that traverse previously under-represented 2 km map cells. Together the selected paths visit 627 of the 689 cells crossed by any path. This count describes the cartographic sample and carries no meteorological or exposure weighting. The command above prints the original zero-based path indices and the velocity-field digest. All 440 paths remain available in the viewer.
 
 The stored ARPA polygons are credited to Agenzia Regionale per la Protezione Ambientale del Piemonte. The terrain raster and mesh are **produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved**. [Copernicus DEM obligations](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) · [Dataset DOI](https://doi.org/10.5270/ESA-c5d3d65) · [ARPA Piemonte basin geometries](https://webgis.arpa.piemonte.it/ags/rest/services/acqua/Bacini_idrografici/MapServer/1) · [ARPA Piemonte attribution terms](https://www.arpa.piemonte.it/note-legali) · [ARPAL weather access](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp).
