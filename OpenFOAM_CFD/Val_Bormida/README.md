@@ -79,4 +79,6 @@ The [continuous-inlet ambient-temperature sensitivity](thermal/flat_jet/continuo
 
 The [36 monthly neutral wind calculations](climatology/monthly_regimes/neutral_wind) include observations paired to individual solutions, a clean-replay receipt and numerical verification. At Dego, the equally weighted selection has a mean absolute horizontal wind-speed difference of 2.66 m/s. All 36 retained cases reached the iteration cap before the specified pressure criterion.
 
+The [report figure sources and reference results](publications) reproduce the LiDAR difference maps, monthly wind diagnostics and continuous-jet cross-sections as vector figures.
+
 The [whole-basin wind diagnostic](geography/basin_flow) covers both hydrographic units at 500 m using a single vertically consistent DSM. The [50 km continuous tracer test](transport/far_field) independently checks three transverse grids against an analytical reference over flat ground.

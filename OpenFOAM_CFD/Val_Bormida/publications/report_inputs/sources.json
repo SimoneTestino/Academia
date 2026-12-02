@@ -1,0 +1,113 @@
+{
+  "terrain": {
+    "ferrania": {
+      "file": "ferrania-height-difference.tif",
+      "sha256": "ac7826778650336d05f97ee4fe3bce9bc67213ddef54a5c1c3f4fea640920caa",
+      "source_sha256": "cbdbaba2baaa2b8f0ac2ff179e0acf3d370b2512f699a7a84676a378334375a1",
+      "crs": "EPSG:3003",
+      "bounds": [
+        1444919.19189,
+        4911209.40548,
+        1446919.19189,
+        4913209.40548
+      ],
+      "statistics": {
+        "indexed_tiles": 12,
+        "accepted_tiles": 12,
+        "reference_cells": 160000,
+        "complete_cells": 160000,
+        "complete_percent": 100.0,
+        "mean_m": 1.52451410546875,
+        "median_m": 0.6237957763671886,
+        "p05_m": -3.8962113647461134,
+        "p95_m": 9.330804809570303,
+        "median_abs_m": 2.103799438476557,
+        "rmse_m": 4.491742100897791,
+        "from_native_deg": [
+          1e-05,
+          1e-05
+        ]
+      },
+      "pst_tiles": {
+        "D44350830_0101": "ad77268b1cd6807a1fa27f9549a82137eeb41fc34e346d9fbac125536b03e484",
+        "D44350831_0101": "14929475e4931bf98fdbbaa60995db6d2a58b2e3a0f0047294931efb067157d8",
+        "D44350832_0101": "7617bc9c69aaa3bc926a3b644d7050e9898b4f1bae644c20234da71f482c174b",
+        "D44350833_0101": "c2bac717e55736c4ee58408fd9f1d5cc32f623cf3060059b9cbf1e4871f25b21",
+        "D44360830_0101": "8c4d13905a377a24a9292e06040f76d991067b0087025961c4efa4052af9e107",
+        "D44360831_0101": "593dcb922d28ba3123d612c2053a31a015b3df0c7c50a29de08b34dee17d2df0",
+        "D44360832_0101": "cd1d282d60a64b8c46e3fe27c294b114164bbd471e302137bc6608013aa50573",
+        "D44360833_0101": "9688e41ce8547d4a68ff854a9237c72b0f2b08b5dffe624fc9d85a0b91455db6",
+        "D44370830_0101": "87992489a834db8079da256e91faa135182b2be9600c3ab044e06423abbfd05d",
+        "D44370831_0101": "158d69c8436da01acd50e9d13fff2fd6a4699a1fbf7b2820120f7a7fa164a9b1",
+        "D44370832_0101": "18d3b8441df4abe854b9c50e500789aa8fd8e5bdd31253e392653b558369cf2d",
+        "D44370833_0101": "508c8caf2955a3daa8673bfa53ed9ee9bdec782185f157d3d0538e90ec38e7f9"
+      },
+      "regional_archive_sha256": "8d36368fbb5eb439f5a9c3bc418f6e0fac2990d8874087cc57e8ce54483aa78e",
+      "regional_coverage_url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1444919.19189%2C4911209.40548%2C1446919.19189%2C4913209.40548&width=400&height=400"
+    },
+    "cengio": {
+      "file": "cengio-height-difference.tif",
+      "sha256": "49133996ad024dd27db8205c22a279b54c2ef0cbeb89ed5037d26b0b78aa2512",
+      "source_sha256": "60aec3b4e6b1686fe2b1d0961ba1f561c42960a3f6ba879a702dbe4e7d109a9c",
+      "crs": "EPSG:3003",
+      "bounds": [
+        1436024.19189,
+        4914624.40548,
+        1438024.19189,
+        4916624.40548
+      ],
+      "statistics": {
+        "indexed_tiles": 12,
+        "accepted_tiles": 4,
+        "reference_cells": 160000,
+        "complete_cells": 50447,
+        "complete_percent": 31.5294,
+        "mean_m": 0.34606444160687827,
+        "median_m": 0.17119873046874545,
+        "p05_m": -2.7696551513671865,
+        "p95_m": 4.271769531250001,
+        "median_abs_m": 1.0461206054687295,
+        "rmse_m": 2.4177011367992,
+        "from_native_deg": [
+          1e-05,
+          1e-05
+        ]
+      },
+      "pst_tiles": {
+        "D44380819_0101": "af0feb9f80e95b76a06e71711a076f6525e6f24dd6ccc5a4428d3158cb6c30a9",
+        "D44380820_0101": "db43db461b15c37cbb5d651213171b722ae5fa744a2f2422943d57716fa8555a",
+        "D44390819_0101": "427ed92a4f50cd5a4752a8161f15df9b021a59fd9f8c95e5c122cd4dcd0cfb1f",
+        "D44400819_0101": "e88c6616e4a6622833ad30112a0e9da3f6f47f0396e6e5a85a8042abae21e816"
+      },
+      "regional_archive_sha256": "4c692f216e75e5ef8bb5dca14e9e093c87f2292da759d2be39181e502b60d501",
+      "regional_coverage_url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1436024.19189%2C4914624.40548%2C1438024.19189%2C4916624.40548&width=400&height=400"
+    }
+  },
+  "thermal": {
+    "coordinates": {
+      "file": "coordinates.foam.gz",
+      "sha256": "aec82c0f8e6110f9fd2e2a5d6cbc84112874fd1d1f05052b1276f25369ce1f36",
+      "gzip_sha256": "7558e6d42edf763203186fe579624ddec4c1191e5e18b9e993e6609f1e6c74af"
+    },
+    "A294": {
+      "file": "A294.foam.gz",
+      "sha256": "15a627249b998d328f317f96a2793735624bbadd95d7f7b3c29f2f47a8c00c93",
+      "gzip_sha256": "ae010d192eb7d9daa585aebcf2257055b6ec967db2b046d6f600ce7f56aa8b61"
+    },
+    "A300": {
+      "file": "A300.foam.gz",
+      "sha256": "426e34f9ccf54f043c6e0313695e6eec6df9a9253b6fdfa993b30486152ddb28",
+      "gzip_sha256": "aaa866275ccb539ad0487d438a2da1f99bfa081542f278a8d0ce46f92fccc29c"
+    },
+    "A306": {
+      "file": "A306.foam.gz",
+      "sha256": "c908e91b18154ca2f3ac8318cd9a9c1383aed942e379955f11dd75456193b322",
+      "gzip_sha256": "7aa9d2f5ae7ca35bbd0349ba78ee2f574a8f9085a919371c4cd7503f89fdf2fc"
+    }
+  },
+  "pst_archive": {
+    "sha256": "9d187b49c4b2520d74d6910eea9b1aa3e9ce2f257ec2d4f554d19dab4dabd482",
+    "source": "https://sim.mase.gov.it/pst/",
+    "index": "https://gis.platform.sim.mase.gov.it/portalgis/rest/services/Hosted/Grigliato_lidar/FeatureServer/2"
+  }
+}

@@ -1,0 +1,36 @@
+# Reproduce the three figures in the Val Bormida technical report
+
+These three vector plates accompany Simone Testino’s independent terrain, wind and thermal-flow study. They show two terrain comparisons, 36 selected weather cases and three idealised tracer profiles. All plotted values and the fonts are available from the checkout.
+
+## Render the figures
+
+Run the following from this directory. The reference build used Python 3.13, NumPy 2.5.5, Matplotlib 3.11.2, Rasterio 1.5.2, and LuaHBTeX 1.21.0 from TeX Live 2025 with Latin Modern, fontspec and PGF. Install TeX Live’s LuaLaTeX, PGF and Latin Modern packages so that both `lualatex` and `kpsewhich` are on the search path.
+
+```sh
+python -m pip install numpy==2.5.5 matplotlib==3.11.2 rasterio==1.5.2
+python report_figures.py --output /tmp/val-bormida-report
+python -m json.tool /tmp/val-bormida-report/verification.json
+```
+
+[Reference results and SHA-256](reference.json) cover each PDF as rendered with the reference toolchain, the native terrain percentiles, classified wind hours and thermal-profile checks. TeX and font releases can change PDF bytes across systems. All three plates are fully vector with transparent backgrounds for cream paper. Their native statistics can be compared independently of the typesetting toolchain.
+
+## Terrain differences at Ferrania and Cengio
+
+The two small one-band GeoTIFFs retain every comparable 5 m cell and its original mask. For each cell, the source calculation samples the MASE PST DTM at 25 subcell centres, averages complete sets, and subtracts the regional elevation in metres. The figure displays 25 m block medians, accepted only when all 25 native differences are present. Its cumulative distributions use all 160,000 comparisons at Ferrania and 50,447 at Cengio. The two windows are 2 km by 2 km in EPSG:3003. The vertical datum and survey dates of both products have not been reconciled. The differences include acquisition, sampling and terrain effects.
+
+Credit for the source elevations belongs to Ministero dell’Ambiente e della Sicurezza Energetica, Piano Straordinario di Telerilevamento (CC BY 4.0), and Regione Liguria, DTM edizione 2023 (CC BY). The difference grids, masks, aggregation and plots are independent derivatives. [MASE PST download](https://sim.mase.gov.it/pst/) · [MASE tile index](https://gis.platform.sim.mase.gov.it/portalgis/rest/services/Hosted/Grigliato_lidar/FeatureServer/2) · [Regional DTM and licence](https://www.regione.liguria.it/homepage-opendata/opendata-per-tipo/opendata-cartografia/item/22047-dtm-modello-digitale-terre-edizione-liguria-2017.html) · [Dataset identifiers, tile hashes, projected bounds and regional WCS requests](report_inputs/sources.json)
+
+For independent reprocessing, obtain the sixteen accepted DTM tiles listed under `pst_tiles` from MASE in a ZIP. The generator verifies each tile hash, the regional raster and the reprojection, recomputes both signed difference grids, and compares every cell with the distributed figure inputs. The optional `--regional-dir` selects prior WCS responses named `ferrania_5m.tif` and `cengio_5m.tif`. Otherwise the script downloads them from the two recorded public URLs.
+
+```sh
+python -m pip install pyproj
+python rebuild_height_inputs.py --pst /path/to/MASE_PST_DTM_1m_accepted.zip --output /tmp/bormida-height-inputs
+```
+
+## Monthly winds and local measurements
+
+For 2021–2025 the figure reuses the [monthly Dego–Girini observations and classification](../climatology/monthly_regimes) and the [36 local model evaluations](../climatology/monthly_regimes/neutral_wind). The denominator is all classifiable hours in the corresponding calendar month. The error plot gives modelled minus observed Dego speed at the selected hours. Each regime’s horizontal stroke is its median. Dego supplies the local observations and the Cadibona station supplies the concurrent inflow for these cases. No annual dispersion or station-concentration inference is made here. ARPAL is the source of the measurements. The processing and qualifications for reuse are documented in the [data attribution register](../DATA-LICENCES.md).
+
+## Continuous tracer in an idealised warm jet
+
+Four compressed native OpenFOAM fields suffice to reproduce the three profiles: the common cell centres and the final dimensionless marker for each inlet run. The generator verifies SHA-256 before reconstructing all three temporary case directories and calling the [native cross-section routine](../thermal/flat_jet/continuous_operation/profiles.py). It checks the pooled tracer centroid at 5.4 m downstream against the independently recorded control section. The lateral coordinate in the original diagnostic is 10.5 m from the domain origin. The outlet centre is at 5.1 m. The [case setup and replay instructions](../thermal/flat_jet/continuous_operation) describe the idealised domain and temperatures. The final fields are numerical outputs of this study.
