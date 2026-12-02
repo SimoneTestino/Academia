@@ -20,7 +20,7 @@ def run(case,*cmd):
     if env.get('WIND_FOAM_LIBRARY_PATH'):env['DYLD_LIBRARY_PATH']=env['WIND_FOAM_LIBRARY_PATH']
     with (case/('log.'+cmd[0])).open('w') as log:
         subprocess.run(cmd,cwd=case,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
-def build(case,record):
+def build(case,record,result_path=None,reference_mesh=None):
     case.mkdir(exist_ok=True,parents=True)
     if any(case.iterdir()):raise FileExistsError(case)
     x,y=EAST-WEST,NORTH-SOUTH
@@ -41,13 +41,17 @@ def build(case,record):
     pb={a:('type zeroGradient;' if a in inflow or a in ('top','bottom') else 'type fixedValue; value uniform 0;') for a in FACES}
     for name,value,dim,bc,kind in [('U',vector,'0 1 -1',ub,'volVectorField'),('p','0','0 2 -2',pb,'volScalarField')]:
         number(case/'0'/name, f'dimensions [{dim} 0 0 0 0]; internalField uniform {value}; boundaryField {{'+' '.join(f'{a} {{{b}}}' for a,b in bc.items())+'}',kind)
-    run(case,'blockMesh')
-    path=case/'constant/polyMesh/points'; subset=re.compile(r'^\(([-.\de+]+) ([-.\de+]+) ([-.\de+]+)\)$',re.I|re.M)
-    def altitude(m):
-        a,b,c=map(float,m.groups()); z=ground[round(b/STEP),round(a/STEP)]; k=round(c*nz)
-        return f'({a:g} {b:g} {z+(TOP-z)*FRACTIONS[k]:.7f})'
-    s,count=subset.subn(altitude,path.read_text());assert count==(nx+1)*(ny+1)*(nz+1),count
-    path.write_text(s)
+    if reference_mesh is not None:
+        (case/'constant').mkdir()
+        (case/'constant/polyMesh').symlink_to(reference_mesh.resolve(), target_is_directory=True)
+    else:
+        run(case,'blockMesh')
+        path=case/'constant/polyMesh/points'; subset=re.compile(r'^\(([-.\de+]+) ([-.\de+]+) ([-.\de+]+)\)$',re.I|re.M)
+        def altitude(m):
+            a,b,c=map(float,m.groups()); z=ground[round(b/STEP),round(a/STEP)]; k=round(c*nz)
+            return f'({a:g} {b:g} {z+(TOP-z)*FRACTIONS[k]:.7f})'
+        s,count=subset.subn(altitude,path.read_text());assert count==(nx+1)*(ny+1)*(nz+1),count
+        path.write_text(s)
     run(case,'checkMesh')
     qa=(case/'log.checkMesh').read_text()
     if 'Mesh OK.' not in qa: raise ValueError(qa[-2200:])
@@ -57,7 +61,8 @@ def build(case,record):
     info=dict(grid=[int(nx),int(ny),nz],cell_count=int(nx*ny*nz),forcing=f,velocity_vector_m_s=[vx,vy,0],solver='OpenCFD v2512 potentialFoam',
               scope='Source-free inviscid irrotational terrain response; no surface drag, buoyancy, turbulence or chemical transport.',metrics=metrics,
               terrain='Copernicus GLO-90 averaged to 500 m, EGM2008.',lid_m=TOP,vertical_fractions=FRACTIONS.tolist())
-    (HERE/'result.json').write_text(json.dumps(info,indent=2)+'\n');print(info['cell_count'],metrics,flush=True)
+    (result_path or HERE/'result.json').write_text(json.dumps(info,indent=2)+'\n');print(info['cell_count'],metrics,flush=True)
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__);cli.add_argument('case',type=Path);cli.add_argument('forcing',type=Path)
-    a=cli.parse_args();build(a.case.resolve(),json.loads(a.forcing.read_bytes()))
+    cli.add_argument('--result',type=Path);cli.add_argument('--mesh',type=Path)
+    a=cli.parse_args();build(a.case.resolve(),json.loads(a.forcing.read_bytes()),a.result,a.mesh)

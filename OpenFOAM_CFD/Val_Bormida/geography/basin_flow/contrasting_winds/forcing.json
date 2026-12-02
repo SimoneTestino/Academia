@@ -1,0 +1,25 @@
+{
+  "forcing": {
+    "station": "ME00200",
+    "name": "Colle di Cadibona",
+    "utc": "2022-02-06T20:00Z",
+    "from_deg": 135.0,
+    "speed_m_s": 5.1,
+    "latitude": 44.33297,
+    "longitude": 8.38289,
+    "grid_convergence_deg": -0.4312617534358992,
+    "reference_height": "10 m assumed; mast height not verified",
+    "scope": "One simultaneous observed south-easterly at Cadibona and Dego. Applied at the open boundary for an isothermal potential-flow sensitivity on the outer terrain."
+  },
+  "dego": {
+    "utc_start": "2022-02-06T20:00Z",
+    "speed_m_s": 2.2,
+    "from_deg": 135.0,
+    "temperature_C": 8.7,
+    "irradiance_W_m2": 0.0,
+    "cadibona_speed_m_s": 5.1,
+    "cadibona_from_deg": 135.0
+  },
+  "classified_month_fraction": 0.182778,
+  "local_case_id": "M02-R3"
+}

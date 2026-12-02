@@ -23,7 +23,10 @@ Set `FOAM_BASHRC` to an OpenCFD v2512 installation containing the hotRoom tutori
 ./run.sh 300
 ./run.sh 306
 python fields.py
+python profiles.py
 python fields.py --vdb
 ```
 
 [Case generation](../case.py) · [Native-field extraction and diagnostics](fields.py) · [Results and hashes](web/stability.json) · [3D field payload](web/explorer.json). The web payload keeps every fluid cell at the native spacing. Values are encoded on common physical scales into 255 levels with a separate solid-cell marker. Native fields feed the optional OpenVDB export before quantisation. Both formats use consistent metre coordinates.
+
+The [Italian](web/height-it.svg) and [English](web/height-en.svg) profiles use the native 120 s marker, each cell centre and equal cell volumes, with Latin Modern typography. [Plot generator](profiles.py) · [Shared font configuration](../../../climatology/monthly_regimes/refinement/plot_typography.py). Matplotlib and TeX Live with Latin Modern fonts are required to rebuild the vector figures. `--runs` selects a native case directory and `--output` selects the plot directory. At 5.4 m downstream of the outlet centre the profile generator checks the pooled centroid against the independent two-column diagnostic for each ambient temperature.
