@@ -1,0 +1,230 @@
+{
+  "freeze_date": "2026-12-02",
+  "files": {
+    "LocalitaPuntuali_21.zip": {
+      "url": "https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip",
+      "sha256": "67ba8a957b9c1ea21ed6144cc33ec1ac3c3a0b1370ba4443452e63ae37e2b9f9",
+      "bytes": 20976441
+    },
+    "comuni": {
+      "url": "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv",
+      "sha256": "57eaf945182fc64fa05f80f1a5fb2a84cff55ebde2af6e3947a731776e7809e0",
+      "bytes": 1126843
+    },
+    "ligriver": {
+      "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M2326%3AL8694&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+      "sha256": "89870356d53c5b2896622f740fdfb775a962f72f4fc775f8b11b91444dacf245",
+      "bytes": 3441299
+    },
+    "ligwater": {
+      "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M1726%3AL4670&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+      "sha256": "108570dc26f422aee7e94363d5e3f5cebe02d0fbb94ab6947cf9ca97d827cad2",
+      "bytes": 73645
+    },
+    "wetland-liguria": {
+      "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M2033%3AL6681&srsName=EPSG%3A4326&outputFormat=application%2Fjson&bbox=8.10%2C44.22%2C8.48%2C44.51%2CEPSG%3A4326",
+      "sha256": "0e6d178c1491c85ffb6ae6e89b156e9ed2c9096bf5f8f6731422c061407f99f5",
+      "bytes": 2105899
+    },
+    "piwq": {
+      "url": "https://webgis.arpa.piemonte.it/ags/rest/services/acqua/monitoraggio_acque_superficiali/FeatureServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&geometry=7.80%2C44.00%2C8.85%2C45.10&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+      "sha256": "2c634832798c5e40546acdee6fc3efaf59f80823f7b4ca1a3f8c056d73ab7812",
+      "bytes": 52550
+    },
+    "velv": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/velv/velv.geojson",
+      "sha256": "4b92616e7ce6a24bf106edaf318c500659a794fdf0b26dffacff423c27a382b1",
+      "bytes": 78633
+    },
+    "idir": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/dirv/dirv.geojson",
+      "sha256": "5815655e822d4ff2722e4a0c66fcc9d1f37ecbe1ca30434b208a8b153b0fc39c",
+      "bytes": 78633
+    },
+    "pluv": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/pluv/pluv.geojson",
+      "sha256": "275198878d01b9835bc54e8f63df6c692bfa7cb4718caa353172c9f2284e7030",
+      "bytes": 274123
+    },
+    "terma": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/terma/terma.geojson",
+      "sha256": "55566bcd5c45d1d2b05fec4a764d126ffd7dba907c8d529a872568df4bbc2d33",
+      "bytes": 267775
+    },
+    "igro": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/igro/igro.geojson",
+      "sha256": "8d13cbd6fc2367fb7e2eab4406c094b86fe09eb712bf51ec50c34958b925f5be",
+      "bytes": 141317
+    },
+    "idro": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/idro/idro.geojson",
+      "sha256": "accb6eca0afe6174bc9309e1c09f5ceafa2a0ecd035c4bf5e33399e77d4c89a2",
+      "bytes": 107285
+    },
+    "nivo": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/nivo/nivo.geojson",
+      "sha256": "8adee75a2cee83f3cba4797240ea70688287e06cda7bb3a34cd1a1d8e61ea6de",
+      "bytes": 70760
+    },
+    "baro": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/baro/baro.geojson",
+      "sha256": "2e867c6ad3eb0f7e628cf69e0416f069664680d0ac487561916008459d092240",
+      "bytes": 43697
+    },
+    "radd": {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/radd/radd.geojson",
+      "sha256": "7f5289cdd0173d36b194d0bba609f8d6cb1b2e203ac21bb96acedc82a2f656a8",
+      "bytes": 62185
+    },
+    "omirl-Pluvio.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Pluvio",
+      "sha256": "06451a01f7adee8d39dfc73203a54388aaf6bb6df7160c3edd36aa1a1901e337",
+      "bytes": 46129
+    },
+    "omirl-Termo.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Termo",
+      "sha256": "3b13d0eabdca866de593b72447b174479f41bfd14dc66d077b864968466d4a6e",
+      "bytes": 43187
+    },
+    "omirl-Idro.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Idro",
+      "sha256": "559f428345901d993a51eb32b0bce2bb545a4a2ff9ae5534dee4c10d59f2c8c3",
+      "bytes": 14396
+    },
+    "omirl-Vento.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Vento",
+      "sha256": "d733999b526e5f708105697c15974691b7cb6c68007e6b6cc8bf6201885a030d",
+      "bytes": 15334
+    },
+    "omirl-Igro.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Igro",
+      "sha256": "489812dadd3fd3de91df3755b749bea61180c9fe99b60c3e13ef24a3c88811f3",
+      "bytes": 28115
+    },
+    "omirl-Elio.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Elio",
+      "sha256": "9501a77710d98f30293191895f232dce928659f74d712af81010e53108ff4731",
+      "bytes": 738
+    },
+    "omirl-Radio.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Radio",
+      "sha256": "f7f2f2d15497bdb968d6e7dbe88e8751e8ffcfe31366b341bfb5bce9fc81a14a",
+      "bytes": 8791
+    },
+    "omirl-Press.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Press",
+      "sha256": "4a0eeb63c4edaca99cfcf3ee5d369c2daaa45aa5a49b2adb530b53aaf78f0695",
+      "bytes": 4060
+    },
+    "omirl-Neve.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Neve",
+      "sha256": "bd7d4258959f8fd78e637d13ac98cc3c79806d353885137f085ec3c6f68533a6",
+      "bytes": 3549
+    },
+    "omirl-Foglie.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Foglie",
+      "sha256": "93c9f5f69333a19314b765a495b1763770b3ecfd537d5078fe2901d8fb16becd",
+      "bytes": 2852
+    },
+    "basin.geojson": {
+      "url": "https://webgis.arpa.piemonte.it/ags/rest/services/acqua/Bacini_idrografici/MapServer/1/query?where=NOME%3D%27BORMIDA%27&outFields=OBJECTID%2CNOME&returnGeometry=true&outSR=4326&f=geojson",
+      "sha256": "9098f05d00112d90c1ff4368086f91360f5266284a5533e8335c3cded28c46ae",
+      "bytes": 134229
+    },
+    "pi-rivers.geojson": {
+      "url": "https://webgis.arpa.piemonte.it/ags/rest/services/acqua/Reticolo_idrografico_WFD_2000_60_CE/FeatureServer/1/query?where=UPPER%28NOME%29+LIKE+%27%25BORMIDA%25%27&outFields=NOME%2CCOD_CI%2CWISE&returnGeometry=true&outSR=4326&f=geojson",
+      "sha256": "513832d9eeb9f4bc317d98f1b0e22cd6fc9aa0295c26bad4f60dde84319362ea",
+      "bytes": 1246950
+    },
+    "pi-air.json": {
+      "url": "https://webgis.arpa.piemonte.it/ags/rest/services/aria/Sistema_rilevamento_regionale_qualita_aria/FeatureServer/0/query?where=1%3D1&outFields=CODICE_EOI,DENOMINAZIONE,COMUNE&outSR=4326&f=json",
+      "sha256": "38127a6f0dc8e59c69fc86caee4be633f6bb824e10a0eb8ef8d393bc2ac412d3",
+      "bytes": 9356
+    }
+  },
+  "pi_params": {
+    "velv": [
+      "wind speed",
+      "km/h"
+    ],
+    "idir": [
+      "wind direction",
+      "°"
+    ],
+    "pluv": [
+      "precipitation",
+      "mm"
+    ],
+    "terma": [
+      "air temperature",
+      "°C"
+    ],
+    "igro": [
+      "relative humidity",
+      "%"
+    ],
+    "idro": [
+      "water level",
+      "m"
+    ],
+    "nivo": [
+      "snow depth",
+      "cm"
+    ],
+    "baro": [
+      "atmospheric pressure",
+      "hPa"
+    ],
+    "radd": [
+      "solar radiation",
+      "W/m²"
+    ]
+  },
+  "omirl_parameters": {
+    "Pluvio": [
+      "precipitation",
+      "mm"
+    ],
+    "Termo": [
+      "air temperature",
+      "°C"
+    ],
+    "Idro": [
+      "water level",
+      "m"
+    ],
+    "Vento": [
+      "wind",
+      ""
+    ],
+    "Igro": [
+      "relative humidity",
+      "%"
+    ],
+    "Elio": [
+      "sunshine duration",
+      ""
+    ],
+    "Radio": [
+      "solar radiation",
+      "W/m²"
+    ],
+    "Press": [
+      "atmospheric pressure",
+      "hPa"
+    ],
+    "Neve": [
+      "snow depth",
+      "cm"
+    ],
+    "Foglie": [
+      "leaf wetness",
+      ""
+    ]
+  },
+  "links": {
+    "meta-1726.xml": "https://srvcarto.regione.liguria.it/geoservices/REST/metadata/scheda_xml/1726",
+    "meta-2326.xml": "https://srvcarto.regione.liguria.it/geoservices/REST/metadata/scheda_xml/2326",
+    "contratto.pdf": "https://interreg-marittimo.eu/documents/9336349/81249035-3dfa-13c3-db74-d3295c2e0018"
+  }
+}

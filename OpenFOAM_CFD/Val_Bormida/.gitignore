@@ -9,3 +9,7 @@ thermal/volume/
 thermal/figures/
 thermal/frames/
 thermal/*.blend*
+geography/snapshots/
+geography/build/
+geography/tiles/
+geography/imagery/

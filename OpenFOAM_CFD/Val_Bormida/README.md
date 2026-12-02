@@ -56,3 +56,7 @@ Simone Testino defined the research scope and reviewed the terrain geometry, wit
 ## Separate convection exercise
 
 The [thermal demonstration](thermal/README.md) reproduces warm air rising from a heated floor patch in a closed cavity. It contains original scripts to use an installed OpenFOAM tutorial, compact checks for three grids and optional Blender volume rendering. Its temperatures and coordinates belong to that cavity.
+
+## Geographic data and 3D inputs
+
+The [cartography module](geography/README.md) fetches public station and census inventories, selects the Bormida catchment, joins the official river records, triangulates mapped water polygons and prepares the georeferenced review terrain and Sentinel-2 texture. The provider feeds and the original project snapshot have separate verification paths.

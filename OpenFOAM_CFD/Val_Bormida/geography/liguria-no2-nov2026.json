@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1043",
+    "name": "Mazzucca",
+    "longitude": 8.28381,
+    "latitude": 44.38325,
+    "valid": 720,
+    "expectedHours": 720,
+    "stationUrl": "https://opas.isprambiente.it/str_dataview_station/1043"
+  },
+  {
+    "id": "1044",
+    "name": "Bragno",
+    "longitude": 8.29868,
+    "latitude": 44.37495,
+    "valid": 720,
+    "expectedHours": 720,
+    "stationUrl": "https://opas.isprambiente.it/str_dataview_station/1044"
+  },
+  {
+    "id": "1045",
+    "name": "Carcare",
+    "longitude": 8.29011,
+    "latitude": 44.36533,
+    "valid": 717,
+    "expectedHours": 720,
+    "stationUrl": "https://opas.isprambiente.it/str_dataview_station/1045"
+  },
+  {
+    "id": "1047",
+    "name": "Parasacco",
+    "longitude": 8.20605,
+    "latitude": 44.39704,
+    "valid": 720,
+    "expectedHours": 720,
+    "stationUrl": "https://opas.isprambiente.it/str_dataview_station/1047"
+  },
+  {
+    "id": "1187",
+    "name": "Villa Sanguinetti",
+    "longitude": 8.281086,
+    "latitude": 44.399593,
+    "valid": 720,
+    "expectedHours": 720,
+    "stationUrl": "https://opas.isprambiente.it/str_dataview_station/1187"
+  }
+]

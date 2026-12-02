@@ -1,0 +1,102 @@
+{
+  "capture_date": "2026-12-02",
+  "geographic_crs": "EPSG:4326",
+  "metric_crs": "EPSG:32632",
+  "required_original_raw_inputs": 28,
+  "original_territory_sha256": "8533d016ded0f6fd6defecf1c6c446a363fc9003697dab2f1373cd248a4866f0",
+  "station_records": 86,
+  "station_classes": {
+    "air": 6,
+    "meteo": 21,
+    "hydrometric": 13,
+    "river-quality": 46
+  },
+  "settlement_count": 446,
+  "municipalities": 96,
+  "population_2021": 84875,
+  "wfd_records": 24,
+  "wetted_polygons": 46,
+  "water_geojson_sha256": "a7321c43e8f28cd3411c5ab77fcf9be7f108d68d80231ce68eea887a7ae399fd",
+  "water_projected_triangles": 10274,
+  "context_mesh": {
+    "crs": "EPSG:32632",
+    "origin_easting_northing_m": [
+      414000.0,
+      4882000.0
+    ],
+    "source_pixel_m": 100,
+    "mesh_spacing_m": 400,
+    "up": "Z",
+    "height_scale": 1,
+    "vertices": 37574,
+    "quads": 37131,
+    "display": "coarse regional context, not a local survey",
+    "texture_extent_m": [
+      414000.0,
+      4882000.0,
+      483000.0,
+      4983000.0
+    ],
+    "missing_policy": "omit samples and incomplete faces",
+    "water_mesh": "xy_m contains absolute projected coordinates; triangles refer to native polygon vertices; no water heights assigned"
+  },
+  "satellite": {
+    "crs": "EPSG:32632",
+    "pixel_m": 25,
+    "width": 2760,
+    "height": 4040,
+    "sha256": "d9884310c1d3df186c4179eb61844b5cce928e3aa37d501c39eb3857742e08c6",
+    "attribution": "Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017)",
+    "licence": "CC BY 4.0"
+  },
+  "wms_tile_hashes": [
+    {
+      "tile": "0-0",
+      "sha256": "596c58a38ebceaef123e32c3ad339cda3c15690e4dcaa41639745e0346bf7546"
+    },
+    {
+      "tile": "1024-0",
+      "sha256": "b8f8d338be1d6db2b553850311c6b05a680fafd38bcefd2abcd45faf8f6f6cdf"
+    },
+    {
+      "tile": "2048-0",
+      "sha256": "b8c07891a278fb6cfde464b9ceb43d582823b98730f87a2269483c76ab681219"
+    },
+    {
+      "tile": "0-1024",
+      "sha256": "f6e15268c444a9f616433a7a5f4d4f4856a1c78ef422c732b36511625969e54e"
+    },
+    {
+      "tile": "1024-1024",
+      "sha256": "5fb9c68eb6014cab7706d57740fe96e08cfce12eb38561ab70d4b7a07dcbf2df"
+    },
+    {
+      "tile": "2048-1024",
+      "sha256": "7433b97a1c02ba7d57ddf984f6442ac6ab578d51c8bd5358cbf7f66e13269634"
+    },
+    {
+      "tile": "0-2048",
+      "sha256": "542877cd481658e24d33c7e1e3835c486aa761ff84a805d4e18258b76aaa422b"
+    },
+    {
+      "tile": "1024-2048",
+      "sha256": "91a77fbdd2a9ce9eec7fd5ab5c96ca20c2466e6a2dbe8bf349650b81efae935f"
+    },
+    {
+      "tile": "2048-2048",
+      "sha256": "3c190e1d5ac9dc449ce917846ce77c52a8ecd52554448a2b7f5ae791debd1c15"
+    },
+    {
+      "tile": "0-3072",
+      "sha256": "86cc255e25f8cdf1f5fd9144c4ab82bfe30ab5256ba762c911d5dbb9efb39555"
+    },
+    {
+      "tile": "1024-3072",
+      "sha256": "4fa30988edf6078956c7edb6423379d09b959bd66c21fe90f34ecc4c8de041d8"
+    },
+    {
+      "tile": "2048-3072",
+      "sha256": "058ff82f1646ca03a524113bcf31a8afe51f13fcdd6e9ffd6d4357c89305aab8"
+    }
+  ]
+}
