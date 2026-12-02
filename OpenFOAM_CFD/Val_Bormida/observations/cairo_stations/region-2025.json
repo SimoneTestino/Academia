@@ -1,0 +1,115 @@
+[
+  {
+    "pollutant": "NO2",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 37,
+    "stations": {
+      "Bragno": 12,
+      "Mazzucca": 9,
+      "Villa Sanguinetti": 13,
+      "Carcare": 23
+    }
+  },
+  {
+    "pollutant": "NO2",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 38,
+    "stations": {
+      "Cengio–Rio Parasacco": 4
+    }
+  },
+  {
+    "pollutant": "PM10",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 61,
+    "stations": {
+      "Bragno": 21,
+      "Mazzucca": 19,
+      "Villa Sanguinetti": 20
+    }
+  },
+  {
+    "pollutant": "PM10",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 62,
+    "stations": {
+      "Cengio–Rio Parasacco": 11
+    }
+  },
+  {
+    "pollutant": "PM2.5",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 65,
+    "stations": {
+      "Bragno": 14,
+      "Mazzucca": 13,
+      "Villa Sanguinetti": 13
+    }
+  },
+  {
+    "pollutant": "PM2.5",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 66,
+    "stations": {
+      "Cengio–Rio Parasacco": 8
+    }
+  },
+  {
+    "pollutant": "BaP",
+    "metric": "annual_mean",
+    "unit": "ng/m³",
+    "page": 76,
+    "stations": {
+      "Bragno": 2.4,
+      "Mazzucca": 1.4,
+      "Villa Sanguinetti": 0.8,
+      "Carcare–Cornareto": 0.3
+    }
+  },
+  {
+    "pollutant": "As",
+    "metric": "annual_mean",
+    "unit": "ng/m³",
+    "page": 70,
+    "stations": {
+      "Bragno": 0.8,
+      "Villa Sanguinetti": 0.5
+    }
+  },
+  {
+    "pollutant": "Cd",
+    "metric": "annual_mean",
+    "unit": "ng/m³",
+    "page": 71,
+    "stations": {
+      "Bragno": 0.2,
+      "Villa Sanguinetti": 0.2
+    }
+  },
+  {
+    "pollutant": "Ni",
+    "metric": "annual_mean",
+    "unit": "ng/m³",
+    "page": 74,
+    "stations": {
+      "Bragno": 1.8,
+      "Villa Sanguinetti": 1.2
+    }
+  },
+  {
+    "pollutant": "Pb",
+    "metric": "annual_mean",
+    "unit": "µg/m³",
+    "page": 68,
+    "stations": {
+      "Bragno": 0.009,
+      "Villa Sanguinetti": 0.006
+    }
+  }
+]

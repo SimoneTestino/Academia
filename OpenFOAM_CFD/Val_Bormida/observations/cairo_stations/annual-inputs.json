@@ -1,0 +1,17 @@
+{
+  "arpal25.pdf": {
+    "url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-QA-2025-valbormida.pdf",
+    "sha256": "57d823be5dac85723ca2fdf12cba041d3086713facd679b916b0bca389b3084f",
+    "retrieved": "2026-12-02"
+  },
+  "rqa.zip": {
+    "url": "https://srvcarto.regione.liguria.it/dtuff/download_statico/2219/rqa-dati.zip",
+    "sha256": "8a22d6b4cc8ae0eaed69f96703370d6ba53a86325c67942b1f323d325d6ca86b",
+    "retrieved": "2026-12-02"
+  },
+  "region25.pdf": {
+    "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=78699%3Aqualita-aria-2025.pdf",
+    "sha256": "8b81fc9fd4a904c2e51e0ec25068e89186e6b68d3bcdbbdb9e8b099fdd25ad7d",
+    "retrieved": "2026-12-02"
+  }
+}

@@ -1,6 +1,17 @@
 # Cairo air monitoring stations
 
-Two independent checks support the annual comparison for Bragno (OPAS 1044), Mazzucca (1043) and Villa Sanguinetti (1187).
+The observed series and two independent checks support the annual comparison for Bragno (OPAS 1044), Mazzucca (1043) and Villa Sanguinetti (1187).
+
+## Rebuild annual air-quality observations
+
+The catalogue covers 2017–2025. Retrieve the two reports and regional ZIP listed in `annual-inputs.json` into a working directory using the exact file names and SHA-256 digests in that manifest. The dated `region-2025.json` contains a transcription of selected plotted values with their one-based PDF pages. It is an input you can check against the regional report. Then use Python 3.10+ and Poppler:
+
+```sh
+python annual.py /path/to/inputs /path/to/output
+python check_annual.py /path/to/inputs /path/to/output
+```
+
+The check compares 310 provider rows across independent CSV and GeoPackage encodings; the merged result contains 189 annual means and 36 annual hourly or daily maxima. A station, substance, metric and year identify each entry. Conflicts for Villa Sanguinetti PM₂.₅ in 2022–2024 are retained with both values. Benzene in ambient air follows table A4 of the local report, where the unit is explicit. Missing observations stay missing. Keep annual maxima separate from means. The sources manifest links the issuing bodies and exact data revisions. The regional dataset is CC BY 4.0. The official reports remain distributed by their publishers.
 
 ## Does the transport grid include the station?
 
