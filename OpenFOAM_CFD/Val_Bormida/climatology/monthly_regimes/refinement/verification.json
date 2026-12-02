@@ -1,0 +1,247 @@
+{
+  "regime": "M01-R1",
+  "utc": "2022-01-10T16:00Z",
+  "coarse": {
+    "grid": [
+      60,
+      60,
+      13
+    ],
+    "cells": 46800,
+    "iterations": 1300,
+    "converged_by_residuals": false,
+    "final_initial_residual": {
+      "Ux": 3.65578084e-09,
+      "Uy": 3.54519686e-09,
+      "Uz": 4.2682139e-08,
+      "p": 0.00221621043,
+      "epsilon": 3.18853622e-09,
+      "k": 2.12719797e-08
+    },
+    "net_boundary_flux_relative": 8.920540970407449e-10,
+    "cell_flux": {
+      "saved_iteration": 1300,
+      "cells": 46800,
+      "faces": 145560,
+      "relative_p50": 3.0959724874828486e-09,
+      "relative_p95": 2.1750479989700313e-07,
+      "relative_max": 3.245594544813715e-05,
+      "sum_abs_imbalance_over_total_throughput": 1.2578470815311702e-08
+    },
+    "successive_saved_velocity_vector_change_m_s": {
+      "mean": 9.369877230068311e-06,
+      "rms": 7.082481170510561e-05,
+      "p50_absolute": 1.684649073054274e-06,
+      "p95_absolute": 2.164731475208669e-05,
+      "max_absolute": 0.005899616968215947,
+      "from_iteration": 1200,
+      "to_iteration": 1300
+    },
+    "solver_log_wall_s": 20,
+    "source_sha256": {
+      "U": "537cb18a013372af5af86fb69234eef51fbe7b64277f6ea1fe0932b140667cf4",
+      "C": "d3966969fe4e9c68d7b99618594ed0898337eaab9f11d79a963abf037550f3c1",
+      "phi": "740bd7bde494605b6ade45e61ecf35c77dbd289ba19dfcc79d4310351e6e2674"
+    },
+    "checkMesh": true,
+    "solver_log_wall_s_initial": 95
+  },
+  "fine": {
+    "grid": [
+      120,
+      120,
+      26
+    ],
+    "cells": 374400,
+    "iterations": 1100,
+    "converged_by_residuals": false,
+    "final_initial_residual": {
+      "Ux": 4.04585585e-10,
+      "Uy": 3.524183e-10,
+      "Uz": 1.6239759e-09,
+      "p": 0.000678727551,
+      "epsilon": 7.19672462e-10,
+      "k": 3.39379323e-09
+    },
+    "net_boundary_flux_relative": 2.2152310305368293e-10,
+    "cell_flux": {
+      "saved_iteration": 1100,
+      "cells": 374400,
+      "faces": 1143840,
+      "relative_p50": 1.3521809949980832e-09,
+      "relative_p95": 5.009458867112551e-08,
+      "relative_max": 2.1310143215258396e-05,
+      "sum_abs_imbalance_over_total_throughput": 2.66537672301155e-09
+    },
+    "successive_saved_velocity_vector_change_m_s": {
+      "mean": 4.068221872725152e-07,
+      "rms": 5.544003293284068e-06,
+      "p50_absolute": 4.4821870181512756e-08,
+      "p95_absolute": 5.632942837332269e-07,
+      "max_absolute": 0.0008013539677476623,
+      "from_iteration": 1000,
+      "to_iteration": 1100
+    },
+    "solver_log_wall_s": 321,
+    "source_sha256": {
+      "U": "4203cb8dd07ec0331c30de15b184440df29947ca23009e658f0565d2501a6a2f",
+      "C": "6cfd7976f0e900e76865eb2200beaa2401aefea8f53a62cfb61f3cb76a206ab1",
+      "phi": "10d179fcf8c0868365564e30f1d3f6ab8169b7d49f66ec84c8a080170b641607"
+    },
+    "checkMesh": true,
+    "measured_mpi_wall_s": 322.631534,
+    "mpi_ranks": 4
+  },
+  "physical_domain_km": [
+    30,
+    30
+  ],
+  "top_m": 2400,
+  "terrain": "Coarse bilinear surface reproduced on all refined vertices",
+  "horizontal_support": "Fine vectors area-averaged in each matched 500 m cell at equal heights above the mesh terrain",
+  "wind_forcing": {
+    "station": "ME00200",
+    "name": "Colle di Cadibona",
+    "utc": "2022-01-10T16:00Z",
+    "from_deg": 315.0,
+    "speed_m_s": 4.3,
+    "latitude": 44.33297,
+    "longitude": 8.38289,
+    "grid_convergence_deg": -0.4312617534358992,
+    "reference_height": "10 m assumed; mast height not verified",
+    "scope": "Measured pass wind applied to domain inflow under neutral stratification; air temperature and solar irradiance were observed, thermodynamic forcing excluded."
+  },
+  "planes": {
+    "10": {
+      "horizontal_speed_fine_minus_coarse_m_s": {
+        "mean": -0.21463802192944198,
+        "rms": 0.33505735972642087,
+        "p50_absolute": 0.20208093606304534,
+        "p95_absolute": 0.6693785207214438,
+        "max_absolute": 2.018248296912245
+      },
+      "vector_difference_m_s": {
+        "mean": 0.3155978637542477,
+        "rms": 0.38665079786921397,
+        "p50_absolute": 0.2601503743453448,
+        "p95_absolute": 0.7377874248581432,
+        "max_absolute": 2.1894551377420877
+      },
+      "samples": 3600,
+      "horizontal_speed_correlation": 0.9517233393933773
+    },
+    "100": {
+      "horizontal_speed_fine_minus_coarse_m_s": {
+        "mean": -0.012380697010160096,
+        "rms": 0.1641531802244395,
+        "p50_absolute": 0.09573373862955092,
+        "p95_absolute": 0.3388310930241962,
+        "max_absolute": 0.9274395938229798
+      },
+      "vector_difference_m_s": {
+        "mean": 0.1627559916929169,
+        "rms": 0.19841039952177675,
+        "p50_absolute": 0.13828973924899646,
+        "p95_absolute": 0.37666522461854424,
+        "max_absolute": 1.2165828566118988
+      },
+      "samples": 3600,
+      "horizontal_speed_correlation": 0.9828232682848882
+    },
+    "300": {
+      "horizontal_speed_fine_minus_coarse_m_s": {
+        "mean": -0.02924272173494846,
+        "rms": 0.09953269100825803,
+        "p50_absolute": 0.06437555136577267,
+        "p95_absolute": 0.1953636264013232,
+        "max_absolute": 0.5382617824281866
+      },
+      "vector_difference_m_s": {
+        "mean": 0.10525899803959969,
+        "rms": 0.12061678805002457,
+        "p50_absolute": 0.0936715633605979,
+        "p95_absolute": 0.21757020624844625,
+        "max_absolute": 0.549098944154347
+      },
+      "samples": 3600,
+      "horizontal_speed_correlation": 0.9904753115177036
+    }
+  },
+  "stations": {
+    "Dego": {
+      "coarse": {
+        "observed_m_s": 2.0,
+        "observed_from_deg": 360.0,
+        "nearest_cell_centre_distance_m": 190.1325220721624,
+        "nearest": {
+          "horizontal_m_s": 3.9869016692395736,
+          "model_minus_observed_m_s": 1.9869016692395736,
+          "from_true_deg": 313.5581692034019
+        },
+        "bilinear_at_station": {
+          "horizontal_m_s": 4.009247474571093,
+          "model_minus_observed_m_s": 2.009247474571093,
+          "from_true_deg": 313.1616204558476
+        }
+      },
+      "fine": {
+        "observed_m_s": 2.0,
+        "observed_from_deg": 360.0,
+        "nearest_cell_centre_distance_m": 129.31594213639875,
+        "nearest": {
+          "horizontal_m_s": 3.774223398093718,
+          "model_minus_observed_m_s": 1.774223398093718,
+          "from_true_deg": 311.735826295668
+        },
+        "bilinear_at_station": {
+          "horizontal_m_s": 3.8085575548081745,
+          "model_minus_observed_m_s": 1.8085575548081745,
+          "from_true_deg": 311.3835834921823
+        }
+      }
+    },
+    "Colle di Cadibona": {
+      "coarse": {
+        "observed_m_s": 4.3,
+        "observed_from_deg": 315.0,
+        "nearest_cell_centre_distance_m": 214.88026149394858,
+        "nearest": {
+          "horizontal_m_s": 4.12683253200474,
+          "model_minus_observed_m_s": -0.17316746799525973,
+          "from_true_deg": 316.11974186563407
+        },
+        "bilinear_at_station": {
+          "horizontal_m_s": 3.962384614075135,
+          "model_minus_observed_m_s": -0.33761538592486495,
+          "from_true_deg": 315.2177632506191
+        }
+      },
+      "fine": {
+        "observed_m_s": 4.3,
+        "observed_from_deg": 315.0,
+        "nearest_cell_centre_distance_m": 111.52357692219344,
+        "nearest": {
+          "horizontal_m_s": 3.860746791878336,
+          "model_minus_observed_m_s": -0.4392532081216638,
+          "from_true_deg": 314.4253777408575
+        },
+        "bilinear_at_station": {
+          "horizontal_m_s": 3.8062098919365206,
+          "model_minus_observed_m_s": -0.4937901080634792,
+          "from_true_deg": 314.2039084261895
+        }
+      }
+    }
+  },
+  "common_3d_volumes": {
+    "count": 46800,
+    "fine_to_coarse_volume_weighted_velocity_difference_m_s": {
+      "mean": 0.12443881470793301,
+      "rms": 0.17726333490559984,
+      "p50_absolute": 0.0879886416217649,
+      "p95_absolute": 0.3520327724855591,
+      "max_absolute": 2.1890377081089953
+    },
+    "volume_weighted_vector_rms_m_s": 0.10263205581484788
+  }
+}
