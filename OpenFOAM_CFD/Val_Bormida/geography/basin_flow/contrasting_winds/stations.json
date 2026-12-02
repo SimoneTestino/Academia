@@ -1,0 +1,22 @@
+{
+  "source": "ARPAL / OMIRL. Regional meteorological monitoring network.",
+  "source_url": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp",
+  "source_note": "ARPAL allows free consultation and automated processing and recommends public attribution; a specific Creative Commons licence has not been established for this archive.",
+  "crs": "WGS84 geographic longitude, latitude in decimal degrees",
+  "stations": {
+    "ME00200": {
+      "name": "COLLE DI CADIBONA",
+      "longitude": 8.38289,
+      "latitude": 44.33297,
+      "elevation_m": 385,
+      "sensor_height_m": null
+    },
+    "ME00338": {
+      "name": "DEGO - GIRINI",
+      "longitude": 8.33939,
+      "latitude": 44.45176,
+      "elevation_m": 450,
+      "sensor_height_m": null
+    }
+  }
+}
