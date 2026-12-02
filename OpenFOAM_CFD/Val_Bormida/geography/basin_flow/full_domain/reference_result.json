@@ -1,0 +1,30 @@
+{
+  "velocity_sha256": "c9cc6be1c50062ee8c46f17cfe55dd1642c7192f9bc35e9ea761ef41b7465734",
+  "content_sha256": {
+    "vertices": "a1bc99177b6400dbf452dd869d530b56f6072eb6d2a66ee2e81d7c91d6a61b2f",
+    "faces": "500cd0f3d8977d9bf6100004327fcdf850f9def7cec5e8d7ec9321a9cbc7e7bc",
+    "paths": "9b64bcd21a1a55b03568239dfd962b3fadfc2ef21510d5255301fa9903739c58",
+    "outline": "4066534972d56b9871131f971584bc874d428a53479d6c67d39a7d7fb4b216a7",
+    "hydrographic_outline": "d43786ec06a0a042b1b63bb76aeb237d8a50fafe224c9abf3422dac8b4bc804d",
+    "units": "636150cc572227ceb15f11d630f12f9395456fd063721bc2aa52c05040e30d55",
+    "result": "004f3bf75e714cb6e616e4ff9081ec43e6b85265d26430173b4e688986dccc7d",
+    "overview": "c6c1e083defd20ff88dc3cab245047ad32dcd10ebae247acb8a2c73a378ac522"
+  },
+  "reference": {
+    "terrain_vertices": 15982,
+    "faces": 31460,
+    "paths": 128,
+    "retained_path_vertices": 22106,
+    "overview": 44,
+    "sample_speed_m_s": [
+      0.5218,
+      10.8656
+    ],
+    "boundary_terminations": {
+      "west": 70,
+      "south": 62,
+      "east": 66,
+      "north": 58
+    }
+  }
+}

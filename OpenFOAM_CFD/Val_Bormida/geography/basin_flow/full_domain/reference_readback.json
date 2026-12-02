@@ -1,0 +1,18 @@
+{
+  "output_sha256": "899123c87b82d10f9d652535017188dfcbd5dbdd79903e218d18d7f23840757b",
+  "velocity_sha256": "c9cc6be1c50062ee8c46f17cfe55dd1642c7192f9bc35e9ea761ef41b7465734",
+  "native_finite_exported_points": 22106,
+  "terrain_vertices": 15982,
+  "maximum_rounded_coordinate_speed_error_m_s": 6.032232462338527e-05,
+  "maximum_ground_vertex_difference_m": 0.005000000000109139,
+  "reference_fields_checked": [
+    "vertices",
+    "faces",
+    "paths",
+    "outline",
+    "hydrographic_outline",
+    "units",
+    "result",
+    "overview"
+  ]
+}

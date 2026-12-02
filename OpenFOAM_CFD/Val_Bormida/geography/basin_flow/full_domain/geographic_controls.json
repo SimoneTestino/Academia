@@ -1,0 +1,107 @@
+{
+  "crs": "EPSG:32632",
+  "waypoint_credit": "Simone Testino / ColivingLiguria. Cartographic reference points.",
+  "settlement_source": "https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip",
+  "settlement_terms": "https://www.istat.it/note-legali/",
+  "points": [
+    {
+      "name": "offshore",
+      "role": "Geographic orientation waypoint",
+      "lon_lat_wgs84": [
+        8.552,
+        44.28
+      ],
+      "utm32_m": [
+        464251.33634689404,
+        4903070.166258509
+      ]
+    },
+    {
+      "name": "port",
+      "role": "Geographic orientation waypoint",
+      "lon_lat_wgs84": [
+        8.492,
+        44.304
+      ],
+      "utm32_m": [
+        459480.0711275155,
+        4905763.820304833
+      ]
+    },
+    {
+      "name": "savona",
+      "role": "Geographic orientation waypoint",
+      "lon_lat_wgs84": [
+        8.47,
+        44.312
+      ],
+      "utm32_m": [
+        457731.0115243981,
+        4906663.514487418
+      ]
+    },
+    {
+      "name": "altare",
+      "role": "Geographic orientation waypoint",
+      "lon_lat_wgs84": [
+        8.336,
+        44.334
+      ],
+      "utm32_m": [
+        447063.9117363418,
+        4909184.939278007
+      ]
+    },
+    {
+      "name": "ferrania",
+      "role": "Geographic orientation waypoint",
+      "lon_lat_wgs84": [
+        8.321,
+        44.361
+      ],
+      "utm32_m": [
+        445892.90942315327,
+        4912193.752943309
+      ]
+    },
+    {
+      "name": "cengio",
+      "role": "Geographic orientation waypoint",
+      "lon_lat_wgs84": [
+        8.209,
+        44.391
+      ],
+      "utm32_m": [
+        437000.19124992203,
+        4915606.067757968
+      ]
+    },
+    {
+      "name": "Acqui Terme",
+      "role": "ISTAT 2021 settlement point",
+      "istat_id": "600110001",
+      "utm32_m": [
+        457486.58,
+        4946985.7
+      ]
+    },
+    {
+      "name": "Saliceto",
+      "role": "ISTAT 2021 settlement point",
+      "istat_id": "420110002",
+      "utm32_m": [
+        433869.14,
+        4918091.17
+      ]
+    },
+    {
+      "name": "Spigno Monferrato",
+      "role": "ISTAT 2021 settlement point",
+      "istat_id": "616510002",
+      "utm32_m": [
+        447119.28,
+        4932401.57
+      ]
+    }
+  ]
+}
