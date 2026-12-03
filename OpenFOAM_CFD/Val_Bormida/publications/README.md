@@ -53,3 +53,7 @@ python model_catalogue.py \
 ```
 
 Compare the resulting bytes with the [case catalogue on the study website](https://colivingliguria.pages.dev/data/environment/val-bormida-model-cases.json).
+
+## Ferrania industrial study
+
+The [Ferrania stack-temperature figure](ferrania_stack_figure/) combines a hypothetical facility, mapped terrain and a native OpenFOAM warm-jet field at their shared physical scale. Its Blender scene generator, camera-depth checks, inputs and attribution are included.
