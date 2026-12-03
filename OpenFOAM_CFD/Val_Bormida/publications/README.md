@@ -57,3 +57,7 @@ Compare the resulting bytes with the [case catalogue on the study website](https
 ## Ferrania industrial study
 
 The [Ferrania stack-temperature figure](ferrania_stack_figure/) combines a hypothetical facility, mapped terrain and a native OpenFOAM warm-jet field at their shared physical scale. Its Blender scene generator, camera-depth checks, inputs and attribution are included.
+
+## Ferrania crosswind and dilution
+
+Two [perspectives on the Ferrania plume](ferrania_crosswind_figure/) show the three-dimensional passive-tracer solution over the terrain under a 3 m/s crosswind. The images share a georeferenced field and illustrate its concentrated core and diluted fringes. Source data, camera parameters, optical transfer and reproduction commands are available with the figures.

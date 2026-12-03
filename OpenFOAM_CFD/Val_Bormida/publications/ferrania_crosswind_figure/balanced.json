@@ -1,0 +1,30 @@
+{
+  "field_sha256": "126e02bf256311dfbf81612dd59567d34a86ba1b1306a6d2cf8d0366b3da3ee4",
+  "image_sha256": "008a6dc591e9da858d4da603254ccb5fe86d5a0561545a83859f0764e7f21c3e",
+  "cutoff_C_over_Cin": 0.001,
+  "core_cutoff_C_over_Cin": 0.055,
+  "shell_power": 0.65,
+  "core_power": 0.85,
+  "shell_gain": 0.35,
+  "core_gain": 1.65,
+  "ray_step_m": 0.55,
+  "azimuth_degrees": 35,
+  "outlet_min_screen_u": 1.1298450628966508,
+  "visible_px_above_3_5pct": 168519,
+  "shell_max_alpha": 0.8351074457168579,
+  "core_max_alpha": 0.9980467557907104,
+  "native_visible_extent_m": {
+    "minimum_xyz": [
+      -3.5554507135247206,
+      -28.047882214295683,
+      53.332963755441455
+    ],
+    "maximum_xyz": [
+      231.87551849396283,
+      28.047882214295687,
+      103.95117610068291
+    ]
+  },
+  "registration_error_px": 0.00016265976991729867,
+  "crop": "Right edge is inside the supported CFD domain. The plume continues downwind."
+}
