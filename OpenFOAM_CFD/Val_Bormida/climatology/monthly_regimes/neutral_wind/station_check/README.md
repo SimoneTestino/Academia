@@ -31,3 +31,5 @@ Reproduce the 36 fields using the [parent workflow](../README.md). Run `python s
 At Dego the cell centre is 190.1 m from the monitoring site, and the smoothed model ground lies 28.95 m below the reported station elevation. At the pass these differences are 214.9 m and 64.52 m. The model samples 10 m above its own ground. The instrument mounting heights have not been independently established. The imposed neutral logarithmic profile assumes a 10 m reference and uniform 0.30 m roughness. A single observed pass wind prescribes the inflow boundaries. The solver reached its 1,300-iteration cap in every case. The test isolates one spatial sampling choice. Thermal stratification, near-ground shelter and how representative the pass is of boundary winds remain unresolved.
 
 The local scalar fit is a simultaneous station estimate. It provides neither a corrected 3D vector field nor a physical basis for transporting a pollutant.
+
+[Wind measurements across the valley, pass, coast and Piedmont (Italian)](wind-observations-it.md) give the station periods, instrument evidence and quality flags for a comparison across the two regions.
