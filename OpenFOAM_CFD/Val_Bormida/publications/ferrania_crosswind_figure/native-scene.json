@@ -1,0 +1,24 @@
+{
+  "blender": "5.2.1 LTS",
+  "file": "Ferrania_OpenFOAM.blend",
+  "file_bytes": 7955928,
+  "file_sha256": "6a5e22990c1eda7f66955ddb06231e099cd0261232307c3695b4be6e68fb812e",
+  "published_via": "GitHub release asset val-bormida-ferrania-crosswind-r1",
+  "field_sha256": "126e02bf256311dfbf81612dd59567d34a86ba1b1306a6d2cf8d0366b3da3ee4",
+  "view_cache_shape_xyz": [
+    316,
+    77,
+    69
+  ],
+  "view_cache_voxel_spacing_m": 0.75,
+  "view_cache_samples": 1678908,
+  "float32_attribute_name": "C_over_Cin",
+  "float32_array_sha256": "81400e3db9f16e148ed7dfc5aa3418c63ecac06af65d1697465d0297f836036c",
+  "active_camera": "Front elevation \u00b7 tipping hall",
+  "secondary_camera": "Valley panorama \u00b7 crosswind",
+  "packed_geographical_texture": true,
+  "scalar_attribute_readback": "All Float32 samples agree exactly with the preparation array after reopening the file.",
+  "active_camera_span_at_focus_m": 247,
+  "packed_aerial_jpeg_sha256": "8a57cf509e9e40cfb0a0081e08c99ca50c557e948370a60b056f0ff188e58bfc",
+  "aerial_and_scalar_readback": "Reopened texture bytes and all Float32 display samples agree exactly with their inputs."
+}
