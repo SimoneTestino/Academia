@@ -1,0 +1,106 @@
+{
+  "font_family": "Latin Modern Roman",
+  "background": "transparent; intended paper #fff8e7",
+  "figures": [
+    {
+      "filename": "lidar-finestre-en.pdf",
+      "size_in": [
+        7.1,
+        4.75
+      ],
+      "sha256": "f92f36f0137a0501ceb756497e4dfd45ed2b21e93278cd7f3c1e57d6fdb3ba5c",
+      "sectors": {
+        "ferrania": {
+          "input_sha256": "cbdbaba2baaa2b8f0ac2ff179e0acf3d370b2512f699a7a84676a378334375a1",
+          "valid_native_5m_cells": 160000,
+          "complete_25m_display_cells": 6400,
+          "p05_median_p95_m": [
+            -3.896211326122284,
+            0.6237957775592804,
+            9.330805015563964
+          ],
+          "rms_m": 4.491742100082545
+        },
+        "cengio": {
+          "input_sha256": "60aec3b4e6b1686fe2b1d0961ba1f561c42960a3f6ba879a702dbe4e7d109a9c",
+          "valid_native_5m_cells": 50447,
+          "complete_25m_display_cells": 1963,
+          "p05_median_p95_m": [
+            -2.7696552515029906,
+            0.17119872570037842,
+            4.271769380569455
+          ],
+          "rms_m": 2.417701137447555
+        }
+      },
+      "display": "25 m median only where all 25 native 5 m cells are available; CDF and percentiles use every valid 5 m cell"
+    },
+    {
+      "filename": "venti-stazioni-en.pdf",
+      "size_in": [
+        7.1,
+        4.4
+      ],
+      "sha256": "2f115c8aea7d5dcbb35613183fc36c503d6b8ccb15023c027cd8da2e580ce966",
+      "native_source_sha256": {
+        "monthly-regimes.json": "e0f9b4a448b123bba1616cabe4a5abbe34a4a8218e506d5f18aedf7409b8e0f3",
+        "index.json": "dcbd1295f69bbca655ccf06488aa0de05d549b85dc2e3ab46f2714e46c922d9f"
+      },
+      "minimum_cell_contrast_ratio": 3.644384726715892,
+      "classified_hours": 40326,
+      "unique_hours": 36,
+      "dego_errors": {
+        "N": {
+          "n": 12,
+          "median_error_m_s": 1.8534000000000002,
+          "mae_m_s": 2.149766666666667
+        },
+        "SE": {
+          "n": 12,
+          "median_error_m_s": 1.40205,
+          "mae_m_s": 1.9043916666666665
+        },
+        "CALM": {
+          "n": 10,
+          "median_error_m_s": 4.317399999999999,
+          "mae_m_s": 3.6930800000000006
+        },
+        "E": {
+          "n": 2,
+          "median_error_m_s": 5.13075,
+          "mae_m_s": 5.13075
+        }
+      }
+    },
+    {
+      "filename": "tracciante-continuo-en.pdf",
+      "size_in": [
+        7.1,
+        3.45
+      ],
+      "sha256": "b13ae958c36148a08ad1bd2297c9b451a4eac5b93185d822a8ca0441d2b6dec8",
+      "native_samples": {
+        "A294": {
+          "T_K": 294,
+          "centroid_at_5p4m_m": 4.833322529892341,
+          "section_count": 38,
+          "source_marker_sha256": "15a627249b998d328f317f96a2793735624bbadd95d7f7b3c29f2f47a8c00c93"
+        },
+        "A300": {
+          "T_K": 300,
+          "centroid_at_5p4m_m": 4.527652766746087,
+          "section_count": 38,
+          "source_marker_sha256": "426e34f9ccf54f043c6e0313695e6eec6df9a9253b6fdfa993b30486152ddb28"
+        },
+        "A306": {
+          "T_K": 306,
+          "centroid_at_5p4m_m": 4.174833965903844,
+          "section_count": 38,
+          "source_marker_sha256": "c908e91b18154ca2f3ac8318cd9a9c1383aed942e379955f11dd75456193b322"
+        }
+      },
+      "elapsed_s": 120,
+      "observed_field": "normalised dimensionless passive marker under continuous inlet conditions"
+    }
+  ]
+}

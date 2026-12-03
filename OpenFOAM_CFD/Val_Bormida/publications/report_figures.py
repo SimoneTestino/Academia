@@ -1,4 +1,4 @@
-"""Draw the three Italian report plates from the terrain, weather and native CFD records."""
+"""Draw the three report plates in either publication language from the terrain, weather and native CFD records."""
 
 from hashlib import sha256
 import argparse
@@ -38,8 +38,9 @@ GREEN = "#526e63"
 LINE = "#bdab90"
 
 
-def it(x, digits=1):
-    return f"{x:.{digits}f}".replace(".", ",").replace("-", "−")
+def number(x, digits, lang):
+    value = f"{x:.{digits}f}".replace("-", "−")
+    return value.replace(".", ",") if lang == "it" else value
 
 
 def digest(path):
@@ -50,7 +51,9 @@ def load(path):
     return json.loads(path.read_bytes())
 
 
-def save(fig, name):
+def save(fig, name, lang):
+    if lang == "en":
+        name += "-en"
     file = OUT / (name + ".pdf")
     fig.savefig(
         file,
@@ -71,7 +74,8 @@ def title(ax, text):
     ax.set_title(text, loc="left", fontweight="bold", pad=5, fontsize=10)
 
 
-def lidar():
+def lidar(lang):
+    en = lang == "en"
     source = load(INPUT / "sources.json")["terrain"]
     rows = {}
     edges = np.array([-10, -5, -2, -1, -0.25, 0.25, 1, 2, 5, 10])
@@ -155,13 +159,13 @@ def lidar():
         ax.set(
             aspect="equal", xlim=(0, 2), ylim=(0, 2), xticks=[0, 1, 2], yticks=[0, 1, 2]
         )
-        ax.set_xlabel("Est (km)")
+        ax.set_xlabel(("East (km)" if en else "Est (km)"))
         if i == 0:
-            ax.set_ylabel("Nord (km)")
+            ax.set_ylabel(("North (km)" if en else "Nord (km)"))
         ax.text(
             1,
             1.02,
-            it(100 * len(values) / delta.size, 1) + "% dei dati",
+            number(100 * len(values) / delta.size, 1, lang) + ("% coverage" if en else "% dei dati"),
             ha="right",
             va="bottom",
             transform=ax.transAxes,
@@ -178,10 +182,10 @@ def lidar():
         lim = min(30, np.ceil(lim / 5) * 5)
         ax.set(xlim=(-lim, lim), ylim=(0, 100), yticks=[0, 50, 100])
         ax.grid(axis="y", color=LINE, lw=0.4, alpha=0.55)
-        ax.set_xlabel("Differenza di quota (m)")
+        ax.set_xlabel(("Height difference (m)" if en else "Differenza di quota (m)"))
         if i == 0:
-            ax.set_ylabel("Cumulata (%)")
-        title(ax, "Mediana " + it(qs[1], 2) + " m   ·   RMS " + it(rms, 2) + " m")
+            ax.set_ylabel(("Cumulative (%)" if en else "Cumulata (%)"))
+        title(ax, ("Median " if en else "Mediana ") + number(qs[1], 2, lang) + " m   ·   RMS " + number(rms, 2, lang) + " m")
         rows[sector] = {
             "input_sha256": item["source_sha256"],
             "valid_native_5m_cells": len(values),
@@ -200,18 +204,19 @@ def lidar():
     )
     colorbar.outline.set_visible(False)
     colorbar.ax.tick_params(labelsize=7.5, pad=1, length=2)
-    fig.text(0.18, 0.087, "MASE PST meno DTM regionale (m)", fontsize=8)
+    fig.text(0.18, 0.087, ("MASE PST minus regional DTM (m)" if en else "MASE PST meno DTM regionale (m)"), fontsize=8)
     fig.text(
-        0.80, 0.063, "////  dati incompleti", va="center", fontsize=7.2, color=EARTH
+        0.80, 0.063, ("////  incomplete data" if en else "////  dati incompleti"), va="center", fontsize=7.2, color=EARTH
     )
     return {
-        **save(fig, "lidar-finestre"),
+        **save(fig, "lidar-finestre", lang),
         "sectors": rows,
         "display": "25 m median only where all 25 native 5 m cells are available; CDF and percentiles use every valid 5 m cell",
     }
 
 
-def wind():
+def wind(lang):
+    en = lang == "en"
     root = LAB / "climatology/monthly_regimes"
     monthly = root / "monthly-regimes.json"
     index = root / "neutral_wind/web/index.json"
@@ -239,7 +244,7 @@ def wind():
         top=0.89,
     )
     ax = fig.add_subplot(gs[0, 0])
-    title(ax, "A   Regimi a Dego–Girini")
+    title(ax, ("A   Wind classes at Dego–Girini" if en else "A   Regimi a Dego–Girini"))
     palette = LinearSegmentedColormap.from_list(
         "freq", [PAPER, "#cbba9e", "#916c4e", "#483328"]
     )
@@ -258,9 +263,9 @@ def wind():
     ax.invert_yaxis()
     ax.set(
         xticks=np.arange(9) + 0.5,
-        xticklabels=["N", "NE", "E", "SE", "S", "SO", "O", "NO", "C"],
+        xticklabels=(["N", "NE", "E", "SE", "S", "SW", "W", "NW", "C"] if en else ["N", "NE", "E", "SE", "S", "SO", "O", "NO", "C"]),
         yticks=np.arange(12) + 0.5,
-        yticklabels="Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic".split(),
+        yticklabels=("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec" if en else "Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic").split(),
     )
     ax.tick_params(length=0, pad=3, labelsize=8)
     ax.xaxis.tick_top()
@@ -289,9 +294,9 @@ def wind():
             color=PAPER if light > dark else INK,
             fontsize=7.8,
         )
-    ax.set_xlabel("Percentuale delle ore classificabili del mese", fontsize=8)
+    ax.set_xlabel(("Percentage of classifiable monthly hours" if en else "Percentuale delle ore classificabili del mese"), fontsize=8)
     ax = fig.add_subplot(gs[0, 1])
-    title(ax, "B   Errore a Dego, per regime")
+    title(ax, ("B   Error at Dego by class" if en else "B   Errore a Dego, per regime"))
     classes = ["N", "SE", "CALM", "E"]
     rows = {}
     markers = ["o", "s", "D", "^"]
@@ -332,15 +337,15 @@ def wind():
         xlim=(-0.55, 3.55),
         xticks=range(4),
         xticklabels=[
-            f"{s}\n({rows[k]['n']})" for s, k in zip(["N", "SE", "Calma", "E"], classes)
+            f"{s}\n({rows[k]['n']})" for s, k in zip(["N", "SE", "Calm" if en else "Calma", "E"], classes)
         ],
     )
-    ax.set_ylabel("Modello meno misura (m/s)", fontsize=8.5)
-    ax.set_xlabel("Classe a Dego (numero di casi)", fontsize=8)
-    fig.text(0.076, 0.036, "C = calma (< 0,5 m/s).", fontsize=8)
-    fig.text(0.60, 0.036, "Il tratto indica la mediana.", fontsize=8)
+    ax.set_ylabel(("Model minus observation (m/s)" if en else "Modello meno misura (m/s)"), fontsize=8.5)
+    ax.set_xlabel(("Dego class (number of cases)" if en else "Classe a Dego (numero di casi)"), fontsize=8)
+    fig.text(0.076, 0.036, ("C = calm (< 0.5 m/s)." if en else "C = calma (< 0,5 m/s)."), fontsize=8)
+    fig.text(0.60, 0.036, ("The bar shows the median." if en else "Il tratto indica la mediana."), fontsize=8)
     return {
-        **save(fig, "venti-stazioni"),
+        **save(fig, "venti-stazioni", lang),
         "native_source_sha256": {
             monthly.name: digest(monthly),
             index.name: digest(index),
@@ -352,7 +357,8 @@ def wind():
     }
 
 
-def thermal():
+def thermal(lang):
+    en = lang == "en"
     folder = LAB / "thermal/flat_jet/continuous_operation"
     file = folder / "profiles.py"
     spec = importlib.util.spec_from_file_location("continuous_jet_profiles", file)
@@ -377,17 +383,17 @@ def thermal():
     fig, ax = plt.subplots(figsize=(7.1, 3.45))
     fig.subplots_adjust(left=0.095, right=0.96, bottom=0.185, top=0.91)
     ax.set(xlim=(0, 12), ylim=(0, 8), xticks=[0, 3, 6, 9, 12], yticks=[0, 2, 4, 6, 8])
-    ax.set_xlabel("Distanza sottovento dalla bocca (m)")
-    ax.set_ylabel("Quota del baricentro sul pavimento (m)")
+    ax.set_xlabel(("Downwind distance from the outlet (m)" if en else "Distanza sottovento dalla bocca (m)"))
+    ax.set_ylabel(("Centroid height above the floor (m)" if en else "Quota del baricentro sul pavimento (m)"))
     ax.grid(axis="y", color=LINE, alpha=0.55, lw=0.4)
     ax.axvline(5.4, color=LINE, linewidth=0.8, linestyle=(0, (2, 3)))
-    ax.text(5.5, 7.77, "sezione a 5,4 m", ha="left", va="top", fontsize=8, color=EARTH)
+    ax.text(5.5, 7.77, ("section at 5.4 m" if en else "sezione a 5,4 m"), ha="left", va="top", fontsize=8, color=EARTH)
     series = {}
     for (T, x, z, c), ref, col, style, mk in zip(
         records, native["cases"], [INK, EARTH, GREEN], ["-", "--", ":"], ["o", "s", "D"]
     ):
         assert abs(c - ref["samples"][-1]["marker_centroid_z_m_at_x10p5"]) < 1e-10
-        label = it(T - 273.15, 2) + " °C  ·  " + it(c, 2) + " m"
+        label = number(T - 273.15, 2, lang) + " °C  ·  " + number(c, 2, lang) + " m"
         ax.plot(x, z, style, color=col, lw=1.65, label=label)
         ax.scatter(
             [5.4], [c], s=22, facecolor=PAPER, edgecolor=col, marker=mk, zorder=4
@@ -400,13 +406,13 @@ def thermal():
         }
     ax.legend(
         loc="upper left",
-        title="Aria ambiente  ·  quota a 5,4 m",
+        title=("Ambient air  ·  height at 5.4 m" if en else "Aria ambiente  ·  quota a 5,4 m"),
         frameon=False,
         fontsize=8.2,
         title_fontsize=8.4,
     )
     return {
-        **save(fig, "tracciante-continuo"),
+        **save(fig, "tracciante-continuo", lang),
         "native_samples": series,
         "elapsed_s": 120,
         "observed_field": "normalised dimensionless passive marker under continuous inlet conditions",
@@ -415,9 +421,12 @@ def thermal():
 
 def main():
     global OUT
-    cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--output", type=Path, default=OUT)
-    OUT = cli.parse_args().output.resolve()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--lang", choices=("it", "en"), default="it")
+    parser.add_argument("--output", type=Path, default=OUT)
+    options = parser.parse_args()
+    lang = options.lang
+    OUT = options.output.resolve()
     os.environ.setdefault("SOURCE_DATE_EPOCH", "946684800")
     os.environ.setdefault("FORCE_SOURCE_DATE", "1")
     OUT.mkdir(exist_ok=True, parents=True)
@@ -439,9 +448,9 @@ def main():
     receipt = {
         "font_family": family,
         "background": "transparent; intended paper #fff8e7",
-        "figures": [lidar(), wind(), thermal()],
+        "figures": [lidar(lang), wind(lang), thermal(lang)],
     }
-    (OUT / "verification.json").write_text(
+    (OUT / ("verification-en.json" if lang == "en" else "verification.json")).write_text(
         json.dumps(receipt, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
     )
 

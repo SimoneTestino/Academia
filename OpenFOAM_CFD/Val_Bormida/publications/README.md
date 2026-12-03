@@ -8,15 +8,17 @@ Run the following from this directory. The reference build used Python 3.13, Num
 
 ```sh
 python -m pip install numpy==2.5.5 matplotlib==3.11.2 rasterio==1.5.2
-python report_figures.py --output /tmp/val-bormida-report
+python report_figures.py --lang it --output /tmp/val-bormida-report
+python report_figures.py --lang en --output /tmp/val-bormida-report
 python -m json.tool /tmp/val-bormida-report/verification.json
+python -m json.tool /tmp/val-bormida-report/verification-en.json
 ```
 
-[Reference results and SHA-256](reference.json) cover each PDF as rendered with the reference toolchain, the native terrain percentiles, classified wind hours and thermal-profile checks. TeX and font releases can change PDF bytes across systems. All three plates are fully vector with transparent backgrounds for cream paper. Their native statistics can be compared independently of the typesetting toolchain.
+The [Italian](reference.json) and [English](reference-en.json) reference results cover each PDF as rendered with the reference toolchain, the native terrain percentiles, classified wind hours and thermal-profile checks. TeX and font releases can change PDF bytes across systems. All three plates are fully vector with transparent backgrounds for cream paper. Their native statistics can be compared independently of the typesetting toolchain.
 
 ## Terrain differences at Ferrania and Cengio
 
-The two small one-band GeoTIFFs retain every comparable 5 m cell and its original mask. For each cell, the source calculation samples the MASE PST DTM at 25 subcell centres, averages complete sets, and subtracts the regional elevation in metres. The figure displays 25 m block medians, accepted only when all 25 native differences are present. Its cumulative distributions use all 160,000 comparisons at Ferrania and 50,447 at Cengio. The two windows are 2 km by 2 km in EPSG:3003. The vertical datum and survey dates of both products have not been reconciled. The differences include acquisition, sampling and terrain effects.
+The two small one-band GeoTIFFs retain every comparable 5 m cell and its original mask. For each cell, the source calculation samples the MASE PST DTM at 25 subcell centres, averages complete sets, and subtracts the regional elevation in metres. The figure displays 25 m block medians, accepted only when all 25 native differences are present. Its cumulative distributions use all 160,000 comparisons at Ferrania and 50,447 at Cengio. The two windows are 2 km by 2 km in EPSG:3003. In the archived index, 12 of 12 intersecting tiles passed acceptance checks at Ferrania, compared with four of 12 at Cengio. The unpaired share at Cengio is 68.47%. Its statistics therefore describe a smaller spatial sample. The vertical datum and survey dates of both products have not been reconciled. The differences include acquisition, sampling and terrain effects.
 
 Credit for the source elevations belongs to Ministero dell’Ambiente e della Sicurezza Energetica, Piano Straordinario di Telerilevamento (CC BY 4.0), and Regione Liguria, DTM edizione 2023 (CC BY). The difference grids, masks, aggregation and plots are independent derivatives. [MASE PST download](https://sim.mase.gov.it/pst/) · [MASE tile index](https://gis.platform.sim.mase.gov.it/portalgis/rest/services/Hosted/Grigliato_lidar/FeatureServer/2) · [Regional DTM and licence](https://www.regione.liguria.it/homepage-opendata/opendata-per-tipo/opendata-cartografia/item/22047-dtm-modello-digitale-terre-edizione-liguria-2017.html) · [Dataset identifiers, tile hashes, projected bounds and regional WCS requests](report_inputs/sources.json)
 
