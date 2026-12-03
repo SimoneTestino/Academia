@@ -57,6 +57,8 @@ Simone Testino defined the research scope and reviewed the terrain geometry, wit
 
 The [thermal demonstration](thermal/README.md) reproduces warm air rising from a heated floor patch in a closed cavity. It contains original scripts to use an installed OpenFOAM tutorial, compact checks for three grids and optional Blender volume rendering. Its temperatures and coordinates belong to that cavity.
 
+The [industrial reference stack](thermal/industrial_stack/) uses an equivalent circular outlet 60 m above ground, heated and isothermal variable-density OpenFOAM runs, and two spatial resolutions. It documents the physical scale and conditions behind the handbook’s near-field thermal section.
+
 ## Geographic data and 3D inputs
 
 The [cartography module](geography/README.md) fetches public station and census inventories, selects the Bormida catchment, joins the official river records, triangulates mapped water polygons and prepares the georeferenced review terrain and Sentinel-2 texture. The provider feeds and the original project snapshot have separate verification paths.
