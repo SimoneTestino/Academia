@@ -39,7 +39,7 @@ The unit tests use a slab of known optical length, a partially occluded slab, co
 
 ## Editable Blender scene
 
-[Download the standalone Ferrania scene for Blender (7.96 MB)](https://github.com/SimoneTestino/Academia/releases/download/val-bormida-ferrania-crosswind-r1/Ferrania_OpenFOAM.blend). Blender 5.2.1 reopened the release file and verified all 1,678,908 packed scalar samples against the display cache. [Scene file and field fingerprints](native-scene.json).
+[Download the standalone Ferrania scene for Blender (7.96 MB)](https://github.com/SimoneTestino/Academia/releases/download/val-bormida-ferrania-crosswind-r1/Ferrania_OpenFOAM.blend?download=1). Blender 5.2.1 reopened the release file and verified all 1,678,908 packed scalar samples against the display cache. [Scene file and field fingerprints](native-scene.json).
 
 Run `./build_blend.sh` with the same `BLENDER` and `PYTHON` settings to generate `build/blender/Ferrania_OpenFOAM.blend`. Set `CV_VOLUME_DIR` to an absolute directory to choose another output location. The scene opens on the wider front elevation, facing the receiving bays. A second camera offers the wider valley panorama. Use Blender’s orbit and zoom controls to inspect the cloud freely.
 
