@@ -17,3 +17,5 @@ The [analogue plant catalogue](../../observations/stack_scenarios) reports docum
 ## Reproduce the published period statistics
 
 Run `python3 verify_summary.py` from this folder. This uses the Python standard library and checks the published twelve monthly coefficients, their coverage and all six station-by-alternative period means. The published file stores aggregated results. This check reproduces the aggregation, while the independent solver checks are reported separately.
+
+Run `python3 verify_tube.py` for the one-dimensional numerical check. It compares a tridiagonal finite-volume solution with the exact discrete profile for both flow directions, three diffusivities and three source rates, including shutdown.
