@@ -82,3 +82,9 @@ The [36 monthly neutral wind calculations](climatology/monthly_regimes/neutral_w
 The [report figure sources and reference results](publications) reproduce the LiDAR difference maps, monthly wind diagnostics and continuous-jet cross-sections as vector figures.
 
 The [whole-basin wind diagnostic](geography/basin_flow) covers both hydrographic units at 500 m using a single vertically consistent DSM. The [50 km continuous tracer test](transport/far_field) independently checks three transverse grids against an analytical reference over flat ground.
+
+## Comparisons with independent field measurements
+
+The [Bolzano tracer replay](observations/bolzano_replay/) compares the observed ranks with a horizontal wind-based footprint, tests the influence of individual sites and independently checks the coefficients. The [surface wind comparison](observations/bolzano_weather_holdout/) withholds one station at a time and measures vector error against the remaining network. Both use the historical Bolzano experiment of 14 February 2017. The [atmospheric profiles](observations/bolzano_profiles/) retain the instrument-specific times and heights.
+
+The [thermal-column benchmark](observations/bolzano_thermal_column/) tests the temperatures at withheld vertical levels against the archived radiometer profiles. The [sampling-window comparison](observations/bolzano_sampling_windows/) tests whether a prediction has the same physical quantity, spatial support and observation interval as an actual sample.
