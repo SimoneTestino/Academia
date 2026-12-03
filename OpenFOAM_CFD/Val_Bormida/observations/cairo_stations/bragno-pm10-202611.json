@@ -1,0 +1,130 @@
+{
+  "authority": "ARPAL",
+  "distributor": "OPAS / ISPRA",
+  "licence": "IODL 2.0",
+  "licence_url": "https://www.dati.gov.it/content/italian-open-data-license-v20",
+  "documentation": "https://opas.isprambiente.it/ws/",
+  "unit": "µg/m³",
+  "cadence": "daily",
+  "timestamp": "STR_DATA_OSSERVAZIONE as published. Time zone not specified in the payload.",
+  "interpretation": "OPAS raw findings are preserved below. ARPAL Savona daily bulletins issued 2026-11-20 mark the 15 and 16 November Bragno PM10 daily indicators unavailable (nd). Charts omit the matching OPAS observations. Cause not specified.",
+  "stations": [
+    {
+      "station": "SV-BRAGNO-MONTENOTTE",
+      "source": "https://opas.isprambiente.it/ws/val/SV-BRAGNO-MONTENOTTE.json",
+      "downloaded_on": "2026-12-03",
+      "source_rows": 720,
+      "sha256": "8bcec5377e6ba4d30f5a629e107300c605a151642e1553345dd4232a8184d689",
+      "selected_raw_rows": [
+        {
+          "STR_DATA_OSSERVAZIONE": "13-11-2026 00",
+          "PM10": "-352.40",
+          "PM25": "11.50",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "14-11-2026 00",
+          "PM10": "-44.80",
+          "PM25": "10.10",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "15-11-2026 00",
+          "PM10": "707.10",
+          "PM25": "12.80",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "16-11-2026 00",
+          "PM10": "351.00",
+          "PM25": "7.80",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        }
+      ]
+    },
+    {
+      "station": "SV-CAIRO-SANGUINETTI",
+      "source": "https://opas.isprambiente.it/ws/val/SV-CAIRO-SANGUINETTI.json",
+      "downloaded_on": "2026-12-03",
+      "source_rows": 720,
+      "sha256": "8c62c74591a819a24301ea210f2c15d0e3e18533b91fd14328c1d82c7afdfea9",
+      "selected_raw_rows": [
+        {
+          "STR_DATA_OSSERVAZIONE": "13-11-2026 00",
+          "PM10": "21.20",
+          "PM25": "9.80",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "14-11-2026 00",
+          "PM10": "14.80",
+          "PM25": "9.00",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "15-11-2026 00",
+          "PM10": "11.00",
+          "PM25": "8.20",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "16-11-2026 00",
+          "PM10": "11.90",
+          "PM25": "7.30",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        }
+      ]
+    },
+    {
+      "station": "SV-MAZZUCCA-MONTENOTTE",
+      "source": "https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json",
+      "downloaded_on": "2026-12-03",
+      "source_rows": 720,
+      "sha256": "a797c3c28c4bbb1479edc5a1a8312d7aa9556c42b05cae67c1ebccc44b99ab3e",
+      "selected_raw_rows": [
+        {
+          "STR_DATA_OSSERVAZIONE": "13-11-2026 00",
+          "PM10": "18.40",
+          "PM25": "10.40",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "14-11-2026 00",
+          "PM10": "12.10",
+          "PM25": "9.10",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "15-11-2026 00",
+          "PM10": "13.10",
+          "PM25": "8.80",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        },
+        {
+          "STR_DATA_OSSERVAZIONE": "16-11-2026 00",
+          "PM10": "10.30",
+          "PM25": "8.90",
+          "VALIDAZIONE": "OPERATORE_PRIMO_LIVELLO"
+        }
+      ]
+    }
+  ],
+  "daily_bulletins": [
+    {
+      "date": "2026-11-15",
+      "issued_on": "2026-11-20",
+      "page": 4,
+      "bragno_pm10": "nd",
+      "url": "https://www.arpal.liguria.it/contenuti_statici/bollettini_aria/report_giornaliero_SV-2026-11-15.pdf",
+      "sha256": "f240f0bc756a896b2447189068139a57b4e8002523ff15c1423c8b8b299cfc95"
+    },
+    {
+      "date": "2026-11-16",
+      "issued_on": "2026-11-20",
+      "page": 4,
+      "bragno_pm10": "nd",
+      "url": "https://www.arpal.liguria.it/contenuti_statici/bollettini_aria/report_giornaliero_SV-2026-11-16.pdf",
+      "sha256": "07c4c5aaa65b337a7c12de309e4f5557d45d8df4d2183176e3fb5c695696c54c"
+    }
+  ]
+}

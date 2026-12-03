@@ -11,6 +11,8 @@ from datetime import datetime
 from pathlib import Path
 from zipfile import ZipFile
 
+from window_metadata import compare_samples
+
 import numpy as np
 from pyproj import Transformer
 from scipy.stats import spearmanr, rankdata
@@ -28,41 +30,6 @@ def minute(s):
     if t.date().isoformat() != "2017-02-14":
         raise ValueError(s)
     return t.hour * 60 + t.minute
-
-
-def compare_samples(tabulated, original):
-    def records(key, lo, hi, method, sf, rows):
-        result = {}
-        for row in rows:
-            if not row[lo]:
-                continue
-            k = (row[key], row[lo][:16], row[hi][:16], row[method])
-            if k in result:
-                raise ValueError(("duplicate sample", k))
-            result[k] = float(row[sf]) if row[sf].strip() else None
-        return result
-
-    a = records(
-        "Sample ID",
-        "Date/Time (sampling start)",
-        "Date/Time (sampling end)",
-        "Method comm (VB: vacuum-filled glass bottl...)",
-        "SF6 [pptv]",
-        tabulated,
-    )
-    b = records("ID", "SamplingStart", "SamplingEnd", "Method", "SF6 [ppt]", original)
-    return {
-        "tabular_count": len(a),
-        "original_count": len(b),
-        "common_key_count": len(a.keys() & b.keys()),
-        "only_original": [list(k) for k in sorted(b.keys() - a.keys())],
-        "only_tabular": [list(k) for k in sorted(a.keys() - b.keys())],
-        "mismatched_values": [
-            {"key": k, "tabular_pptv": a[k], "original_pptv": b[k]}
-            for k in sorted(a.keys() & b.keys())
-            if a[k] != b[k]
-        ],
-    }
 
 
 def wind_profile(sodar, minimum, maximum):
@@ -178,6 +145,7 @@ def main(archive, dest):
         79,
         3,
     )
+    assert comparison["exact_support"]["common_key_count"] == 78
     proj = Transformer.from_crs(4326, 32632, always_xy=True)
     east, north = proj.transform(float(plant["Lon. [E]"]), float(plant["Lat. [N]"]))
     results = []

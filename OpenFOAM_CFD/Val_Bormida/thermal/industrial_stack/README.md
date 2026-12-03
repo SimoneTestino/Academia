@@ -45,3 +45,7 @@ To rebuild the scene from the fine-mesh export, run these commands from this dir
 blender -b -t 2 -P build_blender.py -- /path/to/results/field.json industrial-stack.blend
 blender -b -t 2 industrial-stack.blend -P build_blender.py -- --verify /path/to/results/field.json
 ```
+
+## Independent check of the operating day
+
+The `check_operating_day.py` script reconciles the tabulated and original editions of the Bolzano stack operating record. Run `python3 check_operating_day.py /path/to/series.zip /path/to/original.zip` with the two archives from the BTEX collection. Midnight is the end of the preceding half-hour. The script checks agreement of timestamp, discharge, temperature and reliability between both editions, then averages the 48 intervals covering 14 February 2017 local time. This gives a check of the nominal thermal inputs distinct from testing atmospheric dispersion. Download the source records under their stated CC BY-NC 4.0 licence. [Falocchi et al., stack operating record](https://doi.org/10.1594/PANGAEA.898756) · [BTEX collection](https://doi.org/10.1594/PANGAEA.898761)

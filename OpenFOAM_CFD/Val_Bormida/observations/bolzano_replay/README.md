@@ -23,3 +23,7 @@ The morning and afternoon campaigns have 28 and 51 sampling windows respectively
 The horizontal calculation shares a SODAR wind column across all sampling sites. Buoyancy, vertical transport, local terrain flow and possible morning carry-over into the afternoon fall outside this comparison. The observations describe two experiments on one day.
 
 Falocchi et al. provide the [experiment and instrumentation](https://doi.org/10.5194/essd-12-277-2020), the [tracer sampling data, CC BY-NC 4.0](https://doi.org/10.1594/PANGAEA.898757), and [SODAR wind data, CC BY 4.0](https://doi.org/10.1594/PANGAEA.898758).
+
+## Timestamp precision
+
+The two editions share 79 site/device/time keys when both interval edges are compared to the minute. With the source seconds retained, 78 windows match exactly. One start differs by 21 seconds; three concentrations differ among the 78 exactly matched windows. The replay retains the tabular edition as its primary series. The exact_support field and the timing differences are separate from the historical minute-key fields. Run python -m unittest test_window_metadata here to check the metadata handling with synthetic records.

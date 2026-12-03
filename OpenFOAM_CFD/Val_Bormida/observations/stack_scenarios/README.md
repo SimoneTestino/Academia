@@ -20,3 +20,5 @@ Per Ferrania e Cengio lo studio pubblico RINA descrive aree e tecnologie, inclus
 ## Controllo riproducibile
 
 Eseguire `python3 verify.py` da questa cartella per controllare unità, periodi e intervalli e ricavare le masse specifiche 2023. Per la verifica documentale, scaricare gli originali elencati con SHA-256 in `stack-reference.json` in una cartella temporanea, denominandoli con la chiave della fonte e l’estensione `.pdf`. Con Poppler installato eseguire `python3 verify.py --source-dir PERCORSO`. Il controllo rilegge le impronte di sei documenti, le quattro concentrazioni mensili e gli indicatori fisici, la colonna di massa annua, i denominatori e le righe BAT e nazionali. Il catalogo conserva dati fattuali, nomi delle fonti e riferimenti puntuali. Lo studio RINA reca una riserva dei diritti.
+
+La scheda bilingue ricostruisce le capacità documentate nella programmazione regionale e negli avvisi e indica quali dati di progetto restano aperti. [Atti liguri verificati](liguria-project-evidence.md)
