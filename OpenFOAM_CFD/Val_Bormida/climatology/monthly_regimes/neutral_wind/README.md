@@ -42,3 +42,7 @@ python3 verify_archived_wind.py \
 ```
 
 The report records the source hashes, both station readings for every applied hour, the original and applied UTC times, and the maximum angular error of the inlet vectors. For R44, all 36 selections match. Each of the three July substitutions uses the second-ranked candidate in the same Dego class. Cadibona had two missing primary hours and one calm primary hour (0.1 m/s). The selected classes represent 25,529 of the 40,326 classified hours and 43,824 calendar hours. This checks data provenance and the numerical wind convention. Predictive skill at independent stations is a separate question, examined in the [station comparison](station_check/README.md).
+
+## Which wind station should drive the model?
+
+The [paired inlet experiment](inlet_sensitivity/) compares the exposed Colle di Cadibona pass with the Cairo–Mazzucca valley reference on the same terrain. Two native OpenFOAM solutions are tested on later hours at Dego and two Piedmont stations. The November north-westerly estimate includes a direct-observation baseline and rejects inputs outside its tested conditions.
