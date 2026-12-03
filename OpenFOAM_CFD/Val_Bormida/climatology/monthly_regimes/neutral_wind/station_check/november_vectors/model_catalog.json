@@ -1,0 +1,729 @@
+{
+  "input_sha256": {
+    "monthly": "dcbd1295f69bbca655ccf06488aa0de05d549b85dc2e3ab46f2714e46c922d9f",
+    "two_fields": "7ceda28cd50f3ef15fe9bb4c9ebe7c694290d1c13f4d43b4177cd523286ffc39",
+    "cairo_cells": "615409df1cfbadd2c18c76bc39e53ed2a6562800cdb22e6e8d5961c3cb359e1f",
+    "NW": "98ee56485469e8b6134eae97fbeec00b641004102f47fade340c79c12faa819c",
+    "SE": "a808af41398a105f54d92ec568a4263d3e36ed50c86d0b2366965337a3d761cf"
+  },
+  "fields": [
+    {
+      "id": "M01-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "537cb18a013372af5af86fb69234eef51fbe7b64277f6ea1fe0932b140667cf4",
+      "boundary": [
+        4.3,
+        315.0
+      ],
+      "model_at_reference": [
+        4.1268,
+        316.12
+      ],
+      "model_at_dego": [
+        3.9869,
+        313.56
+      ],
+      "utc": "2022-01-10T16:00Z",
+      "selected_utc": "2022-01-10T16:00Z"
+    },
+    {
+      "id": "M01-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "17cacb2d823cd49e67cfbe24f3d4228cf21a7150878d13edf0a4f9c7a19cf6ef",
+      "boundary": [
+        7.5,
+        293.0
+      ],
+      "model_at_reference": [
+        7.1676,
+        296.09
+      ],
+      "model_at_dego": [
+        6.3939,
+        290.65
+      ],
+      "utc": "2022-01-20T00:00Z",
+      "selected_utc": "2022-01-20T00:00Z"
+    },
+    {
+      "id": "M01-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "0f35f204a4dfd81ed61e83b0e25770dde8913fe73b887b2d9d6dd5da40ba2cf0",
+      "boundary": [
+        6.7,
+        293.0
+      ],
+      "model_at_reference": [
+        6.403,
+        296.09
+      ],
+      "model_at_dego": [
+        5.7119,
+        290.65
+      ],
+      "utc": "2025-01-09T01:00Z",
+      "selected_utc": "2025-01-09T01:00Z"
+    },
+    {
+      "id": "M02-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "ea3e38e74a13fcb25b2a8c923e33f835555aeb07a137c6df7db6095f3ffd55ee",
+      "boundary": [
+        2.6,
+        338.0
+      ],
+      "model_at_reference": [
+        2.6264,
+        335.32
+      ],
+      "model_at_dego": [
+        2.2791,
+        336.06
+      ],
+      "utc": "2022-02-13T16:00Z",
+      "selected_utc": "2022-02-13T16:00Z"
+    },
+    {
+      "id": "M02-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "765a5891cf76985486dbe245168205d8d427ddd12e5f736300af6aa7f1c0baa0",
+      "boundary": [
+        1.3,
+        113.0
+      ],
+      "model_at_reference": [
+        1.4659,
+        116.96
+      ],
+      "model_at_dego": [
+        1.1272,
+        112.46
+      ],
+      "utc": "2023-02-14T20:00Z",
+      "selected_utc": "2023-02-14T20:00Z"
+    },
+    {
+      "id": "M02-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "7452bcfef352a2c680090970bab9341f39abef71b4a22d967feed0c324c4c17e",
+      "boundary": [
+        5.1,
+        135.0
+      ],
+      "model_at_reference": [
+        5.9517,
+        135.33
+      ],
+      "model_at_dego": [
+        4.5449,
+        135.18
+      ],
+      "utc": "2022-02-06T20:00Z",
+      "selected_utc": "2022-02-06T20:00Z"
+    },
+    {
+      "id": "M03-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "6ec023eee3e12f22145976ff6eb44f3b7c8e6f264d835cd65c5e865f4f67b0a9",
+      "boundary": [
+        8.2,
+        293.0
+      ],
+      "model_at_reference": [
+        7.8365,
+        296.09
+      ],
+      "model_at_dego": [
+        6.9906,
+        290.65
+      ],
+      "utc": "2022-03-18T07:00Z",
+      "selected_utc": "2022-03-18T07:00Z"
+    },
+    {
+      "id": "M03-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "f9f33d5b32173df0bcdb7101cafe4d596cbe3d8cc362dcada81667d92b515e81",
+      "boundary": [
+        4.3,
+        90.0
+      ],
+      "model_at_reference": [
+        4.3579,
+        96.38
+      ],
+      "model_at_dego": [
+        4.0366,
+        90.69
+      ],
+      "utc": "2022-03-30T03:00Z",
+      "selected_utc": "2022-03-30T03:00Z"
+    },
+    {
+      "id": "M03-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "fef9cd09c2fcf524bad71b90608a250e84481c7b2f6f496dfeac70e84f9116b1",
+      "boundary": [
+        1.7,
+        113.0
+      ],
+      "model_at_reference": [
+        1.917,
+        116.96
+      ],
+      "model_at_dego": [
+        1.474,
+        112.46
+      ],
+      "utc": "2024-03-13T01:00Z",
+      "selected_utc": "2024-03-13T01:00Z"
+    },
+    {
+      "id": "M04-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "a8ca24523e3c4134538e971d16d2011be4fa7323bc306657cadb56f35fd30c95",
+      "boundary": [
+        4.7,
+        113.0
+      ],
+      "model_at_reference": [
+        5.2999,
+        116.96
+      ],
+      "model_at_dego": [
+        4.0752,
+        112.46
+      ],
+      "utc": "2022-04-19T17:00Z",
+      "selected_utc": "2022-04-19T17:00Z"
+    },
+    {
+      "id": "M04-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "8eae9522d4255e886f7ea7a782194f689cf460d081f19865e251faf7858e9b62",
+      "boundary": [
+        1.7,
+        90.0
+      ],
+      "model_at_reference": [
+        1.7229,
+        96.38
+      ],
+      "model_at_dego": [
+        1.5959,
+        90.69
+      ],
+      "utc": "2022-04-20T11:00Z",
+      "selected_utc": "2022-04-20T11:00Z"
+    },
+    {
+      "id": "M04-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "794be4d61505189d26f32b3190bbd2f89a1b7b391f84d4e3d283f3c49585f114",
+      "boundary": [
+        4.8,
+        315.0
+      ],
+      "model_at_reference": [
+        4.6067,
+        316.12
+      ],
+      "model_at_dego": [
+        4.4505,
+        313.56
+      ],
+      "utc": "2022-04-21T02:00Z",
+      "selected_utc": "2022-04-21T02:00Z"
+    },
+    {
+      "id": "M05-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "246f888f0739142ebb11587a2dea9d83d94317f0383ee6b8f9a3eb654135e1b0",
+      "boundary": [
+        4.9,
+        101.0
+      ],
+      "model_at_reference": [
+        5.2051,
+        106.27
+      ],
+      "model_at_dego": [
+        4.4761,
+        100.78
+      ],
+      "utc": "2022-05-13T17:00Z",
+      "selected_utc": "2022-05-13T17:00Z"
+    },
+    {
+      "id": "M05-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "a80e6876a28a4a734a97cc7f8df307139c1caa6688847b2103115ddb87e23846",
+      "boundary": [
+        3.3,
+        293.0
+      ],
+      "model_at_reference": [
+        3.1537,
+        296.09
+      ],
+      "model_at_dego": [
+        2.8133,
+        290.65
+      ],
+      "utc": "2022-05-30T10:00Z",
+      "selected_utc": "2022-05-30T10:00Z"
+    },
+    {
+      "id": "M05-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "3d969ff607fed8c5d7bb87e55237408327fff6978be885d093ee543e5c42852c",
+      "boundary": [
+        3.1,
+        113.0
+      ],
+      "model_at_reference": [
+        3.4956,
+        116.96
+      ],
+      "model_at_dego": [
+        2.6879,
+        112.46
+      ],
+      "utc": "2022-05-13T02:00Z",
+      "selected_utc": "2022-05-13T02:00Z"
+    },
+    {
+      "id": "M06-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "b017825fd7f55c42fe37e1575ba0cf38084fe16f2eb64dfb4905654f290f120b",
+      "boundary": [
+        4.4,
+        113.0
+      ],
+      "model_at_reference": [
+        4.9616,
+        116.96
+      ],
+      "model_at_dego": [
+        3.8151,
+        112.46
+      ],
+      "utc": "2025-06-08T17:00Z",
+      "selected_utc": "2025-06-08T17:00Z"
+    },
+    {
+      "id": "M06-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "29f3b5a5a5e2db74ed13daa9761076dfb3f4182579354f9dd5e4a5d4c23ae183",
+      "boundary": [
+        6.3,
+        293.0
+      ],
+      "model_at_reference": [
+        6.0208,
+        296.09
+      ],
+      "model_at_dego": [
+        5.3709,
+        290.65
+      ],
+      "utc": "2023-06-24T02:00Z",
+      "selected_utc": "2023-06-24T02:00Z"
+    },
+    {
+      "id": "M06-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "9b550688da02de0562339ddffd239e2fad710621f4d81da5d13415305e569ef1",
+      "boundary": [
+        5.0,
+        281.0
+      ],
+      "model_at_reference": [
+        4.822,
+        283.31
+      ],
+      "model_at_dego": [
+        4.4293,
+        279.22
+      ],
+      "utc": "2024-06-21T10:00Z",
+      "selected_utc": "2024-06-21T10:00Z"
+    },
+    {
+      "id": "M07-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "83d66f4963f5e1ac35e0665ea3404f97591fa526fa118036e0b0ca82134db65e",
+      "boundary": [
+        4.6,
+        90.0
+      ],
+      "model_at_reference": [
+        4.6619,
+        96.38
+      ],
+      "model_at_dego": [
+        4.3183,
+        90.69
+      ],
+      "utc": "2021-07-28T17:00Z",
+      "selected_utc": "2025-07-19T10:00Z"
+    },
+    {
+      "id": "M07-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "c780813106d2b5b8d279723dd45f2de42b404e9eab169d37f380197c4d2e53dd",
+      "boundary": [
+        4.3,
+        113.0
+      ],
+      "model_at_reference": [
+        4.8488,
+        116.96
+      ],
+      "model_at_dego": [
+        3.7284,
+        112.46
+      ],
+      "utc": "2023-07-24T09:00Z",
+      "selected_utc": "2025-07-30T14:00Z"
+    },
+    {
+      "id": "M07-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "8531364b07ab47fa7aa08021a31492d952ce53295b6830182e7fde8b376fe0ea",
+      "boundary": [
+        6.5,
+        315.0
+      ],
+      "model_at_reference": [
+        6.2382,
+        316.12
+      ],
+      "model_at_dego": [
+        6.0267,
+        313.56
+      ],
+      "utc": "2022-07-29T23:00Z",
+      "selected_utc": "2023-07-14T02:00Z"
+    },
+    {
+      "id": "M08-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "e096c0a8c8c067e84abd89ab0ed412d29ac3e11df4d891ad21523b6c34acda0c",
+      "boundary": [
+        3.5,
+        45.0
+      ],
+      "model_at_reference": [
+        3.2166,
+        39.96
+      ],
+      "model_at_dego": [
+        3.6153,
+        44.67
+      ],
+      "utc": "2021-08-01T17:00Z",
+      "selected_utc": "2021-08-01T17:00Z"
+    },
+    {
+      "id": "M08-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "2e6b2adf2f1f8fd21d80ff5cfef5929e3ccb67a11bbf59d45a2580821866d68a",
+      "boundary": [
+        7.8,
+        293.0
+      ],
+      "model_at_reference": [
+        7.4543,
+        296.09
+      ],
+      "model_at_dego": [
+        6.6496,
+        290.65
+      ],
+      "utc": "2024-08-31T23:00Z",
+      "selected_utc": "2024-08-31T23:00Z"
+    },
+    {
+      "id": "M08-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "04be6cfdc31ec3501374aa9e3ef7c4e8c79ee90ea27faa269e19fee2d7877bc1",
+      "boundary": [
+        4.7,
+        338.0
+      ],
+      "model_at_reference": [
+        4.7478,
+        335.32
+      ],
+      "model_at_dego": [
+        4.1199,
+        336.06
+      ],
+      "utc": "2022-08-10T08:00Z",
+      "selected_utc": "2022-08-10T08:00Z"
+    },
+    {
+      "id": "M09-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "a1f916bd03334b51a5e3a1e7393647e812a98a712cfc38de7bfb077c1d942d6d",
+      "boundary": [
+        3.2,
+        90.0
+      ],
+      "model_at_reference": [
+        3.2431,
+        96.38
+      ],
+      "model_at_dego": [
+        3.004,
+        90.69
+      ],
+      "utc": "2024-09-12T01:00Z",
+      "selected_utc": "2024-09-12T01:00Z"
+    },
+    {
+      "id": "M09-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "0f35f204a4dfd81ed61e83b0e25770dde8913fe73b887b2d9d6dd5da40ba2cf0",
+      "boundary": [
+        6.7,
+        293.0
+      ],
+      "model_at_reference": [
+        6.403,
+        296.09
+      ],
+      "model_at_dego": [
+        5.7119,
+        290.65
+      ],
+      "utc": "2025-09-17T21:00Z",
+      "selected_utc": "2025-09-17T21:00Z"
+    },
+    {
+      "id": "M09-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "d01a8c93daf921a7d4b886d83332a0bd01866b8b45ea71acf79acfb99bfd372d",
+      "boundary": [
+        3.1,
+        315.0
+      ],
+      "model_at_reference": [
+        2.9751,
+        316.12
+      ],
+      "model_at_dego": [
+        2.8743,
+        313.56
+      ],
+      "utc": "2023-09-23T15:00Z",
+      "selected_utc": "2023-09-23T15:00Z"
+    },
+    {
+      "id": "M10-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "d09e8e253593c9963251c2ef31c52cd744d60b5280a42bff9a9b4b31853c4f44",
+      "boundary": [
+        2.9,
+        315.0
+      ],
+      "model_at_reference": [
+        2.7832,
+        316.12
+      ],
+      "model_at_dego": [
+        2.6888,
+        313.56
+      ],
+      "utc": "2024-10-14T22:00Z",
+      "selected_utc": "2024-10-14T22:00Z"
+    },
+    {
+      "id": "M10-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "a6cea581ec6cc4f826923e62b895ce60e3299c662a5c125ed3216cdbe7828d21",
+      "boundary": [
+        4.3,
+        293.0
+      ],
+      "model_at_reference": [
+        4.1094,
+        296.09
+      ],
+      "model_at_dego": [
+        3.6658,
+        290.65
+      ],
+      "utc": "2022-10-09T08:00Z",
+      "selected_utc": "2022-10-09T08:00Z"
+    },
+    {
+      "id": "M10-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "90e11bb908b7c5b5023ef67515ef0b84544983ca45ab06a40b5236d541b31ce4",
+      "boundary": [
+        6.5,
+        293.0
+      ],
+      "model_at_reference": [
+        6.2119,
+        296.09
+      ],
+      "model_at_dego": [
+        5.5414,
+        290.65
+      ],
+      "utc": "2022-10-28T00:00Z",
+      "selected_utc": "2022-10-28T00:00Z"
+    },
+    {
+      "id": "M11-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "a92e527eb93630b7bff50ed2b33dfd8483ec8660a0be1189d8a6c89bcae9e544",
+      "boundary": [
+        6.6,
+        338.0
+      ],
+      "model_at_reference": [
+        6.6671,
+        335.32
+      ],
+      "model_at_dego": [
+        5.7854,
+        336.06
+      ],
+      "utc": "2022-11-15T14:00Z",
+      "selected_utc": "2022-11-15T14:00Z"
+    },
+    {
+      "id": "M11-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "1bedcd4357ee9f1f7361d9a8172c22fd47e9214a7d1af3068a980877c963f3f5",
+      "boundary": [
+        4.1,
+        293.0
+      ],
+      "model_at_reference": [
+        3.9183,
+        296.09
+      ],
+      "model_at_dego": [
+        3.4953,
+        290.65
+      ],
+      "utc": "2022-11-22T16:00Z",
+      "selected_utc": "2022-11-22T16:00Z"
+    },
+    {
+      "id": "M11-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "fef9cd09c2fcf524bad71b90608a250e84481c7b2f6f496dfeac70e84f9116b1",
+      "boundary": [
+        1.7,
+        113.0
+      ],
+      "model_at_reference": [
+        1.917,
+        116.96
+      ],
+      "model_at_dego": [
+        1.474,
+        112.46
+      ],
+      "utc": "2023-11-06T04:00Z",
+      "selected_utc": "2023-11-06T04:00Z"
+    },
+    {
+      "id": "M12-R1",
+      "family": "Cadibona",
+      "native_U_sha256": "975f289c62f935d17e83f5b38bde25ab27bb35854114bde58d58e083e6fde869",
+      "boundary": [
+        5.2,
+        304.0
+      ],
+      "model_at_reference": [
+        4.9578,
+        306.29
+      ],
+      "model_at_dego": [
+        4.5843,
+        302.52
+      ],
+      "utc": "2022-12-04T04:00Z",
+      "selected_utc": "2022-12-04T04:00Z"
+    },
+    {
+      "id": "M12-R2",
+      "family": "Cadibona",
+      "native_U_sha256": "fd20ee72f5deb1ea037cd645ceee47273936ac4346ce69338b9641840acca09d",
+      "boundary": [
+        8.0,
+        293.0
+      ],
+      "model_at_reference": [
+        7.6454,
+        296.09
+      ],
+      "model_at_dego": [
+        6.8201,
+        290.65
+      ],
+      "utc": "2023-12-14T00:00Z",
+      "selected_utc": "2023-12-14T00:00Z"
+    },
+    {
+      "id": "M12-R3",
+      "family": "Cadibona",
+      "native_U_sha256": "39cdea090c5a60ae5b789c4bf44c7a1c18205c3b07a7a30ebeb889d8d4492d40",
+      "boundary": [
+        7.0,
+        304.0
+      ],
+      "model_at_reference": [
+        6.674,
+        306.29
+      ],
+      "model_at_dego": [
+        6.1712,
+        302.52
+      ],
+      "utc": "2021-12-26T20:00Z",
+      "selected_utc": "2021-12-26T20:00Z"
+    },
+    {
+      "id": "NW_60",
+      "family": "Mazzucca",
+      "native_U_sha256": "4454a1639ed3fa44136ae59abdbccb50ed2561593212986cd3b494f05569c42a",
+      "boundary": [
+        1.7,
+        322.31178632023125
+      ],
+      "model_at_reference": [
+        1.4955360364003634,
+        326.0468969335008
+      ],
+      "model_at_dego": [
+        1.5741167492687909,
+        320.4976845394809
+      ]
+    },
+    {
+      "id": "SE_60",
+      "family": "Mazzucca",
+      "native_U_sha256": "82a07c39fc642e112229856885c1119217efcb49ac426fe5ad32bbf9eeec3e6e",
+      "boundary": [
+        1.8,
+        145.47897985430774
+      ],
+      "model_at_reference": [
+        1.758758536714865,
+        153.17772946300943
+      ],
+      "model_at_dego": [
+        1.6518132168105102,
+        146.42417058529458
+      ]
+    }
+  ]
+}

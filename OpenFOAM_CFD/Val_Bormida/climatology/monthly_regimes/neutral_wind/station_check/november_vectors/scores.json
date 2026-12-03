@@ -1,0 +1,1988 @@
+{
+  "climatology_training_november_observations": 2872,
+  "hours_supported_for_all_three_clocks": {
+    "reported_cet_end": {
+      "methods": {
+        "cadibona_rans": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 57.472082161750365,
+          "east_bias": 3.932005715753261,
+          "north_bias": -1.5347699734554248,
+          "speed_bias": 3.8670807307933566,
+          "speed_mae": 3.90828090492007,
+          "speed_rmse": 4.205356562008738,
+          "vector_mae": 4.6895176164329895,
+          "vector_rmse": 4.96198276930144
+        },
+        "cadibona_reference_normalised": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 58.89608178538887,
+          "east_bias": 4.199537447246894,
+          "north_bias": -1.4713918760649103,
+          "speed_bias": 4.061128033028226,
+          "speed_mae": 4.109745391899902,
+          "speed_rmse": 4.435329780472168,
+          "vector_mae": 4.917167311936338,
+          "vector_rmse": 5.217145378768063
+        },
+        "cadibona_speed_only": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 56.13095238095238,
+          "east_bias": 3.8436056615968255,
+          "north_bias": -1.6847228551246767,
+          "speed_bias": 3.867080730793356,
+          "speed_mae": 3.90828090492007,
+          "speed_rmse": 4.205356562008738,
+          "vector_mae": 4.662794285617646,
+          "vector_rmse": 4.935192971626715
+        },
+        "dego_climatology": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 53.03829049305554,
+          "east_bias": -0.4485451478634942,
+          "north_bias": 0.34217236943387913,
+          "speed_bias": -0.2419133660618909,
+          "speed_mae": 0.5860804971323557,
+          "speed_rmse": 0.7943491597754238,
+          "vector_mae": 1.3649670284617723,
+          "vector_rmse": 1.5980488276312679
+        },
+        "mazzucca_rans": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 45.00539352611935,
+          "east_bias": 0.6502020929893125,
+          "north_bias": 0.15223514969678684,
+          "speed_bias": 0.05358699856837472,
+          "speed_mae": 0.530082709436643,
+          "speed_rmse": 0.7211265096215175,
+          "vector_mae": 1.274703715262889,
+          "vector_rmse": 1.4379438774747921
+        },
+        "mazzucca_reference_normalised": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 46.43352145945396,
+          "east_bias": 0.8248959804121254,
+          "north_bias": 0.06454283959135622,
+          "speed_bias": 0.25096416210944755,
+          "speed_mae": 0.5896109187699514,
+          "speed_rmse": 0.779195370586624,
+          "vector_mae": 1.3766738985752571,
+          "vector_rmse": 1.5605785404216048
+        },
+        "mazzucca_speed_only": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 44.03452380952381,
+          "east_bias": 0.61327969878463,
+          "north_bias": 0.12077759584269727,
+          "speed_bias": 0.05358699856837478,
+          "speed_mae": 0.530082709436643,
+          "speed_rmse": 0.7211265096215175,
+          "vector_mae": 1.2538371003582764,
+          "vector_rmse": 1.4167499722756847
+        },
+        "mazzucca_unscaled_case": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 44.62283342581158,
+          "east_bias": 0.6318787155697886,
+          "north_bias": 0.08870714818428142,
+          "speed_bias": 0.010866561307177463,
+          "speed_mae": 0.6031380019937871,
+          "speed_rmse": 0.7678565687829564,
+          "vector_mae": 1.2885081332916624,
+          "vector_rmse": 1.4247590391769414
+        },
+        "raw_cadibona": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 56.13095238095238,
+          "east_bias": 4.429158990361103,
+          "north_bias": -2.0315724642055772,
+          "speed_bias": 4.631899641577061,
+          "speed_mae": 4.659139784946237,
+          "speed_rmse": 4.998153781011344,
+          "vector_mae": 5.389047006111717,
+          "vector_rmse": 5.704760854805612
+        },
+        "raw_mazzucca": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 44.03452380952381,
+          "east_bias": 0.6728681680908736,
+          "north_bias": 0.05194744321363074,
+          "speed_bias": 0.18566308243727603,
+          "speed_mae": 0.5634408602150537,
+          "speed_rmse": 0.7603998193744259,
+          "vector_mae": 1.2998343272124213,
+          "vector_rmse": 1.475612985077137
+        }
+      },
+      "n_speed": 279,
+      "n_vector": 252
+    },
+    "reported_cet_start": {
+      "methods": {
+        "cadibona_rans": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 57.472082161750365,
+          "east_bias": 3.932005715753261,
+          "north_bias": -1.5347699734554248,
+          "speed_bias": 3.8670807307933566,
+          "speed_mae": 3.90828090492007,
+          "speed_rmse": 4.205356562008738,
+          "vector_mae": 4.6895176164329895,
+          "vector_rmse": 4.96198276930144
+        },
+        "cadibona_reference_normalised": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 58.89608178538887,
+          "east_bias": 4.199537447246894,
+          "north_bias": -1.4713918760649103,
+          "speed_bias": 4.061128033028226,
+          "speed_mae": 4.109745391899902,
+          "speed_rmse": 4.435329780472168,
+          "vector_mae": 4.917167311936338,
+          "vector_rmse": 5.217145378768063
+        },
+        "cadibona_speed_only": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 56.13095238095238,
+          "east_bias": 3.8436056615968255,
+          "north_bias": -1.6847228551246767,
+          "speed_bias": 3.867080730793356,
+          "speed_mae": 3.90828090492007,
+          "speed_rmse": 4.205356562008738,
+          "vector_mae": 4.662794285617646,
+          "vector_rmse": 4.935192971626715
+        },
+        "dego_climatology": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 53.03829049305554,
+          "east_bias": -0.4485451478634942,
+          "north_bias": 0.34217236943387913,
+          "speed_bias": -0.2419133660618909,
+          "speed_mae": 0.5860804971323557,
+          "speed_rmse": 0.7943491597754238,
+          "vector_mae": 1.3649670284617723,
+          "vector_rmse": 1.5980488276312679
+        },
+        "mazzucca_rans": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 46.302319391884296,
+          "east_bias": 0.668960274033037,
+          "north_bias": 0.1457346565405228,
+          "speed_bias": 0.09464544407560213,
+          "speed_mae": 0.5359074648541073,
+          "speed_rmse": 0.7021009821450771,
+          "vector_mae": 1.30753919713641,
+          "vector_rmse": 1.4755351410951885
+        },
+        "mazzucca_reference_normalised": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 47.838637938297076,
+          "east_bias": 0.8472630099519753,
+          "north_bias": 0.05706736356409363,
+          "speed_bias": 0.29644379294239787,
+          "speed_mae": 0.5998040674848274,
+          "speed_rmse": 0.7700929781978602,
+          "vector_mae": 1.415848178945464,
+          "vector_rmse": 1.6082216569339154
+        },
+        "mazzucca_speed_only": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 45.30952380952382,
+          "east_bias": 0.6314511044426274,
+          "north_bias": 0.11325203150062925,
+          "speed_bias": 0.09464544407560221,
+          "speed_mae": 0.5359074648541073,
+          "speed_rmse": 0.7021009821450771,
+          "vector_mae": 1.2859904632788248,
+          "vector_rmse": 1.4538565132916306
+        },
+        "mazzucca_unscaled_case": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 45.26996892134819,
+          "east_bias": 0.6394772451598255,
+          "north_bias": 0.07842618577701192,
+          "speed_bias": 0.010588079344662348,
+          "speed_mae": 0.6034164839563022,
+          "speed_rmse": 0.7678881335115136,
+          "vector_mae": 1.3001483007958508,
+          "vector_rmse": 1.4394196460092992
+        },
+        "raw_cadibona": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 56.13095238095238,
+          "east_bias": 4.429158990361103,
+          "north_bias": -2.0315724642055772,
+          "speed_bias": 4.631899641577061,
+          "speed_mae": 4.659139784946237,
+          "speed_rmse": 4.998153781011344,
+          "vector_mae": 5.389047006111717,
+          "vector_rmse": 5.704760854805612
+        },
+        "raw_mazzucca": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 45.309523809523824,
+          "east_bias": 0.6924030756385747,
+          "north_bias": 0.0438930830954504,
+          "speed_bias": 0.23010752688172045,
+          "speed_mae": 0.5734767025089605,
+          "speed_rmse": 0.7511043243739114,
+          "vector_mae": 1.3364903390760414,
+          "vector_rmse": 1.5193095341724978
+        }
+      },
+      "n_speed": 279,
+      "n_vector": 252
+    },
+    "reported_utc_start": {
+      "methods": {
+        "cadibona_rans": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 57.472082161750365,
+          "east_bias": 3.932005715753261,
+          "north_bias": -1.5347699734554248,
+          "speed_bias": 3.8670807307933566,
+          "speed_mae": 3.90828090492007,
+          "speed_rmse": 4.205356562008738,
+          "vector_mae": 4.6895176164329895,
+          "vector_rmse": 4.96198276930144
+        },
+        "cadibona_reference_normalised": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 58.89608178538887,
+          "east_bias": 4.199537447246894,
+          "north_bias": -1.4713918760649103,
+          "speed_bias": 4.061128033028226,
+          "speed_mae": 4.109745391899902,
+          "speed_rmse": 4.435329780472168,
+          "vector_mae": 4.917167311936338,
+          "vector_rmse": 5.217145378768063
+        },
+        "cadibona_speed_only": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 56.13095238095238,
+          "east_bias": 3.8436056615968255,
+          "north_bias": -1.6847228551246767,
+          "speed_bias": 3.867080730793356,
+          "speed_mae": 3.90828090492007,
+          "speed_rmse": 4.205356562008738,
+          "vector_mae": 4.662794285617646,
+          "vector_rmse": 4.935192971626715
+        },
+        "dego_climatology": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 53.03829049305554,
+          "east_bias": -0.4485451478634942,
+          "north_bias": 0.34217236943387913,
+          "speed_bias": -0.2419133660618909,
+          "speed_mae": 0.5860804971323557,
+          "speed_rmse": 0.7943491597754238,
+          "vector_mae": 1.3649670284617723,
+          "vector_rmse": 1.5980488276312679
+        },
+        "mazzucca_rans": {
+          "direction_hours": 251,
+          "direction_mae_degrees": 44.86891867942467,
+          "east_bias": 0.6569932720218499,
+          "north_bias": 0.11242732689794309,
+          "speed_bias": 0.08314527122674865,
+          "speed_mae": 0.5715613153492551,
+          "speed_rmse": 0.7346710937472529,
+          "vector_mae": 1.3210802794311922,
+          "vector_rmse": 1.4849032186841096
+        },
+        "mazzucca_reference_normalised": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 46.90568568698156,
+          "east_bias": 0.8352004141803685,
+          "north_bias": 0.02026136488406654,
+          "speed_bias": 0.28482431548591297,
+          "speed_mae": 0.6507673704573073,
+          "speed_rmse": 0.8054038525517397,
+          "vector_mae": 1.4296816773293037,
+          "vector_rmse": 1.6168306769995682
+        },
+        "mazzucca_speed_only": {
+          "direction_hours": 251,
+          "direction_mae_degrees": 43.86892430278885,
+          "east_bias": 0.6188675824125726,
+          "north_bias": 0.08094426017112435,
+          "speed_bias": 0.08314527122674874,
+          "speed_mae": 0.571561315349255,
+          "speed_rmse": 0.7346710937472529,
+          "vector_mae": 1.3002105962446155,
+          "vector_rmse": 1.4639847481460213
+        },
+        "mazzucca_unscaled_case": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 45.26996892134819,
+          "east_bias": 0.6394772451598255,
+          "north_bias": 0.07842618577701192,
+          "speed_bias": 0.010588079344662348,
+          "speed_mae": 0.6034164839563022,
+          "speed_rmse": 0.7678881335115136,
+          "vector_mae": 1.3001483007958508,
+          "vector_rmse": 1.4394196460092992
+        },
+        "raw_cadibona": {
+          "direction_hours": 252,
+          "direction_mae_degrees": 56.13095238095238,
+          "east_bias": 4.429158990361103,
+          "north_bias": -2.0315724642055772,
+          "speed_bias": 4.631899641577061,
+          "speed_mae": 4.659139784946237,
+          "speed_rmse": 4.998153781011344,
+          "vector_mae": 5.389047006111717,
+          "vector_rmse": 5.704760854805612
+        },
+        "raw_mazzucca": {
+          "direction_hours": 251,
+          "direction_mae_degrees": 43.86892430278885,
+          "east_bias": 0.6789374943621376,
+          "north_bias": 0.00891723937272677,
+          "speed_bias": 0.21756272401433696,
+          "speed_mae": 0.6161290322580645,
+          "speed_rmse": 0.7806577504242759,
+          "vector_mae": 1.3504212811136334,
+          "vector_rmse": 1.528472338376141
+        }
+      },
+      "n_speed": 279,
+      "n_vector": 252
+    }
+  },
+  "inputs_sha256": {
+    "dego_2021": "e4372845cdd7a18c142f7907d3fdfce3bfd85755e8836e1ca7967fc2f74f31b7",
+    "dego_2022": "bdf1dec10234b50159d76860ef9a10323911d0025054e167a47f4fcbfbe5dff5",
+    "dego_2023": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+    "dego_2024": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+    "dego_2025": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+    "dego_nov": "1e0468bddfe024cce756381608aa3b3d2916789035e8412c83d16b8332f1b378",
+    "model_catalog": "911f29331c8b93f904d323787637f24d0c0dc1ac64c9c6dac3a37083fc8eb09b",
+    "opas_1043": "475c8cdc64d569724536f2115a7a033719d97ee93fdee701b758d0cdc160927f",
+    "pass_nov": "3943b8840987a68b2bf01afa3bed2a804a1ec6dfda0c47b6efd9b679123f6111"
+  },
+  "november": {
+    "reported_cet_end": {
+      "all": {
+        "methods": {
+          "cadibona_rans": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 66.62467547680151,
+            "east_bias": 3.909332221576309,
+            "north_bias": -1.5276122289107934,
+            "speed_bias": 3.7215030675392424,
+            "speed_mae": 3.75762967792376,
+            "speed_rmse": 4.092470592178171,
+            "vector_mae": 4.724070573852652,
+            "vector_rmse": 5.029936097785679
+          },
+          "cadibona_reference_normalised": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 67.91639591688886,
+            "east_bias": 4.1664879399531065,
+            "north_bias": -1.4644980724586711,
+            "speed_bias": 3.9094451639942727,
+            "speed_mae": 3.9531632418395564,
+            "speed_rmse": 4.3175960685786015,
+            "vector_mae": 4.944302582774642,
+            "vector_rmse": 5.277490123534904
+          },
+          "cadibona_speed_only": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 65.41343669250647,
+            "east_bias": 3.822205369251711,
+            "north_bias": -1.6746530002395175,
+            "speed_bias": 3.721503067539241,
+            "speed_mae": 3.7576296779237595,
+            "speed_rmse": 4.092470592178171,
+            "vector_mae": 4.696633850970176,
+            "vector_rmse": 5.002955495047435
+          },
+          "dego_climatology": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 54.411729129586604,
+            "east_bias": -0.3403604433859395,
+            "north_bias": 0.27988488675460477,
+            "speed_bias": -0.23221879682444815,
+            "speed_mae": 0.5774299296840126,
+            "speed_rmse": 0.7978194386444557,
+            "vector_mae": 1.3917187596073402,
+            "vector_rmse": 1.6076653762049797
+          },
+          "mazzucca_rans": {
+            "direction_hours": 386,
+            "direction_mae_degrees": 51.37819630466528,
+            "east_bias": 0.7262109984026889,
+            "north_bias": 0.059133869976845346,
+            "speed_bias": 0.026857153333071326,
+            "speed_mae": 0.568708909492332,
+            "speed_rmse": 0.7661338871939049,
+            "vector_mae": 1.3777489720442242,
+            "vector_rmse": 1.561139375572856
+          },
+          "mazzucca_reference_normalised": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 53.30677150451403,
+            "east_bias": 0.9020147726475811,
+            "north_bias": -0.0346104880910507,
+            "speed_bias": 0.22601663851395426,
+            "speed_mae": 0.6256549108191258,
+            "speed_rmse": 0.8218816020749061,
+            "vector_mae": 1.4938593389630668,
+            "vector_rmse": 1.6937357216549647
+          },
+          "mazzucca_speed_only": {
+            "direction_hours": 386,
+            "direction_mae_degrees": 50.33575129533679,
+            "east_bias": 0.6884617576935846,
+            "north_bias": 0.02904864811775397,
+            "speed_bias": 0.0268571533330714,
+            "speed_mae": 0.568708909492332,
+            "speed_rmse": 0.7661338871939049,
+            "vector_mae": 1.3555847396243956,
+            "vector_rmse": 1.5400723902738844
+          },
+          "mazzucca_unscaled_case": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 51.96964044245593,
+            "east_bias": 0.7418664294006905,
+            "north_bias": 0.03722495386498081,
+            "speed_bias": -0.011215214111180554,
+            "speed_mae": 0.6228586387645029,
+            "speed_rmse": 0.8034131604171282,
+            "vector_mae": 1.4239190624866414,
+            "vector_rmse": 1.598368788379082
+          },
+          "raw_cadibona": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 65.41343669250647,
+            "east_bias": 4.394805655743467,
+            "north_bias": -2.0187353352286284,
+            "speed_bias": 4.4714285714285715,
+            "speed_mae": 4.495316159250586,
+            "speed_rmse": 4.874329353978234,
+            "vector_mae": 5.41080702635356,
+            "vector_rmse": 5.759921285815799
+          },
+          "raw_mazzucca": {
+            "direction_hours": 387,
+            "direction_mae_degrees": 50.58992248062016,
+            "east_bias": 0.7464094703208098,
+            "north_bias": -0.04456010722279126,
+            "speed_bias": 0.15831381733021077,
+            "speed_mae": 0.599063231850117,
+            "speed_rmse": 0.8030095615694105,
+            "vector_mae": 1.4051685072680813,
+            "vector_rmse": 1.6009883175445596
+          }
+        },
+        "n_speed": 427,
+        "n_vector": 387
+      },
+      "by_mazzucca_sector": {
+        "NW": {
+          "methods": {
+            "cadibona_rans": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 65.16521739130437,
+              "east_bias": 4.392112576359047,
+              "north_bias": -1.6396287579298874,
+              "speed_bias": 4.022166289759237,
+              "speed_mae": 4.029467017800316,
+              "speed_rmse": 4.274322743509625,
+              "vector_mae": 4.997112764040417,
+              "vector_rmse": 5.229460148673
+            },
+            "cadibona_reference_normalised": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 66.54136231884061,
+              "east_bias": 4.663388518096715,
+              "north_bias": -1.5446471638845272,
+              "speed_bias": 4.248035499915381,
+              "speed_mae": 4.255264421690205,
+              "speed_rmse": 4.515422830729188,
+              "vector_mae": 5.249529765127669,
+              "vector_rmse": 5.497459209109764
+            },
+            "cadibona_speed_only": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 63.82028985507247,
+              "east_bias": 4.296192284248572,
+              "north_bias": -1.8023912836702711,
+              "speed_bias": 4.0221662897592365,
+              "speed_mae": 4.029467017800315,
+              "speed_rmse": 4.274322743509625,
+              "vector_mae": 4.966348108719207,
+              "vector_rmse": 5.200353794311049
+            },
+            "dego_climatology": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 49.46878279451342,
+              "east_bias": -0.4822029750738789,
+              "north_bias": 0.48691379461018935,
+              "speed_bias": -0.20111780436267046,
+              "speed_mae": 0.5629962762777538,
+              "speed_rmse": 0.7516117088177997,
+              "vector_mae": 1.3157965472348767,
+              "vector_rmse": 1.5022015317866284
+            },
+            "mazzucca_rans": {
+              "direction_hours": 344,
+              "direction_mae_degrees": 52.13165574860199,
+              "east_bias": 0.8147724935596488,
+              "north_bias": -0.03234479993751904,
+              "speed_bias": 0.009374195370787711,
+              "speed_mae": 0.5381881558883521,
+              "speed_rmse": 0.72328107646479,
+              "vector_mae": 1.354393640735631,
+              "vector_rmse": 1.5317346037865118
+            },
+            "mazzucca_reference_normalised": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 54.7387754037402,
+              "east_bias": 1.0409773526931538,
+              "north_bias": -0.12119756150794951,
+              "speed_bias": 0.22514039309854028,
+              "speed_mae": 0.5993343089366499,
+              "speed_rmse": 0.7850544221023595,
+              "vector_mae": 1.4939640188648682,
+              "vector_rmse": 1.6859304351997815
+            },
+            "mazzucca_speed_only": {
+              "direction_hours": 344,
+              "direction_mae_degrees": 51.02238372093024,
+              "east_bias": 0.7756592501446391,
+              "north_bias": -0.06376692070878183,
+              "speed_bias": 0.00937419537078779,
+              "speed_mae": 0.5381881558883522,
+              "speed_rmse": 0.72328107646479,
+              "vector_mae": 1.331057709142526,
+              "vector_rmse": 1.5088035644419342
+            },
+            "mazzucca_unscaled_case": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 52.863533618417286,
+              "east_bias": 0.8041870333835933,
+              "north_bias": -0.027410587467920335,
+              "speed_bias": 0.005285580437622006,
+              "speed_mae": 0.612039620044404,
+              "speed_rmse": 0.7669415221951336,
+              "vector_mae": 1.4186859053718357,
+              "vector_rmse": 1.587050901050593
+            },
+            "raw_cadibona": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 63.82028985507247,
+              "east_bias": 4.953595620517442,
+              "north_bias": -2.194421270739677,
+              "speed_bias": 4.820259740259741,
+              "speed_mae": 4.824935064935064,
+              "speed_rmse": 5.091990144959399,
+              "vector_mae": 5.742446370749389,
+              "vector_rmse": 5.998051860756234
+            },
+            "raw_mazzucca": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 51.30550724637681,
+              "east_bias": 0.8534533822283941,
+              "north_bias": -0.16380573781162305,
+              "speed_bias": 0.13558441558441564,
+              "speed_mae": 0.5641558441558441,
+              "speed_rmse": 0.7515525057048036,
+              "vector_mae": 1.3767847186613142,
+              "vector_rmse": 1.563451342877226
+            }
+          },
+          "n_speed": 385,
+          "n_vector": 345
+        },
+        "SE": {
+          "methods": {
+            "cadibona_rans": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 78.61308117909942,
+              "east_bias": -0.05636354985332255,
+              "north_bias": -0.6074764548253796,
+              "speed_bias": 0.9654235305226209,
+              "speed_mae": 1.265787395722003,
+              "speed_rmse": 1.6736351681211683,
+              "vector_mae": 2.4812240115960043,
+              "vector_rmse": 2.9130129923802937
+            },
+            "cadibona_reference_normalised": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 79.2113147579994,
+              "east_bias": 0.0848046194877438,
+              "north_bias": -0.8061305357462814,
+              "speed_bias": 0.8057004180507826,
+              "speed_mae": 1.1839024265419442,
+              "speed_rmse": 1.6197942657869362,
+              "vector_mae": 2.4370792991604864,
+              "vector_rmse": 2.895300583915872
+            },
+            "cadibona_speed_only": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 78.5,
+              "east_bias": -0.07125857536536101,
+              "north_bias": -0.6253742434869016,
+              "speed_bias": 0.9654235305226211,
+              "speed_mae": 1.265787395722003,
+              "speed_rmse": 1.6736351681211683,
+              "vector_mae": 2.4811238766031387,
+              "vector_rmse": 2.9129092358628985
+            },
+            "dego_climatology": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 95.01450259625913,
+              "east_bias": 0.8247746383364193,
+              "north_bias": -1.4207097134876974,
+              "speed_bias": -0.5173112277240767,
+              "speed_mae": 0.7097384192413848,
+              "speed_rmse": 1.1370179133487373,
+              "vector_mae": 2.0153655040954335,
+              "vector_rmse": 2.2975415624515123
+            },
+            "mazzucca_rans": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 45.20700466861216,
+              "east_bias": -0.0012584261009083535,
+              "north_bias": 0.8105658014162671,
+              "speed_bias": 0.18711760132067107,
+              "speed_mae": 0.848482484195481,
+              "speed_rmse": 1.0826030176580448,
+              "vector_mae": 1.5695963363648104,
+              "vector_rmse": 1.7844344893530835
+            },
+            "mazzucca_reference_normalised": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 41.5438823322991,
+              "east_bias": -0.23946356344105302,
+              "north_bias": 0.6766404721191895,
+              "speed_bias": 0.23404888815524916,
+              "speed_mae": 0.8669270947418217,
+              "speed_rmse": 1.1036135288335196,
+              "vector_mae": 1.492999468341128,
+              "vector_rmse": 1.7565384976508256
+            },
+            "mazzucca_speed_only": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 44.71190476190476,
+              "east_bias": -0.027803358868649063,
+              "north_bias": 0.7914622491928694,
+              "speed_bias": 0.187117601320671,
+              "speed_mae": 0.848482484195481,
+              "speed_rmse": 1.0826030176580448,
+              "vector_mae": 1.5570567757254687,
+              "vector_rmse": 1.776212266740386
+            },
+            "mazzucca_unscaled_case": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 44.62694649705906,
+              "east_bias": 0.2299471823982765,
+              "north_bias": 0.5681597576709544,
+              "speed_bias": -0.1624724974752041,
+              "speed_mae": 0.7220329770320748,
+              "speed_rmse": 1.081886752432477,
+              "vector_mae": 1.4669057102153993,
+              "vector_rmse": 1.688468545378942
+            },
+            "raw_cadibona": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 78.5,
+              "east_bias": -0.19525476918560608,
+              "north_bias": -0.5756008649593003,
+              "speed_bias": 1.273809523809524,
+              "speed_mae": 1.4738095238095241,
+              "speed_rmse": 1.9682600486337216,
+              "vector_mae": 2.686626697387834,
+              "vector_rmse": 3.1901793604689055
+            },
+            "raw_mazzucca": {
+              "direction_hours": 42,
+              "direction_mae_degrees": 44.71190476190476,
+              "east_bias": -0.132879806062917,
+              "north_bias": 0.9349575726140412,
+              "speed_bias": 0.36666666666666664,
+              "speed_mae": 0.9190476190476191,
+              "speed_rmse": 1.173923011996629,
+              "vector_mae": 1.6383210565379531,
+              "vector_rmse": 1.8811924753103013
+            }
+          },
+          "n_speed": 42,
+          "n_vector": 42
+        }
+      },
+      "coverage": {
+        "both_supported": 427,
+        "mazzucca_supported": 443,
+        "paired_inputs": 718,
+        "target_speed": 720
+      },
+      "paired_differences": {
+        "cadibona_rans__minus__cadibona_speed_only": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              7.706369771844988e-17,
+              2.1287788833634176e-16
+            ],
+            "delta_mae": 1.4300296570113259e-16,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.021863412300831175,
+              0.033411596842006785
+            ],
+            "delta_mae": 0.027436722882474694,
+            "utc_days": 30
+          }
+        },
+        "cadibona_rans__minus__dego_climatology": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              2.719791970242264,
+              3.610846569072054
+            ],
+            "delta_mae": 3.180199748239748,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              2.7772431518350165,
+              3.8607915203388896
+            ],
+            "delta_mae": 3.332351814245311,
+            "utc_days": 30
+          }
+        },
+        "cadibona_rans__minus__raw_cadibona": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.818830336216561,
+              -0.6540232820336583
+            ],
+            "delta_mae": -0.7376864813268253,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.7751633023297974,
+              -0.5962295897155362
+            ],
+            "delta_mae": -0.6867364525009099,
+            "utc_days": 30
+          }
+        },
+        "cadibona_reference_normalised__minus__raw_cadibona": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.5966176051522739,
+              -0.4838766915496456
+            ],
+            "delta_mae": -0.542152917411029,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.5300471681663425,
+              -0.40088102385636915
+            ],
+            "delta_mae": -0.46650444357891935,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__cadibona_rans": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -3.619777210027278,
+              -2.7138148318275284
+            ],
+            "delta_mae": -3.1889207684314282,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -3.7564856410977208,
+              -2.882230133465578
+            ],
+            "delta_mae": -3.346321601808427,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__dego_climatology": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.09485240282794899,
+              0.08851453459639125
+            ],
+            "delta_mae": -0.008721020191680638,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.24672549818403833,
+              0.22994255450951007
+            ],
+            "delta_mae": -0.013969787563116242,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__mazzucca_speed_only": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -3.905355010296381e-17,
+              -2.4890114704157927e-19
+            ],
+            "delta_mae": -1.9370401717698867e-17,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.014203471917991897,
+              0.029403535243045485
+            ],
+            "delta_mae": 0.022164232419828407,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__raw_mazzucca": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.05311549591180069,
+              -0.0088830314247924
+            ],
+            "delta_mae": -0.030354322357785072,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.04331208839359492,
+              -0.013146159993515429
+            ],
+            "delta_mae": -0.027419535223857098,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_reference_normalised__minus__raw_mazzucca": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              0.009366544488587645,
+              0.04172829723271061
+            ],
+            "delta_mae": 0.02659167896900868,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.048404105082906976,
+              0.12613543020844864
+            ],
+            "delta_mae": 0.08869083169498555,
+            "utc_days": 30
+          }
+        }
+      }
+    },
+    "reported_cet_start": {
+      "all": {
+        "methods": {
+          "cadibona_rans": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 66.76773581780331,
+            "east_bias": 3.933205316176212,
+            "north_bias": -1.6079215627292782,
+            "speed_bias": 3.7381062270326706,
+            "speed_mae": 3.7805256340610662,
+            "speed_rmse": 4.105660552108841,
+            "vector_mae": 4.751296805857325,
+            "vector_rmse": 5.056232364211636
+          },
+          "cadibona_reference_normalised": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 68.06085066475191,
+            "east_bias": 4.186673840312898,
+            "north_bias": -1.5455571552246385,
+            "speed_bias": 3.9234751419182192,
+            "speed_mae": 3.9749474777321185,
+            "speed_rmse": 4.328671629500078,
+            "vector_mae": 4.9716933709482305,
+            "vector_rmse": 5.30189957803164
+          },
+          "cadibona_speed_only": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 65.55242966751918,
+            "east_bias": 3.845046131750718,
+            "north_bias": -1.7539154684930405,
+            "speed_bias": 3.7381062270326697,
+            "speed_mae": 3.7805256340610662,
+            "speed_rmse": 4.105660552108841,
+            "vector_mae": 4.72513159259889,
+            "vector_rmse": 5.030534952128102
+          },
+          "dego_climatology": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 55.01933639372098,
+            "east_bias": -0.3394059670048554,
+            "north_bias": 0.25341472626945344,
+            "speed_bias": -0.24658349257088794,
+            "speed_mae": 0.5897680484866773,
+            "speed_rmse": 0.8101382672119949,
+            "vector_mae": 1.4009360472379624,
+            "vector_rmse": 1.6148789719714913
+          },
+          "mazzucca_rans": {
+            "direction_hours": 389,
+            "direction_mae_degrees": 53.6849963771808,
+            "east_bias": 0.7252839125062936,
+            "north_bias": 0.02706515142092104,
+            "speed_bias": 0.03368343265641748,
+            "speed_mae": 0.5341190410580816,
+            "speed_rmse": 0.693140183477584,
+            "vector_mae": 1.3726069486252137,
+            "vector_rmse": 1.5500058916999677
+          },
+          "mazzucca_reference_normalised": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 55.80078250021453,
+            "east_bias": 0.9014439053593043,
+            "north_bias": -0.06675806963267306,
+            "speed_bias": 0.23321550467700242,
+            "speed_mae": 0.5870218886135624,
+            "speed_rmse": 0.7506016960436649,
+            "vector_mae": 1.4842220450535704,
+            "vector_rmse": 1.6826915777714901
+          },
+          "mazzucca_speed_only": {
+            "direction_hours": 389,
+            "direction_mae_degrees": 52.69717223650387,
+            "east_bias": 0.6875461455205335,
+            "north_bias": -0.0031469083449189817,
+            "speed_bias": 0.03368343265641755,
+            "speed_mae": 0.5341190410580816,
+            "speed_rmse": 0.6931401834775839,
+            "vector_mae": 1.3511936093930266,
+            "vector_rmse": 1.5287862698600583
+          },
+          "mazzucca_unscaled_case": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 54.34346951319284,
+            "east_bias": 0.7474897388456575,
+            "north_bias": -0.004367457770231561,
+            "speed_bias": -0.015455092701414265,
+            "speed_mae": 0.6121180420634905,
+            "speed_rmse": 0.7935456611114493,
+            "vector_mae": 1.4487802884624172,
+            "vector_rmse": 1.6311751525341223
+          },
+          "raw_cadibona": {
+            "direction_hours": 391,
+            "direction_mae_degrees": 65.55242966751918,
+            "east_bias": 4.419111282121335,
+            "north_bias": -2.105092617049075,
+            "speed_bias": 4.490420560747664,
+            "speed_mae": 4.518457943925234,
+            "speed_rmse": 4.88949618030286,
+            "vector_mae": 5.441596649258484,
+            "vector_rmse": 5.79069911441843
+          },
+          "raw_mazzucca": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 52.943333333333335,
+            "east_bias": 0.7455100194210553,
+            "north_bias": -0.0767668927261235,
+            "speed_bias": 0.16612149532710282,
+            "speed_mae": 0.5623831775700935,
+            "speed_rmse": 0.7309736177910541,
+            "vector_mae": 1.400037475820106,
+            "vector_rmse": 1.5908276685946545
+          }
+        },
+        "n_speed": 428,
+        "n_vector": 391
+      },
+      "by_mazzucca_sector": {
+        "NW": {
+          "methods": {
+            "cadibona_rans": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 65.69280000000003,
+              "east_bias": 4.417541945273406,
+              "north_bias": -1.733066249057811,
+              "speed_bias": 4.041030605661195,
+              "speed_mae": 4.048864113126748,
+              "speed_rmse": 4.287308857637483,
+              "vector_mae": 5.0209906989180455,
+              "vector_rmse": 5.257752219025501
+            },
+            "cadibona_reference_normalised": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 67.11628571428575,
+              "east_bias": 4.68535829256241,
+              "north_bias": -1.6385651035250373,
+              "speed_bias": 4.266483897076703,
+              "speed_mae": 4.2739589695528215,
+              "speed_rmse": 4.526976410391106,
+              "vector_mae": 5.2729698620848975,
+              "vector_rmse": 5.524067543774483
+            },
+            "cadibona_speed_only": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 64.36,
+              "east_bias": 4.320777934144143,
+              "north_bias": -1.8947400487640718,
+              "speed_bias": 4.041030605661195,
+              "speed_mae": 4.048864113126748,
+              "speed_rmse": 4.287308857637483,
+              "vector_mae": 4.9919995888384205,
+              "vector_rmse": 5.230314640110076
+            },
+            "dego_climatology": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 50.612915738289196,
+              "east_bias": -0.4772387386780614,
+              "north_bias": 0.4419388466849783,
+              "speed_bias": -0.20426905812035742,
+              "speed_mae": 0.5698327300198461,
+              "speed_rmse": 0.7542731455657133,
+              "vector_mae": 1.3225544927517354,
+              "vector_rmse": 1.497860091961194
+            },
+            "mazzucca_rans": {
+              "direction_hours": 348,
+              "direction_mae_degrees": 54.15920967481202,
+              "east_bias": 0.8169764741405554,
+              "north_bias": -0.07746851601036736,
+              "speed_bias": 0.013888516258333051,
+              "speed_mae": 0.5062140826453083,
+              "speed_rmse": 0.6512383319045908,
+              "vector_mae": 1.3462350028641945,
+              "vector_rmse": 1.5161514663667772
+            },
+            "mazzucca_reference_normalised": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 56.97463878931562,
+              "east_bias": 1.0426514844244394,
+              "north_bias": -0.16568586266875227,
+              "speed_bias": 0.22975165379063395,
+              "speed_mae": 0.5632509329709496,
+              "speed_rmse": 0.7151399085040959,
+              "vector_mae": 1.4813088758774942,
+              "vector_rmse": 1.6726622628035428
+            },
+            "mazzucca_speed_only": {
+              "direction_hours": 348,
+              "direction_mae_degrees": 53.11005747126437,
+              "east_bias": 0.778031410560727,
+              "north_bias": -0.10886084485213286,
+              "speed_bias": 0.013888516258333107,
+              "speed_mae": 0.5062140826453083,
+              "speed_rmse": 0.6512383319045908,
+              "vector_mae": 1.324003944661515,
+              "vector_rmse": 1.4933996049687217
+            },
+            "mazzucca_unscaled_case": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 54.87825427819203,
+              "east_bias": 0.8074159602551765,
+              "north_bias": -0.07783068054238232,
+              "speed_bias": 0.009090842533039553,
+              "speed_mae": 0.5931635672741628,
+              "speed_rmse": 0.7411476713355283,
+              "vector_mae": 1.4276553076422167,
+              "vector_rmse": 1.6000348872489372
+            },
+            "raw_cadibona": {
+              "direction_hours": 350,
+              "direction_mae_degrees": 64.36,
+              "east_bias": 4.980036763690332,
+              "north_bias": -2.2943320365176474,
+              "speed_bias": 4.841968911917099,
+              "speed_mae": 4.8466321243523325,
+              "speed_rmse": 5.109125230581225,
+              "vector_mae": 5.77224320657497,
+              "vector_rmse": 6.032867185385498
+            },
+            "raw_mazzucca": {
+              "direction_hours": 349,
+              "direction_mae_degrees": 53.383954154727796,
+              "east_bias": 0.8557570264136591,
+              "north_bias": -0.20847372438757114,
+              "speed_bias": 0.14015544041450775,
+              "speed_mae": 0.5308290155440415,
+              "speed_rmse": 0.6799687588068792,
+              "vector_mae": 1.3681961038561417,
+              "vector_rmse": 1.5497491214404353
+            }
+          },
+          "n_speed": 386,
+          "n_vector": 350
+        },
+        "SE": {
+          "methods": {
+            "cadibona_rans": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 75.94401718929483,
+              "east_bias": -0.20137566392179013,
+              "north_bias": -0.5396132648027829,
+              "speed_bias": 0.9540869377324184,
+              "speed_mae": 1.3143672312193295,
+              "speed_rmse": 1.6866939531945677,
+              "vector_mae": 2.4490318650950713,
+              "vector_rmse": 2.796860077591857
+            },
+            "cadibona_reference_normalised": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 76.1242099979997,
+              "east_bias": -0.07038855693903077,
+              "north_bias": -0.7515868648553832,
+              "speed_bias": 0.7710613445093066,
+              "speed_mae": 1.2268894814751816,
+              "speed_rmse": 1.6117826889809082,
+              "vector_mae": 2.399820885635215,
+              "vector_rmse": 2.7528327854435033
+            },
+            "cadibona_speed_only": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 75.73170731707317,
+              "east_bias": -0.21607901063217816,
+              "north_bias": -0.5517544173988707,
+              "speed_bias": 0.9540869377324183,
+              "speed_mae": 1.3143672312193293,
+              "speed_rmse": 1.6866939531945677,
+              "vector_mae": 2.4469901612858282,
+              "vector_rmse": 2.7941109349946647
+            },
+            "dego_climatology": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 92.63512247667518,
+              "east_bias": 0.8372152545956837,
+              "north_bias": -1.3559375211801494,
+              "speed_bias": -0.6354732949019543,
+              "speed_mae": 0.7729831182056495,
+              "speed_rmse": 1.2081122383761784,
+              "vector_mae": 2.0700468782179486,
+              "vector_rmse": 2.3910831891646636
+            },
+            "mazzucca_rans": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 49.659966436310974,
+              "east_bias": -0.057457467298381526,
+              "north_bias": 0.9194257270538709,
+              "speed_bias": 0.21560814050547925,
+              "speed_mae": 0.7905788969469028,
+              "speed_rmse": 0.9990799517986254,
+              "vector_mae": 1.597733314877818,
+              "vector_rmse": 1.8134611645256948
+            },
+            "mazzucca_reference_normalised": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 45.78005808105896,
+              "east_bias": -0.30398664763575245,
+              "north_bias": 0.7777474806753206,
+              "speed_bias": 0.2650499437755316,
+              "speed_mae": 0.8054882904718615,
+              "speed_rmse": 1.0203449412138224,
+              "vector_mae": 1.5090905624103164,
+              "vector_rmse": 1.765990732481559
+            },
+            "mazzucca_speed_only": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 49.19268292682927,
+              "east_bias": -0.0848890438469716,
+              "north_bias": 0.899289135009346,
+              "speed_bias": 0.21560814050547925,
+              "speed_mae": 0.7905788969469026,
+              "speed_rmse": 0.9990799517986254,
+              "vector_mae": 1.5833005034425143,
+              "vector_rmse": 1.8028125952182599
+            },
+            "mazzucca_unscaled_case": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 49.77823371441917,
+              "east_bias": 0.23592443413025135,
+              "north_bias": 0.6227576146749577,
+              "speed_bias": -0.24104392604663266,
+              "speed_mae": 0.7863186913177891,
+              "speed_rmse": 1.169942494138108,
+              "vector_mae": 1.6291154905860799,
+              "vector_rmse": 1.876083659199185
+            },
+            "raw_cadibona": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 75.73170731707317,
+              "east_bias": -0.3692769751749876,
+              "north_bias": -0.4896341581710148,
+              "speed_bias": 1.2595238095238095,
+              "speed_mae": 1.5023809523809524,
+              "speed_rmse": 1.9300259065618783,
+              "vector_mae": 2.619004086800675,
+              "vector_rmse": 3.014875561124209
+            },
+            "raw_mazzucca": {
+              "direction_hours": 41,
+              "direction_mae_degrees": 49.19268292682927,
+              "east_bias": -0.19562296710116955,
+              "north_bias": 1.0475597190179418,
+              "speed_bias": 0.40476190476190477,
+              "speed_mae": 0.8523809523809524,
+              "speed_rmse": 1.0934872133291205,
+              "vector_mae": 1.6718540657563883,
+              "vector_rmse": 1.905791274332097
+            }
+          },
+          "n_speed": 42,
+          "n_vector": 41
+        }
+      },
+      "coverage": {
+        "both_supported": 428,
+        "mazzucca_supported": 443,
+        "paired_inputs": 719,
+        "target_speed": 720
+      },
+      "paired_differences": {
+        "cadibona_rans__minus__cadibona_speed_only": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              6.622253963196341e-17,
+              2.0122792321330962e-16
+            ],
+            "delta_mae": 1.322929305043995e-16,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.020870819912054903,
+              0.03178133674972756
+            ],
+            "delta_mae": 0.02616521325843407,
+            "utc_days": 30
+          }
+        },
+        "cadibona_rans__minus__dego_climatology": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              2.725881752362038,
+              3.6191214540904517
+            ],
+            "delta_mae": 3.190757585574389,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              2.781041107584538,
+              3.899986136494677
+            ],
+            "delta_mae": 3.3503607586193627,
+            "utc_days": 30
+          }
+        },
+        "cadibona_rans__minus__raw_cadibona": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.8185852812139106,
+              -0.6508043220007909
+            ],
+            "delta_mae": -0.7379323098641675,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.7763336498917667,
+              -0.5989787780128054
+            ],
+            "delta_mae": -0.6902998434011597,
+            "utc_days": 30
+          }
+        },
+        "cadibona_reference_normalised__minus__raw_cadibona": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.6027227645155756,
+              -0.47859520374241143
+            ],
+            "delta_mae": -0.5435104661931155,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.5357366917794558,
+              -0.3991099679979222
+            ],
+            "delta_mae": -0.46990327831025447,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__cadibona_rans": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -3.6644841662186893,
+              -2.7839368516003904
+            ],
+            "delta_mae": -3.246406593002984,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -3.775789763629232,
+              -2.9272869513532553
+            ],
+            "delta_mae": -3.3786898572321102,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__dego_climatology": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.15053974683724194,
+              0.041766214782153636
+            ],
+            "delta_mae": -0.0556490074285957,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.2745129605046295,
+              0.22556064161834838
+            ],
+            "delta_mae": -0.0283290986127485,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__mazzucca_speed_only": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -3.536413816952402e-17,
+              5.551446335245302e-18
+            ],
+            "delta_mae": -1.504507837108857e-17,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.014076613506556711,
+              0.028621367440218204
+            ],
+            "delta_mae": 0.021413339232187377,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__raw_mazzucca": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.05217896933121934,
+              -0.003401728921986482
+            ],
+            "delta_mae": -0.028264136512011873,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.045131909394314766,
+              -0.0099176564063092
+            ],
+            "delta_mae": -0.02743052719489234,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_reference_normalised__minus__raw_mazzucca": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              0.005269009507029697,
+              0.04110419427687965
+            ],
+            "delta_mae": 0.024638711043468993,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.043346641522606894,
+              0.12098447301685084
+            ],
+            "delta_mae": 0.08418456923346387,
+            "utc_days": 30
+          }
+        }
+      }
+    },
+    "reported_utc_start": {
+      "all": {
+        "methods": {
+          "cadibona_rans": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 67.08963951159534,
+            "east_bias": 3.841636477791983,
+            "north_bias": -1.6152408924168502,
+            "speed_bias": 3.736969223166785,
+            "speed_mae": 3.774074941808885,
+            "speed_rmse": 4.096283933664085,
+            "vector_mae": 4.733039524174374,
+            "vector_rmse": 5.029070721976893
+          },
+          "cadibona_reference_normalised": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 68.21355184573329,
+            "east_bias": 4.090261340729202,
+            "north_bias": -1.5541853875618716,
+            "speed_bias": 3.918953251813197,
+            "speed_mae": 3.964317748127295,
+            "speed_rmse": 4.316865515371686,
+            "vector_mae": 4.946077752016725,
+            "vector_rmse": 5.269165394119177
+          },
+          "cadibona_speed_only": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 65.94102564102565,
+            "east_bias": 3.752837931445792,
+            "north_bias": -1.7596490958973983,
+            "speed_bias": 3.736969223166785,
+            "speed_mae": 3.7740749418088844,
+            "speed_rmse": 4.096283933664085,
+            "vector_mae": 4.707596604870407,
+            "vector_rmse": 5.003754576511401
+          },
+          "dego_climatology": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 55.92405180075049,
+            "east_bias": -0.37470220700031953,
+            "north_bias": 0.2497765224775192,
+            "speed_bias": -0.2523090526740293,
+            "speed_mae": 0.5989517848295721,
+            "speed_rmse": 0.8133214951899796,
+            "vector_mae": 1.4258694481540461,
+            "vector_rmse": 1.6355676469053788
+          },
+          "mazzucca_rans": {
+            "direction_hours": 389,
+            "direction_mae_degrees": 54.598017105430706,
+            "east_bias": 0.6799754300783116,
+            "north_bias": 0.027173513740958208,
+            "speed_bias": 0.028956458932963655,
+            "speed_mae": 0.5737006288954958,
+            "speed_rmse": 0.7411014833678021,
+            "vector_mae": 1.4388427056220097,
+            "vector_rmse": 1.6231765730765404
+          },
+          "mazzucca_reference_normalised": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 56.40321516747413,
+            "east_bias": 0.8542597805012807,
+            "north_bias": -0.06867490371410727,
+            "speed_bias": 0.22692365667764203,
+            "speed_mae": 0.6330383836325757,
+            "speed_rmse": 0.7959847743417393,
+            "vector_mae": 1.5499596181050042,
+            "vector_rmse": 1.7529069309171066
+          },
+          "mazzucca_speed_only": {
+            "direction_hours": 389,
+            "direction_mae_degrees": 53.63239074550128,
+            "east_bias": 0.6418431767574242,
+            "north_bias": -0.002965346213535779,
+            "speed_bias": 0.028956458932963745,
+            "speed_mae": 0.5737006288954958,
+            "speed_rmse": 0.7411014833678021,
+            "vector_mae": 1.4185728501495574,
+            "vector_rmse": 1.6042063093906451
+          },
+          "mazzucca_unscaled_case": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 55.2813115087221,
+            "east_bias": 0.698832554174208,
+            "north_bias": 0.01188361031363817,
+            "speed_bias": -0.018217341337308287,
+            "speed_mae": 0.6229396083937752,
+            "speed_rmse": 0.7878435577276461,
+            "vector_mae": 1.463994169711235,
+            "vector_rmse": 1.6417673126918544
+          },
+          "raw_cadibona": {
+            "direction_hours": 390,
+            "direction_mae_degrees": 65.94102564102565,
+            "east_bias": 4.318297960492607,
+            "north_bias": -2.11103040906513,
+            "speed_bias": 4.4909302325581395,
+            "speed_mae": 4.514651162790698,
+            "speed_rmse": 4.87797851764485,
+            "vector_mae": 5.4236331154966475,
+            "vector_rmse": 5.759516232472417
+          },
+          "raw_mazzucca": {
+            "direction_hours": 389,
+            "direction_mae_degrees": 53.63239074550128,
+            "east_bias": 0.6987606660127216,
+            "north_bias": -0.0761127422752178,
+            "speed_bias": 0.16139534883720932,
+            "speed_mae": 0.6074418604651163,
+            "speed_rmse": 0.7796242386485762,
+            "vector_mae": 1.4697806323795835,
+            "vector_rmse": 1.6693879255000927
+          }
+        },
+        "n_speed": 430,
+        "n_vector": 390
+      },
+      "by_mazzucca_sector": {
+        "NW": {
+          "methods": {
+            "cadibona_rans": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 64.98855491329482,
+              "east_bias": 4.37474665335326,
+              "north_bias": -1.7702132442560294,
+              "speed_bias": 4.0616100016425865,
+              "speed_mae": 4.069463855880777,
+              "speed_rmse": 4.295361835337169,
+              "vector_mae": 5.003893291765885,
+              "vector_rmse": 5.231013753985569
+            },
+            "cadibona_reference_normalised": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 66.28014450867055,
+              "east_bias": 4.637847155453267,
+              "north_bias": -1.6746928272135642,
+              "speed_bias": 4.287871128720941,
+              "speed_mae": 4.2950822187307836,
+              "speed_rmse": 4.535122625733534,
+              "vector_mae": 5.254690740117563,
+              "vector_rmse": 5.496847132032229
+            },
+            "cadibona_speed_only": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 63.72832369942196,
+              "east_bias": 4.2766201881356505,
+              "north_bias": -1.9316868401769205,
+              "speed_bias": 4.0616100016425865,
+              "speed_mae": 4.069463855880777,
+              "speed_rmse": 4.295361835337169,
+              "vector_mae": 4.975500017358491,
+              "vector_rmse": 5.203657705958339
+            },
+            "dego_climatology": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 50.865502766677004,
+              "east_bias": -0.5064458118936107,
+              "north_bias": 0.4475255578148147,
+              "speed_bias": -0.21513965222347617,
+              "speed_mae": 0.5817977814687529,
+              "speed_rmse": 0.7797866691507578,
+              "vector_mae": 1.3431250111700226,
+              "vector_rmse": 1.5214427946695246
+            },
+            "mazzucca_rans": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 54.21401292153865,
+              "east_bias": 0.7926807514621018,
+              "north_bias": -0.09294990362232247,
+              "speed_bias": 0.0057088934622735125,
+              "speed_mae": 0.5465488962081754,
+              "speed_rmse": 0.698363334013804,
+              "vector_mae": 1.3994876953603284,
+              "vector_rmse": 1.564264734921118
+            },
+            "mazzucca_reference_normalised": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 56.75705008202332,
+              "east_bias": 1.0201015928075001,
+              "north_bias": -0.18344183922748797,
+              "speed_bias": 0.22108051722283117,
+              "speed_mae": 0.6114662999097539,
+              "speed_rmse": 0.7589434202053488,
+              "vector_mae": 1.5354014210708031,
+              "vector_rmse": 1.7186156314258567
+            },
+            "mazzucca_speed_only": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 53.18550724637681,
+              "east_bias": 0.7531491238662672,
+              "north_bias": -0.12442184612068928,
+              "speed_bias": 0.005708893462273591,
+              "speed_mae": 0.5465488962081754,
+              "speed_rmse": 0.698363334013804,
+              "vector_mae": 1.3783487607172542,
+              "vector_rmse": 1.543356973749453
+            },
+            "mazzucca_unscaled_case": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 55.082022357009066,
+              "east_bias": 0.7803126835003439,
+              "north_bias": -0.07482764704590776,
+              "speed_bias": 0.004506359658401262,
+              "speed_mae": 0.6103742499335264,
+              "speed_rmse": 0.7527995539771049,
+              "vector_mae": 1.4360330437219295,
+              "vector_rmse": 1.6045116317518824
+            },
+            "raw_cadibona": {
+              "direction_hours": 346,
+              "direction_mae_degrees": 63.72832369942196,
+              "east_bias": 4.934026327340317,
+              "north_bias": -2.3364216232722455,
+              "speed_bias": 4.867012987012987,
+              "speed_mae": 4.871688311688311,
+              "speed_rmse": 5.11646184566853,
+              "vector_mae": 5.756979134642337,
+              "vector_rmse": 6.004562492879133
+            },
+            "raw_mazzucca": {
+              "direction_hours": 345,
+              "direction_mae_degrees": 53.18550724637681,
+              "east_bias": 0.8310523538947494,
+              "north_bias": -0.2255193048933377,
+              "speed_bias": 0.1316883116883117,
+              "speed_mae": 0.5774025974025974,
+              "speed_rmse": 0.725688208959865,
+              "vector_mae": 1.4248916270475354,
+              "vector_rmse": 1.600892267430817
+            }
+          },
+          "n_speed": 385,
+          "n_vector": 346
+        },
+        "SE": {
+          "methods": {
+            "cadibona_rans": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 83.61180476186763,
+              "east_bias": -0.35054808457624786,
+              "north_bias": -0.3965946711360337,
+              "speed_bias": 0.9594870073182601,
+              "speed_mae": 1.2468586769715864,
+              "speed_rmse": 1.5769292867417255,
+              "vector_mae": 2.603143988113857,
+              "vector_rmse": 2.999745117710393
+            },
+            "cadibona_reference_normalised": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 83.41716408718126,
+              "east_bias": -0.2157543841464068,
+              "north_bias": -0.6065587030281073,
+              "speed_bias": 0.7626558604913992,
+              "speed_mae": 1.1344439440752316,
+              "speed_rmse": 1.4511769456147807,
+              "vector_mae": 2.519257436496494,
+              "vector_rmse": 2.9135144225320806
+            },
+            "cadibona_speed_only": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 83.3409090909091,
+              "east_bias": -0.3659952688880933,
+              "north_bias": -0.40680683406297047,
+              "speed_bias": 0.9594870073182601,
+              "speed_mae": 1.2468586769715864,
+              "speed_rmse": 1.5769292867417253,
+              "vector_mae": 2.600901588486837,
+              "vector_rmse": 2.99864298086419
+            },
+            "dego_climatology": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 95.70264193232832,
+              "east_bias": 0.6612815951151068,
+              "north_bias": -1.3052499826748507,
+              "speed_bias": -0.5703139231954283,
+              "speed_mae": 0.7457138135832482,
+              "speed_rmse": 1.0576242394899646,
+              "vector_mae": 2.0765416117102315,
+              "vector_rmse": 2.346976228561665
+            },
+            "mazzucca_rans": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 57.60895900185706,
+              "east_bias": -0.20629823353058432,
+              "north_bias": 0.9717803866431196,
+              "speed_bias": 0.2278522968488684,
+              "speed_mae": 0.8059987863314579,
+              "speed_rmse": 1.0370967746117483,
+              "vector_mae": 1.7483161954070487,
+              "vector_rmse": 2.0276390962396755
+            },
+            "mazzucca_reference_normalised": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 53.62078606670097,
+              "east_bias": -0.4498599253612623,
+              "north_bias": 0.8338105437320227,
+              "speed_bias": 0.2769149609021349,
+              "speed_mae": 0.8175995443722728,
+              "speed_rmse": 1.0613025322159753,
+              "vector_mae": 1.664439985692129,
+              "vector_rmse": 2.0021972251480897
+            },
+            "mazzucca_speed_only": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 57.13636363636365,
+              "east_bias": -0.23342631641665837,
+              "north_bias": 0.9521244030563533,
+              "speed_bias": 0.22785229684886837,
+              "speed_mae": 0.8059987863314579,
+              "speed_rmse": 1.0370967746117483,
+              "vector_mae": 1.734880462503577,
+              "vector_rmse": 2.0197964312981247
+            },
+            "mazzucca_unscaled_case": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 56.848448929010935,
+              "east_bias": 0.058102446291411806,
+              "north_bias": 0.6937494068227944,
+              "speed_bias": -0.21263122763393427,
+              "speed_mae": 0.7304432307759023,
+              "speed_rmse": 1.0404876299605472,
+              "vector_mae": 1.683870296808957,
+              "vector_rmse": 1.9095670801338864
+            },
+            "raw_cadibona": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 83.3409090909091,
+              "east_bias": -0.5235660151734858,
+              "north_bias": -0.3386358609819064,
+              "speed_bias": 1.2733333333333332,
+              "speed_mae": 1.46,
+              "speed_rmse": 1.8445716154284832,
+              "vector_mae": 2.802321237669186,
+              "vector_rmse": 3.240861093612224
+            },
+            "raw_mazzucca": {
+              "direction_hours": 44,
+              "direction_mae_degrees": 57.13636363636365,
+              "east_bias": -0.34153306142322415,
+              "north_bias": 1.0987661364945438,
+              "speed_bias": 0.41555555555555557,
+              "speed_mae": 0.8644444444444445,
+              "speed_rmse": 1.1412468814609942,
+              "vector_mae": 1.8227714470361436,
+              "vector_rmse": 2.13267684921546
+            }
+          },
+          "n_speed": 45,
+          "n_vector": 44
+        }
+      },
+      "coverage": {
+        "both_supported": 430,
+        "mazzucca_supported": 443,
+        "paired_inputs": 720,
+        "target_speed": 720
+      },
+      "paired_differences": {
+        "cadibona_rans__minus__cadibona_speed_only": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              8.107580862705723e-17,
+              2.018173987716225e-16
+            ],
+            "delta_mae": 1.3993973938298486e-16,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.01979412649093982,
+              0.031298629573277614
+            ],
+            "delta_mae": 0.02544291930396705,
+            "utc_days": 30
+          }
+        },
+        "cadibona_rans__minus__dego_climatology": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              2.6902875959127086,
+              3.6054615268864376
+            ],
+            "delta_mae": 3.1751231569793124,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              2.725370326817222,
+              3.8610815404256376
+            ],
+            "delta_mae": 3.3071700760203275,
+            "utc_days": 30
+          }
+        },
+        "cadibona_rans__minus__raw_cadibona": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.8174570575394866,
+              -0.6560901946298642
+            ],
+            "delta_mae": -0.7405762209818133,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.7754014622689395,
+              -0.6003266095043667
+            ],
+            "delta_mae": -0.6905935913222744,
+            "utc_days": 30
+          }
+        },
+        "cadibona_reference_normalised__minus__raw_cadibona": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.6087301455014568,
+              -0.48543501344840306
+            ],
+            "delta_mae": -0.5503334146634022,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.5411032825069848,
+              -0.4074002601776846
+            ],
+            "delta_mae": -0.4775553634799237,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__cadibona_rans": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -3.61024597580644,
+              -2.7384877427506016
+            ],
+            "delta_mae": -3.2003743129133886,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -3.7076647090151513,
+              -2.8334720853850004
+            ],
+            "delta_mae": -3.2941968185523645,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__dego_climatology": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.11196805946172192,
+              0.060924892441141854
+            ],
+            "delta_mae": -0.025251155934076504,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.24351998655376417,
+              0.2676234625701684
+            ],
+            "delta_mae": 0.012973257467963456,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__mazzucca_speed_only": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -2.9956558251742696e-17,
+              1.0164339375390116e-17
+            ],
+            "delta_mae": -1.0198560342486903e-17,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.013203791628342187,
+              0.027253995305629976
+            ],
+            "delta_mae": 0.0202698554724525,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_rans__minus__raw_mazzucca": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              -0.058072522631651954,
+              -0.007773480810131721
+            ],
+            "delta_mae": -0.03374123156962058,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              -0.050063472136733,
+              -0.011733841957223259
+            ],
+            "delta_mae": -0.03093792675757372,
+            "utc_days": 30
+          }
+        },
+        "mazzucca_reference_normalised__minus__raw_mazzucca": {
+          "scalar": {
+            "ci95_day_bootstrap": [
+              0.0068914627785660355,
+              0.04172311337624362
+            ],
+            "delta_mae": 0.02559652316745933,
+            "utc_days": 30
+          },
+          "vector": {
+            "ci95_day_bootstrap": [
+              0.039610466723795014,
+              0.11717519317483159
+            ],
+            "delta_mae": 0.08017898572542048,
+            "utc_days": 30
+          }
+        }
+      }
+    }
+  },
+  "physically_solved_catalogue_hours_in_sample": {
+    "methods": {
+      "normalised_at_pass": {
+        "direction_hours": 26,
+        "direction_mae_degrees": 78.03423076923079,
+        "east_bias": 2.0820251838437267,
+        "north_bias": -0.9079544799010068,
+        "speed_bias": 2.637165423706371,
+        "speed_mae": 2.706167670855422,
+        "speed_rmse": 3.3744636511710575,
+        "vector_mae": 3.950930252689989,
+        "vector_rmse": 4.445685634196702
+      },
+      "original_field": {
+        "direction_hours": 26,
+        "direction_mae_degrees": 76.91115384615387,
+        "east_bias": 1.9125889848344455,
+        "north_bias": -0.832917306204731,
+        "speed_bias": 2.6009444444444445,
+        "speed_mae": 2.662283333333333,
+        "speed_rmse": 3.248655875298446,
+        "vector_mae": 3.8437899953113894,
+        "vector_rmse": 4.296257955450409
+      },
+      "raw_pass": {
+        "direction_hours": 26,
+        "direction_mae_degrees": 76.03846153846153,
+        "east_bias": 2.0893855399322447,
+        "north_bias": -1.08294344728109,
+        "speed_bias": 3.158333333333333,
+        "speed_mae": 3.2138888888888886,
+        "speed_rmse": 3.8574963094963266,
+        "vector_mae": 4.318374525781575,
+        "vector_rmse": 4.854317349520202
+      }
+    },
+    "n_speed": 36,
+    "n_vector": 26
+  },
+  "unique_cadibona_inlet_bearings_deg": [
+    45.0,
+    90.0,
+    101.0,
+    113.0,
+    135.0,
+    281.0,
+    293.0,
+    304.0,
+    315.0,
+    338.0
+  ],
+  "unique_cadibona_velocity_fields": 34,
+  "units": {
+    "bearing_errors": "degree",
+    "speeds_and_vector_errors": "m/s"
+  }
+}

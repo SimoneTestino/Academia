@@ -1,0 +1,26 @@
+{
+  "analytical_checks": [
+    "tube direction +1, mass, shutdown and linearity",
+    "tube direction -1, mass, shutdown and linearity",
+    "two exact steady advection-diffusion tube profiles"
+  ],
+  "solved_fields": 76,
+  "stations_sampled": 6,
+  "max_relative_mass_imbalance": 4.621436566765169e-11,
+  "max_l1_source_scaled_residual": 2.0517486554316333e-10,
+  "selected_fraction_of_all_calendar_hours": 0.5825346841913107,
+  "mesh_sensitivity_ratios_one_case": [
+    14.548877607437152
+  ],
+  "release_height_checks_m": [
+    60,
+    80,
+    120
+  ],
+  "turbulent_schmidt_checks": [
+    0.5,
+    0.7,
+    1.0
+  ],
+  "checks_scope": "One month/regime on a 250 m wind mesh. Sensitivities on three winds. Agreement with a regulatory receptor concentration has not been established."
+}

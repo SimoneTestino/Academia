@@ -1,0 +1,144 @@
+{
+  "edition": "2026-12-03",
+  "facility": {
+    "name": "Modena, via Cavazza",
+    "emission_point": "linea 4, E4/a",
+    "scope": "Italian reference installation, post-abatement stack",
+    "capacity_thermal_MW": 78,
+    "estimated_annual_capacity_t": [210000, 215000],
+    "capacity_basis": "ARPAE estimate using recent waste lower heating values, with thermal load as the constraint",
+    "stack_height_approx_m": 80,
+    "source": "modena-dec25 pp. 3, 7"
+  },
+  "species": {
+    "NOx": "NO + NO2 expressed as NO2 mass equivalent; individual NO2 fraction unknown",
+    "SOx": "Sulphur oxides expressed as SO2, labelled SO2 in the December monitoring table",
+    "dust": "Total particulate matter at the stack; PM10 and PM2.5 fractions unknown",
+    "CO": "Carbon monoxide"
+  },
+  "monthly": {
+    "period": "2025-12",
+    "method": "Operator continuous stack monitoring data processed by ARPAE; tabulated monthly summary of daily means, unsuitable for deriving the covariance of flow and concentration",
+    "values_order": ["minimum_daily_mean", "maximum_daily_mean", "reported_mean"],
+    "days_without_daily_values": ["2025-12-05"],
+    "hours_operating": 702.5,
+    "hours_without_waste_feed": 41.5,
+    "waste_delivered_t": 18526,
+    "year_to_date_waste_delivered_t": 196179,
+    "concentration_reference": {"unit": "mg/Nm3", "gas": "dry", "temperature_K_as_reported": 273, "pressure_kPa": 101.3, "oxygen_vol_pct": 11},
+    "pollutants": {
+      "NOx": [53.87, 63.79, 57.30],
+      "SOx": [1.91, 2.25, 2.02],
+      "dust": [0.59, 4.33, 0.73],
+      "CO": [5.98, 24.57, 14.17]
+    },
+    "flow_reference": {"unit": "Nm3/h", "gas": "dry", "temperature_K_as_reported": 273, "pressure_kPa": 101.3, "oxygen_basis": "at measured oxygen; flow is not corrected to 11%"},
+    "flow": [130883, 146845, 141098],
+    "gas_temperature_degC": [137.97, 193.87, 143.50],
+    "H2O_vol_pct": [11.99, 14.17, 13.07],
+    "O2_vol_pct": [11.07, 12.15, 11.46],
+    "remarks": "The table gives O2 in %V. Pairing instantaneous or interval-matched oxygen and concentration, with verified dry oxygen, is required for conversion. Reference pressure must not be used as the true local outlet pressure without evidence.",
+    "source": "modena-dec25 pp. 3–4, 7–8, 10–11"
+  },
+  "annual": {
+    "period": "2023",
+    "method": "ARPAE annual report, actual annual emitted mass column for the installation; no multiplication of separate concentration and flow averages",
+    "hours_operating": 8287,
+    "waste_incinerated_t": 215927,
+    "mass_unit": "kg/year",
+    "actual_emitted_mass": {"NOx": 62404, "SOx": 463, "dust": 564, "CO": 6732},
+    "annual_concentration_mg_per_Nm3_dry_11pct_O2": {"NOx": 57.7, "SOx": 0.4, "dust": 0.5, "CO": 6.2},
+    "specific_normal_volume_Nm3_per_t": 5496,
+    "source_note": "Page 10 labels the concentration reference as 1013 Pa, inconsistent with the explicit 101.3 kPa in the permit footnote on p. 9. Its specific volume is reported in Nm3/t, not Nm3/h. The published masses do not require resolving the heading error.",
+    "source": "modena-23 pp. 9–12, especially p. 12 actual annual mass column"
+  },
+  "regulatory_context": {
+    "scope": "Selected daily limits and BAT-associated ranges for channelled waste incineration emissions. Subdaily tests, authorised conditions and exceptions also matter.",
+    "common_species_order": ["NOx", "SOx", "dust", "CO"],
+    "unit": "mg/Nm3, dry, 11% O2",
+    "eu_new_installation": {
+      "type": "BAT-AEL ranges during normal operating conditions; lower ends are not minima that emissions must exceed",
+      "temperature_K": 273.15, "pressure_kPa": 101.3,
+      "NOx": {"lower": 50, "upper": 120, "reference": "BAT 29, table 6, p. L 312/79, footnote 1"},
+      "SOx": {"lower": 5, "upper": 30, "reference": "BAT 27–28, table 5 (SO2), p. L 312/78"},
+      "dust": {"lower": 2, "lower_qualifier": "<", "upper": 5, "reference": "BAT 25, table 3, p. L 312/76"},
+      "CO": {"lower": 10, "upper": 50, "reference": "BAT 29, table 6, p. L 312/79"},
+      "source": "bat-eu, general considerations p. L 312/60 and cited tables"
+    },
+    "italy_national": {
+      "daily_limits": {"NOx": 200, "SOx": 50, "dust": 10, "CO": 50},
+      "reference": "D.Lgs. 152/2006, parte IV, titolo III-bis, allegato 1, §§ A.1, A.5, B. The CO provision includes shorter reference periods and a specific fluidised-bed provision. D.Lgs. 197/2026 art. 40 modifies § C.1 on monitoring standards.",
+      "source": "gu-it pp. 56–60 (printed), specifically pp. 56 and 58 for the four daily values"
+    },
+    "modena_installation": {
+      "period": "2025-12",
+      "daily_limits": {"NOx": 100, "SOx": 20, "dust": 5, "CO": 50},
+      "maximum_normal_dry_flow_m3_per_h_at_measured_O2": 150000,
+      "minimum_stack_temperature_degC": 130,
+      "source": "modena-dec25 pp. 3, 7–9, summaries of AIA determination 177 of 18 January 2022 and subsequent amendments, notably modena-amendment"
+    }
+  },
+  "liguria": {
+    "minimum_requested_t_per_year": 220000,
+    "expressions_of_interest_capacity_t_per_year": [268000, 350000],
+    "capacity_note": "Ranges for the expressions of interest collectively. Variants range from 200000 to 400000 t/year; none of these capacities is assigned to a specific site here.",
+    "status": "Exploratory notice and public pre-feasibility study; general process requirements, example stoichiometric data and identified areas",
+    "studied_alternatives": ["Ferrania", "Cengio"],
+    "project_specific_measured_mass": null,
+    "project_specific_permitted_concentrations": null,
+    "project_specific_operating_gas_flow": null,
+    "project_specific_stack_geometry": null,
+    "source": "arlir-avviso pp. 3, 6; arlir-rina pp. 27, 46–49, 122 and 126; arlir-wte"
+  },
+  "sources": {
+    "modena-dec25": {
+      "publisher": "ARPAE Emilia-Romagna",
+      "title": "Via Cavazza, rapporto mensile di funzionamento, dicembre 2025",
+      "url": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-report-mensili/relazione_mensile_dicembre_2025/@@display-file/file/11%20Relazione%20Dicembre%202025.pdf",
+      "sha256": "e5afae37c37df9fbb74f774a3f0c95c68aecefa71c6526e01dd656b600d7f8ac",
+      "pages": [3,4,7,8,9,10,11]
+    },
+    "modena-23": {
+      "publisher": "ARPAE Emilia-Romagna",
+      "title": "Sintesi dei dati di funzionamento dell’impianto e dell’attività di controllo, anno 2023",
+      "url": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-monitoraggio-ambientale-report-vari/sintesidatifunzionamentoecontrolloinceneritore2023/@@display-file/file/Inceneritore%20Modena%20sintesi%20dati%20di%20funzionamento%20e%20attivita%CC%80%20di%20controllo%202023.pdf",
+      "sha256": "a14e74deaae5020b1781e0698bd3a3c316c16468b4d9cda1548de45f88300d53",
+      "pages": [9,10,11,12]
+    },
+    "modena-amendment": {
+      "publisher": "ARPAE Emilia-Romagna",
+      "title": "DET-AMB-2025-4885 del 29 agosto 2025, modifica non sostanziale, impianto via Cavazza",
+      "url": "https://apps.arpae.it/documento/DAMB20254885",
+      "pages": [1,2,3]
+    },
+    "arlir-avviso": {
+      "publisher": "ARLIR",
+      "title": "Avviso pubblico per la selezione di un’iniziativa di partenariato pubblico privato, aprile 2026",
+      "url": "https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf",
+      "sha256": "376c34b2789b5663900edd7784efeb9a758240a004808d09bcc037cc6d283d12",
+      "pages": [3,6]
+    },
+    "arlir-rina": {
+      "publisher": "ARLIR / RINA Consulting",
+      "title": "Studio di prefattibilità, P0039146-1-H1 Rev. 4, 18 aprile 2024",
+      "url": "https://www.arlir.liguria.it/components/com_publiccompetitions/includes/download.php?id=7802%3Astudio-rina.pdf",
+      "sha256": "399a89b8f1a9d71b038d48dae8d7e29a62157dcb24b8f3e4595c1a658ea9bc37",
+      "pages": [27,46,47,48,49,122,126]
+    },
+    "arlir-wte": {"publisher": "ARLIR", "title": "Pagina istituzionale Impianto WTE e chiarimenti dell’avviso", "url": "https://www.arlir.liguria.it/impianto-wte.html"},
+    "bat-eu": {
+      "publisher": "Unione europea",
+      "title": "Decisione di esecuzione (UE) 2019/2010, conclusioni BAT per l’incenerimento dei rifiuti",
+      "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=c5717d4b-15e3-11ea-8c1f-01aa75ed71a1&format=pdf&language=it&productionSystem=cellar",
+      "sha256": "2aa150936a4c5cda9b2e2aa9945a5315c418d44080bf5314349eab14de918ca7",
+      "pages": [6,22,24,25]
+    },
+    "gu-it": {
+      "publisher": "Gazzetta Ufficiale della Repubblica Italiana",
+      "title": "G.U. n. 251 del 28 ottobre 2026, D.Lgs. 197/2026, art. 40 e note all’art. 40, allegato 1 al titolo III-bis della parte IV del D.Lgs. 152/2006",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2026/10/28/251/sg/pdf",
+      "sha256": "d4fd3721ccdf315a77119215ce1a976fe4b052238e71100b6f5948230fa2fe52",
+      "pages": [58,59,60,61,62]
+    }
+  }
+}
