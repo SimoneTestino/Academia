@@ -33,3 +33,7 @@ At Dego the cell centre is 190.1 m from the monitoring site, and the smoothed mo
 The local scalar fit is a simultaneous station estimate. It provides neither a corrected 3D vector field nor a physical basis for transporting a pollutant.
 
 [Wind measurements across the valley, pass, coast and Piedmont (Italian)](wind-observations-it.md) give the station periods, instrument evidence and quality flags for a comparison across the two regions.
+
+## Held-out station transfer
+
+The [Dego–Girini station estimator](station_transfer/README.md) tests hourly local speed and direction using only the simultaneous pass wind and UTC time. January–October 2026 contributes 7,295 newly acquired paired hours. All parameters use the earlier 2021–2024 observations. The package includes a prediction command, fit, input hashes, held-out scores, regime-specific errors and independent numerical verification.

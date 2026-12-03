@@ -1,0 +1,1000 @@
+{
+  "units": "m/s unless otherwise indicated",
+  "method": "Contemporaneous observation-based transfer at Dego",
+  "source_sha256": {
+    "ME00200_2021.csv": "94c37f9f1c57a270d997d7d36289ea3be140fddf47b2fa27b1b86bddb69b6a94",
+    "ME00338_2021.csv": "e4372845cdd7a18c142f7907d3fdfce3bfd85755e8836e1ca7967fc2f74f31b7",
+    "ME00200_2022.csv": "8e59e653731ba87b43c7d040af1bdeb07d1eb584104553d1b0559f5d9e49ec4a",
+    "ME00338_2022.csv": "bdf1dec10234b50159d76860ef9a10323911d0025054e167a47f4fcbfbe5dff5",
+    "ME00200_2023.csv": "a190a30763f020c8a1458b370d2f37fb4c85363ee3240b8ebdbb3c7a826166ad",
+    "ME00338_2023.csv": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+    "ME00200_2024.csv": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+    "ME00338_2024.csv": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+    "ME00200_2025.csv": "cedeb0af6c652dd2a6195f8db37d2c474da5a8c6bedbd2a1bff4b874c2dfff9a",
+    "ME00338_2025.csv": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+    "ME00200_2026_01-10.csv": "6c28d267c48a7c161907a2fddb4cbf4e35c4bee9dfcec7e3337e6244f6849139",
+    "ME00338_2026_01-10.csv": "bdfefff95f7b4f1eb92465820183b3c92cf4e806f0e2e2edb7e0388c82d4589a",
+    "ME00200_2026_11.csv": "3943b8840987a68b2bf01afa3bed2a804a1ec6dfda0c47b6efd9b679123f6111",
+    "ME00338_2026_11.csv": "1e0468bddfe024cce756381608aa3b3d2916789035e8412c83d16b8332f1b378"
+  },
+  "catalogue_sha256": "dcbd1295f69bbca655ccf06488aa0de05d549b85dc2e3ab46f2714e46c922d9f",
+  "parameters_sha256": "15976171ef483d2ad55b1f9242c413f54d00e6f62e973fc0c52d686924b9c45f",
+  "training_speed_hours": 33897,
+  "training_moving_vector_hours": 24791,
+  "phases": {
+    "catalogue_selected_hours": {
+      "paired_speed_hours": 36,
+      "first_utc": "2021-07-28T17:00:00Z",
+      "last_utc": "2025-09-17T21:00:00Z",
+      "mean_speed_observed": 1.5805555555555555,
+      "mean_pass_speed": 4.738888888888888,
+      "speeds": {
+        "raw_pass": {
+          "n": 36,
+          "bias": 3.158333333333333,
+          "mae": 3.213888888888889,
+          "rmse": 3.857496309496326,
+          "over": 35,
+          "under": 1,
+          "ties": 0
+        },
+        "historical_climatology": {
+          "n": 36,
+          "bias": 0.27988393053406335,
+          "mae": 0.6059201067385533,
+          "rmse": 0.7288616119527862,
+          "over": 25,
+          "under": 11,
+          "ties": 0
+        },
+        "previous_scalar_transfer": {
+          "n": 36,
+          "bias": 0.2188926025150838,
+          "mae": 0.7609376267700897,
+          "rmse": 0.9292984009828316,
+          "over": 21,
+          "under": 15,
+          "ties": 0
+        },
+        "station_transfer": {
+          "n": 36,
+          "bias": 0.17163744382317397,
+          "mae": 0.5715456319782946,
+          "rmse": 0.7044025529473255,
+          "over": 21,
+          "under": 15,
+          "ties": 0
+        }
+      },
+      "vectors_on_joint_moving_cohort": {
+        "raw_pass": {
+          "n": 26,
+          "mae_m_s": 4.318374525781575,
+          "east_bias": 2.0893855399322447,
+          "north_bias": -1.08294344728109,
+          "mae_bearing_deg": 76.03846153846153,
+          "bearing_n": 26
+        },
+        "historical_climatology": {
+          "n": 26,
+          "mae_m_s": 1.580134626715549,
+          "east_bias": 0.05652820606074257,
+          "north_bias": 0.504439060327546,
+          "mae_bearing_deg": 47.855443885529525,
+          "bearing_n": 26
+        },
+        "station_transfer": {
+          "n": 26,
+          "mae_m_s": 1.003710694508907,
+          "east_bias": -0.014148313304348348,
+          "north_bias": 0.1690702258358338,
+          "mae_bearing_deg": 26.12636812328348,
+          "bearing_n": 26
+        }
+      },
+      "speed_by_observed_local_band": {
+        "calm_lt_0.5": {
+          "raw_pass": {
+            "n": 10,
+            "bias": 4.24,
+            "mae": 4.24,
+            "rmse": 4.778912010070911,
+            "over": 10,
+            "under": 0,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 10,
+            "bias": 0.8106436237120672,
+            "mae": 0.8106436237120672,
+            "rmse": 0.8260696586924083,
+            "over": 10,
+            "under": 0,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 10,
+            "bias": 0.542972829044904,
+            "mae": 0.542972829044904,
+            "rmse": 0.604451847200871,
+            "over": 10,
+            "under": 0,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 10,
+            "bias": 0.5483928696100968,
+            "mae": 0.5483928696100968,
+            "rmse": 0.6362773110501102,
+            "over": 10,
+            "under": 0,
+            "ties": 0
+          }
+        },
+        "0.5_to_2": {
+          "raw_pass": {
+            "n": 10,
+            "bias": 4.5600000000000005,
+            "mae": 4.5600000000000005,
+            "rmse": 4.871139497078687,
+            "over": 10,
+            "under": 0,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 10,
+            "bias": 0.1566602543743167,
+            "mae": 0.40480806649982987,
+            "rmse": 0.5109625795705295,
+            "over": 6,
+            "under": 4,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 10,
+            "bias": 0.21469043974741112,
+            "mae": 0.6492909088407647,
+            "rmse": 0.9207585499436418,
+            "over": 3,
+            "under": 7,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 10,
+            "bias": 0.21669839733535098,
+            "mae": 0.621298620128589,
+            "rmse": 0.8117879275087447,
+            "over": 4,
+            "under": 6,
+            "ties": 0
+          }
+        },
+        "2_to_4": {
+          "raw_pass": {
+            "n": 16,
+            "bias": 1.6062499999999997,
+            "mae": 1.7312499999999997,
+            "rmse": 2.0920982290513988,
+            "over": 15,
+            "under": 1,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 16,
+            "bias": 0.02517391989765269,
+            "mae": 0.6036629337793091,
+            "rmse": 0.7782140848718657,
+            "over": 9,
+            "under": 7,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 16,
+            "bias": 0.018968812663741674,
+            "mae": 0.9669448240541589,
+            "rmse": 1.088515480531406,
+            "over": 8,
+            "under": 8,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 16,
+            "bias": -0.09199779323876338,
+            "mae": 0.5549204908644845,
+            "rmse": 0.6719422352168999,
+            "over": 7,
+            "under": 9,
+            "ties": 0
+          }
+        }
+      },
+      "paired_utc_week_bootstrap": {},
+      "solved_neutral_rans": {
+        "n": 36,
+        "bias": 2.600944444444445,
+        "mae": 2.662283333333334,
+        "rmse": 3.248655875298446,
+        "over": 35,
+        "under": 1,
+        "ties": 0
+      }
+    },
+    "year_2025_excluding_catalogue_dates": {
+      "paired_speed_hours": 8155,
+      "first_utc": "2025-01-01T00:00:00Z",
+      "last_utc": "2025-12-31T23:00:00Z",
+      "mean_speed_observed": 1.8815695892090742,
+      "mean_pass_speed": 4.811379521765788,
+      "speeds": {
+        "raw_pass": {
+          "n": 8155,
+          "bias": 2.9298099325567137,
+          "mae": 3.127112201103617,
+          "rmse": 3.8449670894648835,
+          "over": 7081,
+          "under": 981,
+          "ties": 93
+        },
+        "historical_climatology": {
+          "n": 8155,
+          "bias": -0.1037112055026919,
+          "mae": 0.8247666180898049,
+          "rmse": 1.2216573240223199,
+          "over": 4299,
+          "under": 3848,
+          "ties": 8
+        },
+        "previous_scalar_transfer": {
+          "n": 8155,
+          "bias": -0.15649166200708314,
+          "mae": 0.6895969338216666,
+          "rmse": 0.9589207602112716,
+          "over": 3418,
+          "under": 4737,
+          "ties": 0
+        },
+        "station_transfer": {
+          "n": 8155,
+          "bias": -0.1686812645674569,
+          "mae": 0.6305205512446964,
+          "rmse": 0.8908985276373265,
+          "over": 3301,
+          "under": 4854,
+          "ties": 0
+        }
+      },
+      "vectors_on_joint_moving_cohort": {
+        "raw_pass": {
+          "n": 7349,
+          "mae_m_s": 4.495248321077175,
+          "east_bias": 2.5656074473605797,
+          "north_bias": -1.3549192746168959,
+          "mae_bearing_deg": 83.6472989522384,
+          "bearing_n": 7349
+        },
+        "historical_climatology": {
+          "n": 7349,
+          "mae_m_s": 1.777358861232845,
+          "east_bias": 0.08283648789103946,
+          "north_bias": 0.13044716131891582,
+          "mae_bearing_deg": 59.31506545750735,
+          "bearing_n": 7349
+        },
+        "station_transfer": {
+          "n": 7349,
+          "mae_m_s": 1.445255384478303,
+          "east_bias": -0.01759971244722353,
+          "north_bias": -0.07180461186670369,
+          "mae_bearing_deg": 51.84365914397049,
+          "bearing_n": 7338
+        }
+      },
+      "speed_by_observed_local_band": {
+        "calm_lt_0.5": {
+          "raw_pass": {
+            "n": 77,
+            "bias": 5.192207792207792,
+            "mae": 5.192207792207792,
+            "rmse": 5.603825224153333,
+            "over": 77,
+            "under": 0,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 77,
+            "bias": 1.1801373784046512,
+            "mae": 1.1801373784046512,
+            "rmse": 1.3518846620885208,
+            "over": 77,
+            "under": 0,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 77,
+            "bias": 0.859266369565789,
+            "mae": 0.8696559799553992,
+            "rmse": 1.0354439954630357,
+            "over": 76,
+            "under": 1,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 77,
+            "bias": 0.769284360506834,
+            "mae": 0.7819584171869506,
+            "rmse": 1.0010435011493362,
+            "over": 74,
+            "under": 3,
+            "ties": 0
+          }
+        },
+        "0.5_to_2": {
+          "raw_pass": {
+            "n": 5447,
+            "bias": 3.6566917569304205,
+            "mae": 3.6782816229116944,
+            "rmse": 4.272420638981413,
+            "over": 5232,
+            "under": 175,
+            "ties": 40
+          },
+          "historical_climatology": {
+            "n": 5447,
+            "bias": 0.3298318599942942,
+            "mae": 0.528960189910388,
+            "rmse": 0.7665861759730971,
+            "over": 3553,
+            "under": 1886,
+            "ties": 8
+          },
+          "previous_scalar_transfer": {
+            "n": 5447,
+            "bias": 0.11570088180200462,
+            "mae": 0.48789641155622443,
+            "rmse": 0.6818424608764495,
+            "over": 2724,
+            "under": 2723,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 5447,
+            "bias": 0.034960864855860606,
+            "mae": 0.44367523327863784,
+            "rmse": 0.6092111609694375,
+            "over": 2492,
+            "under": 2955,
+            "ties": 0
+          }
+        },
+        "2_to_4": {
+          "raw_pass": {
+            "n": 1885,
+            "bias": 1.8995225464190981,
+            "mae": 2.19289124668435,
+            "rmse": 2.96662782239444,
+            "over": 1467,
+            "under": 393,
+            "ties": 25
+          },
+          "historical_climatology": {
+            "n": 1885,
+            "bias": -0.4428207476857071,
+            "mae": 0.9839756228521311,
+            "rmse": 1.18418599923489,
+            "over": 666,
+            "under": 1219,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 1885,
+            "bias": -0.5257327042463126,
+            "mae": 0.9289819739499955,
+            "rmse": 1.1291475031130578,
+            "over": 522,
+            "under": 1363,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 1885,
+            "bias": -0.39492525643792814,
+            "mae": 0.8507361647995108,
+            "rmse": 1.0649823082876522,
+            "over": 611,
+            "under": 1274,
+            "ties": 0
+          }
+        },
+        "at_least_4": {
+          "raw_pass": {
+            "n": 746,
+            "bias": -0.007774798927613928,
+            "mae": 1.2501340482573726,
+            "rmse": 1.688448373166081,
+            "over": 305,
+            "under": 413,
+            "ties": 28
+          },
+          "historical_climatology": {
+            "n": 746,
+            "bias": -2.5449229102050577,
+            "mae": 2.5456581620201746,
+            "rmse": 2.879598054352279,
+            "over": 3,
+            "under": 743,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 746,
+            "bias": -1.3157769032111912,
+            "mae": 1.5388695847407907,
+            "rmse": 1.8234831897256025,
+            "over": 96,
+            "under": 650,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 746,
+            "bias": -1.180735027869994,
+            "mae": 1.422718003969553,
+            "rmse": 1.7312500558388835,
+            "over": 124,
+            "under": 622,
+            "ties": 0
+          }
+        }
+      },
+      "paired_utc_week_bootstrap": {
+        "signed_speed_bias": {
+          "weeks": 51,
+          "mean": -0.1686812645674569,
+          "interval_95": [
+            -0.2274682144307188,
+            -0.109002467321338
+          ]
+        },
+        "speed_mae_minus_historical_climatology": {
+          "weeks": 51,
+          "mean": -0.19424606684510842,
+          "interval_95": [
+            -0.26201890617025986,
+            -0.13498464795661802
+          ]
+        },
+        "speed_mae_minus_previous_scalar_transfer": {
+          "weeks": 51,
+          "mean": -0.059076382576970184,
+          "interval_95": [
+            -0.07621353596535733,
+            -0.04234104754664796
+          ]
+        },
+        "vector_mae_minus_historical_climatology": {
+          "weeks": 51,
+          "mean": -0.3321034767545421,
+          "interval_95": [
+            -0.44147911353031505,
+            -0.23555855651333094
+          ]
+        }
+      }
+    },
+    "new_jan_oct_2026": {
+      "paired_speed_hours": 7295,
+      "first_utc": "2026-01-01T00:00:00Z",
+      "last_utc": "2026-10-31T23:00:00Z",
+      "mean_speed_observed": 1.9079917751884852,
+      "mean_pass_speed": 4.462302947224126,
+      "speeds": {
+        "raw_pass": {
+          "n": 7295,
+          "bias": 2.5543111720356406,
+          "mae": 2.7543385880740234,
+          "rmse": 3.4615306807642936,
+          "over": 6287,
+          "under": 911,
+          "ties": 97
+        },
+        "historical_climatology": {
+          "n": 7295,
+          "bias": 0.004946189580533291,
+          "mae": 0.8000521223310517,
+          "rmse": 1.2007848184078682,
+          "over": 4247,
+          "under": 3032,
+          "ties": 16
+        },
+        "previous_scalar_transfer": {
+          "n": 7295,
+          "bias": -0.1493801726723667,
+          "mae": 0.6807240507483217,
+          "rmse": 0.975437236223924,
+          "over": 3192,
+          "under": 4103,
+          "ties": 0
+        },
+        "station_transfer": {
+          "n": 7295,
+          "bias": -0.12485044320739133,
+          "mae": 0.6127118550999117,
+          "rmse": 0.8829575574289373,
+          "over": 3117,
+          "under": 4178,
+          "ties": 0
+        }
+      },
+      "vectors_on_joint_moving_cohort": {
+        "raw_pass": {
+          "n": 6589,
+          "mae_m_s": 4.135547196773459,
+          "east_bias": 2.0138529733194863,
+          "north_bias": -1.366908658783886,
+          "mae_bearing_deg": 83.24738200030353,
+          "bearing_n": 6589
+        },
+        "historical_climatology": {
+          "n": 6589,
+          "mae_m_s": 1.754500640542014,
+          "east_bias": -0.0014957176420348876,
+          "north_bias": 0.22777636377015462,
+          "mae_bearing_deg": 58.86041471173996,
+          "bearing_n": 6589
+        },
+        "station_transfer": {
+          "n": 6589,
+          "mae_m_s": 1.4892528983016646,
+          "east_bias": -0.08579932876850305,
+          "north_bias": -0.038348192754112706,
+          "mae_bearing_deg": 53.742428150201846,
+          "bearing_n": 6573
+        }
+      },
+      "speed_by_observed_local_band": {
+        "calm_lt_0.5": {
+          "raw_pass": {
+            "n": 59,
+            "bias": 3.91864406779661,
+            "mae": 3.91864406779661,
+            "rmse": 4.459801622098742,
+            "over": 59,
+            "under": 0,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 59,
+            "bias": 1.4541601702231877,
+            "mae": 1.4541601702231877,
+            "rmse": 1.6902721742178821,
+            "over": 59,
+            "under": 0,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 59,
+            "bias": 0.989938841077147,
+            "mae": 1.0027327773750987,
+            "rmse": 1.2908349355931434,
+            "over": 58,
+            "under": 1,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 59,
+            "bias": 0.8473013402295364,
+            "mae": 0.867412585150932,
+            "rmse": 1.1628713670478736,
+            "over": 55,
+            "under": 4,
+            "ties": 0
+          }
+        },
+        "0.5_to_2": {
+          "raw_pass": {
+            "n": 4823,
+            "bias": 3.2688368235538046,
+            "mae": 3.289239062823969,
+            "rmse": 3.9048628088420836,
+            "over": 4625,
+            "under": 159,
+            "ties": 39
+          },
+          "historical_climatology": {
+            "n": 4823,
+            "bias": 0.3992525478950979,
+            "mae": 0.5453198305451252,
+            "rmse": 0.7836815325461051,
+            "over": 3412,
+            "under": 1395,
+            "ties": 16
+          },
+          "previous_scalar_transfer": {
+            "n": 4823,
+            "bias": 0.12759279670802204,
+            "mae": 0.47335995847321066,
+            "rmse": 0.6461897212792783,
+            "over": 2484,
+            "under": 2339,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 4823,
+            "bias": 0.0504657429530456,
+            "mae": 0.43651402431377084,
+            "rmse": 0.5938164746635111,
+            "over": 2244,
+            "under": 2579,
+            "ties": 0
+          }
+        },
+        "2_to_4": {
+          "raw_pass": {
+            "n": 1648,
+            "bias": 1.65625,
+            "mae": 1.8692354368932038,
+            "rmse": 2.538316801438705,
+            "over": 1319,
+            "under": 285,
+            "ties": 44
+          },
+          "historical_climatology": {
+            "n": 1648,
+            "bias": -0.16452872399977697,
+            "mae": 0.8588764430539949,
+            "rmse": 1.0613945413038222,
+            "over": 771,
+            "under": 877,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 1648,
+            "bias": -0.36484563435675693,
+            "mae": 0.8298831970547609,
+            "rmse": 1.0323263201140773,
+            "over": 588,
+            "under": 1060,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 1648,
+            "bias": -0.1585442751920567,
+            "mae": 0.7673164661269722,
+            "rmse": 0.979910011227088,
+            "over": 727,
+            "under": 921,
+            "ties": 0
+          }
+        },
+        "at_least_4": {
+          "raw_pass": {
+            "n": 765,
+            "bias": -0.12104575163398693,
+            "mae": 1.1989542483660132,
+            "rmse": 1.6479656700529908,
+            "over": 284,
+            "under": 467,
+            "ties": 14
+          },
+          "historical_climatology": {
+            "n": 765,
+            "bias": -2.227666272417781,
+            "mae": 2.228861256849322,
+            "rmse": 2.688959449971397,
+            "over": 5,
+            "under": 760,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 765,
+            "bias": -1.5192800057141462,
+            "mae": 1.6419060495180835,
+            "rmse": 2.0040985384475554,
+            "over": 62,
+            "under": 703,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 765,
+            "bias": -1.2325360457744992,
+            "mae": 1.3708640065194546,
+            "rmse": 1.743100452813785,
+            "over": 91,
+            "under": 674,
+            "ties": 0
+          }
+        }
+      },
+      "paired_utc_week_bootstrap": {
+        "signed_speed_bias": {
+          "weeks": 44,
+          "mean": -0.12485044320739133,
+          "interval_95": [
+            -0.18773304149555362,
+            -0.06341337448811031
+          ]
+        },
+        "speed_mae_minus_historical_climatology": {
+          "weeks": 44,
+          "mean": -0.18734026723114014,
+          "interval_95": [
+            -0.22322197709967012,
+            -0.15108218221537004
+          ]
+        },
+        "speed_mae_minus_previous_scalar_transfer": {
+          "weeks": 44,
+          "mean": -0.06801219564840992,
+          "interval_95": [
+            -0.08542892915746397,
+            -0.051602347520948784
+          ]
+        },
+        "vector_mae_minus_historical_climatology": {
+          "weeks": 44,
+          "mean": -0.26524774224034936,
+          "interval_95": [
+            -0.355756243679956,
+            -0.1815533271744147
+          ]
+        }
+      }
+    },
+    "previously_studied_nov_2026": {
+      "paired_speed_hours": 720,
+      "first_utc": "2026-11-01T00:00:00Z",
+      "last_utc": "2026-11-30T23:00:00Z",
+      "mean_speed_observed": 1.5447222222222223,
+      "mean_pass_speed": 5.7652777777777775,
+      "speeds": {
+        "raw_pass": {
+          "n": 720,
+          "bias": 4.220555555555555,
+          "mae": 4.2425,
+          "rmse": 4.686256501729285,
+          "over": 700,
+          "under": 18,
+          "ties": 2
+        },
+        "historical_climatology": {
+          "n": 720,
+          "bias": -0.22916268967878414,
+          "mae": 0.5620168929090126,
+          "rmse": 0.7847580036255771,
+          "over": 315,
+          "under": 405,
+          "ties": 0
+        },
+        "previous_scalar_transfer": {
+          "n": 720,
+          "bias": -0.017315090356280968,
+          "mae": 0.5814604201521117,
+          "rmse": 0.8002831686039672,
+          "over": 360,
+          "under": 360,
+          "ties": 0
+        },
+        "station_transfer": {
+          "n": 720,
+          "bias": -0.27341346005810924,
+          "mae": 0.5397490986666682,
+          "rmse": 0.71745837226806,
+          "over": 258,
+          "under": 462,
+          "ties": 0
+        }
+      },
+      "vectors_on_joint_moving_cohort": {
+        "raw_pass": {
+          "n": 642,
+          "mae_m_s": 5.356161983495456,
+          "east_bias": 4.11918521919422,
+          "north_bias": -2.081641707695046,
+          "mae_bearing_deg": 78.73208722741433,
+          "bearing_n": 642
+        },
+        "historical_climatology": {
+          "n": 642,
+          "mae_m_s": 1.4163155076518361,
+          "east_bias": -0.2122074603231655,
+          "north_bias": 0.11578696959964521,
+          "mae_bearing_deg": 59.52424787927506,
+          "bearing_n": 642
+        },
+        "station_transfer": {
+          "n": 642,
+          "mae_m_s": 1.243965065844531,
+          "east_bias": -0.30918238549418725,
+          "north_bias": -0.10217421368683095,
+          "mae_bearing_deg": 52.001248066634574,
+          "bearing_n": 640
+        }
+      },
+      "speed_by_observed_local_band": {
+        "calm_lt_0.5": {
+          "raw_pass": {
+            "n": 7,
+            "bias": 6.257142857142857,
+            "mae": 6.257142857142857,
+            "rmse": 6.31076178331224,
+            "over": 7,
+            "under": 0,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 7,
+            "bias": 0.5613146113146112,
+            "mae": 0.5613146113146112,
+            "rmse": 0.5634046997191241,
+            "over": 7,
+            "under": 0,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 7,
+            "bias": 0.5103946960122783,
+            "mae": 0.5103946960122783,
+            "rmse": 0.5193924762716239,
+            "over": 7,
+            "under": 0,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 7,
+            "bias": 0.42442521816067835,
+            "mae": 0.42442521816067835,
+            "rmse": 0.4290907185394917,
+            "over": 7,
+            "under": 0,
+            "ties": 0
+          }
+        },
+        "0.5_to_2": {
+          "raw_pass": {
+            "n": 537,
+            "bias": 4.457355679702049,
+            "mae": 4.470391061452514,
+            "rmse": 4.888892133625694,
+            "over": 523,
+            "under": 12,
+            "ties": 2
+          },
+          "historical_climatology": {
+            "n": 537,
+            "bias": 0.05636550239880609,
+            "mae": 0.3751150607237835,
+            "rmse": 0.47182919611496965,
+            "over": 300,
+            "under": 237,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 537,
+            "bias": 0.15501875919931618,
+            "mae": 0.4803145389199557,
+            "rmse": 0.6667541419889248,
+            "over": 303,
+            "under": 234,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 537,
+            "bias": -0.11814647688418906,
+            "mae": 0.4163709149926898,
+            "rmse": 0.5320543453189865,
+            "over": 221,
+            "under": 316,
+            "ties": 0
+          }
+        },
+        "2_to_4": {
+          "raw_pass": {
+            "n": 163,
+            "bias": 3.5914110429447845,
+            "mae": 3.606134969325153,
+            "rmse": 4.028487514743184,
+            "over": 161,
+            "under": 2,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 163,
+            "bias": -1.0218724906379137,
+            "mae": 1.0224342045675414,
+            "rmse": 1.2011029634456432,
+            "over": 8,
+            "under": 155,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 163,
+            "bias": -0.4697578701280325,
+            "mae": 0.8247586714702245,
+            "rmse": 1.0286214985819666,
+            "over": 50,
+            "under": 113,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 163,
+            "bias": -0.7004191045465202,
+            "mae": 0.8579232976731954,
+            "rmse": 1.033061185376185,
+            "over": 30,
+            "under": 133,
+            "ties": 0
+          }
+        },
+        "at_least_4": {
+          "raw_pass": {
+            "n": 13,
+            "bias": 1.2307692307692308,
+            "mae": 1.7230769230769232,
+            "rmse": 2.0168520787832476,
+            "over": 9,
+            "under": 4,
+            "ties": 0
+          },
+          "historical_climatology": {
+            "n": 13,
+            "bias": -2.509953666315832,
+            "mae": 2.509953666315832,
+            "rmse": 2.5793022235430176,
+            "over": 0,
+            "under": 13,
+            "ties": 0
+          },
+          "previous_scalar_transfer": {
+            "n": 13,
+            "bias": -1.7472437529055183,
+            "mae": 1.7472437529055183,
+            "rmse": 1.922427322023253,
+            "over": 0,
+            "under": 13,
+            "ties": 0
+          },
+          "station_transfer": {
+            "n": 13,
+            "bias": -1.708899664697775,
+            "mae": 1.708899664697775,
+            "rmse": 1.8262531319309168,
+            "over": 0,
+            "under": 13,
+            "ties": 0
+          }
+        }
+      },
+      "paired_utc_week_bootstrap": {
+        "signed_speed_bias": {
+          "weeks": 6,
+          "mean": -0.27341346005810924,
+          "interval_95": [
+            -0.39849027527449404,
+            -0.12633538117133475
+          ]
+        },
+        "speed_mae_minus_historical_climatology": {
+          "weeks": 6,
+          "mean": -0.022267794242344364,
+          "interval_95": [
+            -0.0606158962657967,
+            0.004514339665470141
+          ]
+        },
+        "speed_mae_minus_previous_scalar_transfer": {
+          "weeks": 6,
+          "mean": -0.04171132148544357,
+          "interval_95": [
+            -0.09079236406987497,
+            -0.004187152172748435
+          ]
+        },
+        "vector_mae_minus_historical_climatology": {
+          "weeks": 6,
+          "mean": -0.17235044180730524,
+          "interval_95": [
+            -0.29297757681449926,
+            -0.07311481301031646
+          ]
+        }
+      }
+    }
+  }
+}
