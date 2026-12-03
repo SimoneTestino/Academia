@@ -34,3 +34,14 @@ All three meshes passed checkMesh. The heated cases contain 3,050 and 7,808 cell
 The values are interpolated vertically on each mesh’s innermost ring of cell centres. At 80 m above ground the two heated grids differ by 3.87 °C, while the finer-grid result changes by −0.13 °C from 75 to 100 s. These two meshes measure numerical sensitivity. They do not establish grid independence. On the finer heated mesh the numerical outlet mass flow agrees with the ideal-gas reference (including the straight chord of the numerical wedge) to about 0.0022%. Accounting for storage over 75–100 s brings the endpoint-trapezoid mass imbalance to approximately 0.005% of inlet flow. This is a late-window integral diagnostic using two saved snapshots. Its precision also depends on the time quadrature. See the [complete numerical reference](reference.json).
 
 The simulation tests a continuously heated outlet in calm air. No observed temperature transect or plume trajectory was used to validate this field. Transfer to Ferrania or Cengio requires the actual outlet geometry and operating data, atmospheric profiles, terrain and building effects, and comparison with independent measurements at the same time and height.
+
+## Inspect the three-dimensional field
+
+Open [industrial-stack.blend](industrial-stack.blend) in Blender 5.2.1 to inspect the two-dimensional meridional solution and its axisymmetric reconstruction in three dimensions. The mesh contains the native cell temperatures and vertical speeds. The volumetric display samples the reconstructed temperature at 1 m spacing. Resolution in the volume is a display setting. It does not add solver cells or atmospheric observations.
+
+To rebuild the scene from the fine-mesh export, run these commands from this directory after the numerical replay above, using the path to its generated `field.json`:
+
+```sh
+blender -b -t 2 -P build_blender.py -- /path/to/results/field.json industrial-stack.blend
+blender -b -t 2 industrial-stack.blend -P build_blender.py -- --verify /path/to/results/field.json
+```
