@@ -20,3 +20,25 @@ From this directory, set `FOAM_BASHRC` and `WIND_PYTHON` as described at the bac
 ```
 
 A single calculation, for example the most frequent wind class for December, uses `./run.sh runs/M12-R1 12 1` from an empty destination. Recover a partially executed individual run by inspecting the solver logs and using a fresh destination. A complete run records its restart and numerical diagnostics. The reference summary is in [web/index.json](web/index.json). The original double-precision OpenFOAM field remains in the run directory and can be recreated. The compact visual geometry samples forty seconds between displayed points along a streamline, using four second-order midpoint substeps of ten seconds. These are geometric samples of a steady flow and do not show smoke.
+
+## Check the selected hours against the original observations
+
+[`verify_archived_wind.py`](verify_archived_wind.py) reconstructs the monthly selection directly from the 2021–2025 OMIRL hourly CSV exports. It uses Python 3.11 or later and the standard library. The time stamp is the **start of a one-hour interval in UTC**. Dego–Girini determines the weather class. Colle di Cadibona supplies the simultaneous mean speed (m/s) and the direction **from which** the wind blows, measured clockwise from true north. [Regional meteorological archive and time basis](https://www.regione.liguria.it/pec/26-servizi-online/14279-banca-dati-meteoclimatica.html)
+
+From this directory, prepare the three inputs:
+
+1. Collect the 10 annual wind CSVs and their matching JSON receipts with [`../../acquire.py`](../../acquire.py), selecting `--from-year 2021 --to-year 2025` and setting `BORMIDA_HISTORY_CACHE` to the desired directory. Run [`../acquire_weather.py`](../acquire_weather.py) with that directory as its argument to add the five Dego temperature and solar-radiation CSVs and receipts. These acquisition scripts require `certifi`. Each downloaded CSV is checked against its own receipt. A later regional revision may change the result of a replay.
+2. Use the `runs` directory from the numerical replay above. Each of the 36 case directories must contain the local `input.json` and the ASCII OpenFOAM initial velocity file `0/U`. The verifier reads the inlet vectors and their velocity dimensions. It does not execute OpenFOAM.
+3. Obtain `val-bormida-model-cases.json` from the [public study](https://colivingliguria.pages.dev/data/environment/val-bormida-model-cases.json) or [rebuild the catalogue from the published results](../../../publications/README.md#reproduce-the-interactive-case-catalogue).
+
+Pass each location explicitly. In this example `omirl-hourly`, `runs` and the catalogue are in the working directory.
+
+```sh
+python3 verify_archived_wind.py \
+  --raw ./omirl-hourly \
+  --cases ./runs \
+  --catalogue ./val-bormida-model-cases.json \
+  --output ./archived-wind-check.json
+```
+
+The report records the source hashes, both station readings for every applied hour, the original and applied UTC times, and the maximum angular error of the inlet vectors. For R44, all 36 selections match. Each of the three July substitutions uses the second-ranked candidate in the same Dego class. Cadibona had two missing primary hours and one calm primary hour (0.1 m/s). The selected classes represent 25,529 of the 40,326 classified hours and 43,824 calendar hours. This checks data provenance and the numerical wind convention. Predictive skill at independent stations is a separate question, examined in the [station comparison](station_check/README.md).
