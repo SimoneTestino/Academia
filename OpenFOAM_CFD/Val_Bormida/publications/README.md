@@ -40,3 +40,16 @@ Four compressed native OpenFOAM fields suffice to reproduce the three profiles: 
 ## Handbook figure for the Bolzano rank comparisons
 
 After running the [Bolzano replay and site-sensitivity analysis](../observations/bolzano_replay/), run `python validation_figures.py /path/to/results/results.json /path/to/figures`. This reconstructs the two transparent figures in the Italian and English handbook using six aggregate coefficients and the same Latin Modern fonts as the report.
+
+## Reproduce the interactive case catalogue
+
+From this directory, the Python standard library is sufficient to recreate the numerical catalogue used on the air-quality page. The 36 source-free wind cases include the time of the observation at the pass, the wind speed measured and modelled at Dego, and the digest of the original velocity field. Each of the three near-field runs supplies a temperature and vertical velocity profile at four heights. The two calculations have different domains and boundary conditions.
+
+```sh
+python model_catalogue.py \
+  ../climatology/monthly_regimes/monthly-regimes.json \
+  ../climatology/monthly_regimes/neutral_wind/web/index.json \
+  ../thermal/industrial_stack/reference.json val-bormida-model-cases.json
+```
+
+Compare the resulting bytes with the [case catalogue on the study website](https://colivingliguria.pages.dev/data/environment/val-bormida-model-cases.json).
