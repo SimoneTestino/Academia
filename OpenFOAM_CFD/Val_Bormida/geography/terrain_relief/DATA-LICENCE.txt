@@ -1,0 +1,11 @@
+Val Bormida • display terrain, 100–500 m mesh
+Data source: Copernicus DEM GLO-90. https://doi.org/10.5270/ESA-c5d3d65
+
+produced using Copernicus WorldDEM™-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM™-90.
+
+This independent study is published by ColivingLiguria S.r.l. The surface has been reprojected, resampled, rounded and triangulated. It contains terrain geometry only. Neither Copernicus nor its providers endorse this study. Subsequent users distributing or communicating the modified data must comply with Article 6 of the GLO-90 licence, including the source credit, liability notice and onward-distribution obligations.
+
+GLO-90 licence, Articles 4 and 6:
+https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf#page=19

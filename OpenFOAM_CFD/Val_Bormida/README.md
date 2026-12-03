@@ -61,6 +61,8 @@ The [thermal demonstration](thermal/README.md) reproduces warm air rising from a
 
 The [cartography module](geography/README.md) fetches public station and census inventories, selects the Bormida catchment, joins the official river records, triangulates mapped water polygons and prepares the georeferenced review terrain and Sentinel-2 texture. The provider feeds and the original project snapshot have separate verification paths.
 
+The [display terrain and elevation checks](geography/terrain_relief/) reconstruct geometry for the public 3D viewer, compare both rendering profiles against their source grid and regenerate the lightweight downloadable landscape.
+
 ## Historical hourly winds
 
 The [ARPAL climatology module](climatology/README.md) aggregates the 2021–2025 hourly observations at Dego–Girini and Colle di Cadibona. A held-out November 2026 comparison tests the two unchanged wind fields at these instruments using three explicit interpretations of the OPAS timestamps.
