@@ -22,6 +22,8 @@ python figure.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothe
 
 All three meshes passed checkMesh. The heated cases contain 3,050 and 7,808 cells, including five and eight across the outlet radius. The control keeps the geometry and exit velocity of the finer mesh and sets the outlet to the ambient 10 °C. Gas mass flow therefore differs between the heated and isothermal cases. The exported JSON retains native cell centres, node radii and heights, a mask for the solid, temperature in °C and the vertical velocity component in m/s. The 3D handbook view revolves the meridional geometry. Adjacent azimuths share the same solution. There are no independent data at different bearings.
 
+The checker writes `field.json` (heated fine mesh), `field-coarse.json` (heated coarse mesh) and `field-isothermal.json` (fine isothermal control). Each file reports the outlet temperature read from that case’s boundary dictionary. The final profiles at 65, 70, 80 and 100 m above ground are in `verification.json`. To compare profiles at the same height, select the same entry in `sample_z_agl_m` for each case. Its near-axis sampling radius varies with the mesh.
+
 ## Read the result
 
 | Height above ground | Distance above lip | Heated, base mesh | Heated, finer mesh | Isothermal, finer mesh |

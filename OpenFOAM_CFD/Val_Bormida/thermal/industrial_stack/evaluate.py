@@ -159,6 +159,13 @@ def export_field(case, output):
 
     r_edges, z_edges = mesh_edges(case)
     assert len(r_edges) == len(r) + 1 and len(z_edges) == len(z) + 1
+    # Report the actual outlet boundary for each run, including the cold control.
+    boundary = re.search(r"\bexit\s*\{([^}]+)\}", (case / "0/T").read_text())
+    if not boundary:
+        raise ValueError(f"Missing temperature boundary at the outlet of {case}")
+    exit_kelvin = values(boundary[1], "value")
+    if len(exit_kelvin) != 1:
+        raise ValueError("Expected a uniform outlet temperature")
     data = dict(
         radius_m=RADIUS,
         stack_height_m=HEIGHT,
@@ -173,7 +180,7 @@ def export_field(case, output):
         radial_origin="vertical stack axis",
         integration_s=float(t.name),
         ambient_C=T_AMBIENT - 273.15,
-        exit_C=T_OUT - 273.15,
+        exit_C=float(exit_kelvin[0]) - 273.15,
     )
     output.write_text(json.dumps(data, allow_nan=False, separators=(",", ":")) + "\n")
 
@@ -233,7 +240,12 @@ def main():
     (args.output / "verification.json").write_text(
         json.dumps(score, allow_nan=False, indent=2) + "\n"
     )
-    export_field(args.fine, args.output / "field.json")
+    for case, filename in [
+        (args.fine, "field.json"),
+        (args.coarse, "field-coarse.json"),
+        (args.isothermal, "field-isothermal.json"),
+    ]:
+        export_field(case, args.output / filename)
 
 
 if __name__ == "__main__":
