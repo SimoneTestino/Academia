@@ -1,0 +1,369 @@
+{
+  "coarse": {
+    "field": "Steady cell-mean dimensionless C/C0 of isothermal passive tracer",
+    "model": "OpenCFD OpenFOAM v2512, simpleFoam k-epsilon + scalarTransport",
+    "case": "flat reference",
+    "height_datum": "metres above stack-base plane",
+    "exit_speed_m_s": 7.9,
+    "crosswind_m_s": 3.0,
+    "mouth_width_m": 2.314517552027471,
+    "mouth_height_m": 60.0,
+    "turbulent_schmidt": 0.7,
+    "cells": 46424,
+    "iterations": 1000,
+    "previous_iteration": 500,
+    "mouth_cells_each_side": 4,
+    "relative_late_volume_weighted_L1_change": 1.0786421098709699e-05,
+    "min_marker": 5.55088766e-36,
+    "max_marker": 0.998926866,
+    "max_ground_adjacent_marker": 5.63728269e-10,
+    "max_lid_adjacent_marker": 3.38072309e-07,
+    "max_side_adjacent_marker": 4.43926313e-06,
+    "transverse_sections": {
+      "5": {
+        "actual_x_m": 5.065983609407188,
+        "marker_peak": 0.37148646,
+        "centroid_z_m": 66.88857917606711,
+        "centroid_y_m": -8.259513206488441e-07,
+        "central_90pc_tracer_width_m": 7.448807715102843,
+        "central_90pc_y_limits_m": [
+          -3.7244046243203432,
+          3.7244030907825
+        ],
+        "sigma_y_m": 2.385524461698873,
+        "sigma_z_m": 2.8487953455765482
+      },
+      "20": {
+        "actual_x_m": 21.170881488205055,
+        "marker_peak": 0.160871112,
+        "centroid_z_m": 70.37650866073349,
+        "centroid_y_m": 3.744818082080446e-06,
+        "central_90pc_tracer_width_m": 10.911628041219661,
+        "central_90pc_y_limits_m": [
+          -5.4558119395994105,
+          5.45581610162025
+        ],
+        "sigma_y_m": 3.5156666780259065,
+        "sigma_z_m": 3.8372087037658758
+      },
+      "50": {
+        "actual_x_m": 50.66940912686738,
+        "marker_peak": 0.0964772154,
+        "centroid_z_m": 73.38237814450744,
+        "centroid_y_m": -2.227986581665171e-05,
+        "central_90pc_tracer_width_m": 14.143695571251952,
+        "central_90pc_y_limits_m": [
+          -7.071865147177043,
+          7.071830424074909
+        ],
+        "sigma_y_m": 4.476680139996782,
+        "sigma_z_m": 4.787102733974707
+      },
+      "100": {
+        "actual_x_m": 98.63223195035295,
+        "marker_peak": 0.0649580993,
+        "centroid_z_m": 76.63248775999566,
+        "centroid_y_m": 3.8422587110946664e-05,
+        "central_90pc_tracer_width_m": 18.37943946677536,
+        "central_90pc_y_limits_m": [
+          -9.189698769457507,
+          9.189740697317852
+        ],
+        "sigma_y_m": 5.772919720919857,
+        "sigma_z_m": 6.233594431363712
+      },
+      "150": {
+        "actual_x_m": 150.7417423821449,
+        "marker_peak": 0.0489789051,
+        "centroid_z_m": 79.02201576923392,
+        "centroid_y_m": 5.09378175641456e-07,
+        "central_90pc_tracer_width_m": 23.196491898705805,
+        "central_90pc_y_limits_m": [
+          -11.598213963583056,
+          11.598277935122749
+        ],
+        "sigma_y_m": 7.220767564644624,
+        "sigma_z_m": 7.6218068477701495
+      },
+      "200": {
+        "actual_x_m": 205.91035254478183,
+        "marker_peak": 0.0383208536,
+        "centroid_z_m": 80.68624321312197,
+        "centroid_y_m": 1.63306132513123e-05,
+        "central_90pc_tracer_width_m": 27.50596249455529,
+        "central_90pc_y_limits_m": [
+          -13.752987774856265,
+          13.752974719699028
+        ],
+        "sigma_y_m": 8.570151034632932,
+        "sigma_z_m": 8.862828109178794
+      },
+      "225": {
+        "actual_x_m": 228.26703215443484,
+        "marker_peak": 0.0321888113,
+        "centroid_z_m": 81.53102205311734,
+        "centroid_y_m": -4.608857149189732e-05,
+        "central_90pc_tracer_width_m": 31.04720983896327,
+        "central_90pc_y_limits_m": [
+          -15.523659588579727,
+          15.523550250383542
+        ],
+        "sigma_y_m": 9.468624409377377,
+        "sigma_z_m": 9.620998806214493
+      }
+    },
+    "air_flux_m3_s_outward": {
+      "inlet": -49500.000006,
+      "outlet": 49542.321071009996,
+      "sides": 0.0,
+      "lid": 0.0,
+      "ground": 0.0,
+      "stack": 0.0,
+      "mouth": -42.3202328
+    },
+    "marker_advective_flux_m3_s_outward": {
+      "inlet": 0.0,
+      "outlet": 42.348258391028054,
+      "sides": 0.0,
+      "lid": 0.0,
+      "ground": 0.0,
+      "stack": 0.0,
+      "mouth": -42.3202328
+    },
+    "marker_diffusive_flux_m3_s_outward": {
+      "inlet": 3.863103942269924e-13,
+      "outlet": 0.0,
+      "sides": 0.0,
+      "lid": 0.0,
+      "ground": 0.0,
+      "stack": 0.0,
+      "mouth": -0.02802397550343851
+    },
+    "relative_marker_flux_imbalance": 3.8148559711160135e-08,
+    "relative_air_flow_imbalance_to_mouth": 1.9664589217902266e-05,
+    "outlet_plane_max_marker": 0.0321888113,
+    "reference_exit_volume_flow_m3_s": 42.320232839281566,
+    "native_boundary_area_vectors_m2": {
+      "inlet": [
+        -16499.99999999999,
+        0.0,
+        0.0
+      ],
+      "outlet": [
+        16499.99999999999,
+        0.0,
+        0.0
+      ],
+      "sides": [
+        0.0,
+        7.457856554538012e-11,
+        0.0
+      ],
+      "lid": [
+        0.0,
+        0.0,
+        31349.99999999999
+      ],
+      "ground": [
+        0.0,
+        0.0,
+        -31344.643008501476
+      ],
+      "stack": [
+        6.8833827526759706e-15,
+        2.1871393585115584e-14,
+        0.0
+      ],
+      "mouth": [
+        0.0,
+        0.0,
+        -5.356991498516071
+      ]
+    },
+    "native_marker_sha256": "e5150f647a6decc26d4954ce1449543ce0d7be9e00aa270cca06768b84278ab8"
+  },
+  "base": {
+    "field": "Steady cell-mean dimensionless C/C0 of isothermal passive tracer",
+    "model": "OpenCFD OpenFOAM v2512, simpleFoam k-epsilon + scalarTransport",
+    "case": "flat reference",
+    "height_datum": "metres above stack-base plane",
+    "exit_speed_m_s": 7.9,
+    "crosswind_m_s": 3.0,
+    "mouth_width_m": 2.314517552027471,
+    "mouth_height_m": 60.0,
+    "turbulent_schmidt": 0.7,
+    "cells": 139280,
+    "iterations": 1200,
+    "previous_iteration": 600,
+    "mouth_cells_each_side": 6,
+    "relative_late_volume_weighted_L1_change": 0.001996876662977837,
+    "min_marker": 1.52140116e-44,
+    "max_marker": 0.999928346,
+    "max_ground_adjacent_marker": 4.29516266e-11,
+    "max_lid_adjacent_marker": 2.00026862e-08,
+    "max_side_adjacent_marker": 1.59096867e-06,
+    "transverse_sections": {
+      "5": {
+        "actual_x_m": 4.60674444010008,
+        "marker_peak": 0.415364111,
+        "centroid_z_m": 66.59264353724186,
+        "centroid_y_m": -0.0011650880395949377,
+        "central_90pc_tracer_width_m": 7.479918250468512,
+        "central_90pc_y_limits_m": [
+          -3.740527339976787,
+          3.7393909104917253
+        ],
+        "sigma_y_m": 2.3711185923540468,
+        "sigma_z_m": 2.4537607858735577
+      },
+      "20": {
+        "actual_x_m": 19.09836041446194,
+        "marker_peak": 0.174400726,
+        "centroid_z_m": 69.62092742201479,
+        "centroid_y_m": 0.0023332874608928537,
+        "central_90pc_tracer_width_m": 10.389019338065069,
+        "central_90pc_y_limits_m": [
+          -5.193759166775075,
+          5.195260171289995
+        ],
+        "sigma_y_m": 3.340214433041216,
+        "sigma_z_m": 3.355345674446674
+      },
+      "50": {
+        "actual_x_m": 49.587486741188286,
+        "marker_peak": 0.102805778,
+        "centroid_z_m": 72.75410609594816,
+        "centroid_y_m": -0.004873929556702012,
+        "central_90pc_tracer_width_m": 13.340002206587188,
+        "central_90pc_y_limits_m": [
+          -6.673158186268822,
+          6.666844020318367
+        ],
+        "sigma_y_m": 4.259642908945919,
+        "sigma_z_m": 4.293997327695637
+      },
+      "100": {
+        "actual_x_m": 98.26994284570617,
+        "marker_peak": 0.0707191604,
+        "centroid_z_m": 75.941124190019,
+        "centroid_y_m": 0.018853272283748106,
+        "central_90pc_tracer_width_m": 17.490995919722387,
+        "central_90pc_y_limits_m": [
+          -8.734927977117442,
+          8.756067942604945
+        ],
+        "sigma_y_m": 5.590261783177725,
+        "sigma_z_m": 5.68409137648274
+      },
+      "150": {
+        "actual_x_m": 151.7043528320129,
+        "marker_peak": 0.0520120477,
+        "centroid_z_m": 78.20242001643336,
+        "centroid_y_m": -0.02596736109275786,
+        "central_90pc_tracer_width_m": 22.774914689518955,
+        "central_90pc_y_limits_m": [
+          -11.40661150350466,
+          11.368303186014295
+        ],
+        "sigma_y_m": 7.095083870691988,
+        "sigma_z_m": 7.088557089622319
+      },
+      "200": {
+        "actual_x_m": 201.46766412404247,
+        "marker_peak": 0.0404182086,
+        "centroid_z_m": 79.6967617900314,
+        "centroid_y_m": 0.025297932630580996,
+        "central_90pc_tracer_width_m": 27.47906642155902,
+        "central_90pc_y_limits_m": [
+          -13.719808897774403,
+          13.759257523784614
+        ],
+        "sigma_y_m": 8.455921193344693,
+        "sigma_z_m": 8.305795272464719
+      },
+      "225": {
+        "actual_x_m": 231.87551849396283,
+        "marker_peak": 0.0346377574,
+        "centroid_z_m": 80.50895064760728,
+        "centroid_y_m": -0.00629273958780005,
+        "central_90pc_tracer_width_m": 30.526272358862784,
+        "central_90pc_y_limits_m": [
+          -15.272818535727742,
+          15.25345382313504
+        ],
+        "sigma_y_m": 9.36533623057097,
+        "sigma_z_m": 9.12043374027506
+      }
+    },
+    "air_flux_m3_s_outward": {
+      "inlet": -49499.99999985,
+      "outlet": 49542.368227046,
+      "sides": 0.0,
+      "lid": 0.0,
+      "ground": 0.0,
+      "stack": 0.0,
+      "mouth": -42.32023272000001
+    },
+    "marker_advective_flux_m3_s_outward": {
+      "inlet": 0.0,
+      "outlet": 42.35731185720002,
+      "sides": 0.0,
+      "lid": 0.0,
+      "ground": 0.0,
+      "stack": 0.0,
+      "mouth": -42.32023272000001
+    },
+    "marker_diffusive_flux_m3_s_outward": {
+      "inlet": 4.677100068518808e-16,
+      "outlet": 0.0,
+      "sides": 0.0,
+      "lid": 0.0,
+      "ground": 0.0,
+      "stack": 0.0,
+      "mouth": -0.029756862794240526
+    },
+    "relative_marker_flux_imbalance": 0.00017289908398807925,
+    "relative_air_flow_imbalance_to_mouth": 0.0011340787352542507,
+    "outlet_plane_max_marker": 0.0346377574,
+    "reference_exit_volume_flow_m3_s": 42.320232839281566,
+    "native_boundary_area_vectors_m2": {
+      "inlet": [
+        -16500.000000000007,
+        0.0,
+        0.0
+      ],
+      "outlet": [
+        16500.000000000007,
+        0.0,
+        0.0
+      ],
+      "sides": [
+        0.0,
+        -9.808331924432423e-11,
+        0.0
+      ],
+      "lid": [
+        0.0,
+        0.0,
+        31349.99999999994
+      ],
+      "ground": [
+        0.0,
+        0.0,
+        -31344.643008501433
+      ],
+      "stack": [
+        -2.220446049250313e-16,
+        1.426636586643326e-14,
+        0.0
+      ],
+      "mouth": [
+        0.0,
+        0.0,
+        -5.35699149851607
+      ]
+    },
+    "npz_sha256": "95094d52d0f2f8865c19c9b6f7e989b9ae3f952df1c681543a9db970356d73ad",
+    "native_marker_sha256": "52848d859de297e061636c6dc11fe77d996b44e6f03cdfb5f3dcc104c35036af"
+  }
+}
