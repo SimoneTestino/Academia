@@ -10,9 +10,11 @@ from bpy_extras.object_utils import world_to_camera_view
 HERE = Path(__file__).resolve().parent
 INPUTS = HERE.parent / "ferrania_stack_figure" / "inputs"
 CAMERA = os.environ.get("CV_CORRIDOR_CAMERA", "balanced")
-if CAMERA not in {"balanced", "dilution"}:
+if CAMERA not in {"balanced", "dilution", "front", "front-wide"}:
     raise ValueError(f"Unsupported camera: {CAMERA}")
 BALANCED = CAMERA == "balanced"
+FRONT = CAMERA in {"front", "front-wide"}
+FRONT_WIDE = CAMERA == "front-wide"
 OUTPUT = HERE / "build" / CAMERA
 OUTPUT.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -365,7 +367,11 @@ cam = bpy.data.cameras.new("Architectural camera")
 co = bpy.data.objects.new("Architectural camera", cam)
 scene.collection.objects.link(co)
 scene.camera = co
-if BALANCED:
+if FRONT:
+    target = Vector((24, -11, 43.5 if FRONT_WIDE else 48))
+    bearing = math.radians(-18)
+    co.location = target + 750 * Vector((math.sin(bearing), -math.cos(bearing), 0.37))
+elif BALANCED:
     target = Vector((32.4, 54.5, 43.6))
     co.location = Vector((370.5, 31.0, 120.3))
 else:
@@ -373,7 +379,11 @@ else:
     co.location = Vector((314, 134, 192))
 co.rotation_euler = (target - co.location).to_track_quat("-Z", "Y").to_euler()
 cam.type = "PERSP"
-cam.lens = 41.0 if BALANCED else 50
+cam.lens = (
+    (36 * (co.location - target).length / (247 if FRONT_WIDE else 225))
+    if FRONT
+    else (41.0 if BALANCED else 50)
+)
 cam.sensor_width = 36
 cam.sensor_fit = "HORIZONTAL"
 cam.clip_start = 0.1

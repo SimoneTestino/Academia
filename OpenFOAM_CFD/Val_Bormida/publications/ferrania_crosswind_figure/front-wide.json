@@ -1,0 +1,31 @@
+{
+  "field_sha256": "126e02bf256311dfbf81612dd59567d34a86ba1b1306a6d2cf8d0366b3da3ee4",
+  "image_sha256": "7b53e1405c702a89918d0b1febc250ffa7270faca5995ef75e9df1d3b9578cec",
+  "cutoff_C_over_Cin": 0.001,
+  "core_cutoff_C_over_Cin": 0.055,
+  "shell_power": 0.65,
+  "core_power": 0.85,
+  "shell_gain": 0.35,
+  "core_gain": 1.65,
+  "ray_step_m": 0.55,
+  "azimuth_degrees": 35,
+  "outlet_min_screen_u": 0.560179664905449,
+  "visible_px_above_3_5pct": 53789,
+  "shell_max_alpha": 0.9234611392021179,
+  "core_max_alpha": 0.9964357614517212,
+  "native_visible_extent_m": {
+    "minimum_xyz": [
+      -3.5554507135247206,
+      -28.047882214295683,
+      53.332963755441455
+    ],
+    "maximum_xyz": [
+      231.87551849396283,
+      28.047882214295687,
+      103.95117610068291
+    ]
+  },
+  "registration_error_px": 0.0001978130520814099,
+  "crop": "The downwind tracer crosses the top edge before reaching the numerical outlet.",
+  "outlet_max_screen_v": -0.013557495328940098
+}

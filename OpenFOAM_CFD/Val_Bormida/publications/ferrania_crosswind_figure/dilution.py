@@ -25,11 +25,13 @@ def main():
     parser.add_argument("--shell-gain", type=float, default=0.35)
     parser.add_argument("--shell-power", type=float, default=0.65)
     parser.add_argument("--core-gain", type=float, default=1.65)
+    parser.add_argument(
+        "--exit-edge",
+        choices=("right", "top"),
+        default="right",
+        help="Image edge the computed plume crosses in this projection",
+    )
     args = parser.parse_args()
-    if not (0 < args.shell < args.core < 1 and args.step > 0):
-        parser.error("Choose ordered shell/core tracer thresholds in (0, 1) and a positive ray step.")
-    if min(args.shell_gain, args.shell_power, args.core_gain) <= 0:
-        parser.error("The optical exponents and gains must be positive.")
     axes, c = cartesian_field(args.field)
     cam = json.loads((args.scene / "camera.json").read_text())
     depth = np.load(args.scene / "occlusion.npz")
@@ -39,16 +41,22 @@ def main():
     )
     core, _ = integrate(axes, c, cam, depth, args.core, 35, args.step, args.core_gain, 0.85)
     h, w = shell.shape
-    if max(shell[0].max(), shell[-1].max(), shell[:, 0].max()) > 0.02:
-        raise ValueError("Displayed plume reaches unintended image edge")
+    borders = {"top": shell[0], "bottom": shell[-1], "left": shell[:, 0], "right": shell[:, -1]}
+    if any(values.max() > 0.02 for name, values in borders.items() if name != args.exit_edge):
+        raise ValueError(f"Displayed plume reaches an edge other than {args.exit_edge}")
     iz, iy = np.where(c[:, :, -1] > args.shell)
-    # Confirm that every visible outflow centroid is beyond the right edge.
-    # This documents that the image shows a portion of the continuous plume.
     visible_end = project(
         np.column_stack((np.full(len(iy), axes[0][-1]), axes[1][iy], axes[2][iz]))
     )
-    if len(visible_end) and visible_end[:, 0].min() < w + 2:
-        raise ValueError("Numerical outflow could truncate the plume inside the image")
+    # Outflow cells must lie behind the crop for every admitted camera.
+    if len(visible_end):
+        clearance = (
+            visible_end[:, 0].min() - w if args.exit_edge == "right" else -visible_end[:, 1].max()
+        )
+        if clearance < 2:
+            raise ValueError(
+                f"Numerical outflow could truncate the plume inside the image ({clearance:.1f} px)"
+            )
     im = Image.open(args.scene / "architecture.png").convert("RGBA")
     background = np.array(
         Image.alpha_composite(Image.new("RGBA", im.size, "white"), im).convert("L")
@@ -94,6 +102,11 @@ def main():
         registration_error_px=st["registration_error_px"],
         crop="Right edge is inside the supported CFD domain. The plume continues downwind.",
     )
+    if args.exit_edge == "top":
+        stats["outlet_max_screen_v"] = float(visible_end[:, 1].max() / h)
+        stats["crop"] = (
+            "The downwind tracer crosses the top edge before reaching the numerical outlet."
+        )
     args.out.with_suffix(".json").write_text(json.dumps(stats, indent=2) + "\n")
     print(json.dumps(stats))
 

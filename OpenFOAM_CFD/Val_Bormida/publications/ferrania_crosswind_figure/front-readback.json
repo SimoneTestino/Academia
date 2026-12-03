@@ -1,0 +1,48 @@
+{
+  "image": "front.jpg",
+  "source_field_sha256": "126e02bf256311dfbf81612dd59567d34a86ba1b1306a6d2cf8d0366b3da3ee4",
+  "camera_azimuth_error_to_door_facing_deg": 2.091309789151873e-06,
+  "horizontal_field_at_focus_m": 225.0,
+  "three_door_centres_image_px": [
+    [
+      969.16,
+      706.61
+    ],
+    [
+      1032.78,
+      706.61
+    ],
+    [
+      1096.39,
+      706.61
+    ]
+  ],
+  "door_depth_residual_m": [
+    0.104,
+    0.105,
+    0.106
+  ],
+  "outer_yard_corners_image_px": [
+    [
+      346.85,
+      824.8
+    ],
+    [
+      232.86,
+      635.82
+    ],
+    [
+      1223.55,
+      706.28
+    ],
+    [
+      1046.91,
+      535.4
+    ]
+  ],
+  "minimum_yard_clearance_px": -29.8,
+  "outlet_max_normalised_y": -0.03590024618289534,
+  "stack_registration_error_px": 0.00012959662399227926,
+  "printed_burgundy_pixels": 48853,
+  "burgundy_pixels_on_top_border": 236
+}
