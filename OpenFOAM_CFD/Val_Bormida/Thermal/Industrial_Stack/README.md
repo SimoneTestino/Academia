@@ -16,8 +16,8 @@ Source an OpenCFD v2512 environment. Give each run a fresh destination. The gene
 python case.py /path/to/cases/coarse --radial-cells 5 --duration 100
 python case.py /path/to/cases/fine --radial-cells 8 --duration 100
 python case.py /path/to/cases/isothermal --radial-cells 8 --duration 100 --isothermal
-python evaluate.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/results
-python figure.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/results
+python evaluate.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/processed_data
+python figure.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/processed_data
 ```
 
 All three meshes passed checkMesh. The heated cases contain 3,050 and 7,808 cells, including five and eight across the outlet radius. The control keeps the geometry and exit velocity of the finer mesh and sets the outlet to the ambient 10 °C. Gas mass flow therefore differs between the heated and isothermal cases. The exported JSON retains native cell centres, node radii and heights, a mask for the solid, temperature in °C and the vertical velocity component in m/s. The 3D handbook view revolves the meridional geometry. Adjacent azimuths share the same solution. There are no independent data at different bearings.
