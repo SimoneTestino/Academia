@@ -48,6 +48,18 @@ A second intersection adds **Cadibona, Stella–Burdone and Monte Settepani** to
 python3 scripts/bergalli_2024.py /path/to/bergalli-2024 "$BORMIDA_HISTORY_CACHE" "$AUDIT_CACHE/low_wind_neighbors"
 ```
 
+### Original neutral OpenFOAM fields at Bergalli
+
+Five of the 36 original fields have 2024 forcing intervals covered by the Bergalli archive. Cadibona supplied the boundary wind. The independent Bergalli station contributed neither to the forcing nor to the choice of those hours, which followed wind regimes at Dego. At the nearest first-layer cell the model exceeded **all five** regular Bergalli end-of-hour speeds, with a mean error of **+3.269 m/s**. Using Cadibona itself gave +3.600 m/s. Three Bergalli endpoints were 0.0 m/s, while the model returned 7.442, 2.381 and 2.685 m/s. Taking the left endpoint instead gave four overestimates and a mean error of +2.749 m/s. A point reading and a steady mean field have different temporal support. These five selected cases provide evidence about the sign of the error at a second site. Their count and selection limit extrapolation to other hours. [Case data, sensitivities and hashes of the native fields](data/bergalli-native-fields.json)
+
+The nearest cell centre lies 268.5 m horizontally from Bergalli, at 466.0 m above sea level. The published ground elevation and instrument support put the sensor at about 395 m above sea level. Bilinear interpolation of both horizontal components at the station's plan coordinates, on the same terrain-following model layer, puts the sampling surface at 471.7 m, about 76.7 m above the instrument. This interpolation still gives five overestimates and a mean error of +3.214 m/s. The horizontal interpolation leaves a substantial vertical mismatch. [Station and instrument record](https://utility.arpa.piemonte.it/meteoidro/stazione_meteorologica/PIE-004201-900-1990-02-14/) · [Parent workflow for the archived fields](../../README.md)
+
+After reproducing the native cases through the parent workflow, run from this directory:
+
+```sh
+python3 scripts/bergalli_native_fields.py ../../runs ../../assets/index.json /path/to/bergalli-2024 /tmp/bergalli-native-fields.json
+```
+
 ## Overnight tests
 
 The January 2024 and November 2026 windows start at 20:00 UTC and end at 06:00 UTC the following morning. All 59 calendar windows wholly within a month are enumerated. A sustained calm requires at least three consecutive calm hours. A control requires ten observed hours above or equal to the threshold. Incomplete and mixed windows have separate labels. The retrospective assessment uses nights beginning on the 16th or later, and the pass-driven diagnostic also excludes windows overlapping a date used to choose the native fields. This split has no claim to being a previously unseen prospective trial. [Episode list, support, temperature contrasts and model scores](data/nights.json)

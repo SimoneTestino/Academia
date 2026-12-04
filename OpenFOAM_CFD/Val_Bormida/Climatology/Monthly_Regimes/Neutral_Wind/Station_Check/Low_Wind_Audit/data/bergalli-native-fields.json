@@ -1,0 +1,131 @@
+{
+  "attribution": "Dati forniti dall’Agenzia Regionale per la Protezione Ambientale del Piemonte",
+  "method": "All original solved catalogue intervals beginning in 2024. Unmodified Cadibona-forced steady neutral horizontal speed from the nearest first-layer cell (nominal 10 m above model terrain). Bergalli: instrument on a 10 m support, regular instantaneous measurement at the UTC right endpoint. The sensitivity interpolates both horizontal components bilinearly at the actual station coordinates on the same layer. Left endpoint reported separately. Both clocks are single samples, not hourly means.",
+  "scope": "Independent station, hours previously selected using Dego regimes. Descriptive cases only. The pass observation is the unmodified baseline. No scaling, refitting or new solver runs.",
+  "catalogue_sha256": "dcbd1295f69bbca655ccf06488aa0de05d549b85dc2e3ab46f2714e46c922d9f",
+  "speed_csv_sha256": "81a99723a25c8f9d8e3f8d40bf5954066a5c0137572343632c45ef6faa123564",
+  "rows": [
+    {
+      "case": "M03-R3",
+      "interval_start_utc": "2024-03-13T01:00Z",
+      "sample_end_utc": "2024-03-13T02:00Z",
+      "bergalli_end_m_s": 1.4,
+      "bergalli_start_sensitivity_m_s": 1.2,
+      "native_model_m_s": 1.607793,
+      "bilinear_model_m_s": 1.525274,
+      "bilinear_layer_elevation_at_station_m": 471.651,
+      "raw_pass_m_s": 1.7,
+      "nearest_cell_index": 1399,
+      "horizontal_offset_m": 268.505,
+      "cell_centre_elevation_m": 465.981,
+      "field_sha256": "fef9cd09c2fcf524bad71b90608a250e84481c7b2f6f496dfeac70e84f9116b1",
+      "centres_sha256": "d3966969fe4e9c68d7b99618594ed0898337eaab9f11d79a963abf037550f3c1"
+    },
+    {
+      "case": "M06-R3",
+      "interval_start_utc": "2024-06-21T10:00Z",
+      "sample_end_utc": "2024-06-21T11:00Z",
+      "bergalli_end_m_s": 1.2,
+      "bergalli_start_sensitivity_m_s": 1.4,
+      "native_model_m_s": 4.830278,
+      "bilinear_model_m_s": 4.745192,
+      "bilinear_layer_elevation_at_station_m": 471.651,
+      "raw_pass_m_s": 5.0,
+      "nearest_cell_index": 1399,
+      "horizontal_offset_m": 268.505,
+      "cell_centre_elevation_m": 465.981,
+      "field_sha256": "9b550688da02de0562339ddffd239e2fad710621f4d81da5d13415305e569ef1",
+      "centres_sha256": "d3966969fe4e9c68d7b99618594ed0898337eaab9f11d79a963abf037550f3c1"
+    },
+    {
+      "case": "M08-R2",
+      "interval_start_utc": "2024-08-31T23:00Z",
+      "sample_end_utc": "2024-09-01T00:00Z",
+      "bergalli_end_m_s": 0.0,
+      "bergalli_start_sensitivity_m_s": 0.0,
+      "native_model_m_s": 7.442231,
+      "bilinear_model_m_s": 7.348426,
+      "bilinear_layer_elevation_at_station_m": 471.651,
+      "raw_pass_m_s": 7.8,
+      "nearest_cell_index": 1399,
+      "horizontal_offset_m": 268.505,
+      "cell_centre_elevation_m": 465.981,
+      "field_sha256": "2e6b2adf2f1f8fd21d80ff5cfef5929e3ccb67a11bbf59d45a2580821866d68a",
+      "centres_sha256": "d3966969fe4e9c68d7b99618594ed0898337eaab9f11d79a963abf037550f3c1"
+    },
+    {
+      "case": "M09-R1",
+      "interval_start_utc": "2024-09-12T01:00Z",
+      "sample_end_utc": "2024-09-12T02:00Z",
+      "bergalli_end_m_s": 0.0,
+      "bergalli_start_sensitivity_m_s": 2.6,
+      "native_model_m_s": 2.380596,
+      "bilinear_model_m_s": 2.3137,
+      "bilinear_layer_elevation_at_station_m": 471.651,
+      "raw_pass_m_s": 3.2,
+      "nearest_cell_index": 1399,
+      "horizontal_offset_m": 268.505,
+      "cell_centre_elevation_m": 465.981,
+      "field_sha256": "a1f916bd03334b51a5e3a1e7393647e812a98a712cfc38de7bfb077c1d942d6d",
+      "centres_sha256": "d3966969fe4e9c68d7b99618594ed0898337eaab9f11d79a963abf037550f3c1"
+    },
+    {
+      "case": "M10-R1",
+      "interval_start_utc": "2024-10-14T22:00Z",
+      "sample_end_utc": "2024-10-14T23:00Z",
+      "bergalli_end_m_s": 0.0,
+      "bergalli_start_sensitivity_m_s": 0.0,
+      "native_model_m_s": 2.685195,
+      "bilinear_model_m_s": 2.734893,
+      "bilinear_layer_elevation_at_station_m": 471.651,
+      "raw_pass_m_s": 2.9,
+      "nearest_cell_index": 1399,
+      "horizontal_offset_m": 268.505,
+      "cell_centre_elevation_m": 465.981,
+      "field_sha256": "d09e8e253593c9963251c2ef31c52cd744d60b5280a42bff9a9b4b31853c4f44",
+      "centres_sha256": "d3966969fe4e9c68d7b99618594ed0898337eaab9f11d79a963abf037550f3c1"
+    }
+  ],
+  "scores": {
+    "bergalli_end_m_s": {
+      "native_model_m_s": {
+        "n": 5,
+        "bias_m_s": 3.2692,
+        "mae_m_s": 3.2692,
+        "higher_than_observed": 5
+      },
+      "bilinear_model_m_s": {
+        "n": 5,
+        "bias_m_s": 3.2135,
+        "mae_m_s": 3.2135,
+        "higher_than_observed": 5
+      },
+      "raw_pass_m_s": {
+        "n": 5,
+        "bias_m_s": 3.6,
+        "mae_m_s": 3.6,
+        "higher_than_observed": 5
+      }
+    },
+    "bergalli_start_sensitivity_m_s": {
+      "native_model_m_s": {
+        "n": 5,
+        "bias_m_s": 2.7492,
+        "mae_m_s": 2.837,
+        "higher_than_observed": 4
+      },
+      "bilinear_model_m_s": {
+        "n": 5,
+        "bias_m_s": 2.6935,
+        "mae_m_s": 2.808,
+        "higher_than_observed": 4
+      },
+      "raw_pass_m_s": {
+        "n": 5,
+        "bias_m_s": 3.08,
+        "mae_m_s": 3.08,
+        "higher_than_observed": 5
+      }
+    }
+  }
+}
