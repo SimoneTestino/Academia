@@ -1,0 +1,4995 @@
+{
+  "methods": "Provider-valid finite hourly observations, using UTC interval starts. Complete ten-hour windows 20:00–06:00 UTC use the preassigned night classes from nights.json. Atmospheric pressure is measured at station elevation. Cumulative precipitation in each hourly interval is summed over complete nights. Solar irradiance is incident shortwave power, not net radiation or sensible heat flux. At Dego the new channels share a site with the wind target. Cross-site differences and this retrospective sample do not establish the cause of the wind discontinuity.",
+  "night_selection_sha256": "457d09cea40ad49e24989f3cafae3413eb6e0976b0ca48cefaf5567f2c34b874",
+  "stations": {
+    "ME00214": {
+      "name": "MONTE SETTEPANI",
+      "short_code": "MSETT",
+      "registry": {
+        "ligmeteo": {
+          "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M1042%3AL2590&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+          "sha256": "5f031074a1943beae1fa3e4d9c75ba9c9f86031a099d46c15b3a56348317c717"
+        },
+        "omirl-Igro.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Igro",
+          "sha256": "489812dadd3fd3de91df3755b749bea61180c9fe99b60c3e13ef24a3c88811f3"
+        },
+        "omirl-Pluvio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Pluvio",
+          "sha256": "06451a01f7adee8d39dfc73203a54388aaf6bb6df7160c3edd36aa1a1901e337"
+        },
+        "omirl-Radio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Radio",
+          "sha256": "f7f2f2d15497bdb968d6e7dbe88e8751e8ffcfe31366b341bfb5bce9fc81a14a"
+        }
+      },
+      "longitude_latitude_elevation_m": [
+        8.19581,
+        44.24398,
+        1375
+      ]
+    },
+    "ME00288": {
+      "name": "VALZEMOLA",
+      "short_code": "VALZE",
+      "registry": {
+        "ligmeteo": {
+          "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M1042%3AL2590&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+          "sha256": "5f031074a1943beae1fa3e4d9c75ba9c9f86031a099d46c15b3a56348317c717"
+        },
+        "omirl-Igro.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Igro",
+          "sha256": "489812dadd3fd3de91df3755b749bea61180c9fe99b60c3e13ef24a3c88811f3"
+        },
+        "omirl-Pluvio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Pluvio",
+          "sha256": "06451a01f7adee8d39dfc73203a54388aaf6bb6df7160c3edd36aa1a1901e337"
+        },
+        "omirl-Radio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Radio",
+          "sha256": "f7f2f2d15497bdb968d6e7dbe88e8751e8ffcfe31366b341bfb5bce9fc81a14a"
+        },
+        "omirl-Press.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Press",
+          "sha256": "4a0eeb63c4edaca99cfcf3ee5d369c2daaa45aa5a49b2adb530b53aaf78f0695"
+        }
+      },
+      "longitude_latitude_elevation_m": [
+        8.19105,
+        44.36959,
+        480
+      ]
+    },
+    "ME00325": {
+      "name": "FERRANIA",
+      "short_code": "FERRA",
+      "registry": {
+        "ligmeteo": {
+          "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M1042%3AL2590&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+          "sha256": "5f031074a1943beae1fa3e4d9c75ba9c9f86031a099d46c15b3a56348317c717"
+        },
+        "omirl-Igro.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Igro",
+          "sha256": "489812dadd3fd3de91df3755b749bea61180c9fe99b60c3e13ef24a3c88811f3"
+        },
+        "omirl-Pluvio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Pluvio",
+          "sha256": "06451a01f7adee8d39dfc73203a54388aaf6bb6df7160c3edd36aa1a1901e337"
+        }
+      },
+      "longitude_latitude_elevation_m": [
+        8.32248,
+        44.36694,
+        358
+      ]
+    },
+    "ME00338": {
+      "name": "DEGO - GIRINI",
+      "short_code": "DEGIR",
+      "registry": {
+        "ligmeteo": {
+          "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M1042%3AL2590&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+          "sha256": "5f031074a1943beae1fa3e4d9c75ba9c9f86031a099d46c15b3a56348317c717"
+        },
+        "omirl-Igro.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Igro",
+          "sha256": "489812dadd3fd3de91df3755b749bea61180c9fe99b60c3e13ef24a3c88811f3"
+        },
+        "omirl-Pluvio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Pluvio",
+          "sha256": "06451a01f7adee8d39dfc73203a54388aaf6bb6df7160c3edd36aa1a1901e337"
+        },
+        "omirl-Radio.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Radio",
+          "sha256": "f7f2f2d15497bdb968d6e7dbe88e8751e8ffcfe31366b341bfb5bce9fc81a14a"
+        },
+        "omirl-Press.json": {
+          "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Press",
+          "sha256": "4a0eeb63c4edaca99cfcf3ee5d369c2daaa45aa5a49b2adb530b53aaf78f0695"
+        }
+      },
+      "longitude_latitude_elevation_m": [
+        8.33939,
+        44.45176,
+        450
+      ]
+    }
+  },
+  "sources": {
+    "ME00214_2024-01.csv": {
+      "csv": "ME00214_2024-01.csv",
+      "selection_html_sha256": "f16230cea0a8f8e42e79a9715c5aea2d6e9140d27a9da876eec3a66a37b450a6",
+      "selection_html": "ME00214_2024-01-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "RSTORDTWC1": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "MONTE SETTEPANI",
+      "bytes": 94911,
+      "sha256": "58e8088fb242d076007d289a0b15f27dfdb76d759913b26722a9f83647a31bf5",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 744
+          },
+          "accepted_hours": 744,
+          "minimum": 0.0,
+          "maximum": 4.0
+        },
+        "solar_irradiance": {
+          "unit": "W/m2",
+          "label": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+          "expected_hours": 744,
+          "flag_counts": {},
+          "accepted_hours": 0,
+          "minimum": null,
+          "maximum": null
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 741
+          },
+          "accepted_hours": 741,
+          "minimum": 5.0,
+          "maximum": 100.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00214_2026-11.csv": {
+      "csv": "ME00214_2026-11.csv",
+      "selection_html_sha256": "1afc0a22b8f90a16f18b6a26629f91e7e6eb91f46dcf1b6080176f2badd1ca42",
+      "selection_html": "ME00214_2026-11-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "RSTORDTWC1": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "MONTE SETTEPANI",
+      "bytes": 138315,
+      "sha256": "d573a536ebbc3f7fb7f0620dacd34c644f63f2535d2bbd405ad4dc015647fde4",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 0.0,
+          "maximum": 4.8
+        },
+        "solar_irradiance": {
+          "unit": "W/m2",
+          "label": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 0.0,
+          "maximum": 574.0
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 19.0,
+          "maximum": 100.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00288_2024-01.csv": {
+      "csv": "ME00288_2024-01.csv",
+      "selection_html_sha256": "df8db6e137e493c60ec561dc027180d211d67d4021abd25aeed91453db658d12",
+      "selection_html": "ME00288_2024-01-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "PATMBRMWCL": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+        "RSTORDTWC1": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "VALZEMOLA",
+      "bytes": 144976,
+      "sha256": "b304a2161ce9366e4fc78b2ff048f16e420ad67fcbff887d8e742f9ff8852cc0",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 744
+          },
+          "accepted_hours": 744,
+          "minimum": 0.0,
+          "maximum": 3.6
+        },
+        "station_pressure": {
+          "unit": "hPa",
+          "label": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 744
+          },
+          "accepted_hours": 744,
+          "minimum": 940.4,
+          "maximum": 979.7
+        },
+        "solar_irradiance": {
+          "unit": "W/m2",
+          "label": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+          "expected_hours": 744,
+          "flag_counts": {},
+          "accepted_hours": 0,
+          "minimum": null,
+          "maximum": null
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 744
+          },
+          "accepted_hours": 744,
+          "minimum": 16.0,
+          "maximum": 99.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00288_2026-11.csv": {
+      "csv": "ME00288_2026-11.csv",
+      "selection_html_sha256": "5a6a0402c1931a958aa676a701d8bd0d4a4b1a4508eb6e8d0b9ee14cec535359",
+      "selection_html": "ME00288_2026-11-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "PATMBRMWCL": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+        "RSTORDTWC1": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "VALZEMOLA",
+      "bytes": 186297,
+      "sha256": "c581192123a766f1058aab433b4efd4b24bc40b3fd1bc22438e150209c4ba1ab",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 0.0,
+          "maximum": 2.8
+        },
+        "station_pressure": {
+          "unit": "hPa",
+          "label": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 931.6,
+          "maximum": 972.1
+        },
+        "solar_irradiance": {
+          "unit": "W/m2",
+          "label": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 0.0,
+          "maximum": 537.0
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 24.0,
+          "maximum": 100.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00325_2024-01.csv": {
+      "csv": "ME00325_2024-01.csv",
+      "selection_html_sha256": "a2509129c31bb50eaeceee1db30710b880cd3f581d5fc03aae0011a6bed747b2",
+      "selection_html": "ME00325_2024-01-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "FERRANIA",
+      "bytes": 47237,
+      "sha256": "785df7b0d67722a2f3d9fdaca4bf1ca8a98dcb28b81adfb516d1af4d37a86fd0",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 744
+          },
+          "accepted_hours": 744,
+          "minimum": 0.0,
+          "maximum": 3.8
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 744,
+          "flag_counts": {},
+          "accepted_hours": 0,
+          "minimum": null,
+          "maximum": null
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00325_2026-11.csv": {
+      "csv": "ME00325_2026-11.csv",
+      "selection_html_sha256": "c4d7689d75cf973e0bdf5626e0480aa7ce908368bcad3356eeffd00bc6d1a0f8",
+      "selection_html": "ME00325_2026-11-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "FERRANIA",
+      "bytes": 91982,
+      "sha256": "1037c5270d6770dce23aa6b3be4c6b6ba470d5f96e06d2bb9c6240205eb0f029",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 0.0,
+          "maximum": 5.0
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 30.0,
+          "maximum": 99.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00338_2024-01.csv": {
+      "csv": "ME00338_2024-01.csv",
+      "selection_html_sha256": "50892e8ce0d354ae9fff31d81ec95a2a664983fb4b8f2e9181bb00d8d5217843",
+      "selection_html": "ME00338_2024-01-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "PATMBRMWCL": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+        "RSTORDTWC1": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "DEGO - GIRINI",
+      "bytes": 185772,
+      "sha256": "d66181ce728bc7d08da4964f80599b5b191143ae00aa570940d03b058d8c756d",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 715
+          },
+          "accepted_hours": 715,
+          "minimum": 0.0,
+          "maximum": 3.0
+        },
+        "station_pressure": {
+          "unit": "hPa",
+          "label": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 718
+          },
+          "accepted_hours": 718,
+          "minimum": 943.7,
+          "maximum": 983.1
+        },
+        "solar_irradiance": {
+          "unit": "W/m2",
+          "label": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 718
+          },
+          "accepted_hours": 718,
+          "minimum": 0.0,
+          "maximum": 468.0
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 744,
+          "flag_counts": {
+            "Sì": 718
+          },
+          "accepted_hours": 718,
+          "minimum": 24.0,
+          "maximum": 100.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    },
+    "ME00338_2026-11.csv": {
+      "csv": "ME00338_2026-11.csv",
+      "selection_html_sha256": "78e689521d7cd7c2a8053ec54d9a4ce183e43dcb4896fbbfb20904d362ddb043",
+      "selection_html": "ME00338_2026-11-form.html",
+      "available_selected_parameters": {
+        "PRECPBIWC1": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+        "PATMBRMWCL": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+        "RSTORDTWC1": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+        "UMREIGRWCO": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA"
+      },
+      "name": "DEGO - GIRINI",
+      "bytes": 186216,
+      "sha256": "b7517e3ab89337f48f0d77621215a7840d2fbb01ef539d3c0fbcf7004fa0121d",
+      "fields": {
+        "precipitation": {
+          "unit": "mm",
+          "label": "PRECIPITAZIONE - PRECIPITAZIONE CUMULATA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 719
+          },
+          "accepted_hours": 719,
+          "minimum": 0.0,
+          "maximum": 3.4
+        },
+        "station_pressure": {
+          "unit": "hPa",
+          "label": "PRESSIONE ATMOSFERICA - PRESSIONE ATMOSFERICA MEDIA ALLA STAZIONE",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 939.8,
+          "maximum": 974.8
+        },
+        "solar_irradiance": {
+          "unit": "W/m2",
+          "label": "RADIAZIONE SOLARE - RADIAZIONE SOLARE MEDIA (POTENZA)",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 0.0,
+          "maximum": 538.0
+        },
+        "relative_humidity": {
+          "unit": "%",
+          "label": "UMIDITA RELATIVA - UMIDITÀ RELATIVA MEDIA DELL'ARIA",
+          "expected_hours": 720,
+          "flag_counts": {
+            "Sì": 720
+          },
+          "accepted_hours": 720,
+          "minimum": 31.0,
+          "maximum": 100.0
+        }
+      },
+      "parameter_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo13.asp",
+      "export_form": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteoPost.asp"
+    }
+  },
+  "nights": {
+    "2024-01-01T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 86.1,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 959.18,
+            "last_minus_first": -0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.7,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 962.45,
+            "last_minus_first": -0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-02T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 61.1,
+            "maximum": 84.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 953.81,
+            "last_minus_first": -2.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 84.9,
+            "maximum": 90.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 957.12,
+            "last_minus_first": -2.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.4,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-03T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 40.6,
+            "maximum": 48.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.09,
+            "last_minus_first": 1.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 955.13,
+            "last_minus_first": 2.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.6,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-04T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.4,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 953.39,
+            "last_minus_first": -2.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 91.1,
+            "maximum": 93.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 956.5,
+            "last_minus_first": -2.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 88.7,
+            "maximum": 92.0
+          }
+        }
+      }
+    },
+    "2024-01-05T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.1,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 945.95,
+            "last_minus_first": -3.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.9,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.0,
+            "wet_hours": 5
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.4,
+            "wet_hours": 5
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 949.26,
+            "last_minus_first": -3.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-06T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 70.2,
+            "maximum": 79.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 942.84,
+            "last_minus_first": 0.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 62.7,
+            "maximum": 72.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 946.05,
+            "last_minus_first": 0.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 89.1,
+            "maximum": 99.0
+          }
+        }
+      }
+    },
+    "2024-01-07T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.6,
+            "wet_hours": 10
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 5.2,
+            "wet_hours": 8
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 950.51,
+            "last_minus_first": 2.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 90.9,
+            "maximum": 94.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 10.6,
+            "wet_hours": 10
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 8.0,
+            "wet_hours": 10
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 953.72,
+            "last_minus_first": 2.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.9,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-08T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.1,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 960.3,
+            "last_minus_first": 2.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 82.4,
+            "maximum": 85.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 963.69,
+            "last_minus_first": 2.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.8,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-09T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.83,
+            "last_minus_first": 0.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 83.0,
+            "maximum": 85.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 971.31,
+            "last_minus_first": 0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 85.9,
+            "maximum": 88.0
+          }
+        }
+      }
+    },
+    "2024-01-10T20:00:00Z": {
+      "dego_wind_class": "incomplete",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 968.29,
+            "last_minus_first": -1.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 78.7,
+            "maximum": 85.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 8
+          },
+          "station_pressure": {
+            "accepted_hours": 8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 8
+          },
+          "relative_humidity": {
+            "accepted_hours": 8
+          }
+        }
+      }
+    },
+    "2024-01-11T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.3,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 964.98,
+            "last_minus_first": -0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 968.49,
+            "last_minus_first": -0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.3,
+            "maximum": 3.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.6,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-12T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 55.9,
+            "maximum": 74.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.01,
+            "last_minus_first": -0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 970.45,
+            "last_minus_first": -0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-13T20:00:00Z": {
+      "dego_wind_class": "incomplete",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 959.21,
+            "last_minus_first": -4.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 6
+          },
+          "station_pressure": {
+            "accepted_hours": 6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 6
+          },
+          "relative_humidity": {
+            "accepted_hours": 6
+          }
+        }
+      }
+    },
+    "2024-01-14T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 91.3,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 949.03,
+            "last_minus_first": -4.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.5,
+            "maximum": 96.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.26,
+            "last_minus_first": -4.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.0,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2024-01-15T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "straddles_split",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 42.5,
+            "maximum": 57.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 947.88,
+            "last_minus_first": 3.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 950.82,
+            "last_minus_first": 3.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.2,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-16T20:00:00Z": {
+      "dego_wind_class": "incomplete",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.1,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.75,
+            "last_minus_first": -3.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 81.1,
+            "maximum": 88.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 4
+          },
+          "station_pressure": {
+            "accepted_hours": 5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 5
+          },
+          "relative_humidity": {
+            "accepted_hours": 5
+          }
+        }
+      }
+    },
+    "2024-01-17T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 3.4,
+            "wet_hours": 3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 86.8,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.6,
+            "wet_hours": 2
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 942.03,
+            "last_minus_first": -2.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.5,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.8,
+            "wet_hours": 2
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.4,
+            "wet_hours": 2
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 945.3,
+            "last_minus_first": -2.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-18T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 54.7,
+            "maximum": 68.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 944.8,
+            "last_minus_first": 2.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.4,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 948.01,
+            "last_minus_first": 2.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-19T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.5,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 964.37,
+            "last_minus_first": 7.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 77.0,
+            "maximum": 80.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.56,
+            "last_minus_first": 7.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 88.7,
+            "maximum": 92.0
+          }
+        }
+      }
+    },
+    "2024-01-20T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 13.7,
+            "maximum": 16.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 974.69,
+            "last_minus_first": 0.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 64.6,
+            "maximum": 79.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 978.27,
+            "last_minus_first": 0.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 64.5,
+            "maximum": 69.0
+          }
+        }
+      }
+    },
+    "2024-01-21T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 7
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 975.11,
+            "last_minus_first": -1.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 65.3,
+            "maximum": 69.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 978.7,
+            "last_minus_first": -1.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 67.7,
+            "maximum": 72.0
+          }
+        }
+      }
+    },
+    "2024-01-22T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 52.0,
+            "maximum": 96.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 969.0,
+            "last_minus_first": 0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 52.8,
+            "maximum": 65.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 972.3,
+            "last_minus_first": 0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 71.3,
+            "maximum": 92.0
+          }
+        }
+      }
+    },
+    "2024-01-23T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 37.2,
+            "maximum": 49.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 974.12,
+            "last_minus_first": -1.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 74.7,
+            "maximum": 83.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 977.23,
+            "last_minus_first": -1.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 86.0,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2024-01-24T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 10.5,
+            "maximum": 13.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 969.29,
+            "last_minus_first": -1.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.3,
+            "maximum": 94.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.4,
+            "wet_hours": 2
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 971.92,
+            "last_minus_first": -1.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-25T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 21.0,
+            "maximum": 29.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 968.08,
+            "last_minus_first": -0.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.9,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 971.06,
+            "last_minus_first": -0.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.2,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-26T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 39.5,
+            "maximum": 47.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 970.19,
+            "last_minus_first": 2.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.4,
+            "wet_hours": 2
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 973.12,
+            "last_minus_first": 2.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-27T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 42.5,
+            "maximum": 66.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 976.41,
+            "last_minus_first": 3.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 70.9,
+            "maximum": 95.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 979.54,
+            "last_minus_first": 4.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 71.6,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-28T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 54.9,
+            "maximum": 62.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 978.4,
+            "last_minus_first": -0.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.3,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 981.6,
+            "last_minus_first": -0.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.0,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2024-01-29T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 37.3,
+            "maximum": 57.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 977.93,
+            "last_minus_first": -0.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 90.8,
+            "maximum": 96.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 981.23,
+            "last_minus_first": -0.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 78.1,
+            "maximum": 86.0
+          }
+        }
+      }
+    },
+    "2024-01-30T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 55.3,
+            "maximum": 61.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 977.0,
+            "last_minus_first": -1.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 88.0,
+            "maximum": 95.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 980.25,
+            "last_minus_first": -1.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 68.6,
+            "maximum": 72.0
+          }
+        }
+      }
+    },
+    "2026-11-01T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 84.7,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 959.47,
+            "last_minus_first": 2.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.5,
+            "maximum": 98.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.8,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.26,
+            "last_minus_first": -0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.8,
+            "maximum": 95.0
+          }
+        }
+      }
+    },
+    "2026-11-02T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 65.7,
+            "maximum": 77.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 956.39,
+            "last_minus_first": 0.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 91.4,
+            "maximum": 95.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 88.1,
+            "maximum": 95.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 964.39,
+            "last_minus_first": -0.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 76.6,
+            "maximum": 83.0
+          }
+        }
+      }
+    },
+    "2026-11-03T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.2,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 958.51,
+            "last_minus_first": 0.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 77.5,
+            "maximum": 81.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 85.9,
+            "maximum": 98.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.2,
+            "last_minus_first": 0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 86.8,
+            "maximum": 90.0
+          }
+        }
+      }
+    },
+    "2026-11-04T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 13.6,
+            "wet_hours": 10
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 16.2,
+            "wet_hours": 10
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 963.64,
+            "last_minus_first": 0.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.5,
+            "maximum": 93.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 17.8,
+            "wet_hours": 10
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.6,
+            "maximum": 97.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 15.8,
+            "wet_hours": 10
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 972.53,
+            "last_minus_first": 0.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.9,
+            "maximum": 96.0
+          }
+        }
+      }
+    },
+    "2026-11-05T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 13.6,
+            "wet_hours": 10
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 5.8,
+            "wet_hours": 9
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 961.72,
+            "last_minus_first": -3.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.6,
+            "maximum": 94.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 6.2,
+            "wet_hours": 9
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.1,
+            "maximum": 96.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 5.4,
+            "wet_hours": 8
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 970.62,
+            "last_minus_first": -2.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.7,
+            "maximum": 96.0
+          }
+        }
+      }
+    },
+    "2026-11-06T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 959.17,
+            "last_minus_first": 0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 91.9,
+            "maximum": 95.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.7,
+            "maximum": 97.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 968.02,
+            "last_minus_first": 0.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.9,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-07T20:00:00Z": {
+      "dego_wind_class": "sustained_calm",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.7,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 962.3,
+            "last_minus_first": -0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.3,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.6,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 971.22,
+            "last_minus_first": -0.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.2,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-08T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.0,
+            "wet_hours": 5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 961.85,
+            "last_minus_first": -0.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.1,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.0,
+            "maximum": 97.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 970.78,
+            "last_minus_first": -0.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.3,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-09T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.6,
+            "wet_hours": 3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.1,
+            "maximum": 1.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.4,
+            "wet_hours": 4
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 956.36,
+            "last_minus_first": -4.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.5,
+            "maximum": 98.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.6,
+            "wet_hours": 6
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.9,
+            "maximum": 98.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.8,
+            "wet_hours": 4
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 965.27,
+            "last_minus_first": -4.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.0,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-10T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.4,
+            "wet_hours": 2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 949.64,
+            "last_minus_first": -2.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.7,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.2,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 958.29,
+            "last_minus_first": -1.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.8,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-11T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 4.6,
+            "wet_hours": 4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.4,
+            "wet_hours": 4
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 942.65,
+            "last_minus_first": -5.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.7,
+            "maximum": 98.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.0,
+            "wet_hours": 4
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.8,
+            "maximum": 98.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.8,
+            "wet_hours": 4
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 951.25,
+            "last_minus_first": -5.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.3,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-12T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 932.47,
+            "last_minus_first": 2.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.8,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.7,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.6,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 940.71,
+            "last_minus_first": 2.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.7,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-13T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.5,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.44,
+            "last_minus_first": 6.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.9,
+            "maximum": 100.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.7,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 961.24,
+            "last_minus_first": 6.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.1,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-14T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "development",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.4,
+            "wet_hours": 3
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 959.03,
+            "last_minus_first": -2.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.4,
+            "maximum": 94.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 2.2,
+            "wet_hours": 3
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 91.4,
+            "maximum": 94.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 3.0,
+            "wet_hours": 4
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.85,
+            "last_minus_first": -2.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.5,
+            "maximum": 95.0
+          }
+        }
+      }
+    },
+    "2026-11-15T20:00:00Z": {
+      "dego_wind_class": "mixed",
+      "partition": "straddles_split",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.6,
+            "wet_hours": 2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 100.0,
+            "maximum": 100.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.67,
+            "last_minus_first": -3.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.4,
+            "maximum": 98.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 961.47,
+            "last_minus_first": -3.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.7,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-16T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 71.8,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 947.93,
+            "last_minus_first": -2.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.0,
+            "maximum": 96.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 88.7,
+            "maximum": 96.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 956.74,
+            "last_minus_first": -2.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 89.0,
+            "maximum": 92.0
+          }
+        }
+      }
+    },
+    "2026-11-17T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 56.8,
+            "maximum": 73.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 938.06,
+            "last_minus_first": -4.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.9,
+            "maximum": 100.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.5,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 946.54,
+            "last_minus_first": -4.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.8,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-18T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 4.6,
+            "wet_hours": 2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 65.3,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.8,
+            "wet_hours": 2
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 938.05,
+            "last_minus_first": -4.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 82.8,
+            "maximum": 93.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 5.4,
+            "wet_hours": 2
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.8,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.6,
+            "wet_hours": 2
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 946.23,
+            "last_minus_first": -4.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.2,
+            "maximum": 2.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 81.2,
+            "maximum": 93.0
+          }
+        }
+      }
+    },
+    "2026-11-19T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 33.2,
+            "maximum": 40.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 943.46,
+            "last_minus_first": 2.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 90.7,
+            "maximum": 93.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 951.52,
+            "last_minus_first": 2.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 87.7,
+            "maximum": 94.0
+          }
+        }
+      }
+    },
+    "2026-11-20T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 32.4,
+            "maximum": 35.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.18,
+            "last_minus_first": 1.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 89.2,
+            "maximum": 94.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 960.59,
+            "last_minus_first": 1.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 69.1,
+            "maximum": 77.0
+          }
+        }
+      }
+    },
+    "2026-11-21T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 4.2,
+            "wet_hours": 5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.38,
+            "last_minus_first": -4.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.0,
+            "maximum": 96.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.8,
+            "wet_hours": 4
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 94.8,
+            "maximum": 98.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.8,
+            "wet_hours": 3
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 961.06,
+            "last_minus_first": -4.7
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 90.0,
+            "maximum": 94.0
+          }
+        }
+      }
+    },
+    "2026-11-22T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 39.3,
+            "maximum": 42.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 946.72,
+            "last_minus_first": 7.1
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.4,
+            "maximum": 100.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.7,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 954.42,
+            "last_minus_first": 5.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.1,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-23T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 60.6,
+            "maximum": 88.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 959.97,
+            "last_minus_first": 4.3
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.2,
+            "maximum": 98.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.9,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 967.27,
+            "last_minus_first": 2.8
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.7,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-24T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 8.4,
+            "wet_hours": 9
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 958.99,
+            "last_minus_first": -4.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.8,
+            "maximum": 95.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 14.2,
+            "wet_hours": 8
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.4,
+            "maximum": 97.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 12.6,
+            "wet_hours": 9
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 965.71,
+            "last_minus_first": -4.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.8,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-25T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 11.2,
+            "wet_hours": 8
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 946.3,
+            "last_minus_first": -5.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.1,
+            "maximum": 94.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 12.6,
+            "wet_hours": 8
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.2,
+            "maximum": 97.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 15.4,
+            "wet_hours": 9
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 952.89,
+            "last_minus_first": -5.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.1,
+            "maximum": 97.0
+          }
+        }
+      }
+    },
+    "2026-11-26T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 1.2,
+            "wet_hours": 4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 58.4,
+            "maximum": 75.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 950.52,
+            "last_minus_first": 2.6
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.1,
+            "maximum": 100.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.2,
+            "wet_hours": 1
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 957.03,
+            "last_minus_first": 2.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.2,
+            "maximum": 100.0
+          }
+        }
+      }
+    },
+    "2026-11-27T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 99.0,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 962.66,
+            "last_minus_first": 4.5
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 92.2,
+            "maximum": 95.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 89.3,
+            "maximum": 95.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 966.52,
+            "last_minus_first": 4.2
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 96.1,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-28T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.7,
+            "maximum": 99.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 969.53,
+            "last_minus_first": 4.4
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 98.4,
+            "maximum": 100.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 95.6,
+            "maximum": 99.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 973.7,
+            "last_minus_first": 0.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 97.1,
+            "maximum": 98.0
+          }
+        }
+      }
+    },
+    "2026-11-29T20:00:00Z": {
+      "dego_wind_class": "control",
+      "partition": "retrospective_assessment",
+      "stations": {
+        "ME00214": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 84.7,
+            "maximum": 93.0
+          }
+        },
+        "ME00288": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 970.76,
+            "last_minus_first": -0.9
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.8,
+            "maximum": 97.0
+          }
+        },
+        "ME00325": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 83.8,
+            "maximum": 93.0
+          }
+        },
+        "ME00338": {
+          "precipitation": {
+            "accepted_hours": 10,
+            "total": 0.0,
+            "wet_hours": 0
+          },
+          "station_pressure": {
+            "accepted_hours": 10,
+            "mean": 973.47,
+            "last_minus_first": -1.0
+          },
+          "solar_irradiance": {
+            "accepted_hours": 10,
+            "mean": 0.0,
+            "maximum": 0.0
+          },
+          "relative_humidity": {
+            "accepted_hours": 10,
+            "mean": 93.1,
+            "maximum": 96.0
+          }
+        }
+      }
+    }
+  }
+}

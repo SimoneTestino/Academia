@@ -47,3 +47,16 @@ After running the annual catalogue reconstruction above, run the following comma
 ```sh
 python3 external_stations.py /path/to/inputs/rqa.zip /path/to/output/annual-measurements.csv /path/to/piemonte-air-cache --acquire
 ```
+
+## Multiyear observations in Cairo, Carcare and Cengio
+
+The [ARPAL/ISPRA Dataview archive](https://opas.isprambiente.it/str_dataview_download) returned 21 station–parameter series across five sites for 1 January 2021–30 November 2026 using the hourly GMT export. These files contain 555,883 finite nonnegative measurements and 9,154 negative ones. The [monthly coverage and medians](opas-2021-2026.json) count negative values, blank cells and absent hourly rows separately. Medians use only nonnegative observations in their original units. The export does not attach a validation flag to individual rows. A separate 2024 extraction agreed row by row for the 20 comparable channels (175,680 time-labelled rows). Pass the separately downloaded 2024 directory as `--overlap-2024-cache /path/to/2024-cache` to repeat this comparison.
+
+The PM records with numerical values at Mazzucca, Bragno and Villa Sanguinetti occur exclusively at 00 GMT. At Cengio–Rio Parasacco they also occur at other hours. The integration period of each instrument must be established before comparing these observations with a model.
+
+For acquisition use Node.js with `playwright-core` available and its matching WebKit browser installed, or download the station ZIPs using the anonymous Dataview interface. The Python check reads the ZIPs offline. Use a separate source cache for each extraction period.
+
+```sh
+node acquire_opas_archive.cjs 2021-01-01 2026-11-30 /path/to/opas-multiyear-cache
+python3 opas_archive.py /path/to/opas-multiyear-cache 2021-01-01 2026-11-30 opas-2021-2026.json
+```

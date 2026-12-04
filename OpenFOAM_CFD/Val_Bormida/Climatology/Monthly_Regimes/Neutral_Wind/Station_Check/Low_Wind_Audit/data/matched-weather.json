@@ -1,0 +1,138 @@
+{
+  "question": "Does the July–December decline in recorded weak winds at Dego persist within the same measured reference wind regimes?",
+  "population": "10 July–31 December in 2023, 2024 and 2025; a separate paired UTC sample for each reference.",
+  "method": "Stratify by calendar month, six-hour UTC block, reference mean speed (<0.5, 0.5–<2, 2–<5, >=5 m/s) and wind-from quadrant centred on N/E/S/W. Pool calm reference directions. Exclude unmeasurable directions for other speeds. Apply the smallest three-year cell count as a common weight. Primary minimum five observations per year and cell; show one and ten as sensitivities.",
+  "interpretation": "Descriptive adjustment on shared reference conditions only. The sites have different exposures. Reference conditions do not establish local stability, sensor history or a causal attribution. Supported observations within a weather episode are correlated.",
+  "reference_stations": {
+    "ME00214": {
+      "source_sha256": {
+        "2023": {
+          "Dego": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+          "ME00214": "1dad7db6845a49dce318197581c7f86756678f0d05b16cb9758205c6f4147737"
+        },
+        "2024": {
+          "Dego": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+          "ME00214": "f0f19b13014cb4cac40afe7d690b7278c678981fc199c207ca57a9479f61d4b6"
+        },
+        "2025": {
+          "Dego": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+          "ME00214": "00109d3ea82cb425b40c761685bd92d545af4fdde30f2bef28c3c56d6a950b4b"
+        }
+      },
+      "all_paired_hours": {
+        "2023": 4200,
+        "2024": 4195,
+        "2025": 4114
+      },
+      "estimates": {
+        "1": {
+          "shared_cells": 176,
+          "total_reference_weight": 2602,
+          "paired_hours_in_retained_cells": {
+            "2023": 3827,
+            "2024": 3881,
+            "2025": 3965
+          },
+          "dego_standardized_fraction_below_0p5": {
+            "2023": 0.26510387061976864,
+            "2024": 0.00994071057713104,
+            "2025": 0.00812717109403741
+          }
+        },
+        "5": {
+          "shared_cells": 100,
+          "total_reference_weight": 2455,
+          "paired_hours_in_retained_cells": {
+            "2023": 3411,
+            "2024": 3441,
+            "2025": 3538
+          },
+          "dego_standardized_fraction_below_0p5": {
+            "2023": 0.26387752300272327,
+            "2024": 0.010233833912435153,
+            "2025": 0.00822382142740031
+          }
+        },
+        "10": {
+          "shared_cells": 79,
+          "total_reference_weight": 2305,
+          "paired_hours_in_retained_cells": {
+            "2023": 3206,
+            "2024": 3151,
+            "2025": 3264
+          },
+          "dego_standardized_fraction_below_0p5": {
+            "2023": 0.2610677684449797,
+            "2024": 0.00894906998539305,
+            "2025": 0.00801526936658657
+          }
+        }
+      }
+    },
+    "ME00334": {
+      "source_sha256": {
+        "2023": {
+          "Dego": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+          "ME00334": "9e8a5d0fc89f07cb2102dd00b6e0d2e240e800767fc0165a6431bb671a7808f7"
+        },
+        "2024": {
+          "Dego": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+          "ME00334": "590aa8435a82e7e7b9d7f0c54bfd7914f45407392eefe3455b9af950f0733635"
+        },
+        "2025": {
+          "Dego": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+          "ME00334": "f0d5e1f0ab8a29b4d28eda1a9104099b6ed26263949283077ba4cb6fbdb69c0b"
+        }
+      },
+      "all_paired_hours": {
+        "2023": 4197,
+        "2024": 4191,
+        "2025": 4200
+      },
+      "estimates": {
+        "1": {
+          "shared_cells": 169,
+          "total_reference_weight": 2120,
+          "paired_hours_in_retained_cells": {
+            "2023": 3015,
+            "2024": 4007,
+            "2025": 4054
+          },
+          "dego_standardized_fraction_below_0p5": {
+            "2023": 0.3079461109689823,
+            "2024": 0.01100482150428151,
+            "2025": 0.008394149260348172
+          }
+        },
+        "5": {
+          "shared_cells": 100,
+          "total_reference_weight": 1971,
+          "paired_hours_in_retained_cells": {
+            "2023": 2590,
+            "2024": 3372,
+            "2025": 3334
+          },
+          "dego_standardized_fraction_below_0p5": {
+            "2023": 0.31156078801180664,
+            "2024": 0.011329386904655913,
+            "2025": 0.008927243242992454
+          }
+        },
+        "10": {
+          "shared_cells": 66,
+          "total_reference_weight": 1746,
+          "paired_hours_in_retained_cells": {
+            "2023": 2172,
+            "2024": 2891,
+            "2025": 2783
+          },
+          "dego_standardized_fraction_below_0p5": {
+            "2023": 0.3210279365183983,
+            "2024": 0.011089595918803473,
+            "2025": 0.008565630037939339
+          }
+        }
+      }
+    }
+  }
+}
