@@ -1,0 +1,833 @@
+{
+  "scope": "Ambient chemical observations at three additional sites; rainfall availability reported separately.",
+  "definitions": "A listed channel or non-null first-level value does not establish a final validated concentration. Negative values are counted, never clipped. Daily regional indicators include daily means and maxima of rolling 8-hour averages, distinguished by source label. Annual means are indexed from annual-measurements.csv.",
+  "liguria": {
+    "S180001": {
+      "name": "Carcare",
+      "regional_id": "S180001",
+      "opas_id": "1045",
+      "area": "SUBURBANA",
+      "station_type": "TRAFFICO",
+      "displayed_parameters": [
+        "NO2",
+        "CO",
+        "SO2"
+      ],
+      "hourly": {
+        "snapshot": "1045.json",
+        "sha256": "e6d48d81e74f7621f1b9510b85e08b29a41f0515f0bf0baa67c56546bbf62a50",
+        "first_label": "2026-11-01T00:00:00",
+        "last_label": "2026-11-30T23:00:00",
+        "rows": 720,
+        "channels": {
+          "NO": {
+            "non_null_first_level_hours": 717,
+            "negative_values": 0
+          },
+          "NO2": {
+            "non_null_first_level_hours": 717,
+            "negative_values": 0
+          },
+          "NOx": {
+            "non_null_first_level_hours": 717,
+            "negative_values": 0
+          },
+          "CO": {
+            "non_null_first_level_hours": 717,
+            "negative_values": 17
+          },
+          "SO2": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "O3": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "PM10": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "PM25": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "BENZENE": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "VEL. VENTO": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          }
+        },
+        "url": "https://opas.isprambiente.it/ws/val/SV-CARCARE.json"
+      },
+      "daily": {
+        "2022": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 346,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-31",
+            "provider_validation_codes": {
+              "VR": 346
+            }
+          },
+          "Biossido di zolfo (SO2): media giornaliera": {
+            "observed_days": 349,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-31",
+            "provider_validation_codes": {
+              "VR": 349
+            }
+          },
+          "Monossido di carbonio (CO): valore massima media mobile su 8 ore": {
+            "observed_days": 347,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-31",
+            "provider_validation_codes": {
+              "VR": 347
+            }
+          }
+        },
+        "2023": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 349,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 349
+            }
+          },
+          "Biossido di zolfo (SO2): media giornaliera": {
+            "observed_days": 357,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 357
+            }
+          },
+          "Monossido di carbonio (CO): valore massima media mobile su 8 ore": {
+            "observed_days": 356,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 356
+            }
+          }
+        },
+        "2024": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 364,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 364
+            }
+          },
+          "Biossido di zolfo (SO2): media giornaliera": {
+            "observed_days": 364,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 364
+            }
+          },
+          "Monossido di carbonio (CO): valore massima media mobile su 8 ore": {
+            "observed_days": 359,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 359
+            }
+          }
+        },
+        "2025": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 358,
+            "first_day": "2025-01-01",
+            "last_day": "2025-12-29",
+            "provider_validation_codes": {
+              "VR": 358
+            }
+          },
+          "Monossido di carbonio (CO): valore massima media mobile su 8 ore": {
+            "observed_days": 349,
+            "first_day": "2025-01-01",
+            "last_day": "2025-12-29",
+            "provider_validation_codes": {
+              "VR": 349
+            }
+          }
+        },
+        "2026": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 320,
+            "first_day": "2026-01-01",
+            "last_day": "2026-11-19",
+            "provider_validation_codes": {
+              "VX": 320
+            }
+          },
+          "Monossido di carbonio (CO): valore massima media mobile su 8 ore": {
+            "observed_days": 313,
+            "first_day": "2026-01-01",
+            "last_day": "2026-11-19",
+            "provider_validation_codes": {
+              "VX": 313
+            }
+          }
+        }
+      },
+      "annual_mean_years_in_existing_catalogue": {
+        "CO": [
+          2022,
+          2023,
+          2024
+        ],
+        "NO2": [
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "sources": [
+        "https://opas.isprambiente.it/str_dataview_station/1045",
+        "https://opas.isprambiente.it/ws/rete_monitoraggio.json",
+        "https://dati.regione.liguria.it/dataset/ds-659",
+        "https://servizi.regione.liguria.it/page/welcome/QUALITA_ARIA"
+      ]
+    },
+    "S230009": {
+      "name": "Cengio–Rio Parasacco",
+      "regional_id": "S230009",
+      "opas_id": "1047",
+      "area": "RURALE",
+      "station_type": "FONDO",
+      "displayed_parameters": [
+        "NO2",
+        "O3",
+        "PM2.5",
+        "PM10"
+      ],
+      "hourly": {
+        "snapshot": "1047.json",
+        "sha256": "55d3fb5d4f898447622ead3338617c8a008a33ab76c934477893e9ef7ca4ace6",
+        "first_label": "2026-11-01T00:00:00",
+        "last_label": "2026-11-30T23:00:00",
+        "rows": 720,
+        "channels": {
+          "NO": {
+            "non_null_first_level_hours": 720,
+            "negative_values": 0
+          },
+          "NO2": {
+            "non_null_first_level_hours": 720,
+            "negative_values": 0
+          },
+          "NOx": {
+            "non_null_first_level_hours": 720,
+            "negative_values": 0
+          },
+          "CO": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "SO2": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "O3": {
+            "non_null_first_level_hours": 712,
+            "negative_values": 11
+          },
+          "PM10": {
+            "non_null_first_level_hours": 720,
+            "negative_values": 104
+          },
+          "PM25": {
+            "non_null_first_level_hours": 720,
+            "negative_values": 177
+          },
+          "BENZENE": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          },
+          "VEL. VENTO": {
+            "non_null_first_level_hours": 0,
+            "negative_values": 0
+          }
+        },
+        "url": "https://opas.isprambiente.it/ws/val/SV-PARASACCO-CENGIO.json"
+      },
+      "daily": {
+        "2022": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 361,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-31",
+            "provider_validation_codes": {
+              "VR": 361
+            }
+          },
+          "Materiale particolato (PM10):  media giornaliera": {
+            "observed_days": 348,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-30",
+            "provider_validation_codes": {
+              "VR": 348
+            }
+          },
+          "Materiale particolato fine (PM2.5): valore media giornaliera": {
+            "observed_days": 345,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-31",
+            "provider_validation_codes": {
+              "VR": 345
+            }
+          },
+          "Ozono (O3): valore massima media 8 oraria": {
+            "observed_days": 349,
+            "first_day": "2022-01-01",
+            "last_day": "2022-12-31",
+            "provider_validation_codes": {
+              "VR": 349
+            }
+          }
+        },
+        "2023": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 357,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 357
+            }
+          },
+          "Materiale particolato (PM10):  media giornaliera": {
+            "observed_days": 351,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 351
+            }
+          },
+          "Materiale particolato fine (PM2.5): valore media giornaliera": {
+            "observed_days": 344,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 344
+            }
+          },
+          "Ozono (O3): valore massima media 8 oraria": {
+            "observed_days": 345,
+            "first_day": "2023-01-01",
+            "last_day": "2023-12-31",
+            "provider_validation_codes": {
+              "VR": 345
+            }
+          }
+        },
+        "2024": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 366,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 366
+            }
+          },
+          "Materiale particolato (PM10):  media giornaliera": {
+            "observed_days": 355,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 355
+            }
+          },
+          "Materiale particolato fine (PM2.5): valore media giornaliera": {
+            "observed_days": 350,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 350
+            }
+          },
+          "Ozono (O3): valore massima media 8 oraria": {
+            "observed_days": 365,
+            "first_day": "2024-01-01",
+            "last_day": "2024-12-31",
+            "provider_validation_codes": {
+              "VR": 365
+            }
+          }
+        },
+        "2025": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 357,
+            "first_day": "2025-01-01",
+            "last_day": "2025-12-31",
+            "provider_validation_codes": {
+              "VR": 357
+            }
+          },
+          "Materiale particolato (PM10):  media giornaliera": {
+            "observed_days": 348,
+            "first_day": "2025-01-02",
+            "last_day": "2025-12-31",
+            "provider_validation_codes": {
+              "VR": 348
+            }
+          },
+          "Materiale particolato fine (PM2.5): valore media giornaliera": {
+            "observed_days": 349,
+            "first_day": "2025-01-02",
+            "last_day": "2025-12-31",
+            "provider_validation_codes": {
+              "VR": 349
+            }
+          },
+          "Ozono (O3): valore massima media 8 oraria": {
+            "observed_days": 357,
+            "first_day": "2025-01-01",
+            "last_day": "2025-12-31",
+            "provider_validation_codes": {
+              "VR": 357
+            }
+          }
+        },
+        "2026": {
+          "Biossido di azoto (NO2): valore media giornaliera": {
+            "observed_days": 313,
+            "first_day": "2026-01-01",
+            "last_day": "2026-11-19",
+            "provider_validation_codes": {
+              "VX": 313
+            }
+          },
+          "Materiale particolato (PM10):  media giornaliera": {
+            "observed_days": 308,
+            "first_day": "2026-01-01",
+            "last_day": "2026-11-19",
+            "provider_validation_codes": {
+              "VX": 308
+            }
+          },
+          "Materiale particolato fine (PM2.5): valore media giornaliera": {
+            "observed_days": 308,
+            "first_day": "2026-01-01",
+            "last_day": "2026-11-19",
+            "provider_validation_codes": {
+              "VX": 308
+            }
+          },
+          "Ozono (O3): valore massima media 8 oraria": {
+            "observed_days": 304,
+            "first_day": "2026-01-01",
+            "last_day": "2026-11-19",
+            "provider_validation_codes": {
+              "VX": 304
+            }
+          }
+        }
+      },
+      "annual_mean_years_in_existing_catalogue": {
+        "NO2": [
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "NOx": [
+          2022,
+          2023,
+          2024
+        ],
+        "O3": [
+          2022,
+          2023,
+          2024
+        ],
+        "PM10": [
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "PM2.5": [
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "sources": [
+        "https://opas.isprambiente.it/str_dataview_station/1047",
+        "https://opas.isprambiente.it/ws/rete_monitoraggio.json",
+        "https://dati.regione.liguria.it/dataset/ds-659",
+        "https://servizi.regione.liguria.it/page/welcome/QUALITA_ARIA"
+      ]
+    }
+  },
+  "piemonte": {
+    "name": "Saliceto – Moizo",
+    "eoi": "IT1519A",
+    "regional_key": "004201.800",
+    "type": "Fondo rurale",
+    "elevation_m_asl": 388,
+    "station_start": "1999-12-01",
+    "inventory_start": {
+      "NO, NO2, NOx, O3": "2000-07-01",
+      "PM10 (gravimetrico), benzo(a)pirene su PM10": "2002-01-01",
+      "benzo(a)antracene, benzo(b+j+k)fluorantene, indeno(1,2,3-cd)pirene su PM10": "2007-01-01"
+    },
+    "by_year": {
+      "2023": {
+        "sample_coverage": {
+          "PM10_GBV": {
+            "window": "calendar year",
+            "provider_status_counts": {
+              "V": 360,
+              "E": 5
+            },
+            "valid_number_records": 360,
+            "native_unit": "microgrammi / metro cubo"
+          },
+          "M3_034": {
+            "window": "calendar year",
+            "provider_status_counts": {
+              "V": 360,
+              "E": 5
+            },
+            "valid_number_records": 360,
+            "native_unit": "nanogrammi / metro cubo",
+            "distinct_valid_values_by_month": {
+              "01/2023": 1,
+              "02/2023": 1,
+              "03/2023": 1,
+              "04/2023": 1,
+              "05/2023": 1,
+              "06/2023": 1,
+              "07/2023": 1,
+              "08/2023": 1,
+              "09/2023": 1,
+              "10/2023": 1,
+              "11/2023": 1,
+              "12/2023": 1
+            }
+          },
+          "04": {
+            "window": "January 1 only",
+            "provider_status_counts": {
+              "V": 24
+            },
+            "valid_number_records": 24,
+            "native_unit": "microgrammi / metro cubo"
+          },
+          "05": {
+            "window": "January 1 only",
+            "provider_status_counts": {
+              "V": 24
+            },
+            "valid_number_records": 24,
+            "native_unit": "microgrammi / metro cubo"
+          }
+        },
+        "annual_means": [
+          {
+            "parameter": "M3_034",
+            "value": 0.7,
+            "unit": "ng/m³"
+          },
+          {
+            "parameter": "PM10_GBV",
+            "value": 20.0,
+            "unit": "µg/m³"
+          }
+        ]
+      },
+      "2024": {
+        "sample_coverage": {
+          "PM10_GBV": {
+            "window": "calendar year",
+            "provider_status_counts": {
+              "V": 364,
+              "E": 2
+            },
+            "valid_number_records": 364,
+            "native_unit": "microgrammi / metro cubo"
+          },
+          "M3_034": {
+            "window": "calendar year",
+            "provider_status_counts": {
+              "V": 364,
+              "E": 2
+            },
+            "valid_number_records": 364,
+            "native_unit": "nanogrammi / metro cubo",
+            "distinct_valid_values_by_month": {
+              "01/2024": 1,
+              "02/2024": 1,
+              "03/2024": 1,
+              "04/2024": 1,
+              "05/2024": 1,
+              "06/2024": 1,
+              "07/2024": 1,
+              "08/2024": 1,
+              "09/2024": 1,
+              "10/2024": 1,
+              "11/2024": 1,
+              "12/2024": 1
+            }
+          },
+          "04": {
+            "window": "January 1 only",
+            "provider_status_counts": {
+              "V": 24
+            },
+            "valid_number_records": 24,
+            "native_unit": "microgrammi / metro cubo"
+          },
+          "05": {
+            "window": "January 1 only",
+            "provider_status_counts": {
+              "V": 24
+            },
+            "valid_number_records": 24,
+            "native_unit": "microgrammi / metro cubo"
+          }
+        },
+        "annual_means": [
+          {
+            "parameter": "M3_034",
+            "value": 0.7,
+            "unit": "ng/m³"
+          },
+          {
+            "parameter": "PM10_GBV",
+            "value": 19.0,
+            "unit": "µg/m³"
+          }
+        ]
+      },
+      "2025": {
+        "sample_coverage": {
+          "PM10_GBV": {
+            "window": "calendar year",
+            "provider_status_counts": {
+              "V": 317,
+              "E": 48
+            },
+            "valid_number_records": 317,
+            "native_unit": "microgrammi / metro cubo"
+          },
+          "M3_034": {
+            "window": "calendar year",
+            "provider_status_counts": {
+              "V": 338,
+              "E": 27
+            },
+            "valid_number_records": 338,
+            "native_unit": "nanogrammi / metro cubo",
+            "distinct_valid_values_by_month": {
+              "01/2025": 1,
+              "02/2025": 1,
+              "03/2025": 1,
+              "04/2025": 1,
+              "05/2025": 1,
+              "06/2025": 1,
+              "07/2025": 1,
+              "08/2025": 1,
+              "09/2025": 1,
+              "10/2025": 1,
+              "11/2025": 1,
+              "12/2025": 1
+            }
+          },
+          "04": {
+            "window": "January 1 only",
+            "provider_status_counts": {
+              "V": 24
+            },
+            "valid_number_records": 24,
+            "native_unit": "microgrammi / metro cubo"
+          },
+          "05": {
+            "window": "January 1 only",
+            "provider_status_counts": {
+              "E": 24
+            },
+            "valid_number_records": 0,
+            "native_unit": "microgrammi / metro cubo"
+          }
+        },
+        "annual_means": [
+          {
+            "parameter": "M3_034",
+            "value": 0.7,
+            "unit": "ng/m³"
+          },
+          {
+            "parameter": "PM10_GBV",
+            "value": 21.0,
+            "unit": "µg/m³"
+          }
+        ]
+      }
+    },
+    "sources": [
+      "https://webgis.arpa.piemonte.it/qualita_aria_webapp/dati_anagrafici/index.php?NUMCODICE=004201-800",
+      "https://servizi.regione.piemonte.it/catalogo/qualita-dellaria-piemonte",
+      "https://www.arpa.piemonte.it/media/10087#page=25",
+      "https://www.arpa.piemonte.it/media/10087#page=55",
+      "https://www.arpa.piemonte.it/media/10087#page=116"
+    ],
+    "timing": "NO2 and O3 hourly data sampled on January 1 of each year to check cadence. Daily PM10 filter records. ARPA reports monthly BaP determination; dated portal entries can repeat that result on several valid filter days. They are not independent daily PAH assays."
+  },
+  "piemonte_source_receipts": {
+    "moizo-2023-annual.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/awws/airdbService/reports/yearly/2023/004201.800",
+      "request": null,
+      "sha256": "074078e8805957faa40f18e5cced35d0641241a03064f1f7d4467fe6387e8a2e"
+    },
+    "moizo-2023-filter.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/ariaws/rest/getRilevamenti?offset=0&limit=1000",
+      "request": {
+        "periodo_da": "01012023",
+        "periodo_a": "31122023",
+        "stazioni": [
+          {
+            "id_stazione": "004201.800",
+            "parametri": [
+              "PM10_GBV",
+              "M3_034"
+            ]
+          }
+        ],
+        "flag_validato": false,
+        "formato": "json"
+      },
+      "sha256": "e214445bc8b7bc39a9f367e54140f94b2020d49f165ba4fb7f2c535c978f736d"
+    },
+    "moizo-2023-gases-jan01.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/ariaws/rest/getRilevamenti?offset=0&limit=1000",
+      "request": {
+        "periodo_da": "01012023",
+        "periodo_a": "01012023",
+        "stazioni": [
+          {
+            "id_stazione": "004201.800",
+            "parametri": [
+              "04",
+              "05"
+            ]
+          }
+        ],
+        "flag_validato": false,
+        "formato": "json"
+      },
+      "sha256": "94406ae2c45544e4585688a560d10424f939dd9624542abc1694eaa0a0b1808b"
+    },
+    "moizo-2024-annual.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/awws/airdbService/reports/yearly/2024/004201.800",
+      "request": null,
+      "sha256": "dede8b04e50d9051a3160298b88570d1e69a050d1893145214721c8c557b9fdb"
+    },
+    "moizo-2024-filter.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/ariaws/rest/getRilevamenti?offset=0&limit=1000",
+      "request": {
+        "periodo_da": "01012024",
+        "periodo_a": "31122024",
+        "stazioni": [
+          {
+            "id_stazione": "004201.800",
+            "parametri": [
+              "PM10_GBV",
+              "M3_034"
+            ]
+          }
+        ],
+        "flag_validato": false,
+        "formato": "json"
+      },
+      "sha256": "0abf17444864bbc8b01af41c2cc0b586086b197b30640089461ba40e32215287"
+    },
+    "moizo-2024-gases-jan01.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/ariaws/rest/getRilevamenti?offset=0&limit=1000",
+      "request": {
+        "periodo_da": "01012024",
+        "periodo_a": "01012024",
+        "stazioni": [
+          {
+            "id_stazione": "004201.800",
+            "parametri": [
+              "04",
+              "05"
+            ]
+          }
+        ],
+        "flag_validato": false,
+        "formato": "json"
+      },
+      "sha256": "e9bc58f335bf7abcc858fc1c14b04ec4343fe32948950c1627dc81fe49629a45"
+    },
+    "moizo-2025-annual.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/awws/airdbService/reports/yearly/2025/004201.800",
+      "request": null,
+      "sha256": "4c4165ff1d7058a33df4839b02613862299af7b844eebe87989d9b87ecd8ea38"
+    },
+    "moizo-2025-filter.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/ariaws/rest/getRilevamenti?offset=0&limit=1000",
+      "request": {
+        "periodo_da": "01012025",
+        "periodo_a": "31122025",
+        "stazioni": [
+          {
+            "id_stazione": "004201.800",
+            "parametri": [
+              "PM10_GBV",
+              "M3_034"
+            ]
+          }
+        ],
+        "flag_validato": false,
+        "formato": "json"
+      },
+      "sha256": "74cb2f8c9914988a261c946b3da898039823beaccaf81103097cc1c3f8db6edb"
+    },
+    "moizo-2025-gases-jan01.json": {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/ariaws/rest/getRilevamenti?offset=0&limit=1000",
+      "request": {
+        "periodo_da": "01012025",
+        "periodo_a": "01012025",
+        "stazioni": [
+          {
+            "id_stazione": "004201.800",
+            "parametri": [
+              "04",
+              "05"
+            ]
+          }
+        ],
+        "flag_validato": false,
+        "formato": "json"
+      },
+      "sha256": "ab06277c279a2b3ba2b9c75a69c4ac9f213b9bcf3221e5075dd6e21ccc82e07b"
+    }
+  },
+  "rainfall": {
+    "site": "Altare, upper Bormida di Mallare basin",
+    "network": "RICREA – Contratto di Fiume, SRS",
+    "spatial_domain_km2_approx": 50,
+    "mapped_rain_field_resolution_m": 100,
+    "map_step_minutes": 1,
+    "evidence": "Installed network observed September 2025 rainfall. Public event animation for September 21–22, 2025. Continuous numerical archive, gauge coordinates and co-located pollutant or wind measurements not established by these sources.",
+    "sources": [
+      "https://interreg-marittimo.eu/documents/d/smart-twin-transition/it-marittimo-news-projects_1-pdf#page=18",
+      "https://www.cdf-liguria.net/cdf-comune-di-altare-sv/",
+      "https://www.cdf-liguria.net/wp-content/uploads/2025/11/Evento_20250921-22.mp4"
+    ]
+  }
+}

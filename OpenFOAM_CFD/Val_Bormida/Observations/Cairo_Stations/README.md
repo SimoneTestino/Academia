@@ -33,3 +33,17 @@ Station coordinates come from the [project station catalogue](../../data/process
 ## Bragno PM₁₀, 15–16 November 2026
 
 Page 4 of each Savona daily bulletin marks the Bragno daily PM₁₀ indicator unavailable. The OPAS responses retain two different numerical observations for those dates. The public chart leaves a gap for those specific values and the archived evidence retains them. No cause is given in the bulletins. To check the PDF column, date and source hashes using Poppler, run `python3 verify_bragno_bulletins.py bragno-pm10-202611.json /path/to/bulletins --fetch-bulletins`. For an offline replay, omit the download flag. The optional `--opas-snapshot` argument verifies the complete original response. [15 November bulletin, p. 4](https://www.arpal.liguria.it/contenuti_statici/bollettini_aria/report_giornaliero_SV-2026-11-15.pdf#page=4) · [16 November bulletin, p. 4](https://www.arpal.liguria.it/contenuti_statici/bollettini_aria/report_giornaliero_SV-2026-11-16.pdf#page=4)
+
+## Coverage at Carcare, Cengio, Saliceto and Altare
+
+The [external-station inventory](external-stations.json) separates observations from station equipment lists. For Carcare–Via Nazionale and Cengio–Rio Parasacco, it counts usable November 2026 OPAS hours by channel, independently retains negative values and inventories daily and annual regional indicators. The source labels distinguish daily means from daily maxima of rolling eight-hour means. Two compact frozen OPAS extracts preserve the values and validation status used in the count. The [input manifest](../../data/manifest.json) identifies the original responses, dates, source URLs and transformations.
+
+At **Saliceto–Moizo**, the air network reports 360 valid gravimetric PM₁₀ daily values in 2023, 364 in 2024 and 317 in 2025. Benzo(a)pyrene is determined monthly. Repeated entries attached to different filter dates can represent the same laboratory result. The inventory includes separate one-day January checks of hourly NO₂ and O₃; these do not establish completeness for the rest of the year. [ARPA Piemonte station record](https://webgis.arpa.piemonte.it/qualita_aria_webapp/dati_anagrafici/index.php?NUMCODICE=004201-800) · [ARPA Piemonte 2025 report, p. 116](https://www.arpa.piemonte.it/media/10087#page=116)
+
+At **Altare**, the RICREA / Contratto di Fiume network documented the rainfall event of 21–22 September 2025. Its mapped rain field covers approximately 50 km² on a 100 m grid at one-minute intervals. Availability of a continuous numerical archive, gauge coordinates or co-located wind and pollutant measurements has yet to be established. The regional layer’s historical point named ALTARE cannot currently be identified as a RICREA sensor. [Altare river agreement](https://www.cdf-liguria.net/cdf-comune-di-altare-sv/) · [Project description, p. 18](https://interreg-marittimo.eu/documents/d/smart-twin-transition/it-marittimo-news-projects_1-pdf#page=18)
+
+After running the annual catalogue reconstruction above, run the following command from this directory. The last argument enables acquisition of missing Piemonte ARIAweb extracts. For offline replay, omit it. Original Ligurian archive inputs must match the published digests.
+
+```sh
+python3 external_stations.py /path/to/inputs/rqa.zip /path/to/output/annual-measurements.csv /path/to/piemonte-air-cache --acquire
+```

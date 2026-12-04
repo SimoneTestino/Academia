@@ -1,0 +1,684 @@
+{
+  "scope": "OMIRL wind stations in the extended terrain rectangle, 7.99–8.76 E and 44.12–44.96 N, on the 2 December 2026 station layer. The terrain rectangle exceeds the solved CFD domain.",
+  "source": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/",
+  "observations": "Hourly UTC interval starts; accepted mean horizontal speeds in m/s; missing hours kept missing.",
+  "units_of_count": "Station-hours; parallel observations at different sites are counted separately.",
+  "valid_speed_station_hours": 460308,
+  "stations": {
+    "ME00338": {
+      "name": "DEGO - GIRINI",
+      "periods": {
+        "2021": {
+          "file": "ME00338_2021.csv",
+          "source_sha256": "e4372845cdd7a18c142f7907d3fdfce3bfd85755e8836e1ca7967fc2f74f31b7",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8718,
+          "calm_hours_below_0p5": 1896,
+          "moving_hours_with_direction": 6136
+        },
+        "2022": {
+          "file": "ME00338_2022.csv",
+          "source_sha256": "bdf1dec10234b50159d76860ef9a10323911d0025054e167a47f4fcbfbe5dff5",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 1886,
+          "moving_hours_with_direction": 6218
+        },
+        "2023": {
+          "file": "ME00338_2023.csv",
+          "source_sha256": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 1925,
+          "moving_hours_with_direction": 6237
+        },
+        "2024": {
+          "file": "ME00338_2024.csv",
+          "source_sha256": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8746,
+          "calm_hours_below_0p5": 1050,
+          "moving_hours_with_direction": 6951
+        },
+        "2025": {
+          "file": "ME00338_2025.csv",
+          "source_sha256": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8689,
+          "calm_hours_below_0p5": 77,
+          "moving_hours_with_direction": 7950
+        },
+        "2026_01-10": {
+          "file": "ME00338_2026_01-10.csv",
+          "source_sha256": "bdfefff95f7b4f1eb92465820183b3c92cf4e806f0e2e2edb7e0388c82d4589a",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7295,
+          "calm_hours_below_0p5": 59,
+          "moving_hours_with_direction": 6692
+        },
+        "2026_11": {
+          "file": "ME00338_2026_11.csv",
+          "source_sha256": "1e0468bddfe024cce756381608aa3b3d2916789035e8412c83d16b8332f1b378",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 7,
+          "moving_hours_with_direction": 650
+        }
+      }
+    },
+    "ME00200": {
+      "name": "COLLE DI CADIBONA",
+      "periods": {
+        "2021": {
+          "file": "ME00200_2021.csv",
+          "source_sha256": "94c37f9f1c57a270d997d7d36289ea3be140fddf47b2fa27b1b86bddb69b6a94",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8709,
+          "calm_hours_below_0p5": 62,
+          "moving_hours_with_direction": 8532
+        },
+        "2022": {
+          "file": "ME00200_2022.csv",
+          "source_sha256": "8e59e653731ba87b43c7d040af1bdeb07d1eb584104553d1b0559f5d9e49ec4a",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8632,
+          "calm_hours_below_0p5": 80,
+          "moving_hours_with_direction": 8441
+        },
+        "2023": {
+          "file": "ME00200_2023.csv",
+          "source_sha256": "a190a30763f020c8a1458b370d2f37fb4c85363ee3240b8ebdbb3c7a826166ad",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8616,
+          "calm_hours_below_0p5": 251,
+          "moving_hours_with_direction": 8200
+        },
+        "2024": {
+          "file": "ME00200_2024.csv",
+          "source_sha256": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8763,
+          "calm_hours_below_0p5": 464,
+          "moving_hours_with_direction": 8080
+        },
+        "2025": {
+          "file": "ME00200_2025.csv",
+          "source_sha256": "cedeb0af6c652dd2a6195f8db37d2c474da5a8c6bedbd2a1bff4b874c2dfff9a",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8296,
+          "calm_hours_below_0p5": 1,
+          "moving_hours_with_direction": 8185
+        },
+        "2026_01-10": {
+          "file": "ME00200_2026_01-10.csv",
+          "source_sha256": "6c28d267c48a7c161907a2fddb4cbf4e35c4bee9dfcec7e3337e6244f6849139",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7296,
+          "calm_hours_below_0p5": 2,
+          "moving_hours_with_direction": 7177
+        },
+        "2026_11": {
+          "file": "ME00200_2026_11.csv",
+          "source_sha256": "3943b8840987a68b2bf01afa3bed2a804a1ec6dfda0c47b6efd9b679123f6111",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 0,
+          "moving_hours_with_direction": 711
+        }
+      }
+    },
+    "ME00334": {
+      "name": "STELLA - BURDONE",
+      "periods": {
+        "2021": {
+          "file": "ME00334_2021.csv",
+          "source_sha256": "090838ff307d064513fd24d4a132fa94407aaa91e53a51a4f60a3309870bfad0",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 109,
+          "moving_hours_with_direction": 8538
+        },
+        "2022": {
+          "file": "ME00334_2022.csv",
+          "source_sha256": "d4a71bcc390c6d80d1ed2b6284ec71fbb8852a7b5c60bd59c144956bbcbd08eb",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 186,
+          "moving_hours_with_direction": 8422
+        },
+        "2023": {
+          "file": "ME00334_2023.csv",
+          "source_sha256": "9e8a5d0fc89f07cb2102dd00b6e0d2e240e800767fc0165a6431bb671a7808f7",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8743,
+          "calm_hours_below_0p5": 135,
+          "moving_hours_with_direction": 8471
+        },
+        "2024": {
+          "file": "ME00334_2024.csv",
+          "source_sha256": "590aa8435a82e7e7b9d7f0c54bfd7914f45407392eefe3455b9af950f0733635",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 6597,
+          "calm_hours_below_0p5": 110,
+          "moving_hours_with_direction": 6380
+        },
+        "2025": {
+          "file": "ME00334_2025.csv",
+          "source_sha256": "f0d5e1f0ab8a29b4d28eda1a9104099b6ed26263949283077ba4cb6fbdb69c0b",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8758,
+          "calm_hours_below_0p5": 16,
+          "moving_hours_with_direction": 8631
+        },
+        "2026_01-10": {
+          "file": "ME00334_2026_01-10.csv",
+          "source_sha256": "fe247659fda60cda4ca59fc1bee48ec0ba0d361cfdc0773bf16b15358e57a987",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7296,
+          "calm_hours_below_0p5": 11,
+          "moving_hours_with_direction": 7174
+        },
+        "2026_11": {
+          "file": "ME00334_2026_11.csv",
+          "source_sha256": "2ecfa6ea8b0771638cc2b2a36fb770e443e01ae19b58ffd524f95cd2acbda3ea",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 0,
+          "moving_hours_with_direction": 718
+        }
+      }
+    },
+    "ME00214": {
+      "name": "MONTE SETTEPANI",
+      "periods": {
+        "2021": {
+          "file": "ME00214_2021.csv",
+          "source_sha256": "691f85676d6435e8a95b1806d94baa37ed51a64f64440f91dc93cf9eac22c34f",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8459,
+          "calm_hours_below_0p5": 191,
+          "moving_hours_with_direction": 8180
+        },
+        "2022": {
+          "file": "ME00214_2022.csv",
+          "source_sha256": "1b3de97a12c8b7b5cf4809e1e1f7750becc1ffab73e73d90ebc413d8a6d53a76",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8755,
+          "calm_hours_below_0p5": 233,
+          "moving_hours_with_direction": 8365
+        },
+        "2023": {
+          "file": "ME00214_2023.csv",
+          "source_sha256": "1dad7db6845a49dce318197581c7f86756678f0d05b16cb9758205c6f4147737",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 365,
+          "moving_hours_with_direction": 8222
+        },
+        "2024": {
+          "file": "ME00214_2024.csv",
+          "source_sha256": "f0f19b13014cb4cac40afe7d690b7278c678981fc199c207ca57a9479f61d4b6",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8784,
+          "calm_hours_below_0p5": 309,
+          "moving_hours_with_direction": 8305
+        },
+        "2025": {
+          "file": "ME00214_2025.csv",
+          "source_sha256": "00109d3ea82cb425b40c761685bd92d545af4fdde30f2bef28c3c56d6a950b4b",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8302,
+          "calm_hours_below_0p5": 238,
+          "moving_hours_with_direction": 7943
+        },
+        "2026_01-10": {
+          "file": "ME00214_2026_01-10.csv",
+          "source_sha256": "6f66c64555da263115790cf91c465223bbc1bf7872e7aa5419de1cb245ff1f40",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 5521,
+          "calm_hours_below_0p5": 33,
+          "moving_hours_with_direction": 5383
+        },
+        "2026_11": {
+          "file": "ME00214_2026_11.csv",
+          "source_sha256": "676099cae71522fe7e3f632f2d78e1b93d61d661d123389c52f7291645880b6e",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 13,
+          "moving_hours_with_direction": 702
+        }
+      }
+    },
+    "ME00045": {
+      "name": "SAVONA - ISTITUTO NAUTICO",
+      "periods": {
+        "2021": {
+          "file": "ME00045_2021.csv",
+          "source_sha256": "41c37a37760cc99e47cf560a0bdbf09f6f72de68edd2f8f4cb81575f6aae3a55",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8683,
+          "calm_hours_below_0p5": 89,
+          "moving_hours_with_direction": 8462
+        },
+        "2022": {
+          "file": "ME00045_2022.csv",
+          "source_sha256": "3b6bd889835da96c6e79337eea90e795c016bd48b2846b9457dcc3e598d29909",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 66,
+          "moving_hours_with_direction": 8592
+        },
+        "2023": {
+          "file": "ME00045_2023.csv",
+          "source_sha256": "e696207fcaf1b44cb0bc640142c637950b4dcabfdfa4e6903ecd38df86fe4309",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 147,
+          "moving_hours_with_direction": 8458
+        },
+        "2024": {
+          "file": "ME00045_2024.csv",
+          "source_sha256": "5bfd550d8af373415fa40e0ecc480673db242505e1005707a2c48271a8c9fa1b",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8777,
+          "calm_hours_below_0p5": 127,
+          "moving_hours_with_direction": 8546
+        },
+        "2025": {
+          "file": "ME00045_2025.csv",
+          "source_sha256": "f592e8d7cb68cf5d529861c2ff70a0341167dbbe80d03ecc1915c8b04826e5ad",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8756,
+          "calm_hours_below_0p5": 0,
+          "moving_hours_with_direction": 8649
+        },
+        "2026_01-10": {
+          "file": "ME00045_2026_01-10.csv",
+          "source_sha256": "ccfd23f1b7ee1777a60506f94bc563c072ce7d96f02ab2e05c80f6b70ee2e70b",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7296,
+          "calm_hours_below_0p5": 1,
+          "moving_hours_with_direction": 7202
+        },
+        "2026_11": {
+          "file": "ME00045_2026_11.csv",
+          "source_sha256": "90c98af7776bb79e888c080b9982576f4fda8e2be625d9e731c5707915c8022f",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 0,
+          "moving_hours_with_direction": 717
+        }
+      }
+    },
+    "ME00055": {
+      "name": "CASTELLARI",
+      "periods": {
+        "2021": {
+          "file": "ME00055_2021.csv",
+          "source_sha256": "8eb425c1468fbe4c371bfde7424d4607595bb5fc561a5501afbb99bb1ccf8013",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8712,
+          "calm_hours_below_0p5": 2573,
+          "moving_hours_with_direction": 5786
+        },
+        "2022": {
+          "file": "ME00055_2022.csv",
+          "source_sha256": "966ff14a4d7d5b790b2f40e3d32b0573f9d5152dd8eba3bd5c2c8ab91a5167a3",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 3576,
+          "moving_hours_with_direction": 4900
+        },
+        "2023": {
+          "file": "ME00055_2023.csv",
+          "source_sha256": "eda021517e0ab38db20f481df6f9e184b37a104a66fffe2fb8f1f592381ef08b",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8754,
+          "calm_hours_below_0p5": 3845,
+          "moving_hours_with_direction": 4638
+        },
+        "2024": {
+          "file": "ME00055_2024.csv",
+          "source_sha256": "69713df8bdacbbb1b037591a5c6105e2afadb047dd5e53e8d3805ac8b80b6181",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8770,
+          "calm_hours_below_0p5": 2086,
+          "moving_hours_with_direction": 6217
+        },
+        "2025": {
+          "file": "ME00055_2025.csv",
+          "source_sha256": "a5c3547ffd2d4925f1211121214421321583cc77e806228ed580e8eb16e91715",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8733,
+          "calm_hours_below_0p5": 436,
+          "moving_hours_with_direction": 7476
+        },
+        "2026_01-10": {
+          "file": "ME00055_2026_01-10.csv",
+          "source_sha256": "854980488c1fe0f947991e2d4cf8d2c95c2fef66501268dbf9610c57cfe471bc",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7296,
+          "calm_hours_below_0p5": 460,
+          "moving_hours_with_direction": 5977
+        },
+        "2026_11": {
+          "file": "ME00055_2026_11.csv",
+          "source_sha256": "123fb1c4424c5d2ca5a6da06a97d672c84c9ec7f853e3a74df4da4dfeae7fe4b",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 23,
+          "moving_hours_with_direction": 623
+        }
+      }
+    },
+    "ME00199": {
+      "name": "PASSO DEL TURCHINO",
+      "periods": {
+        "2021": {
+          "file": "ME00199_2021.csv",
+          "source_sha256": "06f2db5e31f6dd9b0db90a7f9edbc76a14d6107e7b770851d19b01a3457f698c",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8719,
+          "calm_hours_below_0p5": 103,
+          "moving_hours_with_direction": 8562
+        },
+        "2022": {
+          "file": "ME00199_2022.csv",
+          "source_sha256": "e1257ddc1c51482134b89fe7738ec76bf0ad5c09e83036778726e9a986cb165b",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8750,
+          "calm_hours_below_0p5": 111,
+          "moving_hours_with_direction": 8574
+        },
+        "2023": {
+          "file": "ME00199_2023.csv",
+          "source_sha256": "f84b1f7b09f2d2e84d11e4d5ee9db8f37ba5f03b52f8c81f04f387ab81f044b2",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 266,
+          "moving_hours_with_direction": 8382
+        },
+        "2024": {
+          "file": "ME00199_2024.csv",
+          "source_sha256": "0beecc7f2f728e372efac54909b76e60322685e37008c8b156eb3af60899e8c4",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8777,
+          "calm_hours_below_0p5": 48,
+          "moving_hours_with_direction": 8648
+        },
+        "2025": {
+          "file": "ME00199_2025.csv",
+          "source_sha256": "81c1fc805645a29b0f2b1e7832121e2405b499272e14a0645634e4acd38ef5b0",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8757,
+          "calm_hours_below_0p5": 2,
+          "moving_hours_with_direction": 8685
+        },
+        "2026_01-10": {
+          "file": "ME00199_2026_01-10.csv",
+          "source_sha256": "b43c94a2fc5dc5686c557231e53a801488443bc7ae0b7ebff8d8c80e478d88ac",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7232,
+          "calm_hours_below_0p5": 19,
+          "moving_hours_with_direction": 7118
+        },
+        "2026_11": {
+          "file": "ME00199_2026_11.csv",
+          "source_sha256": "af06f2a40092f73ed51c0802dbd015b039b37679de34e76d0db87d84d86edcaa",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 660,
+          "calm_hours_below_0p5": 0,
+          "moving_hours_with_direction": 654
+        }
+      }
+    },
+    "ME00270": {
+      "name": "MARINA LOANO",
+      "periods": {
+        "2021": {
+          "file": "ME00270_2021.csv",
+          "source_sha256": "1db030cde3444fedf46f12f8d102f6e544eeb9035490fe0bef3ce65bb4155c36",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8712,
+          "calm_hours_below_0p5": 378,
+          "moving_hours_with_direction": 7883
+        },
+        "2022": {
+          "file": "ME00270_2022.csv",
+          "source_sha256": "6a19e98a30e2d5b016cb3aaec8a5a478f791825b4ba046d42813b8fbec6274dc",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 481,
+          "moving_hours_with_direction": 7872
+        },
+        "2023": {
+          "file": "ME00270_2023.csv",
+          "source_sha256": "498d524f4e517457c25de331cd98ad3bd4c120b14b5dd7c499e0228e43c60a0a",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 424,
+          "moving_hours_with_direction": 7910
+        },
+        "2024": {
+          "file": "ME00270_2024.csv",
+          "source_sha256": "98d3172281b6f41ac237bfe46624355d5c824cb2877ee73e6d1ceaa8a5149965",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8779,
+          "calm_hours_below_0p5": 305,
+          "moving_hours_with_direction": 7897
+        },
+        "2025": {
+          "file": "ME00270_2025.csv",
+          "source_sha256": "4bfd691f20e520a8394dac54af6230bc8a4552ee071a2be4b0a4aaa3e2667222",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8758,
+          "calm_hours_below_0p5": 59,
+          "moving_hours_with_direction": 8009
+        },
+        "2026_01-10": {
+          "file": "ME00270_2026_01-10.csv",
+          "source_sha256": "5cc62d39e58bf392848a6c390cbd8a0781a6c668db824f5cd0d816109e473cf6",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7296,
+          "calm_hours_below_0p5": 31,
+          "moving_hours_with_direction": 6796
+        },
+        "2026_11": {
+          "file": "ME00270_2026_11.csv",
+          "source_sha256": "2d61f28b917a33ca733adb1bbc9ebc8a43b37315051542fd9fac4b322bea5e26",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 1,
+          "moving_hours_with_direction": 674
+        }
+      }
+    },
+    "ME00310": {
+      "name": "ARENZANO-PORTO",
+      "periods": {
+        "2021": {
+          "file": "ME00310_2021.csv",
+          "source_sha256": "458e92fb6f602764f0a58052b38ad6ca350aa9d51d53ea75606e7a00acab30c6",
+          "requested_hours": 8760,
+          "first_utc": "2021-01-01T00:00Z",
+          "last_utc": "2021-12-31T23:00Z",
+          "valid_speed_hours": 8714,
+          "calm_hours_below_0p5": 73,
+          "moving_hours_with_direction": 8331
+        },
+        "2022": {
+          "file": "ME00310_2022.csv",
+          "source_sha256": "f151a660c3734540dc2784ec8251457db64d1c6a7692375cd065ccaad6975a36",
+          "requested_hours": 8760,
+          "first_utc": "2022-01-01T00:00Z",
+          "last_utc": "2022-12-31T23:00Z",
+          "valid_speed_hours": 8758,
+          "calm_hours_below_0p5": 135,
+          "moving_hours_with_direction": 8345
+        },
+        "2023": {
+          "file": "ME00310_2023.csv",
+          "source_sha256": "93f842a61798e2ae02610c1e0f723d72635ee44e61f25ddfcec771857447eb1d",
+          "requested_hours": 8760,
+          "first_utc": "2023-01-01T00:00Z",
+          "last_utc": "2023-12-31T23:00Z",
+          "valid_speed_hours": 8760,
+          "calm_hours_below_0p5": 152,
+          "moving_hours_with_direction": 8376
+        },
+        "2024": {
+          "file": "ME00310_2024.csv",
+          "source_sha256": "3ba5b652091e4547575938546a9b921bfa3eb9c33da45c79469374c45e539a6b",
+          "requested_hours": 8784,
+          "first_utc": "2024-01-01T00:00Z",
+          "last_utc": "2024-12-31T23:00Z",
+          "valid_speed_hours": 8711,
+          "calm_hours_below_0p5": 125,
+          "moving_hours_with_direction": 8192
+        },
+        "2025": {
+          "file": "ME00310_2025.csv",
+          "source_sha256": "359d79ddadc618ab3f6620624c69392b968cf8636247220e324754a710b18865",
+          "requested_hours": 8760,
+          "first_utc": "2025-01-01T00:00Z",
+          "last_utc": "2025-12-31T23:00Z",
+          "valid_speed_hours": 8758,
+          "calm_hours_below_0p5": 1,
+          "moving_hours_with_direction": 8598
+        },
+        "2026_01-10": {
+          "file": "ME00310_2026_01-10.csv",
+          "source_sha256": "eef2e84b609005583087c3be9d9c252743fe7ad06f16a383046dd2642a1a36dd",
+          "requested_hours": 7296,
+          "first_utc": "2026-01-01T00:00Z",
+          "last_utc": "2026-10-31T23:00Z",
+          "valid_speed_hours": 7295,
+          "calm_hours_below_0p5": 1,
+          "moving_hours_with_direction": 7162
+        },
+        "2026_11": {
+          "file": "ME00310_2026_11.csv",
+          "source_sha256": "4164bd95e6834231bf0840a1b67511df8e7c38e328c81dc7be169f77e69269ad",
+          "requested_hours": 720,
+          "first_utc": "2026-11-01T00:00Z",
+          "last_utc": "2026-11-30T23:00Z",
+          "valid_speed_hours": 720,
+          "calm_hours_below_0p5": 0,
+          "moving_hours_with_direction": 705
+        }
+      }
+    }
+  }
+}

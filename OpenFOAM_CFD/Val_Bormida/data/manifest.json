@@ -90,6 +90,36 @@
       "records": 79,
       "status": "unvalidated real-time observations",
       "transformation": "Only wind fields and original timestamps retained; zero speeds with null direction preserved."
+    },
+    "data/raw_data/1045.json": {
+      "sha256": "24afc0deb4229c675d815fcb53ed9aae408f984f8087cff02595e5efd0b9a253",
+      "original_response_sha256": "e6d48d81e74f7621f1b9510b85e08b29a41f0515f0bf0baa67c56546bbf62a50",
+      "station": "ARPAL OPAS 1045 SV-CARCARE",
+      "period": [
+        "2026-11-01",
+        "2026-11-30"
+      ],
+      "records": 720,
+      "source_url": "https://opas.isprambiente.it/ws/val/SV-CARCARE.json",
+      "network_url": "https://opas.isprambiente.it/ws/rete_monitoraggio.json",
+      "original_network_sha256": "d154025d25625715b995f43cf9914c0a9c4a99ed3d13235caff459b8dfcb467d",
+      "licence": "IODL 2.0",
+      "transformation": "Wind speed and nine chemical observation fields retained with original time labels, missing and signed values, and validation status. Four network metadata fields identify the station."
+    },
+    "data/raw_data/1047.json": {
+      "sha256": "c13e033306516d92c40034c20cd772147a73d643a3d36f5e91c8519b2f49f15c",
+      "original_response_sha256": "55d3fb5d4f898447622ead3338617c8a008a33ab76c934477893e9ef7ca4ace6",
+      "station": "ARPAL OPAS 1047 SV-PARASACCO-CENGIO",
+      "period": [
+        "2026-11-01",
+        "2026-11-30"
+      ],
+      "records": 720,
+      "source_url": "https://opas.isprambiente.it/ws/val/SV-PARASACCO-CENGIO.json",
+      "network_url": "https://opas.isprambiente.it/ws/rete_monitoraggio.json",
+      "original_network_sha256": "d154025d25625715b995f43cf9914c0a9c4a99ed3d13235caff459b8dfcb467d",
+      "licence": "IODL 2.0",
+      "transformation": "Wind speed and nine chemical observation fields retained with original time labels, missing and signed values, and validation status. Four network metadata fields identify the station."
     }
   }
 }

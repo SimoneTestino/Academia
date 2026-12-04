@@ -1,0 +1,773 @@
+{
+  "scope": "Nominal UTC-hour overlaps for November 2026, Ligurian hourly averages and unvalidated Piemonte wind sampled at the expiry of the hour. The sampled speed is a point reading, not an hourly mean. An all-site comparison tests co-occurrence of recorded low values at these different temporal supports.",
+  "source": "https://www.arpa.piemonte.it/rischi_naturali/document/Guida_alla_lettura_dei_dati_dati_in_tempo_reale.pdf#page=1",
+  "opas_offsets": "Subtract 0, 1 or 2 h from OPAS hour labels. 1 h assumes CET and hour start in November; 2 h assumes CET and hour end.",
+  "bergalli_alignment": "Primary: compare Bergalli sample at t+1h with the OMIRL average [t,t+1h). Sensitivity: compare the Piemonte reading at t instead.",
+  "night": "Ten consecutive hourly starts 20:00\u201305:00 UTC; both dates must lie within November. Summary covers identical UTC interval starts for all instruments.",
+  "by_bergalli_sample": {
+    "end_of_interval": {
+      "per_opas_offset": {
+        "0": {
+          "hours": 37,
+          "first_utc": "2026-11-28T21:00:00Z",
+          "last_utc": "2026-11-30T22:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 23,
+            "Mazzucca": 2
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.7,
+            "Bergalli": 0.3055555555555556,
+            "Mazzucca": 2.1
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T21:00:00Z",
+              "last_utc": "2026-11-29T04:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 1
+              },
+              "median_m_s": {
+                "Dego": 0.8,
+                "Cadibona": 7.2,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 5,
+              "first_utc": "2026-11-30T01:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 5,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.7,
+                "Cadibona": 7.8,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.9
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "1": {
+          "hours": 37,
+          "first_utc": "2026-11-28T21:00:00Z",
+          "last_utc": "2026-11-30T22:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 23,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.7,
+            "Bergalli": 0.3055555555555556,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T21:00:00Z",
+              "last_utc": "2026-11-29T04:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.8,
+                "Cadibona": 7.2,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 5,
+              "first_utc": "2026-11-30T01:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 5,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.7,
+                "Cadibona": 7.8,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.8
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "2": {
+          "hours": 36,
+          "first_utc": "2026-11-28T21:00:00Z",
+          "last_utc": "2026-11-30T21:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 22,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.65,
+            "Bergalli": 0.3472222222222222,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T21:00:00Z",
+              "last_utc": "2026-11-29T04:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.8,
+                "Cadibona": 7.2,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 5,
+              "first_utc": "2026-11-30T01:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 5,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.7,
+                "Cadibona": 7.8,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.8
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        }
+      },
+      "common_to_all_opas_offsets": {
+        "0": {
+          "hours": 36,
+          "first_utc": "2026-11-28T21:00:00Z",
+          "last_utc": "2026-11-30T21:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 22,
+            "Mazzucca": 2
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.65,
+            "Bergalli": 0.3472222222222222,
+            "Mazzucca": 2.1500000000000004
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T21:00:00Z",
+              "last_utc": "2026-11-29T04:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 1
+              },
+              "median_m_s": {
+                "Dego": 0.8,
+                "Cadibona": 7.2,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 5,
+              "first_utc": "2026-11-30T01:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 5,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.7,
+                "Cadibona": 7.8,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.9
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "1": {
+          "hours": 36,
+          "first_utc": "2026-11-28T21:00:00Z",
+          "last_utc": "2026-11-30T21:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 22,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.65,
+            "Bergalli": 0.3472222222222222,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T21:00:00Z",
+              "last_utc": "2026-11-29T04:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.8,
+                "Cadibona": 7.2,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 5,
+              "first_utc": "2026-11-30T01:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 5,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.7,
+                "Cadibona": 7.8,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.8
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "2": {
+          "hours": 36,
+          "first_utc": "2026-11-28T21:00:00Z",
+          "last_utc": "2026-11-30T21:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 22,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.65,
+            "Bergalli": 0.3472222222222222,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T21:00:00Z",
+              "last_utc": "2026-11-29T04:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.8,
+                "Cadibona": 7.2,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 5,
+              "first_utc": "2026-11-30T01:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 5,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.7,
+                "Cadibona": 7.8,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.8
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        }
+      }
+    },
+    "start_of_interval": {
+      "per_opas_offset": {
+        "0": {
+          "hours": 37,
+          "first_utc": "2026-11-28T22:00:00Z",
+          "last_utc": "2026-11-30T23:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 23,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.6,
+            "Cadibona": 7.6,
+            "Bergalli": 0.3055555555555556,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T22:00:00Z",
+              "last_utc": "2026-11-29T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.9,
+                "Cadibona": 6.9,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 4,
+              "first_utc": "2026-11-30T02:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.8500000000000001,
+                "Cadibona": 7.9,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.9
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "1": {
+          "hours": 36,
+          "first_utc": "2026-11-28T22:00:00Z",
+          "last_utc": "2026-11-30T22:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 22,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.65,
+            "Cadibona": 7.65,
+            "Bergalli": 0.3472222222222222,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T22:00:00Z",
+              "last_utc": "2026-11-29T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.9,
+                "Cadibona": 6.9,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 4,
+              "first_utc": "2026-11-30T02:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.8500000000000001,
+                "Cadibona": 7.9,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.9
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "2": {
+          "hours": 35,
+          "first_utc": "2026-11-28T22:00:00Z",
+          "last_utc": "2026-11-30T20:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 21,
+            "Mazzucca": 2
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.6,
+            "Bergalli": 0.38888888888888884,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T22:00:00Z",
+              "last_utc": "2026-11-29T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.9,
+                "Cadibona": 6.9,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.2
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 4,
+              "first_utc": "2026-11-30T02:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.8500000000000001,
+                "Cadibona": 7.9,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.75
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        }
+      },
+      "common_to_all_opas_offsets": {
+        "0": {
+          "hours": 35,
+          "first_utc": "2026-11-28T22:00:00Z",
+          "last_utc": "2026-11-30T20:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 21,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.6,
+            "Bergalli": 0.38888888888888884,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T22:00:00Z",
+              "last_utc": "2026-11-29T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.9,
+                "Cadibona": 6.9,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 4,
+              "first_utc": "2026-11-30T02:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.8500000000000001,
+                "Cadibona": 7.9,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.9
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "1": {
+          "hours": 35,
+          "first_utc": "2026-11-28T22:00:00Z",
+          "last_utc": "2026-11-30T20:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 21,
+            "Mazzucca": 3
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.6,
+            "Bergalli": 0.38888888888888884,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T22:00:00Z",
+              "last_utc": "2026-11-29T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.9,
+                "Cadibona": 6.9,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.4
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 4,
+              "first_utc": "2026-11-30T02:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.8500000000000001,
+                "Cadibona": 7.9,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.9
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        },
+        "2": {
+          "hours": 35,
+          "first_utc": "2026-11-28T22:00:00Z",
+          "last_utc": "2026-11-30T20:00:00Z",
+          "calm_hours_by_station": {
+            "Dego": 0,
+            "Cadibona": 0,
+            "Bergalli": 21,
+            "Mazzucca": 2
+          },
+          "median_m_s": {
+            "Dego": 1.7,
+            "Cadibona": 7.6,
+            "Bergalli": 0.38888888888888884,
+            "Mazzucca": 2.2
+          },
+          "all_four_below_0_5": 0,
+          "dego_and_mazzucca_below_0_5": 0,
+          "complete_10_hour_nights": 0,
+          "available_nights": [
+            {
+              "date_of_start_utc": "2026-11-28",
+              "hours": 5,
+              "first_utc": "2026-11-28T22:00:00Z",
+              "last_utc": "2026-11-29T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 2
+              },
+              "median_m_s": {
+                "Dego": 0.9,
+                "Cadibona": 6.9,
+                "Bergalli": 0.38888888888888884,
+                "Mazzucca": 1.2
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            },
+            {
+              "date_of_start_utc": "2026-11-29",
+              "hours": 4,
+              "first_utc": "2026-11-30T02:00:00Z",
+              "last_utc": "2026-11-30T05:00:00Z",
+              "calm_hours_by_station": {
+                "Dego": 0,
+                "Cadibona": 0,
+                "Bergalli": 4,
+                "Mazzucca": 0
+              },
+              "median_m_s": {
+                "Dego": 0.8500000000000001,
+                "Cadibona": 7.9,
+                "Bergalli": 0.0,
+                "Mazzucca": 1.75
+              },
+              "all_four_below_0_5": 0,
+              "dego_and_mazzucca_below_0_5": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "five_station_network": {
+    "fifth_station": "Cairo\u2013Strada Ferrere",
+    "common_november_hours_in_recovered_products": 0,
+    "complete_nights": 0,
+    "minute_series_last_station_clock": "2026-06-11T19:15:00",
+    "chart_request": "https://retemet.com/api/v3/devices/230/chart-data?startFrom=2026-11-04+18%3A17%3A13&end=2026-12-04+18%3A17%3A13&bucket=60",
+    "scope": "The preserved Cumulus minute series ends in June. The newer station chart returned no records for the displayed 4 November to 4 December 30-day window. These captures do not establish that the station made no observations in November."
+  }
+}

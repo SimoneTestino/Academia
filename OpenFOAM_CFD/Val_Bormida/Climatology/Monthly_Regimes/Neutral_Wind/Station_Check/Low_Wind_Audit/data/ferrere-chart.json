@@ -1,0 +1,11 @@
+{
+  "page": "https://retelimet.centrometeoligure.it/grafici/230",
+  "observed_at": "2026-12-04T18:17:14.088Z",
+  "control": "30 giorni",
+  "request": "https://retemet.com/api/v3/devices/230/chart-data?startFrom=2026-11-04+18%3A17%3A13&end=2026-12-04+18%3A17%3A13&bucket=60",
+  "http_status": 200,
+  "response": {
+    "result": "OK",
+    "data": []
+  }
+}

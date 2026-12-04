@@ -1,0 +1,4468 @@
+{
+  "design": {
+    "window": "10 one-hour intervals whose UTC starts run from 20:00 to 05:00 inclusive; UTC date of the start labels a night. Only windows wholly within each month.",
+    "eligibility": "All nights tabulated before use of model results. Sustained calm: at least three consecutive measured Dego hours below 0.5 m/s. Control: all 10 measured speeds >=0.5 m/s. Mixed retained separately. Missing target hour excludes classification.",
+    "partitions": "Nights starting on days 1\u201314 for development; night of the 15th spans the split and is excluded from grouped metrics. All remaining complete nights comprise retrospective assessment; prior studies have seen these dates. No model fitted here.",
+    "scoring": "Dego, Bergalli and Mombarcaro are targets. Use OPAS CET-start as primary; also report comparisons at offsets 0h and 2h. Compare direct Mazzucca with the scaled archived neutral Mazzucca vector on identical supported hours. Night-wide assessment requires support for every hour. Whole-month and day-selected earlier numbers measure different phenomena.",
+    "stratification": "Ferrania and Cairo are independent screens at lower elevations; Montenotte and Settepani are horizontally displaced screens at higher elevations. Temperature differences are spatial contrasts, not co-located vertical gradients or a measured surface heat flux.",
+    "catalogue_method": "Condition the 36 original neutral transfer functions on the observed Cadibona wind, using the published 22.5-degree sector rule and horizontal complex velocity ratios. This is a scaled reconstruction, not an hourly solve; withhold whole nights that overlap historical catalogue dates from this diagnostic.",
+    "screen_test": "Descriptive contingency between higher temperature at Montenotte than Ferrania (two surface stations 206 m apart in elevation) and the concurrent Dego calm flag. No adjustment of cutoff or fitted wind speed. A positive contrast can occur when Dego is ventilated.",
+    "piedmont": "Piemonte real-time speeds and bearings are point values sampled at the expiry of the hour. Match the reading at t+1 h to the OMIRL averaging interval [t,t+1 h). The separate four-station overlap also checks the alternative beginning-of-interval pairing.",
+    "sounding": "Cuneo\u2013Levaldigi at 44.5392 N, 7.6125 E, approximately 59 km west of Dego. Low-level temperature and wind anchor regional atmospheric context around 00 UTC; the profile does not sample the Bormida cold pool at night.",
+    "full_physics_gate": "For a time-dependent stratified field, constrain the initial and incoming wind and potential-temperature profiles and the evolving lower thermal boundary. Establish comparable elevations, timestamps and sensor heights for surface validation. Local heat-flux/temperature-profile uncertainty requires sensitivity bracketing before making a quantitative inference."
+  },
+  "sources": {
+    "OMIRL": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/",
+    "Cairo_Mazzucca": "https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json",
+    "Piedmont_realtime_support": "https://www.arpa.piemonte.it/rischi_naturali/document/Guida_alla_lettura_dei_dati_dati_in_tempo_reale.pdf#page=1",
+    "IGRA_station": "ITM00016113",
+    "IGRA_format": "https://www.ncei.noaa.gov/pub/data/igra/data/igra2-data-format.txt",
+    "IGRA_archive": "https://www.ncei.noaa.gov/pub/data/igra/data/data-por/ITM00016113-data.txt.zip",
+    "sounding_station_operator": "https://www.arpa.piemonte.it/rischi_naturali/document/guida_lettura_radiosondaggio.pdf"
+  },
+  "source_sha256": {
+    "neutral_catalogue": "911f29331c8b93f904d323787637f24d0c0dc1ac64c9c6dac3a37083fc8eb09b",
+    "OPAS_Mazzucca_original": "475c8cdc64d569724536f2115a7a033719d97ee93fdee701b758d0cdc160927f",
+    "archived_neutral_results": "e8737c518ca85b54aa25be2e220311b3390109ed3f5c5477a602cf02304a19ef",
+    "Bergalli": "e73e899d35e76c3096766926e8127b064b6b8ba268175e72406994364cd87587",
+    "Mombarcaro": "f4c1ca9dde1dee2a3826826b5e355a30d1b591233487f049e9b7bb06b534674a",
+    "ME00338_2024.csv": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+    "ME00200_2024.csv": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+    "ME00334_2024.csv": "590aa8435a82e7e7b9d7f0c54bfd7914f45407392eefe3455b9af950f0733635",
+    "ME00214_2024.csv": "f0f19b13014cb4cac40afe7d690b7278c678981fc199c207ca57a9479f61d4b6",
+    "ME00325_2024-01.csv": "9c81fa8ed99deee6e7f54ab5363a95f1675d8452207575400884695a58374283",
+    "ME00077_2024-01.csv": "a8ef53561b29ff5adff3a2b53267f4c7e816629b302a5381b94617c0d8d43f03",
+    "ME00075_2024-01.csv": "ac4e1d365e14d2b077aea74d105cc9555d53e3ab2e37fd205a218bf42fa1852a",
+    "ME00214_2024-01.csv": "6ff45a9ddb1131a488dbab2ae8ad76cef673de4e2a13d036712f5eb9e40f4a46",
+    "ITM00016113-2024-01.txt": "12d821021073a07d9ec546c1f01b76d627125a474312e616a1bd5d0917936101",
+    "ME00338_2026_11.csv": "1e0468bddfe024cce756381608aa3b3d2916789035e8412c83d16b8332f1b378",
+    "ME00200_2026_11.csv": "3943b8840987a68b2bf01afa3bed2a804a1ec6dfda0c47b6efd9b679123f6111",
+    "ME00334_2026_11.csv": "2ecfa6ea8b0771638cc2b2a36fb770e443e01ae19b58ffd524f95cd2acbda3ea",
+    "ME00214_2026_11.csv": "676099cae71522fe7e3f632f2d78e1b93d61d661d123389c52f7291645880b6e",
+    "ME00325_2026-11.csv": "85531be131e7f76631d35916fca632ad9a132d1c80641ccabc4dee3727cce7f4",
+    "ME00077_2026-11.csv": "295c7d685fbc2ca4f265eca23b09d84b4744c49a5fad751ad5bd7f9d68024845",
+    "ME00075_2026-11.csv": "b65a57f38ee0457cd594ea3cee710435365dbbeb814bd6708b03b019b6650fb7",
+    "ME00214_2026-11.csv": "d503c8572be78a08d6a8d4226b3fc906c9d84799cc5176a73679bca9bf38c936",
+    "ITM00016113-2026-11.txt": "bf8605b066495d89001ed8997a2dc48896c40982c773b31aeb3798f0f3b24ac3"
+  },
+  "months": {
+    "2024-01": {
+      "nights": [
+        {
+          "start_utc": "2024-01-01T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 8,
+          "longest_consecutive_dego_calm_hours": 7,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.36,
+          "cadibona_mean_speed_m_s": 0.24,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.68,
+            "Monte Settepani": 2.84
+          },
+          "pass_catalogue_hours_in_support": 2,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 6.7
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -2.7
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 1.9200000000000002,
+            "warmer_aloft_proxy_hours": 6,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": null
+        },
+        {
+          "start_utc": "2024-01-02T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 4,
+          "longest_consecutive_dego_calm_hours": 4,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.55,
+          "cadibona_mean_speed_m_s": 3.59,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.37,
+            "Monte Settepani": 4.34
+          },
+          "pass_catalogue_hours_in_support": 7,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.9
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 3.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.8100000000000002,
+            "warmer_aloft_proxy_hours": 7,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-03T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 13,
+            "T925_minus_surface_C": 3.6
+          }
+        },
+        {
+          "start_utc": "2024-01-03T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.97,
+          "cadibona_mean_speed_m_s": 1.28,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.78,
+            "Monte Settepani": 7.78
+          },
+          "pass_catalogue_hours_in_support": 2,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -10.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -9.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -9.2
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -2.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.2,
+            "warmer_aloft_proxy_hours": 1,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-04T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 12,
+            "T925_minus_surface_C": 11.0
+          }
+        },
+        {
+          "start_utc": "2024-01-04T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 2.02,
+          "cadibona_mean_speed_m_s": 2.07,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 7.4,
+            "Monte Settepani": 3.22
+          },
+          "pass_catalogue_hours_in_support": 4,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.2
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.6800000000000002,
+            "warmer_aloft_proxy_hours": 2,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-05T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 9,
+            "T925_minus_surface_C": 4.4
+          }
+        },
+        {
+          "start_utc": "2024-01-05T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 7,
+          "longest_consecutive_dego_calm_hours": 6,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.31,
+          "cadibona_mean_speed_m_s": 8.48,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 8.709999999999999,
+            "Monte Settepani": 6.0
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 0.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 0.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 0.4
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.7
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.4200000000000002,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-06T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 0.4
+          }
+        },
+        {
+          "start_utc": "2024-01-06T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.08,
+          "cadibona_mean_speed_m_s": 6.79,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 7.24,
+            "Monte Settepani": 9.91
+          },
+          "pass_catalogue_hours_in_support": 9,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 1.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 0.9
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.4
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -5.83,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": null
+        },
+        {
+          "start_utc": "2024-01-07T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.86,
+          "cadibona_mean_speed_m_s": 8.23,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.96,
+            "Monte Settepani": 9.06
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.6
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.4600000000000002,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-08T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -1.0
+          }
+        },
+        {
+          "start_utc": "2024-01-08T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 4,
+          "longest_consecutive_dego_calm_hours": 3,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.53,
+          "cadibona_mean_speed_m_s": 6.91,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.5,
+            "Monte Settepani": 5.44
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 1.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 0.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -3.35,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-09T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 5,
+            "T925_minus_surface_C": -0.4
+          }
+        },
+        {
+          "start_utc": "2024-01-09T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 2.2600000000000002,
+          "cadibona_mean_speed_m_s": 8.33,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 7.98,
+            "Monte Settepani": 2.87
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.8
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -2.06,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-10T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -2.4
+          }
+        },
+        {
+          "start_utc": "2024-01-10T20:00:00Z",
+          "partition": "development",
+          "observed_class": "incomplete",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 8,
+          "dego_mean_speed_m_s": null,
+          "cadibona_mean_speed_m_s": 8.39,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 8.23,
+            "Monte Settepani": 1.38
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 0.2
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 1.4
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -2.51,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": null
+        },
+        {
+          "start_utc": "2024-01-11T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 6,
+          "longest_consecutive_dego_calm_hours": 5,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.34,
+          "cadibona_mean_speed_m_s": 9.08,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.53,
+            "Monte Settepani": 4.13
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -4.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.2
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.8
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 3.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -2.44,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-12T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 6.3
+          }
+        },
+        {
+          "start_utc": "2024-01-12T20:00:00Z",
+          "partition": "development",
+          "observed_class": "mixed",
+          "dego_calm_hours": 7,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.3,
+          "cadibona_mean_speed_m_s": 7.06,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.5600000000000005,
+            "Monte Settepani": 3.39
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.7
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.12999999999999995,
+            "warmer_aloft_proxy_hours": 4,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-13T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 4.7
+          }
+        },
+        {
+          "start_utc": "2024-01-13T20:00:00Z",
+          "partition": "development",
+          "observed_class": "incomplete",
+          "dego_calm_hours": 3,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 6,
+          "dego_mean_speed_m_s": null,
+          "cadibona_mean_speed_m_s": 2.9299999999999997,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.79,
+            "Monte Settepani": 5.46
+          },
+          "pass_catalogue_hours_in_support": 8,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 7.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 0.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 3.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.4
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 3.75,
+            "warmer_aloft_proxy_hours": 8,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-14T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 12,
+            "T925_minus_surface_C": 4.3
+          }
+        },
+        {
+          "start_utc": "2024-01-14T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 8,
+          "longest_consecutive_dego_calm_hours": 4,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.24,
+          "cadibona_mean_speed_m_s": 6.95,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.2299999999999995,
+            "Monte Settepani": 3.71
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.8
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -3.0
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 3.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.62,
+            "warmer_aloft_proxy_hours": 1,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-15T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 3.7
+          }
+        },
+        {
+          "start_utc": "2024-01-15T20:00:00Z",
+          "partition": "straddles_split",
+          "observed_class": "mixed",
+          "dego_calm_hours": 3,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.65,
+          "cadibona_mean_speed_m_s": 0.12,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 1.67,
+            "Monte Settepani": 3.86
+          },
+          "pass_catalogue_hours_in_support": 0,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -4.7
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -6.2
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.77,
+            "warmer_aloft_proxy_hours": 7,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-16T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 12,
+            "T925_minus_surface_C": 10.9
+          }
+        },
+        {
+          "start_utc": "2024-01-16T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "incomplete",
+          "dego_calm_hours": 5,
+          "longest_consecutive_dego_calm_hours": 5,
+          "dego_hours": 5,
+          "dego_mean_speed_m_s": null,
+          "cadibona_mean_speed_m_s": 6.27,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.26,
+            "Monte Settepani": 2.77
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 0.4
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.0
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -2.48,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-17T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 1.7
+          }
+        },
+        {
+          "start_utc": "2024-01-17T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 5,
+          "longest_consecutive_dego_calm_hours": 3,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.47000000000000003,
+          "cadibona_mean_speed_m_s": 7.73,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.16,
+            "Monte Settepani": 3.9
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -1.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.5
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 4.4
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.44,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-18T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 5,
+            "T925_minus_surface_C": 1.4
+          }
+        },
+        {
+          "start_utc": "2024-01-18T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 3,
+          "longest_consecutive_dego_calm_hours": 3,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.72,
+          "cadibona_mean_speed_m_s": 6.55,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 3.79,
+            "Monte Settepani": 5.09
+          },
+          "pass_catalogue_hours_in_support": 9,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -1.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.1
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -4.4
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.94,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-19T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 10,
+            "T925_minus_surface_C": 5.3
+          }
+        },
+        {
+          "start_utc": "2024-01-19T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 4.85,
+          "cadibona_mean_speed_m_s": 7.43,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.57,
+            "Monte Settepani": 9.35
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -4.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.8
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -3.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.98,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-20T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 7,
+            "T925_minus_surface_C": -3.3
+          }
+        },
+        {
+          "start_utc": "2024-01-20T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "mixed",
+          "dego_calm_hours": 2,
+          "longest_consecutive_dego_calm_hours": 1,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.7,
+          "cadibona_mean_speed_m_s": 6.51,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.65,
+            "Monte Settepani": 7.43
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.1
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.7499999999999998,
+            "warmer_aloft_proxy_hours": 10,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-21T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 8,
+            "T925_minus_surface_C": 4.5
+          }
+        },
+        {
+          "start_utc": "2024-01-21T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "mixed",
+          "dego_calm_hours": 5,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.55,
+          "cadibona_mean_speed_m_s": 8.22,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.57,
+            "Monte Settepani": 2.83
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.4
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.4
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 1.71,
+            "warmer_aloft_proxy_hours": 10,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-22T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 9,
+            "T925_minus_surface_C": 7.9
+          }
+        },
+        {
+          "start_utc": "2024-01-22T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "mixed",
+          "dego_calm_hours": 3,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.78,
+          "cadibona_mean_speed_m_s": 6.21,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.56,
+            "Monte Settepani": 7.76
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -9.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -8.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -7.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 2.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.21999999999999997,
+            "warmer_aloft_proxy_hours": 4,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-23T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 15,
+            "T925_minus_surface_C": 4.9
+          }
+        },
+        {
+          "start_utc": "2024-01-23T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 6,
+          "longest_consecutive_dego_calm_hours": 3,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.36,
+          "cadibona_mean_speed_m_s": 3.49,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.18,
+            "Monte Settepani": 2.89
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 7.9
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 6.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.86,
+            "warmer_aloft_proxy_hours": 5,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-24T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 14,
+            "T925_minus_surface_C": 6.4
+          }
+        },
+        {
+          "start_utc": "2024-01-24T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "mixed",
+          "dego_calm_hours": 1,
+          "longest_consecutive_dego_calm_hours": 1,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.77,
+          "cadibona_mean_speed_m_s": 3.56,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.51,
+            "Monte Settepani": 5.1000000000000005
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 0.2
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 0.1
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.5
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.7599999999999996,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-25T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 10,
+            "T925_minus_surface_C": 18.6
+          }
+        },
+        {
+          "start_utc": "2024-01-25T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "mixed",
+          "dego_calm_hours": 2,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.65,
+          "cadibona_mean_speed_m_s": 0.0,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.58,
+            "Monte Settepani": 3.21
+          },
+          "pass_catalogue_hours_in_support": 0,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -2.8
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 3.9
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -3.48,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-26T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 11,
+            "T925_minus_surface_C": 10.4
+          }
+        },
+        {
+          "start_utc": "2024-01-26T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "mixed",
+          "dego_calm_hours": 4,
+          "longest_consecutive_dego_calm_hours": 2,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.61,
+          "cadibona_mean_speed_m_s": 4.09,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 3.06,
+            "Monte Settepani": 5.8100000000000005
+          },
+          "pass_catalogue_hours_in_support": 5,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -9.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -8.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -7.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -4.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.06,
+            "warmer_aloft_proxy_hours": 1,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-27T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 15,
+            "T925_minus_surface_C": 9.6
+          }
+        },
+        {
+          "start_utc": "2024-01-27T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 4,
+          "longest_consecutive_dego_calm_hours": 3,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.61,
+          "cadibona_mean_speed_m_s": 9.129999999999999,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.47,
+            "Monte Settepani": 4.84
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 1.2
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -4.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.039999999999999994,
+            "warmer_aloft_proxy_hours": 6,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-28T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 8,
+            "T925_minus_surface_C": 5.2
+          }
+        },
+        {
+          "start_utc": "2024-01-28T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 10,
+          "longest_consecutive_dego_calm_hours": 10,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.19,
+          "cadibona_mean_speed_m_s": 7.13,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.9799999999999995,
+            "Monte Settepani": 4.14
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.61,
+            "warmer_aloft_proxy_hours": 8,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-29T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 5,
+            "T925_minus_surface_C": 5.4
+          }
+        },
+        {
+          "start_utc": "2024-01-29T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 10,
+          "longest_consecutive_dego_calm_hours": 10,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.21,
+          "cadibona_mean_speed_m_s": 8.62,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.65,
+            "Monte Settepani": 1.36
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.0
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -2.0
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.65,
+            "warmer_aloft_proxy_hours": 9,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-30T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 9,
+            "T925_minus_surface_C": 5.3
+          }
+        },
+        {
+          "start_utc": "2024-01-30T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 9,
+          "longest_consecutive_dego_calm_hours": 7,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.26,
+          "cadibona_mean_speed_m_s": 5.61,
+          "mazzucca_mean_speed_m_s": null,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 0,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 0.68,
+            "Monte Settepani": 2.85
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -4.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.6
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 1.22,
+            "warmer_aloft_proxy_hours": 9,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2024-01-31T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 11,
+            "T925_minus_surface_C": 6.9
+          }
+        }
+      ],
+      "first_eligible_nights_by_group_with_sonde": {
+        "development": {
+          "sustained_calm": "2024-01-02T20:00:00Z",
+          "control": "2024-01-03T20:00:00Z"
+        },
+        "retrospective_assessment": {
+          "sustained_calm": "2024-01-17T20:00:00Z",
+          "control": "2024-01-19T20:00:00Z"
+        }
+      },
+      "pass_neutral_catalogue_diagnostic": {
+        "development": {
+          "paired_nightly_hours": 120,
+          "raw_pass_matched": {
+            "hours": 94,
+            "bias_m_s": 6.335106382978723,
+            "mae_m_s": 6.337234042553192,
+            "direction_hours": 43,
+            "direction_mae_deg": 76.09302325581395,
+            "calm_hits": 0,
+            "calm_misses": 37,
+            "false_calms": 0
+          },
+          "neutral_matched": {
+            "hours": 94,
+            "bias_m_s": 5.335976225964691,
+            "mae_m_s": 5.3511953956490865,
+            "direction_hours": 43,
+            "direction_mae_deg": 77.68674418604652,
+            "calm_hits": 0,
+            "calm_misses": 37,
+            "false_calms": 0
+          }
+        },
+        "straddles_split": {
+          "paired_nightly_hours": 10,
+          "raw_pass_matched": {
+            "hours": 0
+          },
+          "neutral_matched": {
+            "hours": 0
+          }
+        },
+        "retrospective_assessment": {
+          "paired_nightly_hours": 140,
+          "raw_pass_matched": {
+            "hours": 124,
+            "bias_m_s": 5.878225806451613,
+            "mae_m_s": 5.878225806451613,
+            "direction_hours": 49,
+            "direction_mae_deg": 104.79591836734694,
+            "calm_hits": 0,
+            "calm_misses": 60,
+            "false_calms": 0
+          },
+          "neutral_matched": {
+            "hours": 124,
+            "bias_m_s": 5.029986536826789,
+            "mae_m_s": 5.039358978843706,
+            "direction_hours": 49,
+            "direction_mae_deg": 105.46081632653062,
+            "calm_hits": 0,
+            "calm_misses": 60,
+            "false_calms": 0
+          }
+        }
+      },
+      "temperature_contrast_and_observed_calm": {
+        "development": {
+          "n": 120,
+          "upper_warmer_and_calm": 11,
+          "upper_warmer_and_windy": 10,
+          "upper_cooler_or_equal_and_calm": 33,
+          "upper_cooler_or_equal_and_windy": 66
+        },
+        "straddles_split": {
+          "n": 10,
+          "upper_warmer_and_calm": 3,
+          "upper_warmer_and_windy": 4,
+          "upper_cooler_or_equal_and_calm": 0,
+          "upper_cooler_or_equal_and_windy": 3
+        },
+        "retrospective_assessment": {
+          "n": 140,
+          "upper_warmer_and_calm": 40,
+          "upper_warmer_and_windy": 22,
+          "upper_cooler_or_equal_and_calm": 24,
+          "upper_cooler_or_equal_and_windy": 54
+        }
+      },
+      "observed_episode_counts": {
+        "development": {
+          "sustained_calm": 6,
+          "control": 5,
+          "incomplete": 2,
+          "mixed": 1
+        },
+        "straddles_split": {
+          "mixed": 1
+        },
+        "retrospective_assessment": {
+          "incomplete": 1,
+          "sustained_calm": 7,
+          "control": 1,
+          "mixed": 6
+        }
+      },
+      "wind_scores_by_opas_offset_hours": {
+        "0": {
+          "development": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "straddles_split": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "retrospective_assessment": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          }
+        },
+        "1": {
+          "development": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "straddles_split": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "retrospective_assessment": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          }
+        },
+        "2": {
+          "development": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "straddles_split": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "retrospective_assessment": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "2026-11": {
+      "nights": [
+        {
+          "start_utc": "2026-11-01T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.21,
+          "cadibona_mean_speed_m_s": 5.38,
+          "mazzucca_mean_speed_m_s": 0.65,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.47,
+            "Monte Settepani": 7.1
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 2,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.9
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.97,
+            "warmer_aloft_proxy_hours": 3,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-02T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 10,
+            "T925_minus_surface_C": 4.6
+          }
+        },
+        {
+          "start_utc": "2026-11-02T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.98,
+          "cadibona_mean_speed_m_s": 6.25,
+          "mazzucca_mean_speed_m_s": 0.6,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.35,
+            "Monte Settepani": 6.75
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 2,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.1
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.38,
+            "warmer_aloft_proxy_hours": 1,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-03T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 7.6
+          }
+        },
+        {
+          "start_utc": "2026-11-03T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.09,
+          "cadibona_mean_speed_m_s": 6.17,
+          "mazzucca_mean_speed_m_s": 1.24,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.71,
+            "Monte Settepani": 9.01
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 2,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 0.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 0.6
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.1
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -3.34,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-04T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 5,
+            "T925_minus_surface_C": -0.6
+          }
+        },
+        {
+          "start_utc": "2026-11-04T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.92,
+          "cadibona_mean_speed_m_s": 7.87,
+          "mazzucca_mean_speed_m_s": 1.53,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 7.02,
+            "Monte Settepani": 7.67
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 7,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.3499999999999999,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-05T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -2.6
+          }
+        },
+        {
+          "start_utc": "2026-11-05T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.4100000000000001,
+          "cadibona_mean_speed_m_s": 6.88,
+          "mazzucca_mean_speed_m_s": 1.51,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.64,
+            "Monte Settepani": 8.870000000000001
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 8,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 0.1
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 0.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.6,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-06T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": -2.2
+          }
+        },
+        {
+          "start_utc": "2026-11-06T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.79,
+          "cadibona_mean_speed_m_s": 4.89,
+          "mazzucca_mean_speed_m_s": 1.55,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.14,
+            "Monte Settepani": 7.69
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 9,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.1
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.5
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.4
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.5,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-07T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 5,
+            "T925_minus_surface_C": -2.2
+          }
+        },
+        {
+          "start_utc": "2026-11-07T20:00:00Z",
+          "partition": "development",
+          "observed_class": "sustained_calm",
+          "dego_calm_hours": 5,
+          "longest_consecutive_dego_calm_hours": 3,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.58,
+          "cadibona_mean_speed_m_s": 6.49,
+          "mazzucca_mean_speed_m_s": 0.8,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.64,
+            "Monte Settepani": 5.25
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 6,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -1.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.8
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.5
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.9100000000000001,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-08T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": -1.2
+          }
+        },
+        {
+          "start_utc": "2026-11-08T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.78,
+          "cadibona_mean_speed_m_s": 5.21,
+          "mazzucca_mean_speed_m_s": 0.87,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 3.9299999999999997,
+            "Monte Settepani": 2.21
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 10,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.9,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-09T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -2.8
+          }
+        },
+        {
+          "start_utc": "2026-11-09T20:00:00Z",
+          "partition": "development",
+          "observed_class": "mixed",
+          "dego_calm_hours": 1,
+          "longest_consecutive_dego_calm_hours": 1,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.87,
+          "cadibona_mean_speed_m_s": 7.36,
+          "mazzucca_mean_speed_m_s": 1.38,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.84,
+            "Monte Settepani": 2.56
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 10,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 3.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.58,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-10T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -2.2
+          }
+        },
+        {
+          "start_utc": "2026-11-10T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.75,
+          "cadibona_mean_speed_m_s": 5.52,
+          "mazzucca_mean_speed_m_s": 1.03,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 3.77,
+            "Monte Settepani": 2.47
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 4,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 1.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 1.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 1.8
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.86,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-11T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 7,
+            "T925_minus_surface_C": 3.2
+          }
+        },
+        {
+          "start_utc": "2026-11-11T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.92,
+          "cadibona_mean_speed_m_s": 5.87,
+          "mazzucca_mean_speed_m_s": 1.27,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.42,
+            "Monte Settepani": 3.16
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 8,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.47,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-12T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": 1.8
+          }
+        },
+        {
+          "start_utc": "2026-11-12T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.81,
+          "cadibona_mean_speed_m_s": 5.13,
+          "mazzucca_mean_speed_m_s": 0.41,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.87,
+            "Monte Settepani": 3.48
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 0.1
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.6
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 0.0
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.1099999999999999,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-13T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 8,
+            "T925_minus_surface_C": 3.6
+          }
+        },
+        {
+          "start_utc": "2026-11-13T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.5,
+          "cadibona_mean_speed_m_s": 5.8,
+          "mazzucca_mean_speed_m_s": 0.96,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.4799999999999995,
+            "Monte Settepani": 6.55
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 4,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 2.7
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 1.0
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.1
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -2.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.25,
+            "warmer_aloft_proxy_hours": 4,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-14T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 5,
+            "T925_minus_surface_C": -2.2
+          }
+        },
+        {
+          "start_utc": "2026-11-14T20:00:00Z",
+          "partition": "development",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.98,
+          "cadibona_mean_speed_m_s": 7.07,
+          "mazzucca_mean_speed_m_s": 2.11,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.52,
+            "Monte Settepani": 7.21
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 7,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.7
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.7499999999999998,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-15T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -3.2
+          }
+        },
+        {
+          "start_utc": "2026-11-15T20:00:00Z",
+          "partition": "straddles_split",
+          "observed_class": "mixed",
+          "dego_calm_hours": 1,
+          "longest_consecutive_dego_calm_hours": 1,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.9,
+          "cadibona_mean_speed_m_s": 5.84,
+          "mazzucca_mean_speed_m_s": 1.17,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.85,
+            "Monte Settepani": 4.35
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 4,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -2.1
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.0
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.9800000000000002,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-16T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 3,
+            "T925_minus_surface_C": -2.8
+          }
+        },
+        {
+          "start_utc": "2026-11-16T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.1400000000000001,
+          "cadibona_mean_speed_m_s": 4.91,
+          "mazzucca_mean_speed_m_s": 1.99,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.96,
+            "Monte Settepani": 3.27
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 4,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -4.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -4.4
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 1.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.9499999999999997,
+            "warmer_aloft_proxy_hours": 3,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-17T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 11,
+            "T925_minus_surface_C": 3.8
+          }
+        },
+        {
+          "start_utc": "2026-11-17T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.45,
+          "cadibona_mean_speed_m_s": 2.65,
+          "mazzucca_mean_speed_m_s": 0.75,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 3.05,
+            "Monte Settepani": 4.09
+          },
+          "pass_catalogue_hours_in_support": 6,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.1
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.9
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 0.2
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 2.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 1.91,
+            "warmer_aloft_proxy_hours": 9,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-18T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 11,
+            "T925_minus_surface_C": 3.4
+          }
+        },
+        {
+          "start_utc": "2026-11-18T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 2.35,
+          "cadibona_mean_speed_m_s": 3.9499999999999997,
+          "mazzucca_mean_speed_m_s": 2.13,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.2,
+            "Monte Settepani": 4.42
+          },
+          "pass_catalogue_hours_in_support": 7,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 5.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 3.1
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 6.7
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -3.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.9300000000000002,
+            "warmer_aloft_proxy_hours": 5,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-19T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 7,
+            "T925_minus_surface_C": 9.0
+          }
+        },
+        {
+          "start_utc": "2026-11-19T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.15,
+          "cadibona_mean_speed_m_s": 2.16,
+          "mazzucca_mean_speed_m_s": 1.75,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 1.9,
+            "Monte Settepani": 4.65
+          },
+          "pass_catalogue_hours_in_support": 9,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -1.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.1
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.1
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.9299999999999999,
+            "warmer_aloft_proxy_hours": 10,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-20T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 7,
+            "T925_minus_surface_C": 6.4
+          }
+        },
+        {
+          "start_utc": "2026-11-20T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.43,
+          "cadibona_mean_speed_m_s": 1.76,
+          "mazzucca_mean_speed_m_s": 1.03,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 1.65,
+            "Monte Settepani": 5.86
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.3
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.2
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.42000000000000004,
+            "warmer_aloft_proxy_hours": 7,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-21T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 9,
+            "T925_minus_surface_C": 3.0
+          }
+        },
+        {
+          "start_utc": "2026-11-21T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.12,
+          "cadibona_mean_speed_m_s": 3.14,
+          "mazzucca_mean_speed_m_s": 0.64,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.68,
+            "Monte Settepani": 2.64
+          },
+          "pass_catalogue_hours_in_support": 9,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 0,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -1.9
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.8
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -3.1
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.6
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.019999999999999928,
+            "warmer_aloft_proxy_hours": 5,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-22T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 9,
+            "T925_minus_surface_C": 3.6
+          }
+        },
+        {
+          "start_utc": "2026-11-22T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.06,
+          "cadibona_mean_speed_m_s": 6.2,
+          "mazzucca_mean_speed_m_s": 0.35,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 2.9,
+            "Monte Settepani": 7.41
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 2,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -3.1
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -2.1
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -0.99,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-23T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 13,
+            "T925_minus_surface_C": 11.0
+          }
+        },
+        {
+          "start_utc": "2026-11-23T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.96,
+          "cadibona_mean_speed_m_s": 6.74,
+          "mazzucca_mean_speed_m_s": 0.5700000000000001,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 4.06,
+            "Monte Settepani": 1.7
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 1,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 2.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 0.6
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 1.9
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -2.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": 0.56,
+            "warmer_aloft_proxy_hours": 9,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-24T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 7,
+            "T925_minus_surface_C": -0.2
+          }
+        },
+        {
+          "start_utc": "2026-11-24T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.32,
+          "cadibona_mean_speed_m_s": 7.45,
+          "mazzucca_mean_speed_m_s": 1.42,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.61,
+            "Monte Settepani": 6.2299999999999995
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 10,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -2.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -1.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -1.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.56,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-25T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 6,
+            "T925_minus_surface_C": -3.4
+          }
+        },
+        {
+          "start_utc": "2026-11-25T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 1.82,
+          "cadibona_mean_speed_m_s": 6.84,
+          "mazzucca_mean_speed_m_s": 1.72,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.85,
+            "Monte Settepani": 5.11
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 8,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -0.4
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -0.4
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -0.1
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 1.2
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.9899999999999998,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-26T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -2.0
+          }
+        },
+        {
+          "start_utc": "2026-11-26T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.82,
+          "cadibona_mean_speed_m_s": 7.19,
+          "mazzucca_mean_speed_m_s": 0.77,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 3.2199999999999998,
+            "Monte Settepani": 2.7
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 3,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -4.1
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.5
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -3.1
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": 0.9
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -3.33,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-27T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 9,
+            "T925_minus_surface_C": 6.0
+          }
+        },
+        {
+          "start_utc": "2026-11-27T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 2.37,
+          "cadibona_mean_speed_m_s": 6.23,
+          "mazzucca_mean_speed_m_s": 1.83,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 0,
+            "Mombarcaro": 0,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 5.26,
+            "Monte Settepani": 10.87
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 4,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 1.6
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 2.3
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 1.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.1
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.81,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-28T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 4,
+            "T925_minus_surface_C": -1.4
+          }
+        },
+        {
+          "start_utc": "2026-11-28T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.87,
+          "cadibona_mean_speed_m_s": 7.51,
+          "mazzucca_mean_speed_m_s": 1.07,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 5,
+            "Mombarcaro": 9,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 7.6899999999999995,
+            "Monte Settepani": 8.68
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 1,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": -3.5
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": -4.2
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": -3.3
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.8
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -1.3699999999999999,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": {
+            "nominal_utc": "2026-11-29T00:00:00Z",
+            "release_hhmm_utc": "2315",
+            "sampled_low_levels": 7,
+            "T925_minus_surface_C": -2.6
+          }
+        },
+        {
+          "start_utc": "2026-11-29T20:00:00Z",
+          "partition": "retrospective_assessment",
+          "observed_class": "control",
+          "dego_calm_hours": 0,
+          "longest_consecutive_dego_calm_hours": 0,
+          "dego_hours": 10,
+          "dego_mean_speed_m_s": 0.87,
+          "cadibona_mean_speed_m_s": 7.6,
+          "mazzucca_mean_speed_m_s": 1.71,
+          "cadibona_hours": 10,
+          "mazzucca_hours": 10,
+          "independent_wind_hours": {
+            "Bergalli": 5,
+            "Mombarcaro": 10,
+            "Stella\u2013Burdone": 10,
+            "Monte Settepani": 10
+          },
+          "regional_screen_wind_m_s": {
+            "Stella\u2013Burdone": 6.38,
+            "Monte Settepani": 9.98
+          },
+          "pass_catalogue_hours_in_support": 10,
+          "overlaps_catalogue_date": false,
+          "supported_neutral_hours": 8,
+          "screen_temperatures": {
+            "Ferrania": {
+              "hours": 10,
+              "end_minus_start_C": 2.0
+            },
+            "Cairo": {
+              "hours": 10,
+              "end_minus_start_C": 1.6
+            },
+            "Montenotte": {
+              "hours": 10,
+              "end_minus_start_C": 2.9
+            },
+            "Settepani": {
+              "hours": 10,
+              "end_minus_start_C": -0.3
+            }
+          },
+          "montenotte_minus_ferrania": {
+            "mean_C": -2.45,
+            "warmer_aloft_proxy_hours": 0,
+            "paired_hours": 10
+          },
+          "cuneo_midnight_sounding": null
+        }
+      ],
+      "first_eligible_nights_by_group_with_sonde": {
+        "development": {
+          "sustained_calm": "2026-11-07T20:00:00Z",
+          "control": "2026-11-01T20:00:00Z"
+        },
+        "retrospective_assessment": {
+          "sustained_calm": null,
+          "control": "2026-11-16T20:00:00Z"
+        }
+      },
+      "pass_neutral_catalogue_diagnostic": {
+        "development": {
+          "paired_nightly_hours": 140,
+          "raw_pass_matched": {
+            "hours": 140,
+            "bias_m_s": 4.95,
+            "mae_m_s": 4.95,
+            "direction_hours": 112,
+            "direction_mae_deg": 85.66964285714286,
+            "calm_hits": 0,
+            "calm_misses": 6,
+            "false_calms": 0
+          },
+          "neutral_matched": {
+            "hours": 140,
+            "bias_m_s": 4.130407039770921,
+            "mae_m_s": 4.130407039770921,
+            "direction_hours": 112,
+            "direction_mae_deg": 86.95125000000002,
+            "calm_hits": 0,
+            "calm_misses": 6,
+            "false_calms": 0
+          }
+        },
+        "straddles_split": {
+          "paired_nightly_hours": 10,
+          "raw_pass_matched": {
+            "hours": 10,
+            "bias_m_s": 4.9399999999999995,
+            "mae_m_s": 4.9399999999999995,
+            "direction_hours": 9,
+            "direction_mae_deg": 148.66666666666666,
+            "calm_hits": 0,
+            "calm_misses": 1,
+            "false_calms": 0
+          },
+          "neutral_matched": {
+            "hours": 10,
+            "bias_m_s": 4.198166003931089,
+            "mae_m_s": 4.198166003931089,
+            "direction_hours": 9,
+            "direction_mae_deg": 149.3488888888889,
+            "calm_hits": 0,
+            "calm_misses": 1,
+            "false_calms": 0
+          }
+        },
+        "retrospective_assessment": {
+          "paired_nightly_hours": 140,
+          "raw_pass_matched": {
+            "hours": 131,
+            "bias_m_s": 4.190076335877863,
+            "mae_m_s": 4.238931297709923,
+            "direction_hours": 119,
+            "direction_mae_deg": 98.40336134453781,
+            "calm_hits": 0,
+            "calm_misses": 0,
+            "false_calms": 0
+          },
+          "neutral_matched": {
+            "hours": 131,
+            "bias_m_s": 3.5419624086387858,
+            "mae_m_s": 3.607472797203193,
+            "direction_hours": 119,
+            "direction_mae_deg": 98.68466634654548,
+            "calm_hits": 0,
+            "calm_misses": 0,
+            "false_calms": 0
+          }
+        }
+      },
+      "temperature_contrast_and_observed_calm": {
+        "development": {
+          "n": 140,
+          "upper_warmer_and_calm": 0,
+          "upper_warmer_and_windy": 8,
+          "upper_cooler_or_equal_and_calm": 6,
+          "upper_cooler_or_equal_and_windy": 126
+        },
+        "straddles_split": {
+          "n": 10,
+          "upper_warmer_and_calm": 0,
+          "upper_warmer_and_windy": 0,
+          "upper_cooler_or_equal_and_calm": 1,
+          "upper_cooler_or_equal_and_windy": 9
+        },
+        "retrospective_assessment": {
+          "n": 140,
+          "upper_warmer_and_calm": 0,
+          "upper_warmer_and_windy": 48,
+          "upper_cooler_or_equal_and_calm": 0,
+          "upper_cooler_or_equal_and_windy": 92
+        }
+      },
+      "observed_episode_counts": {
+        "development": {
+          "control": 12,
+          "sustained_calm": 1,
+          "mixed": 1
+        },
+        "straddles_split": {
+          "mixed": 1
+        },
+        "retrospective_assessment": {
+          "control": 14
+        }
+      },
+      "wind_scores_by_opas_offset_hours": {
+        "0": {
+          "development": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 140,
+                "bias_m_s": -0.07642857142857143,
+                "mae_m_s": 0.4392857142857143,
+                "direction_hours": 97,
+                "direction_mae_deg": 63.47113402061856,
+                "calm_hits": 0,
+                "calm_misses": 6,
+                "false_calms": 19
+              },
+              "mazzucca_matched": {
+                "hours": 81,
+                "bias_m_s": -0.009876543209876541,
+                "mae_m_s": 0.40987654320987654,
+                "direction_hours": 66,
+                "direction_mae_deg": 58.63333333333333,
+                "calm_hits": 0,
+                "calm_misses": 4,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 81,
+                "bias_m_s": -0.10447517311323304,
+                "mae_m_s": 0.4056920455483913,
+                "direction_hours": 66,
+                "direction_mae_deg": 62.96924954878339,
+                "calm_hits": 0,
+                "calm_misses": 4,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "straddles_split": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 10,
+                "bias_m_s": 0.3,
+                "mae_m_s": 0.34,
+                "direction_hours": 9,
+                "direction_mae_deg": 110.7,
+                "calm_hits": 0,
+                "calm_misses": 1,
+                "false_calms": 0
+              },
+              "mazzucca_matched": {
+                "hours": 4,
+                "bias_m_s": 0.45,
+                "mae_m_s": 0.45,
+                "direction_hours": 3,
+                "direction_mae_deg": 151.3,
+                "calm_hits": 0,
+                "calm_misses": 1,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 4,
+                "bias_m_s": 0.34887651439862816,
+                "mae_m_s": 0.34887651439862816,
+                "direction_hours": 3,
+                "direction_mae_deg": 166.246162827679,
+                "calm_hits": 0,
+                "calm_misses": 1,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "retrospective_assessment": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 140,
+                "bias_m_s": -0.03428571428571429,
+                "mae_m_s": 0.71,
+                "direction_hours": 100,
+                "direction_mae_deg": 75.06,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 29
+              },
+              "mazzucca_matched": {
+                "hours": 41,
+                "bias_m_s": 0.32195121951219513,
+                "mae_m_s": 0.624390243902439,
+                "direction_hours": 36,
+                "direction_mae_deg": 62.22222222222222,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 41,
+                "bias_m_s": 0.1974199505433635,
+                "mae_m_s": 0.5657161760905726,
+                "direction_hours": 36,
+                "direction_mae_deg": 67.19316538700411,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 10,
+                "bias_m_s": 1.3605555555555555,
+                "mae_m_s": 1.3616666666666666,
+                "direction_hours": 1,
+                "direction_mae_deg": 114.60000000000002,
+                "calm_hits": 1,
+                "calm_misses": 8,
+                "false_calms": 0
+              },
+              "mazzucca_matched": {
+                "hours": 5,
+                "bias_m_s": 1.8588888888888888,
+                "mae_m_s": 1.8588888888888888,
+                "direction_hours": 0,
+                "direction_mae_deg": null,
+                "calm_hits": 0,
+                "calm_misses": 5,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 5,
+                "bias_m_s": 1.6794318599563993,
+                "mae_m_s": 1.6794318599563993,
+                "direction_hours": 0,
+                "direction_mae_deg": null,
+                "calm_hits": 0,
+                "calm_misses": 5,
+                "false_calms": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 19,
+                "bias_m_s": -1.8625730994152045,
+                "mae_m_s": 1.8625730994152045,
+                "direction_hours": 17,
+                "direction_mae_deg": 19.58823529411765,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 2
+              },
+              "mazzucca_matched": {
+                "hours": 9,
+                "bias_m_s": -1.8962962962962964,
+                "mae_m_s": 1.8962962962962964,
+                "direction_hours": 9,
+                "direction_mae_deg": 11.666666666666673,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 9,
+                "bias_m_s": -1.6272219921626734,
+                "mae_m_s": 1.6272219921626734,
+                "direction_hours": 9,
+                "direction_mae_deg": 21.778957669369284,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            }
+          }
+        },
+        "1": {
+          "development": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 140,
+                "bias_m_s": -0.04857142857142857,
+                "mae_m_s": 0.4342857142857143,
+                "direction_hours": 96,
+                "direction_mae_deg": 63.155208333333334,
+                "calm_hits": 0,
+                "calm_misses": 6,
+                "false_calms": 19
+              },
+              "mazzucca_matched": {
+                "hours": 79,
+                "bias_m_s": 0.04683544303797469,
+                "mae_m_s": 0.3683544303797468,
+                "direction_hours": 65,
+                "direction_mae_deg": 55.82923076923077,
+                "calm_hits": 0,
+                "calm_misses": 4,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 79,
+                "bias_m_s": -0.0501580888882516,
+                "mae_m_s": 0.36831470862313953,
+                "direction_hours": 65,
+                "direction_mae_deg": 58.780846227239884,
+                "calm_hits": 0,
+                "calm_misses": 4,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "straddles_split": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 10,
+                "bias_m_s": 0.27,
+                "mae_m_s": 0.41,
+                "direction_hours": 9,
+                "direction_mae_deg": 112.06666666666666,
+                "calm_hits": 0,
+                "calm_misses": 1,
+                "false_calms": 0
+              },
+              "mazzucca_matched": {
+                "hours": 4,
+                "bias_m_s": 0.375,
+                "mae_m_s": 0.375,
+                "direction_hours": 4,
+                "direction_mae_deg": 108.4,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 4,
+                "bias_m_s": 0.27387651439862815,
+                "mae_m_s": 0.27387651439862815,
+                "direction_hours": 4,
+                "direction_mae_deg": 126.73848848303703,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "retrospective_assessment": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 140,
+                "bias_m_s": -0.07142857142857144,
+                "mae_m_s": 0.6685714285714286,
+                "direction_hours": 97,
+                "direction_mae_deg": 69.5360824742268,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 32
+              },
+              "mazzucca_matched": {
+                "hours": 41,
+                "bias_m_s": 0.24878048780487805,
+                "mae_m_s": 0.5609756097560976,
+                "direction_hours": 38,
+                "direction_mae_deg": 69.81052631578947,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 41,
+                "bias_m_s": 0.1279721267274913,
+                "mae_m_s": 0.526834465506158,
+                "direction_hours": 38,
+                "direction_mae_deg": 73.70810283853412,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 10,
+                "bias_m_s": 1.2205555555555556,
+                "mae_m_s": 1.2794444444444444,
+                "direction_hours": 1,
+                "direction_mae_deg": 117.30000000000001,
+                "calm_hits": 2,
+                "calm_misses": 7,
+                "false_calms": 0
+              },
+              "mazzucca_matched": {
+                "hours": 6,
+                "bias_m_s": 1.7314814814814814,
+                "mae_m_s": 1.7314814814814814,
+                "direction_hours": 0,
+                "direction_mae_deg": null,
+                "calm_hits": 0,
+                "calm_misses": 6,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 6,
+                "bias_m_s": 1.5601249434383058,
+                "mae_m_s": 1.5601249434383058,
+                "direction_hours": 0,
+                "direction_mae_deg": null,
+                "calm_hits": 0,
+                "calm_misses": 6,
+                "false_calms": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 19,
+                "bias_m_s": -1.92046783625731,
+                "mae_m_s": 1.92046783625731,
+                "direction_hours": 16,
+                "direction_mae_deg": 20.80625000000001,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 3
+              },
+              "mazzucca_matched": {
+                "hours": 9,
+                "bias_m_s": -1.864814814814815,
+                "mae_m_s": 1.864814814814815,
+                "direction_hours": 9,
+                "direction_mae_deg": 12.233333333333348,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 9,
+                "bias_m_s": -1.5922908401153764,
+                "mae_m_s": 1.5922908401153764,
+                "direction_hours": 9,
+                "direction_mae_deg": 25.667846558258173,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            }
+          }
+        },
+        "2": {
+          "development": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 140,
+                "bias_m_s": -0.005714285714285711,
+                "mae_m_s": 0.42857142857142855,
+                "direction_hours": 97,
+                "direction_mae_deg": 61.97216494845361,
+                "calm_hits": 0,
+                "calm_misses": 6,
+                "false_calms": 18
+              },
+              "mazzucca_matched": {
+                "hours": 81,
+                "bias_m_s": 0.08271604938271605,
+                "mae_m_s": 0.39382716049382716,
+                "direction_hours": 67,
+                "direction_mae_deg": 51.04029850746269,
+                "calm_hits": 0,
+                "calm_misses": 5,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 81,
+                "bias_m_s": -0.018195437297059653,
+                "mae_m_s": 0.37520736567755575,
+                "direction_hours": 67,
+                "direction_mae_deg": 54.436298234875615,
+                "calm_hits": 0,
+                "calm_misses": 5,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "straddles_split": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 10,
+                "bias_m_s": 0.27999999999999997,
+                "mae_m_s": 0.5,
+                "direction_hours": 9,
+                "direction_mae_deg": 111.53333333333333,
+                "calm_hits": 0,
+                "calm_misses": 1,
+                "false_calms": 0
+              },
+              "mazzucca_matched": {
+                "hours": 4,
+                "bias_m_s": 0.42500000000000004,
+                "mae_m_s": 0.42500000000000004,
+                "direction_hours": 4,
+                "direction_mae_deg": 122.4,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 4,
+                "bias_m_s": 0.3238765143986282,
+                "mae_m_s": 0.3238765143986282,
+                "direction_hours": 4,
+                "direction_mae_deg": 139.36924424151852,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 0
+              },
+              "mazzucca_matched": {
+                "hours": 0
+              },
+              "neutral_matched": {
+                "hours": 0
+              }
+            }
+          },
+          "retrospective_assessment": {
+            "Dego": {
+              "mazzucca_all_measured": {
+                "hours": 140,
+                "bias_m_s": -0.105,
+                "mae_m_s": 0.6621428571428571,
+                "direction_hours": 95,
+                "direction_mae_deg": 66.34842105263158,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 34
+              },
+              "mazzucca_matched": {
+                "hours": 40,
+                "bias_m_s": 0.155,
+                "mae_m_s": 0.505,
+                "direction_hours": 36,
+                "direction_mae_deg": 60.46388888888889,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 40,
+                "bias_m_s": 0.037086199808211644,
+                "mae_m_s": 0.4957631961177462,
+                "direction_hours": 36,
+                "direction_mae_deg": 66.914108551786,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            },
+            "Bergalli": {
+              "mazzucca_all_measured": {
+                "hours": 10,
+                "bias_m_s": 1.1905555555555556,
+                "mae_m_s": 1.2894444444444444,
+                "direction_hours": 1,
+                "direction_mae_deg": 109.80000000000001,
+                "calm_hits": 2,
+                "calm_misses": 7,
+                "false_calms": 0
+              },
+              "mazzucca_matched": {
+                "hours": 5,
+                "bias_m_s": 1.8188888888888888,
+                "mae_m_s": 1.8188888888888888,
+                "direction_hours": 0,
+                "direction_mae_deg": null,
+                "calm_hits": 0,
+                "calm_misses": 5,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 5,
+                "bias_m_s": 1.6431705480591596,
+                "mae_m_s": 1.6431705480591596,
+                "direction_hours": 0,
+                "direction_mae_deg": null,
+                "calm_hits": 0,
+                "calm_misses": 5,
+                "false_calms": 0
+              }
+            },
+            "Mombarcaro": {
+              "mazzucca_all_measured": {
+                "hours": 19,
+                "bias_m_s": -1.9783625730994152,
+                "mae_m_s": 1.9783625730994152,
+                "direction_hours": 15,
+                "direction_mae_deg": 19.15333333333334,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 4
+              },
+              "mazzucca_matched": {
+                "hours": 9,
+                "bias_m_s": -1.7623456790123457,
+                "mae_m_s": 1.7623456790123457,
+                "direction_hours": 9,
+                "direction_mae_deg": 12.811111111111119,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              },
+              "neutral_matched": {
+                "hours": 9,
+                "bias_m_s": -1.4863720337470916,
+                "mae_m_s": 1.4863720337470916,
+                "direction_hours": 9,
+                "direction_mae_deg": 25.556735447147062,
+                "calm_hits": 0,
+                "calm_misses": 0,
+                "false_calms": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

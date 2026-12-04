@@ -1,0 +1,641 @@
+{
+  "station": {
+    "location": "CairoMontenotte - Strada Ferrere",
+    "latitude": "N 44° 24' 45\"",
+    "longitude": "E 08° 15' 04\"",
+    "altitude": "357 m",
+    "stationtype": "Davis Vantage Vue",
+    "version": "3.24.2",
+    "date": "11/06/2026",
+    "time": "19:15 on 11 giugno 2026",
+    "rollovertime": "midnight",
+    "recordsbegandateISO": "2023-03-26"
+  },
+  "units": {
+    "wind": {
+      "units": "km/h",
+      "decimals": 1,
+      "rununits": "km"
+    },
+    "rain": {
+      "units": "mm",
+      "decimals": 1
+    },
+    "temp": {
+      "units": "C",
+      "decimals": 1
+    },
+    "press": {
+      "units": "hPa",
+      "decimals": 1
+    },
+    "hum": {
+      "decimals": 0
+    }
+  },
+  "source_files": {
+    "websitedata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/websitedata.json",
+      "sha256": "828bc83bd69904bb531078c3eb0bea3a88a572a322a8c4eb897b1844eac4edbb",
+      "bytes": 18702
+    },
+    "graphconfig": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/graphconfig.json",
+      "sha256": "b690f7c8cf2b9b63bd586dfa0667610a8199b95113ff8a3f835537e619cfa957",
+      "bytes": 2794
+    },
+    "winddata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/winddata.json",
+      "sha256": "e1ab0fb42f2ad98ab6425d596fbe2504be209bfd6b414762e6c92a84156d0880",
+      "bytes": 173864
+    },
+    "wdirdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/wdirdata.json",
+      "sha256": "5e0a04b8115d8ef334993bdf004aa788e75b0f8eb42e73630a4665aa6c8f3d28",
+      "bytes": 169191
+    },
+    "tempdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/tempdata.json",
+      "sha256": "350b4a72d2ecab9fe12dd2586acbee19c48a96e9dbb1675df5c8d3b37a776577",
+      "bytes": 723379
+    },
+    "humdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/humdata.json",
+      "sha256": "327ad7d8bc8827ffb4086a26184f34ca9e6f24d5a9044332a468d0be20a956fb",
+      "bytes": 163837
+    },
+    "pressdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/pressdata.json",
+      "sha256": "408d5cdb2a1d41f4f861344fc1ad5d146dcf0af78e83bb65398e494232663b9a",
+      "bytes": 99164
+    },
+    "raindata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/raindata.json",
+      "sha256": "c4f13622b930b3d20b4762d3cc7635b38641345cea8656ae9668e10832c227af",
+      "bytes": 172461
+    },
+    "solardata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/solardata.json",
+      "sha256": "b7f953bf81daa7ae47bc72310ef406c681ea0775bf4c6fca89864e3f7283b3ae",
+      "bytes": 246329
+    },
+    "alldailywinddata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/alldailywinddata.json",
+      "sha256": "aac723491686fbec02410a94b73552fe0562804e57161805cafe0c75acf73259",
+      "bytes": 69944
+    },
+    "alldailytempdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/alldailytempdata.json",
+      "sha256": "15790e2435566c094321ca47e9f8bb12e5d787a9e067d7c1c753ad841a547f8b",
+      "bytes": 282469
+    },
+    "alldailyhumdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/alldailyhumdata.json",
+      "sha256": "d9e81db6ed8b92d1945ade3fceaf4af51a9c316fb5dae590910ae727c27263b1",
+      "bytes": 43188
+    },
+    "alldailypressdata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/alldailypressdata.json",
+      "sha256": "e3ff8ae18f2a9fa4bb630450ab5b1449085ad7bd7ad3eca57c2653b4fc8350bc",
+      "bytes": 52177
+    },
+    "alldailyraindata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/alldailyraindata.json",
+      "sha256": "565144b262d0dc8729b90923fcb738cc39a6803e07a38610bd4f61e26b1ebba7",
+      "bytes": 45694
+    },
+    "alldailysolardata": {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/alldailysolardata.json",
+      "sha256": "1cc2c69938aa0bb242ae53f970fcab5d53e0ff1ed3f7109b7441dde942cf7491",
+      "bytes": 63651
+    }
+  },
+  "omirl_sha256": {
+    "Dego": "bdfefff95f7b4f1eb92465820183b3c92cf4e806f0e2e2edb7e0388c82d4589a",
+    "Cadibona": "6c28d267c48a7c161907a2fddb4cbf4e35c4bee9dfcec7e3337e6244f6849139"
+  },
+  "series": {
+    "winddata": {
+      "wspeed": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0.0,
+        "max": 8.3
+      },
+      "wgust": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0.0,
+        "max": 24.1
+      }
+    },
+    "wdirdata": {
+      "bearing": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 1,
+        "max": 360
+      },
+      "avgbearing": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0,
+        "max": 356
+      }
+    },
+    "tempdata": {
+      "temp": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 10.5,
+        "max": 27.8
+      },
+      "dew": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 3.8,
+        "max": 18.8
+      }
+    },
+    "humdata": {
+      "hum": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 22,
+        "max": 89
+      }
+    },
+    "pressdata": {
+      "press": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 1007.1,
+        "max": 1015.5
+      }
+    },
+    "raindata": {
+      "rfall": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rrate": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "solardata": {
+      "SolarRad": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0,
+        "max": 0
+      },
+      "UV": {
+        "rows": 4311,
+        "distinct_clocks": 4311,
+        "finite_unambiguous": 4311,
+        "repeated_clocks": 0,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2026-06-08T19:16:00",
+        "last_station_clock": "2026-06-11T19:15:00",
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "alldailywinddata": {
+      "maxGust": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1110,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0.0,
+        "max": 41.8
+      },
+      "maxWind": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1109,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0.0,
+        "max": 23.6
+      },
+      "windRun": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1109,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0.0,
+        "max": 148.1
+      }
+    },
+    "alldailytempdata": {
+      "minTemp": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1111,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": -9.3,
+        "max": 23.6
+      },
+      "maxTemp": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1109,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": -4.3,
+        "max": 39.1
+      },
+      "avgTemp": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1110,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": -4.4,
+        "max": 28.6
+      }
+    },
+    "alldailyhumdata": {
+      "minHum": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1110,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0,
+        "max": 98
+      },
+      "maxHum": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1109,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 35,
+        "max": 98
+      }
+    },
+    "alldailypressdata": {
+      "minBaro": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1109,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 982.2,
+        "max": 1038.0
+      },
+      "maxBaro": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1109,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-05-26T00:00:00",
+          "2023-07-15T00:00:00",
+          "2023-07-18T00:00:00",
+          "2023-07-23T00:00:00",
+          "2023-08-05T00:00:00",
+          "2023-09-01T00:00:00",
+          "2023-09-25T00:00:00",
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-02-03T00:00:00",
+          "2024-02-06T00:00:00",
+          "2024-03-01T00:00:00",
+          "2026-03-25T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 992.4,
+        "max": 1041.6
+      }
+    },
+    "alldailyraindata": {
+      "rain": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1119,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-12-09T00:00:00",
+          "2024-01-04T00:00:00",
+          "2024-03-01T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0.0,
+        "max": 136.4
+      },
+      "maxRainRate": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1120,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [
+          "2023-12-09T00:00:00",
+          "2024-03-01T00:00:00"
+        ],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0.0,
+        "max": 303.2
+      }
+    },
+    "alldailysolardata": {
+      "sunHours": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1122,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0,
+        "max": 0
+      },
+      "solarRad": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1122,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0,
+        "max": 0
+      },
+      "uvi": {
+        "rows": 1136,
+        "distinct_clocks": 1122,
+        "finite_unambiguous": 1122,
+        "repeated_clocks": 14,
+        "conflicting_clocks_excluded": [],
+        "first_station_clock": "2023-03-26T00:00:00",
+        "last_station_clock": "2026-06-10T00:00:00",
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "public_30_day_chart": {
+    "page": "https://retelimet.centrometeoligure.it/grafici/230",
+    "observed_at": "2026-12-04T18:17:14.088Z",
+    "control": "30 giorni",
+    "request": "https://retemet.com/api/v3/devices/230/chart-data?startFrom=2026-11-04+18%3A17%3A13&end=2026-12-04+18%3A17%3A13&bucket=60",
+    "http_status": 200,
+    "response": {
+      "result": "OK",
+      "data": []
+    }
+  },
+  "clock_method": "Cumulus MX 3.24.2 graph times encode station-local wall time as pseudo-UTC. Version 4.6.0 introduced true UTC. Europe/Rome used for June; UTC interpretation retained as a sensitivity check.",
+  "clock_reference": "https://github.com/cumulusmx/CumulusMX/blob/main/CHANGELOG.md",
+  "aggregation": "Require 60 distinct minutes with finite nonnegative wspeed. Mean of posted speeds converted from km/h. The sensor threshold and smoothing window are undocumented here. These are exploratory cross-site comparisons.",
+  "primary_local_clock": {
+    "complete_Ferrere_hours": 66,
+    "common_hours": 66,
+    "first_common_utc": "2026-06-08T18:00:00Z",
+    "last_common_utc": "2026-06-11T16:00:00Z",
+    "paired": {
+      "Ferrere": {
+        "mean_ms": 0.438,
+        "hours_lt_0p5": 47
+      },
+      "Dego": {
+        "mean_ms": 3.417,
+        "hours_lt_0p5": 0
+      },
+      "Cadibona": {
+        "mean_ms": 4.161,
+        "hours_lt_0p5": 0
+      }
+    },
+    "complete_nights_20_to_06_utc": {}
+  },
+  "utc_clock_sensitivity": {
+    "complete_Ferrere_hours": 66,
+    "common_hours": 66,
+    "first_common_utc": "2026-06-08T20:00:00Z",
+    "last_common_utc": "2026-06-11T18:00:00Z",
+    "paired": {
+      "Ferrere": {
+        "mean_ms": 0.438,
+        "hours_lt_0p5": 47
+      },
+      "Dego": {
+        "mean_ms": 3.311,
+        "hours_lt_0p5": 0
+      },
+      "Cadibona": {
+        "mean_ms": 4.045,
+        "hours_lt_0p5": 0
+      }
+    },
+    "complete_nights_20_to_06_utc": {}
+  },
+  "limits": "Daily maxWind, maxGust and windRun do not identify individual calm hours. Finite daily values can reflect partial days. Zero-only radiation channels cannot serve as observed night-time heat flux."
+}

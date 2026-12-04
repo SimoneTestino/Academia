@@ -1,5 +1,8 @@
 # Checking wind speed at Dego–Girini
 
+[Low-wind audit at Dego–Girini](Low_Wind_Audit/) examines the July 2024 change in reported speed, compares neighbouring stations and tests how the archived neutral fields perform during complete calm and ventilated nights. The package includes the underlying counts, plots and reproduction commands.
+
+
 The target is the measured hourly horizontal mean speed at one station. Wind from the Colle di Cadibona helps estimate it at the **same hour**. The tests below use the regional OMIRL series at Dego–Girini (ME00338) and Colle di Cadibona (ME00200). The regional service gives UTC hourly intervals and quality flags. The shared parser retains accepted nonnegative speeds, including calms, verifies each CSV against its provider-extract receipt and pairs the two stations by UTC interval start. Magnitudes are evaluated in m/s.
 
 ## Study design

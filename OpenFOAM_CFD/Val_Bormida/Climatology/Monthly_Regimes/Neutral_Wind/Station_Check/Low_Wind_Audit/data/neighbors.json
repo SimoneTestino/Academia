@@ -1,0 +1,1912 @@
+{
+  "target": {
+    "id": "ME00338",
+    "name": "DEGO - GIRINI",
+    "lat": 44.45176,
+    "lon": 8.33939,
+    "elevation_m_asl": 450
+  },
+  "period": [
+    "2023-01-01",
+    "2025-12-31"
+  ],
+  "definitions": {
+    "hourly": "Only identical UTC interval starts at Dego and the control, accepted hourly mean speed, both in m/s. Counts use speeds strictly below 0.5 m/s before rounding, irrespective of direction.",
+    "daily": "Separate comparison of published Bergalli daily mean wind speed in m/s on the same calendar date as a Dego mean from all 24 accepted UTC hours. Provider speed classes 0/Z retained. Validation may be automatic (A) or manual (M), with the latter counted separately. Native Bergalli calm minutes use the independent daily field for speed <0.3 m/s, quality 0/Z. Daily speed cannot recover the number of calm hours.",
+    "matched_calendar_periods": "Exact month/day/UTC-hour slots (daily: month/day) present at both stations in each of 2023, 2024, 2025. Feb 29 drops out. July 10 is a retrospective division for the Dego distribution, not a maintenance date.",
+    "scope": "Different station exposures. Descriptive paired comparisons only. No causal inference or model training."
+  },
+  "availability": {
+    "cairo_mazzucca": {
+      "source": "https://opas.isprambiente.it/ws",
+      "scope": "Public OPAS rolling validated feed documents the latest 30 days. No 2023–2025 Mazzucca wind archive was retrieved."
+    },
+    "saliceto_bergalli": {
+      "source": "https://www.arpa.piemonte.it/dato/open-data",
+      "scope": "Public historical API returns daily values. The separate historical hourly request form delivers by email; no request was submitted.",
+      "hourly_form": "https://webgis.arpa.piemonte.it/radar/open-scripts/richiesta_dati_hh.php",
+      "daily_guide": "https://www.arpa.piemonte.it/rischi_naturali/document/Guida_alla_lettura_dei_dati.pdf"
+    }
+  },
+  "hourly": {
+    "ME00200": {
+      "station": "COLLE DI CADIBONA",
+      "short_code": "CCADB",
+      "lat": 44.33297,
+      "lon": 8.38289,
+      "elevation_m_asl": 385,
+      "station_sheet": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00200",
+      "months": {
+        "2023-01": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 183,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.3413,
+          "neighbor_mean_m_s": 5.5105
+        },
+        "2023-02": {
+          "expected_hours": 672,
+          "paired_hours": 672,
+          "dego_below_0p5": 109,
+          "neighbor_below_0p5": 20,
+          "both_below_0p5": 11,
+          "dego_mean_m_s": 2.1369,
+          "neighbor_mean_m_s": 4.8518
+        },
+        "2023-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 87,
+          "neighbor_below_0p5": 5,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 2.5919,
+          "neighbor_mean_m_s": 4.5973
+        },
+        "2023-04": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 127,
+          "neighbor_below_0p5": 9,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 2.1869,
+          "neighbor_mean_m_s": 3.9329
+        },
+        "2023-05": {
+          "expected_hours": 744,
+          "paired_hours": 743,
+          "dego_below_0p5": 121,
+          "neighbor_below_0p5": 6,
+          "both_below_0p5": 2,
+          "dego_mean_m_s": 1.7838,
+          "neighbor_mean_m_s": 4.5758
+        },
+        "2023-06": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 141,
+          "neighbor_below_0p5": 16,
+          "both_below_0p5": 7,
+          "dego_mean_m_s": 1.5386,
+          "neighbor_mean_m_s": 3.3051
+        },
+        "2023-07": {
+          "expected_hours": 744,
+          "paired_hours": 742,
+          "dego_below_0p5": 118,
+          "neighbor_below_0p5": 28,
+          "both_below_0p5": 13,
+          "dego_mean_m_s": 2.3163,
+          "neighbor_mean_m_s": 3.5951
+        },
+        "2023-08": {
+          "expected_hours": 744,
+          "paired_hours": 703,
+          "dego_below_0p5": 112,
+          "neighbor_below_0p5": 5,
+          "both_below_0p5": 3,
+          "dego_mean_m_s": 2.1999,
+          "neighbor_mean_m_s": 4.4697
+        },
+        "2023-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 117,
+          "neighbor_below_0p5": 3,
+          "both_below_0p5": 2,
+          "dego_mean_m_s": 1.8811,
+          "neighbor_mean_m_s": 4.6431
+        },
+        "2023-10": {
+          "expected_hours": 744,
+          "paired_hours": 661,
+          "dego_below_0p5": 206,
+          "neighbor_below_0p5": 20,
+          "both_below_0p5": 7,
+          "dego_mean_m_s": 1.5428,
+          "neighbor_mean_m_s": 4.4045
+        },
+        "2023-11": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 274,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 1.1208,
+          "neighbor_mean_m_s": 4.6885
+        },
+        "2023-12": {
+          "expected_hours": 744,
+          "paired_hours": 727,
+          "dego_below_0p5": 287,
+          "neighbor_below_0p5": 136,
+          "both_below_0p5": 51,
+          "dego_mean_m_s": 0.9089,
+          "neighbor_mean_m_s": 4.6686
+        },
+        "2024-01": {
+          "expected_hours": 744,
+          "paired_hours": 711,
+          "dego_below_0p5": 226,
+          "neighbor_below_0p5": 135,
+          "both_below_0p5": 48,
+          "dego_mean_m_s": 1.2152,
+          "neighbor_mean_m_s": 4.921
+        },
+        "2024-02": {
+          "expected_hours": 696,
+          "paired_hours": 696,
+          "dego_below_0p5": 147,
+          "neighbor_below_0p5": 125,
+          "both_below_0p5": 36,
+          "dego_mean_m_s": 1.846,
+          "neighbor_mean_m_s": 4.2438
+        },
+        "2024-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 219,
+          "neighbor_below_0p5": 56,
+          "both_below_0p5": 34,
+          "dego_mean_m_s": 1.9548,
+          "neighbor_mean_m_s": 4.4949
+        },
+        "2024-04": {
+          "expected_hours": 720,
+          "paired_hours": 715,
+          "dego_below_0p5": 146,
+          "neighbor_below_0p5": 36,
+          "both_below_0p5": 15,
+          "dego_mean_m_s": 2.3895,
+          "neighbor_mean_m_s": 4.6969
+        },
+        "2024-05": {
+          "expected_hours": 744,
+          "paired_hours": 740,
+          "dego_below_0p5": 127,
+          "neighbor_below_0p5": 44,
+          "both_below_0p5": 17,
+          "dego_mean_m_s": 1.9778,
+          "neighbor_mean_m_s": 3.6855
+        },
+        "2024-06": {
+          "expected_hours": 720,
+          "paired_hours": 719,
+          "dego_below_0p5": 100,
+          "neighbor_below_0p5": 35,
+          "both_below_0p5": 13,
+          "dego_mean_m_s": 2.3839,
+          "neighbor_mean_m_s": 3.9803
+        },
+        "2024-07": {
+          "expected_hours": 744,
+          "paired_hours": 743,
+          "dego_below_0p5": 45,
+          "neighbor_below_0p5": 33,
+          "both_below_0p5": 20,
+          "dego_mean_m_s": 1.9152,
+          "neighbor_mean_m_s": 3.4645
+        },
+        "2024-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 7,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.6741,
+          "neighbor_mean_m_s": 4.072
+        },
+        "2024-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 7,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9163,
+          "neighbor_mean_m_s": 4.6486
+        },
+        "2024-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 13,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4399,
+          "neighbor_mean_m_s": 4.9016
+        },
+        "2024-11": {
+          "expected_hours": 720,
+          "paired_hours": 715,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4376,
+          "neighbor_mean_m_s": 5.899
+        },
+        "2024-12": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.7745,
+          "neighbor_mean_m_s": 5.9034
+        },
+        "2025-01": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.6274,
+          "neighbor_mean_m_s": 6.2286
+        },
+        "2025-02": {
+          "expected_hours": 672,
+          "paired_hours": 603,
+          "dego_below_0p5": 20,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.5698,
+          "neighbor_mean_m_s": 5.6398
+        },
+        "2025-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 3,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9711,
+          "neighbor_mean_m_s": 4.5234
+        },
+        "2025-04": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 9,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.4282,
+          "neighbor_mean_m_s": 4.5839
+        },
+        "2025-05": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.3747,
+          "neighbor_mean_m_s": 3.8563
+        },
+        "2025-06": {
+          "expected_hours": 720,
+          "paired_hours": 718,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.2919,
+          "neighbor_mean_m_s": 4.063
+        },
+        "2025-07": {
+          "expected_hours": 744,
+          "paired_hours": 295,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.1444,
+          "neighbor_mean_m_s": 4.0675
+        },
+        "2025-08": {
+          "expected_hours": 744,
+          "paired_hours": 731,
+          "dego_below_0p5": 8,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.8631,
+          "neighbor_mean_m_s": 3.8718
+        },
+        "2025-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 2,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.0376,
+          "neighbor_mean_m_s": 3.8814
+        },
+        "2025-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.5583,
+          "neighbor_mean_m_s": 4.7161
+        },
+        "2025-11": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4363,
+          "neighbor_mean_m_s": 5.79
+        },
+        "2025-12": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 15,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.42,
+          "neighbor_mean_m_s": 6.2226
+        }
+      },
+      "matched_calendar_periods": {
+        "jan01_jun30": {
+          "2023": {
+            "paired_hours": 4229,
+            "dego_below_0p5": 757,
+            "neighbor_below_0p5": 57,
+            "both_below_0p5": 25,
+            "dego_mean_m_s": 1.9355,
+            "neighbor_mean_m_s": 4.4713
+          },
+          "2024": {
+            "paired_hours": 4229,
+            "dego_below_0p5": 949,
+            "neighbor_below_0p5": 413,
+            "both_below_0p5": 158,
+            "dego_mean_m_s": 1.9703,
+            "neighbor_mean_m_s": 4.3525
+          },
+          "2025": {
+            "paired_hours": 4229,
+            "dego_below_0p5": 42,
+            "neighbor_below_0p5": 1,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 2.0505,
+            "neighbor_mean_m_s": 4.7672
+          }
+        },
+        "jul10_dec31": {
+          "2023": {
+            "paired_hours": 3591,
+            "dego_below_0p5": 1009,
+            "neighbor_below_0p5": 166,
+            "both_below_0p5": 64,
+            "dego_mean_m_s": 1.5417,
+            "neighbor_mean_m_s": 4.5696
+          },
+          "2024": {
+            "paired_hours": 3591,
+            "dego_below_0p5": 31,
+            "neighbor_below_0p5": 0,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 1.6794,
+            "neighbor_mean_m_s": 5.0748
+          },
+          "2025": {
+            "paired_hours": 3591,
+            "dego_below_0p5": 34,
+            "neighbor_below_0p5": 0,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 1.6607,
+            "neighbor_mean_m_s": 4.9007
+          }
+        }
+      }
+    },
+    "ME00334": {
+      "station": "STELLA - BURDONE",
+      "short_code": "STBUR",
+      "lat": 44.4061,
+      "lon": 8.50244,
+      "elevation_m_asl": 570,
+      "station_sheet": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00334",
+      "months": {
+        "2023-01": {
+          "expected_hours": 744,
+          "paired_hours": 731,
+          "dego_below_0p5": 177,
+          "neighbor_below_0p5": 5,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 1.354,
+          "neighbor_mean_m_s": 4.9021
+        },
+        "2023-02": {
+          "expected_hours": 672,
+          "paired_hours": 672,
+          "dego_below_0p5": 109,
+          "neighbor_below_0p5": 9,
+          "both_below_0p5": 5,
+          "dego_mean_m_s": 2.1369,
+          "neighbor_mean_m_s": 4.8082
+        },
+        "2023-03": {
+          "expected_hours": 744,
+          "paired_hours": 743,
+          "dego_below_0p5": 87,
+          "neighbor_below_0p5": 11,
+          "both_below_0p5": 7,
+          "dego_mean_m_s": 2.5908,
+          "neighbor_mean_m_s": 4.9674
+        },
+        "2023-04": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 127,
+          "neighbor_below_0p5": 4,
+          "both_below_0p5": 3,
+          "dego_mean_m_s": 2.1869,
+          "neighbor_mean_m_s": 3.8247
+        },
+        "2023-05": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 121,
+          "neighbor_below_0p5": 13,
+          "both_below_0p5": 6,
+          "dego_mean_m_s": 1.7864,
+          "neighbor_mean_m_s": 3.8374
+        },
+        "2023-06": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 141,
+          "neighbor_below_0p5": 23,
+          "both_below_0p5": 5,
+          "dego_mean_m_s": 1.5386,
+          "neighbor_mean_m_s": 2.8367
+        },
+        "2023-07": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 118,
+          "neighbor_below_0p5": 9,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 2.3147,
+          "neighbor_mean_m_s": 3.959
+        },
+        "2023-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 115,
+          "neighbor_below_0p5": 19,
+          "both_below_0p5": 2,
+          "dego_mean_m_s": 2.1784,
+          "neighbor_mean_m_s": 3.8685
+        },
+        "2023-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 117,
+          "neighbor_below_0p5": 12,
+          "both_below_0p5": 2,
+          "dego_mean_m_s": 1.8811,
+          "neighbor_mean_m_s": 4.0536
+        },
+        "2023-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 235,
+          "neighbor_below_0p5": 20,
+          "both_below_0p5": 11,
+          "dego_mean_m_s": 1.5108,
+          "neighbor_mean_m_s": 4.1277
+        },
+        "2023-11": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 274,
+          "neighbor_below_0p5": 4,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 1.1208,
+          "neighbor_mean_m_s": 4.1994
+        },
+        "2023-12": {
+          "expected_hours": 744,
+          "paired_hours": 741,
+          "dego_below_0p5": 298,
+          "neighbor_below_0p5": 6,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 0.8981,
+          "neighbor_mean_m_s": 4.5308
+        },
+        "2024-01": {
+          "expected_hours": 744,
+          "paired_hours": 718,
+          "dego_below_0p5": 229,
+          "neighbor_below_0p5": 16,
+          "both_below_0p5": 12,
+          "dego_mean_m_s": 1.2092,
+          "neighbor_mean_m_s": 4.8678
+        },
+        "2024-02": {
+          "expected_hours": 696,
+          "paired_hours": 688,
+          "dego_below_0p5": 147,
+          "neighbor_below_0p5": 52,
+          "both_below_0p5": 23,
+          "dego_mean_m_s": 1.851,
+          "neighbor_mean_m_s": 4.3824
+        },
+        "2024-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 219,
+          "neighbor_below_0p5": 25,
+          "both_below_0p5": 15,
+          "dego_mean_m_s": 1.9548,
+          "neighbor_mean_m_s": 4.2656
+        },
+        "2024-04": {
+          "expected_hours": 720,
+          "paired_hours": 95,
+          "dego_below_0p5": 9,
+          "neighbor_below_0p5": 10,
+          "both_below_0p5": 3,
+          "dego_mean_m_s": 4.5326,
+          "neighbor_mean_m_s": 5.9211
+        },
+        "2024-05": {
+          "expected_hours": 744,
+          "paired_hours": 0,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": null,
+          "neighbor_mean_m_s": null
+        },
+        "2024-06": {
+          "expected_hours": 720,
+          "paired_hours": 0,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": null,
+          "neighbor_mean_m_s": null
+        },
+        "2024-07": {
+          "expected_hours": 744,
+          "paired_hours": 662,
+          "dego_below_0p5": 31,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9323,
+          "neighbor_mean_m_s": 3.2976
+        },
+        "2024-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 7,
+          "neighbor_below_0p5": 3,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.6741,
+          "neighbor_mean_m_s": 3.0297
+        },
+        "2024-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 7,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9163,
+          "neighbor_mean_m_s": 3.8431
+        },
+        "2024-10": {
+          "expected_hours": 744,
+          "paired_hours": 741,
+          "dego_below_0p5": 13,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4428,
+          "neighbor_mean_m_s": 4.1702
+        },
+        "2024-11": {
+          "expected_hours": 720,
+          "paired_hours": 714,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4359,
+          "neighbor_mean_m_s": 4.873
+        },
+        "2024-12": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.7745,
+          "neighbor_mean_m_s": 5.2556
+        },
+        "2025-01": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.6274,
+          "neighbor_mean_m_s": 5.5551
+        },
+        "2025-02": {
+          "expected_hours": 672,
+          "paired_hours": 603,
+          "dego_below_0p5": 20,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.5698,
+          "neighbor_mean_m_s": 4.8643
+        },
+        "2025-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 3,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9711,
+          "neighbor_mean_m_s": 4.0868
+        },
+        "2025-04": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 9,
+          "neighbor_below_0p5": 3,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.4282,
+          "neighbor_mean_m_s": 4.1883
+        },
+        "2025-05": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 6,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.3747,
+          "neighbor_mean_m_s": 3.7634
+        },
+        "2025-06": {
+          "expected_hours": 720,
+          "paired_hours": 718,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.2919,
+          "neighbor_mean_m_s": 3.9493
+        },
+        "2025-07": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.3387,
+          "neighbor_mean_m_s": 3.4974
+        },
+        "2025-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 8,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.872,
+          "neighbor_mean_m_s": 3.2438
+        },
+        "2025-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 2,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.0376,
+          "neighbor_mean_m_s": 3.85
+        },
+        "2025-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.5583,
+          "neighbor_mean_m_s": 3.6983
+        },
+        "2025-11": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4363,
+          "neighbor_mean_m_s": 4.6469
+        },
+        "2025-12": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 15,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.42,
+          "neighbor_mean_m_s": 5.1276
+        }
+      },
+      "matched_calendar_periods": {
+        "jan01_jun30": {
+          "2023": {
+            "paired_hours": 2138,
+            "dego_below_0p5": 370,
+            "neighbor_below_0p5": 24,
+            "both_below_0p5": 15,
+            "dego_mean_m_s": 2.0766,
+            "neighbor_mean_m_s": 4.8847
+          },
+          "2024": {
+            "paired_hours": 2138,
+            "dego_below_0p5": 588,
+            "neighbor_below_0p5": 103,
+            "both_below_0p5": 53,
+            "dego_mean_m_s": 1.8051,
+            "neighbor_mean_m_s": 4.5533
+          },
+          "2025": {
+            "paired_hours": 2138,
+            "dego_below_0p5": 23,
+            "neighbor_below_0p5": 0,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 1.7431,
+            "neighbor_mean_m_s": 4.7678
+          }
+        },
+        "jul10_dec31": {
+          "2023": {
+            "paired_hours": 4188,
+            "dego_below_0p5": 1116,
+            "neighbor_below_0p5": 69,
+            "both_below_0p5": 27,
+            "dego_mean_m_s": 1.6323,
+            "neighbor_mean_m_s": 4.1354
+          },
+          "2024": {
+            "paired_hours": 4188,
+            "dego_below_0p5": 39,
+            "neighbor_below_0p5": 6,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 1.6764,
+            "neighbor_mean_m_s": 4.0905
+          },
+          "2025": {
+            "paired_hours": 4188,
+            "dego_below_0p5": 35,
+            "neighbor_below_0p5": 5,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 1.7653,
+            "neighbor_mean_m_s": 4.0415
+          }
+        }
+      }
+    },
+    "ME00214": {
+      "station": "MONTE SETTEPANI",
+      "short_code": "MSETT",
+      "lat": 44.24398,
+      "lon": 8.19581,
+      "elevation_m_asl": 1375,
+      "station_sheet": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00214",
+      "months": {
+        "2023-01": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 183,
+          "neighbor_below_0p5": 102,
+          "both_below_0p5": 20,
+          "dego_mean_m_s": 1.3413,
+          "neighbor_mean_m_s": 3.939
+        },
+        "2023-02": {
+          "expected_hours": 672,
+          "paired_hours": 672,
+          "dego_below_0p5": 109,
+          "neighbor_below_0p5": 73,
+          "both_below_0p5": 8,
+          "dego_mean_m_s": 2.1369,
+          "neighbor_mean_m_s": 4.2786
+        },
+        "2023-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 87,
+          "neighbor_below_0p5": 61,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 2.5919,
+          "neighbor_mean_m_s": 4.2746
+        },
+        "2023-04": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 127,
+          "neighbor_below_0p5": 3,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.1869,
+          "neighbor_mean_m_s": 4.0828
+        },
+        "2023-05": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 121,
+          "neighbor_below_0p5": 4,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 1.7864,
+          "neighbor_mean_m_s": 4.7117
+        },
+        "2023-06": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 141,
+          "neighbor_below_0p5": 28,
+          "both_below_0p5": 7,
+          "dego_mean_m_s": 1.5386,
+          "neighbor_mean_m_s": 3.1132
+        },
+        "2023-07": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 118,
+          "neighbor_below_0p5": 18,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 2.3147,
+          "neighbor_mean_m_s": 3.1712
+        },
+        "2023-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 115,
+          "neighbor_below_0p5": 11,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 2.1784,
+          "neighbor_mean_m_s": 3.9022
+        },
+        "2023-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 117,
+          "neighbor_below_0p5": 25,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 1.8811,
+          "neighbor_mean_m_s": 4.8846
+        },
+        "2023-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 235,
+          "neighbor_below_0p5": 24,
+          "both_below_0p5": 13,
+          "dego_mean_m_s": 1.5108,
+          "neighbor_mean_m_s": 3.6039
+        },
+        "2023-11": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 274,
+          "neighbor_below_0p5": 9,
+          "both_below_0p5": 6,
+          "dego_mean_m_s": 1.1208,
+          "neighbor_mean_m_s": 4.0522
+        },
+        "2023-12": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 298,
+          "neighbor_below_0p5": 7,
+          "both_below_0p5": 4,
+          "dego_mean_m_s": 0.8981,
+          "neighbor_mean_m_s": 4.6355
+        },
+        "2024-01": {
+          "expected_hours": 744,
+          "paired_hours": 718,
+          "dego_below_0p5": 229,
+          "neighbor_below_0p5": 13,
+          "both_below_0p5": 6,
+          "dego_mean_m_s": 1.2092,
+          "neighbor_mean_m_s": 4.4088
+        },
+        "2024-02": {
+          "expected_hours": 696,
+          "paired_hours": 696,
+          "dego_below_0p5": 147,
+          "neighbor_below_0p5": 72,
+          "both_below_0p5": 22,
+          "dego_mean_m_s": 1.846,
+          "neighbor_mean_m_s": 3.6642
+        },
+        "2024-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 219,
+          "neighbor_below_0p5": 26,
+          "both_below_0p5": 12,
+          "dego_mean_m_s": 1.9548,
+          "neighbor_mean_m_s": 3.7665
+        },
+        "2024-04": {
+          "expected_hours": 720,
+          "paired_hours": 717,
+          "dego_below_0p5": 146,
+          "neighbor_below_0p5": 45,
+          "both_below_0p5": 7,
+          "dego_mean_m_s": 2.4015,
+          "neighbor_mean_m_s": 4.0
+        },
+        "2024-05": {
+          "expected_hours": 744,
+          "paired_hours": 740,
+          "dego_below_0p5": 127,
+          "neighbor_below_0p5": 13,
+          "both_below_0p5": 5,
+          "dego_mean_m_s": 1.9778,
+          "neighbor_mean_m_s": 3.1184
+        },
+        "2024-06": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 100,
+          "neighbor_below_0p5": 6,
+          "both_below_0p5": 2,
+          "dego_mean_m_s": 2.3865,
+          "neighbor_mean_m_s": 3.1321
+        },
+        "2024-07": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 45,
+          "neighbor_below_0p5": 23,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 1.9148,
+          "neighbor_mean_m_s": 2.8565
+        },
+        "2024-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 7,
+          "neighbor_below_0p5": 18,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.6741,
+          "neighbor_mean_m_s": 3.0534
+        },
+        "2024-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 7,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9163,
+          "neighbor_mean_m_s": 4.0456
+        },
+        "2024-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 13,
+          "neighbor_below_0p5": 8,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4399,
+          "neighbor_mean_m_s": 3.8815
+        },
+        "2024-11": {
+          "expected_hours": 720,
+          "paired_hours": 715,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4376,
+          "neighbor_mean_m_s": 5.3255
+        },
+        "2024-12": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 80,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 1.7745,
+          "neighbor_mean_m_s": 5.2015
+        },
+        "2025-01": {
+          "expected_hours": 744,
+          "paired_hours": 476,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 18,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.7105,
+          "neighbor_mean_m_s": 5.9851
+        },
+        "2025-02": {
+          "expected_hours": 672,
+          "paired_hours": 566,
+          "dego_below_0p5": 10,
+          "neighbor_below_0p5": 16,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.5942,
+          "neighbor_mean_m_s": 4.0597
+        },
+        "2025-03": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 3,
+          "neighbor_below_0p5": 80,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.9711,
+          "neighbor_mean_m_s": 3.7036
+        },
+        "2025-04": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 9,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.4282,
+          "neighbor_mean_m_s": 4.3064
+        },
+        "2025-05": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.3747,
+          "neighbor_mean_m_s": 3.2915
+        },
+        "2025-06": {
+          "expected_hours": 720,
+          "paired_hours": 718,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 4,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.2919,
+          "neighbor_mean_m_s": 3.4368
+        },
+        "2025-07": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 0,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.3387,
+          "neighbor_mean_m_s": 3.1417
+        },
+        "2025-08": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 8,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.872,
+          "neighbor_mean_m_s": 3.343
+        },
+        "2025-09": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 2,
+          "neighbor_below_0p5": 0,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 2.0376,
+          "neighbor_mean_m_s": 2.8304
+        },
+        "2025-10": {
+          "expected_hours": 744,
+          "paired_hours": 744,
+          "dego_below_0p5": 4,
+          "neighbor_below_0p5": 2,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.5583,
+          "neighbor_mean_m_s": 4.168
+        },
+        "2025-11": {
+          "expected_hours": 720,
+          "paired_hours": 720,
+          "dego_below_0p5": 6,
+          "neighbor_below_0p5": 1,
+          "both_below_0p5": 0,
+          "dego_mean_m_s": 1.4363,
+          "neighbor_mean_m_s": 4.7946
+        },
+        "2025-12": {
+          "expected_hours": 744,
+          "paired_hours": 658,
+          "dego_below_0p5": 12,
+          "neighbor_below_0p5": 110,
+          "both_below_0p5": 1,
+          "dego_mean_m_s": 1.4123,
+          "neighbor_mean_m_s": 3.9415
+        }
+      },
+      "matched_calendar_periods": {
+        "jan01_jun30": {
+          "2023": {
+            "paired_hours": 3935,
+            "dego_below_0p5": 709,
+            "neighbor_below_0p5": 193,
+            "both_below_0p5": 29,
+            "dego_mean_m_s": 1.9473,
+            "neighbor_mean_m_s": 4.1232
+          },
+          "2024": {
+            "paired_hours": 3935,
+            "dego_below_0p5": 842,
+            "neighbor_below_0p5": 162,
+            "both_below_0p5": 49,
+            "dego_mean_m_s": 2.0575,
+            "neighbor_mean_m_s": 3.655
+          },
+          "2025": {
+            "paired_hours": 3935,
+            "dego_below_0p5": 32,
+            "neighbor_below_0p5": 121,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 2.098,
+            "neighbor_mean_m_s": 3.964
+          }
+        },
+        "jul10_dec31": {
+          "2023": {
+            "paired_hours": 4109,
+            "dego_below_0p5": 1077,
+            "neighbor_below_0p5": 86,
+            "both_below_0p5": 31,
+            "dego_mean_m_s": 1.6489,
+            "neighbor_mean_m_s": 4.1069
+          },
+          "2024": {
+            "paired_hours": 4109,
+            "dego_below_0p5": 38,
+            "neighbor_below_0p5": 128,
+            "both_below_0p5": 0,
+            "dego_mean_m_s": 1.6825,
+            "neighbor_mean_m_s": 4.0457
+          },
+          "2025": {
+            "paired_hours": 4109,
+            "dego_below_0p5": 32,
+            "neighbor_below_0p5": 115,
+            "both_below_0p5": 1,
+            "dego_mean_m_s": 1.7709,
+            "neighbor_mean_m_s": 3.711
+          }
+        }
+      }
+    }
+  },
+  "daily": {
+    "PIE-004201-900": {
+      "station": "Saliceto – Bergalli",
+      "station_code": "325",
+      "lat": 44.40667,
+      "lon": 8.18222,
+      "elevation_m_asl": 385,
+      "vclasse_counts_received": {
+        "A0*000": 14,
+        "A00000": 21,
+        "AY*YYY": 48,
+        "AY0YYY": 8,
+        "AYYYYY": 3,
+        "AZ0YYZ": 242,
+        "AZ0ZZZ": 29,
+        "M00000": 72,
+        "MY*YYY": 189,
+        "MY0YYY": 4,
+        "MYYYYY": 1,
+        "MZ0YYZ": 413,
+        "MZ0ZZZ": 51,
+        "MZZYYZ": 1
+      },
+      "months": {
+        "2023-01": {
+          "paired_days": 4,
+          "bergalli_manually_validated_days": 4,
+          "dego_mean_m_s": 0.9771,
+          "neighbor_mean_m_s": 0.825,
+          "bergalli_valid_calm_minutes_days": 4,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 555.0
+        },
+        "2023-02": {
+          "paired_days": 13,
+          "bergalli_manually_validated_days": 13,
+          "dego_mean_m_s": 2.0904,
+          "neighbor_mean_m_s": 1.7923,
+          "bergalli_valid_calm_minutes_days": 13,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 210.0
+        },
+        "2023-03": {
+          "paired_days": 16,
+          "bergalli_manually_validated_days": 16,
+          "dego_mean_m_s": 2.9586,
+          "neighbor_mean_m_s": 2.2313,
+          "bergalli_valid_calm_minutes_days": 16,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 153.125
+        },
+        "2023-04": {
+          "paired_days": 23,
+          "bergalli_manually_validated_days": 23,
+          "dego_mean_m_s": 2.3005,
+          "neighbor_mean_m_s": 1.6652,
+          "bergalli_valid_calm_minutes_days": 23,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 263.4783
+        },
+        "2023-05": {
+          "paired_days": 27,
+          "bergalli_manually_validated_days": 27,
+          "dego_mean_m_s": 1.7465,
+          "neighbor_mean_m_s": 1.1444,
+          "bergalli_valid_calm_minutes_days": 27,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 370.3704
+        },
+        "2023-06": {
+          "paired_days": 20,
+          "bergalli_manually_validated_days": 20,
+          "dego_mean_m_s": 1.5425,
+          "neighbor_mean_m_s": 1.015,
+          "bergalli_valid_calm_minutes_days": 20,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 511.0
+        },
+        "2023-07": {
+          "paired_days": 21,
+          "bergalli_manually_validated_days": 21,
+          "dego_mean_m_s": 2.451,
+          "neighbor_mean_m_s": 1.8048,
+          "bergalli_valid_calm_minutes_days": 21,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 317.1429
+        },
+        "2023-08": {
+          "paired_days": 25,
+          "bergalli_manually_validated_days": 25,
+          "dego_mean_m_s": 2.3515,
+          "neighbor_mean_m_s": 1.584,
+          "bergalli_valid_calm_minutes_days": 25,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 336.0
+        },
+        "2023-09": {
+          "paired_days": 14,
+          "bergalli_manually_validated_days": 14,
+          "dego_mean_m_s": 2.5155,
+          "neighbor_mean_m_s": 1.3214,
+          "bergalli_valid_calm_minutes_days": 14,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 471.4286
+        },
+        "2023-10": {
+          "paired_days": 16,
+          "bergalli_manually_validated_days": 16,
+          "dego_mean_m_s": 1.7102,
+          "neighbor_mean_m_s": 1.0,
+          "bergalli_valid_calm_minutes_days": 16,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 526.25
+        },
+        "2023-11": {
+          "paired_days": 17,
+          "bergalli_manually_validated_days": 17,
+          "dego_mean_m_s": 1.1115,
+          "neighbor_mean_m_s": 1.1,
+          "bergalli_valid_calm_minutes_days": 17,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 340.0
+        },
+        "2023-12": {
+          "paired_days": 11,
+          "bergalli_manually_validated_days": 11,
+          "dego_mean_m_s": 1.0955,
+          "neighbor_mean_m_s": 1.2909,
+          "bergalli_valid_calm_minutes_days": 11,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 393.6364
+        },
+        "2024-01": {
+          "paired_days": 7,
+          "bergalli_manually_validated_days": 7,
+          "dego_mean_m_s": 1.2399,
+          "neighbor_mean_m_s": 0.9143,
+          "bergalli_valid_calm_minutes_days": 7,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 398.5714
+        },
+        "2024-02": {
+          "paired_days": 19,
+          "bergalli_manually_validated_days": 19,
+          "dego_mean_m_s": 2.1636,
+          "neighbor_mean_m_s": 1.3053,
+          "bergalli_valid_calm_minutes_days": 19,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 298.9474
+        },
+        "2024-03": {
+          "paired_days": 27,
+          "bergalli_manually_validated_days": 27,
+          "dego_mean_m_s": 2.0653,
+          "neighbor_mean_m_s": 1.4,
+          "bergalli_valid_calm_minutes_days": 27,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 286.2963
+        },
+        "2024-04": {
+          "paired_days": 21,
+          "bergalli_manually_validated_days": 21,
+          "dego_mean_m_s": 2.6454,
+          "neighbor_mean_m_s": 1.9333,
+          "bergalli_valid_calm_minutes_days": 21,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 170.4762
+        },
+        "2024-05": {
+          "paired_days": 24,
+          "bergalli_manually_validated_days": 24,
+          "dego_mean_m_s": 2.0503,
+          "neighbor_mean_m_s": 1.4083,
+          "bergalli_valid_calm_minutes_days": 24,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 306.25
+        },
+        "2024-06": {
+          "paired_days": 28,
+          "bergalli_manually_validated_days": 28,
+          "dego_mean_m_s": 2.4388,
+          "neighbor_mean_m_s": 1.8464,
+          "bergalli_valid_calm_minutes_days": 28,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 192.8571
+        },
+        "2024-07": {
+          "paired_days": 27,
+          "bergalli_manually_validated_days": 27,
+          "dego_mean_m_s": 2.014,
+          "neighbor_mean_m_s": 1.3852,
+          "bergalli_valid_calm_minutes_days": 27,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 278.1481
+        },
+        "2024-08": {
+          "paired_days": 22,
+          "bergalli_manually_validated_days": 22,
+          "dego_mean_m_s": 1.7591,
+          "neighbor_mean_m_s": 1.0273,
+          "bergalli_valid_calm_minutes_days": 22,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 324.5455
+        },
+        "2024-09": {
+          "paired_days": 29,
+          "bergalli_manually_validated_days": 29,
+          "dego_mean_m_s": 1.9289,
+          "neighbor_mean_m_s": 0.8276,
+          "bergalli_valid_calm_minutes_days": 29,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 450.6897
+        },
+        "2024-10": {
+          "paired_days": 28,
+          "bergalli_manually_validated_days": 28,
+          "dego_mean_m_s": 1.4961,
+          "neighbor_mean_m_s": 0.6071,
+          "bergalli_valid_calm_minutes_days": 28,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 548.9286
+        },
+        "2024-11": {
+          "paired_days": 12,
+          "bergalli_manually_validated_days": 12,
+          "dego_mean_m_s": 1.324,
+          "neighbor_mean_m_s": 0.725,
+          "bergalli_valid_calm_minutes_days": 12,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 532.5
+        },
+        "2024-12": {
+          "paired_days": 7,
+          "bergalli_manually_validated_days": 7,
+          "dego_mean_m_s": 1.975,
+          "neighbor_mean_m_s": 1.2571,
+          "bergalli_valid_calm_minutes_days": 7,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 160.0
+        },
+        "2025-01": {
+          "paired_days": 8,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.5208,
+          "neighbor_mean_m_s": 0.775,
+          "bergalli_valid_calm_minutes_days": 8,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 365.0
+        },
+        "2025-02": {
+          "paired_days": 11,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.5852,
+          "neighbor_mean_m_s": 0.8909,
+          "bergalli_valid_calm_minutes_days": 11,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 346.3636
+        },
+        "2025-03": {
+          "paired_days": 23,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.9197,
+          "neighbor_mean_m_s": 0.9609,
+          "bergalli_valid_calm_minutes_days": 23,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 407.8261
+        },
+        "2025-04": {
+          "paired_days": 30,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 2.4282,
+          "neighbor_mean_m_s": 1.44,
+          "bergalli_valid_calm_minutes_days": 30,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 240.6667
+        },
+        "2025-05": {
+          "paired_days": 31,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 2.3747,
+          "neighbor_mean_m_s": 1.5129,
+          "bergalli_valid_calm_minutes_days": 31,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 249.0323
+        },
+        "2025-06": {
+          "paired_days": 29,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 2.3079,
+          "neighbor_mean_m_s": 1.669,
+          "bergalli_valid_calm_minutes_days": 29,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 184.1379
+        },
+        "2025-07": {
+          "paired_days": 29,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 2.3917,
+          "neighbor_mean_m_s": 1.4621,
+          "bergalli_valid_calm_minutes_days": 29,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 294.1379
+        },
+        "2025-08": {
+          "paired_days": 28,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.8946,
+          "neighbor_mean_m_s": 1.0393,
+          "bergalli_valid_calm_minutes_days": 28,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 318.5714
+        },
+        "2025-09": {
+          "paired_days": 29,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 2.0251,
+          "neighbor_mean_m_s": 1.1966,
+          "bergalli_valid_calm_minutes_days": 29,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 226.8966
+        },
+        "2025-10": {
+          "paired_days": 30,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.5314,
+          "neighbor_mean_m_s": 0.8533,
+          "bergalli_valid_calm_minutes_days": 30,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 286.0
+        },
+        "2025-11": {
+          "paired_days": 12,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.449,
+          "neighbor_mean_m_s": 0.7167,
+          "bergalli_valid_calm_minutes_days": 12,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 440.0
+        },
+        "2025-12": {
+          "paired_days": 10,
+          "bergalli_manually_validated_days": 0,
+          "dego_mean_m_s": 1.705,
+          "neighbor_mean_m_s": 0.91,
+          "bergalli_valid_calm_minutes_days": 10,
+          "bergalli_mean_daily_minutes_lt_0p3_m_s": 357.0
+        }
+      },
+      "matched_calendar_periods": {
+        "jan01_jun30": {
+          "2023": {
+            "paired_days": 70,
+            "bergalli_manually_validated_days": 70,
+            "dego_mean_m_s": 2.0744,
+            "neighbor_mean_m_s": 1.4686,
+            "bergalli_valid_calm_minutes_days": 70,
+            "bergalli_mean_daily_minutes_lt_0p3_m_s": 340.2857
+          },
+          "2024": {
+            "paired_days": 70,
+            "bergalli_manually_validated_days": 70,
+            "dego_mean_m_s": 2.3078,
+            "neighbor_mean_m_s": 1.6114,
+            "bergalli_valid_calm_minutes_days": 70,
+            "bergalli_mean_daily_minutes_lt_0p3_m_s": 239.0
+          },
+          "2025": {
+            "paired_days": 70,
+            "bergalli_manually_validated_days": 0,
+            "dego_mean_m_s": 2.3054,
+            "neighbor_mean_m_s": 1.4457,
+            "bergalli_valid_calm_minutes_days": 70,
+            "bergalli_mean_daily_minutes_lt_0p3_m_s": 266.2857
+          }
+        },
+        "jul10_dec31": {
+          "2023": {
+            "paired_days": 58,
+            "bergalli_manually_validated_days": 58,
+            "dego_mean_m_s": 2.1963,
+            "neighbor_mean_m_s": 1.3879,
+            "bergalli_valid_calm_minutes_days": 58,
+            "bergalli_mean_daily_minutes_lt_0p3_m_s": 407.069
+          },
+          "2024": {
+            "paired_days": 58,
+            "bergalli_manually_validated_days": 58,
+            "dego_mean_m_s": 1.7847,
+            "neighbor_mean_m_s": 0.9121,
+            "bergalli_valid_calm_minutes_days": 58,
+            "bergalli_mean_daily_minutes_lt_0p3_m_s": 422.069
+          },
+          "2025": {
+            "paired_days": 58,
+            "bergalli_manually_validated_days": 0,
+            "dego_mean_m_s": 1.9774,
+            "neighbor_mean_m_s": 1.0983,
+            "bergalli_valid_calm_minutes_days": 58,
+            "bergalli_mean_daily_minutes_lt_0p3_m_s": 283.4483
+          }
+        }
+      }
+    }
+  },
+  "sources": {
+    "ME00338_2023.csv": {
+      "station_name": "DEGO - GIRINI",
+      "source_sha256": "289a0eb29cbe1eae29e434c89e84d5d821b0c2592742458291be5719e9aa3f19",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2023",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2023",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8760,
+          "Dati validi": 8760
+        },
+        "bearing": {
+          "Dati letti": 8760,
+          "Dati validi": 8760
+        }
+      }
+    },
+    "ME00338_2024.csv": {
+      "station_name": "DEGO - GIRINI",
+      "source_sha256": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2024",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2024",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8784,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8746,
+          "Dati validi": 8746
+        },
+        "bearing": {
+          "Dati letti": 8746,
+          "Dati validi": 8746
+        }
+      }
+    },
+    "ME00338_2025.csv": {
+      "station_name": "DEGO - GIRINI",
+      "source_sha256": "ecf2cffce62da31be8dc6293f4c0a0d3f8395b391f857a9fb600dfff3011ed9a",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2025",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2025",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8689,
+          "Dati validi": 8689
+        },
+        "bearing": {
+          "Dati letti": 8689,
+          "Dati validi": 8689
+        }
+      }
+    },
+    "ME00200_2023.csv": {
+      "station_name": "COLLE DI CADIBONA",
+      "source_sha256": "a190a30763f020c8a1458b370d2f37fb4c85363ee3240b8ebdbb3c7a826166ad",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2023",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2023",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8616,
+          "Dati validi": 8616
+        },
+        "bearing": {
+          "Dati letti": 8616,
+          "Dati validi": 8616
+        }
+      }
+    },
+    "ME00200_2024.csv": {
+      "station_name": "COLLE DI CADIBONA",
+      "source_sha256": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2024",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2024",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8784,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8763,
+          "Dati validi": 8763
+        },
+        "bearing": {
+          "Dati letti": 8763,
+          "Dati validi": 8763
+        }
+      }
+    },
+    "ME00200_2025.csv": {
+      "station_name": "COLLE DI CADIBONA",
+      "source_sha256": "cedeb0af6c652dd2a6195f8db37d2c474da5a8c6bedbd2a1bff4b874c2dfff9a",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2025",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2025",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8296,
+          "Dati validi": 8296
+        },
+        "bearing": {
+          "Dati letti": 8296,
+          "Dati validi": 8296
+        }
+      }
+    },
+    "ME00334_2023.csv": {
+      "station_name": "STELLA - BURDONE",
+      "source_sha256": "9e8a5d0fc89f07cb2102dd00b6e0d2e240e800767fc0165a6431bb671a7808f7",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2023",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2023",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8743,
+          "Dati validi": 8743
+        },
+        "bearing": {
+          "Dati letti": 8743,
+          "Dati validi": 8743
+        }
+      }
+    },
+    "ME00334_2024.csv": {
+      "station_name": "STELLA - BURDONE",
+      "source_sha256": "590aa8435a82e7e7b9d7f0c54bfd7914f45407392eefe3455b9af950f0733635",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2024",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2024",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8784,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 6597,
+          "Dati validi": 6597
+        },
+        "bearing": {
+          "Dati letti": 6597,
+          "Dati validi": 6597
+        }
+      }
+    },
+    "ME00334_2025.csv": {
+      "station_name": "STELLA - BURDONE",
+      "source_sha256": "f0d5e1f0ab8a29b4d28eda1a9104099b6ed26263949283077ba4cb6fbdb69c0b",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2025",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2025",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8758,
+          "Dati validi": 8758
+        },
+        "bearing": {
+          "Dati letti": 8758,
+          "Dati validi": 8758
+        }
+      }
+    },
+    "ME00214_2023.csv": {
+      "station_name": "MONTE SETTEPANI",
+      "source_sha256": "1dad7db6845a49dce318197581c7f86756678f0d05b16cb9758205c6f4147737",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2023",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2023",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8760,
+          "Dati validi": 8760
+        },
+        "bearing": {
+          "Dati letti": 8526,
+          "Dati validi": 8526
+        }
+      }
+    },
+    "ME00214_2024.csv": {
+      "station_name": "MONTE SETTEPANI",
+      "source_sha256": "f0f19b13014cb4cac40afe7d690b7278c678981fc199c207ca57a9479f61d4b6",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2024",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2024",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8784,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8784,
+          "Dati validi": 8784
+        },
+        "bearing": {
+          "Dati letti": 8612,
+          "Dati validi": 8612
+        }
+      }
+    },
+    "ME00214_2025.csv": {
+      "station_name": "MONTE SETTEPANI",
+      "source_sha256": "00109d3ea82cb425b40c761685bd92d545af4fdde30f2bef28c3c56d6a950b4b",
+      "provider_request": {
+        "CodParam": "DIRVWAN,VVMDTACWAN",
+        "CodTema": "STAZIONE",
+        "IdEstraz": "DE",
+        "Frequenza": "HH",
+        "TipoOutput": "XLS",
+        "Separatore": ";",
+        "DataIniz": "01/01/2025",
+        "InizOra": "00:00",
+        "DataFine": "31/12/2025",
+        "FineOra": "23:00"
+      },
+      "expected_hours": 8760,
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 8302,
+          "Dati validi": 8302
+        },
+        "bearing": {
+          "Dati letti": 8093,
+          "Dati validi": 8093
+        }
+      }
+    },
+    "bergalli-station.json": {
+      "url": "https://utility.arpa.piemonte.it/meteoidro/stazione_meteorologica/?codice_istat_comune=004201",
+      "sha256": "44776ac506b03a16d279b91f770f03c43e174ad3fabccea84a63c2e2cc7e01cf",
+      "bytes": 5193
+    },
+    "bergalli-2023-1.json": {
+      "url": "https://utility.arpa.piemonte.it/meteoidro/dati_giornalieri_meteo/?fk_id_punto_misura_meteo=PIE-004201-900&data_min=2023-01-01&data_max=2023-12-31",
+      "sha256": "aa8cdafbe405920dce3e77212e212f417d08e2b2cb8887bb2e8deac728d1cd5a",
+      "bytes": 221532
+    },
+    "bergalli-2024-1.json": {
+      "url": "https://utility.arpa.piemonte.it/meteoidro/dati_giornalieri_meteo/?fk_id_punto_misura_meteo=PIE-004201-900&data_min=2024-01-01&data_max=2024-12-31",
+      "sha256": "8392ebc4297816fe2ba8a404cd8d32adc62b5386b73fc2f0769a8bedcf207792",
+      "bytes": 223443
+    },
+    "bergalli-2025-1.json": {
+      "url": "https://utility.arpa.piemonte.it/meteoidro/dati_giornalieri_meteo/?fk_id_punto_misura_meteo=PIE-004201-900&data_min=2025-01-01&data_max=2025-12-31",
+      "sha256": "50912042ef791dd6e5bf377d0102d34dd8a56e6f1208b5181219ce2085499e93",
+      "bytes": 222978
+    }
+  }
+}
