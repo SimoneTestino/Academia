@@ -1,7 +1,7 @@
 {
   "period": "2024-01-01/2024-12-31",
   "attribution": "Dati forniti dall’Agenzia Regionale per la Protezione Ambientale del Piemonte",
-  "station": "Saliceto–Bergalli, 004201900 (PIE-004201-900), 434957 m E, 4917579 m N in EPSG:32632, 385 m ASL",
+  "station": "Saliceto–Bergalli, 004201900 (PIE-004201-900), 385 m ASL. Historical CSV header: UTM X 434957 m, UTM Y 4917579 m, datum unspecified. Use the independent ARPA WGS84 inventory for spatial sampling.",
   "source": "https://webgis.arpa.piemonte.it/radar/open-scripts/richiesta_dati_hh.php",
   "terms": "https://www.arpa.piemonte.it/scheda-informativa/richieste-dati",
   "legend": {

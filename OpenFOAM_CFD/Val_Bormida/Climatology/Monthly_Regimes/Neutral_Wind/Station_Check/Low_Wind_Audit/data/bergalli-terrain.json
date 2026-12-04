@@ -1,0 +1,121 @@
+{
+  "station": {
+    "source": "https://www.arpa.piemonte.it/rischi_naturali/data/tr/velv/velv.geojson",
+    "sha256": "4b92616e7ce6a24bf106edaf318c500659a794fdf0b26dffacff423c27a382b1",
+    "sensor": "004201900",
+    "ground_elevation_m_asl": 385.0,
+    "primary_wgs84_utm32n_m": [
+      434874.0,
+      4917381.0
+    ],
+    "wgs84_feature_lon_lat_degrees": [
+      8.18222,
+      44.40667
+    ],
+    "feature_as_utm32n_m": [
+      434884.6566,
+      4917367.5753
+    ],
+    "distance_between_catalogue_representations_m": 17.14,
+    "historical_csv_utm_unlabelled_datum_m": [
+      434957,
+      4917579
+    ],
+    "offset_if_csv_were_incorrectly_assumed_utm32n_wgs84_m": 214.693
+  },
+  "attribution": "Regione Piemonte ICE 2009–2011 DTM (CC BY 4.0); regional 100 m mosaic by SKEE from Piemonte and Regione Liguria. Dati forniti dall’Agenzia Regionale per la Protezione Ambientale del Piemonte.",
+  "fine_raster_request": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=434748.00000%2C4917171.00000%2C442748.00000%2C4925171.00000&width=1600&height=1600",
+  "fine_raster_metadata": "https://www.geoportale.piemonte.it/geonetwork/auth/api/records/r_piemon:224de2ac-023e-441c-9ae0-ea493b217a8e",
+  "vertical_reference": "Station altitude reported in metres above sea level. The analysed WCS GeoTIFFs have a horizontal CRS and no encoded vertical CRS. No surveyed common vertical datum or correction was assumed.",
+  "method": "Each raster has finite, unmasked pixel support. The point estimate is bilinear between four pixel centres; the containing pixel is also reported. Convolution replays the 250 m Gaussian on 100 m data before 500 m node sampling. Ground at the station is interpolated from four actual terrain vertices, separately from interpolation among the overlying velocity cell centres.",
+  "sha256": {
+    "source_5m": "b865dcc96f7311f9eb486be05245e3f8ee040feb8176162efd00c8b9834091cd",
+    "solver_input_100m": "6465a0f6642c061d6506a58643a4dce6c5f06d7cf3be39bc92b1725cb241eea0",
+    "ground_vertices_500m": "7752c7de1d2af5e3d4becfaa3d3f863a1d9acbca5fec2e8d3fbb8667a2a63484",
+    "native_wind_check": "c0e11f09de47586c523f04c74fbeec8f4e48b591e16533e7cbe1d92fe5438daa"
+  },
+  "sites": {
+    "primary_projected": {
+      "regional_dtm": {
+        "pixel_m": 5,
+        "nodata": -99.0,
+        "pixels_examined": 4,
+        "missing_pixels": 0,
+        "nearest_m": 386.512,
+        "bilinear_m": 386.9541
+      },
+      "solver_input_dtm": {
+        "pixel_m": 100,
+        "nodata": -9999.0,
+        "pixels_examined": 484,
+        "missing_pixels": 0,
+        "nearest_m": 385.7892,
+        "bilinear_m": 387.9143,
+        "after_250m_gaussian_bilinear_m": 421.2267
+      },
+      "ground_reconstruction": {
+        "node_spacing_m": 500.0,
+        "south_west_node_index_xy": [
+          19,
+          22
+        ],
+        "four_ground_nodes_south_to_north_m": [
+          [
+            424.916,
+            415.745
+          ],
+          [
+            413.347,
+            442.659
+          ]
+        ],
+        "ground_bilinear_m": 431.1749,
+        "ground_diagonal_SW_NE_m": 438.0258,
+        "ground_diagonal_SE_NW_m": 428.8668
+      },
+      "first_velocity_layer_bilinear_m": 452.156,
+      "ground_minus_reported_station_m": 46.1749
+    },
+    "geographic_feature": {
+      "regional_dtm": {
+        "pixel_m": 5,
+        "nodata": -99.0,
+        "pixels_examined": 4,
+        "missing_pixels": 0,
+        "nearest_m": 386.349,
+        "bilinear_m": 386.1879
+      },
+      "solver_input_dtm": {
+        "pixel_m": 100,
+        "nodata": -9999.0,
+        "pixels_examined": 484,
+        "missing_pixels": 0,
+        "nearest_m": 385.7892,
+        "bilinear_m": 387.3446,
+        "after_250m_gaussian_bilinear_m": 421.2137
+      },
+      "ground_reconstruction": {
+        "node_spacing_m": 500.0,
+        "south_west_node_index_xy": [
+          19,
+          22
+        ],
+        "four_ground_nodes_south_to_north_m": [
+          [
+            424.916,
+            415.745
+          ],
+          [
+            413.347,
+            442.659
+          ]
+        ],
+        "ground_bilinear_m": 431.1202,
+        "ground_diagonal_SW_NE_m": 437.6465,
+        "ground_diagonal_SE_NW_m": 428.769
+      },
+      "first_velocity_layer_bilinear_m": 452.113,
+      "ground_minus_reported_station_m": 46.1202
+    }
+  }
+}

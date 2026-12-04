@@ -50,14 +50,28 @@ python3 scripts/bergalli_2024.py /path/to/bergalli-2024 "$BORMIDA_HISTORY_CACHE"
 
 ### Original neutral OpenFOAM fields at Bergalli
 
-Five of the 36 original fields have 2024 forcing intervals covered by the Bergalli archive. Cadibona supplied the boundary wind. The independent Bergalli station contributed neither to the forcing nor to the choice of those hours, which followed wind regimes at Dego. At the nearest first-layer cell the model exceeded **all five** regular Bergalli end-of-hour speeds, with a mean error of **+3.269 m/s**. Using Cadibona itself gave +3.600 m/s. Three Bergalli endpoints were 0.0 m/s, while the model returned 7.442, 2.381 and 2.685 m/s. Taking the left endpoint instead gave four overestimates and a mean error of +2.749 m/s. A point reading and a steady mean field have different temporal support. These five selected cases provide evidence about the sign of the error at a second site. Their count and selection limit extrapolation to other hours. [Case data, sensitivities and hashes of the native fields](data/bergalli-native-fields.json)
+Five of the 36 original fields have 2024 forcing intervals covered by the Bergalli archive. Cadibona supplied the boundary wind. The Bergalli station was independent of forcing and case selection, which followed wind regimes at Dego. At the nearest first-layer cell the model exceeded **all five** regular Bergalli end-of-hour speeds, with a mean error of **+3.029 m/s**. Using Cadibona itself gave +3.600 m/s. Three Bergalli endpoints were 0.0 m/s, while the model returned 6.977, 2.226 and 2.622 m/s. Taking the left endpoint instead gave four overestimates and a mean error of +2.509 m/s. Different temporal support and the small, selected sample limit extrapolation to other hours. [Case data, sensitivities and hashes of the native fields](data/bergalli-native-fields.json)
 
-The nearest cell centre lies 268.5 m horizontally from Bergalli, at 466.0 m above sea level. The published ground elevation and instrument support put the sensor at about 395 m above sea level. Bilinear interpolation of both horizontal components at the station's plan coordinates, on the same terrain-following model layer, puts the sampling surface at 471.7 m, about 76.7 m above the instrument. This interpolation still gives five overestimates and a mean error of +3.214 m/s. The horizontal interpolation leaves a substantial vertical mismatch. [Station and instrument record](https://utility.arpa.piemonte.it/meteoidro/stazione_meteorologica/PIE-004201-900-1990-02-14/) · [Parent workflow for the archived fields](../../README.md)
+**Coordinate correction.** The hourly CSV headers label their coordinates UTM without specifying the datum. The first release of this check treated them as WGS84. The ARPA wind inventory explicitly gives E 434874 m, N 4917381 m in WGS84 UTM zone 32N, 214.7 m from that earlier interpretation. Its geographic point at 8.18222° E, 44.40667° N projects 17.1 m from the explicit UTM position. Both inventory representations select the same nearest cell and give five overestimates. Using the primary projected position, the cell centre is 180.4 m away horizontally. Bilinear interpolation of both horizontal components on the same first layer gives a mean error of +3.122 m/s. [Official ARPA anemometer inventory](https://www.arpa.piemonte.it/rischi_naturali/data/tr/velv/velv.geojson) · [Station and instrument record](https://utility.arpa.piemonte.it/meteoidro/stazione_meteorologica/PIE-004201-900-1990-02-14/)
 
-After reproducing the native cases through the parent workflow, run from this directory:
+#### How the model raises the valley floor at Bergalli
+
+| Elevation at the official UTM position | Metres |
+| --- | ---: |
+| Station ground reported by ARPA Piemonte | 385.0 |
+| Regional 5 m LiDAR DTM, bilinear | 387.0 |
+| Terrain raster supplied to the solver at 100 m spacing, bilinear | 387.9 |
+| The same raster after the solver's Gaussian terrain filter (250 m standard deviation) | 421.2 |
+| Ground interpolated from the four 500 m mesh vertices | 431.2 |
+| Surface interpolated through the centres of first-layer wind cells | 452.2 |
+
+The high-resolution DTM and the 100 m source place the valley floor within 3 m of the station's reported ground. The terrain filter raises the elevation at this point by 33.3 m. Reconstructing the surface from the 500 m vertices adds another 9.9 m. The four ground vertices are noncoplanar. The two possible diagonal triangulations give 428.9 and 438.0 m at the point, compared with 431.2 m by bilinear interpolation. All the source pixels influencing the filtered station value are present. The nominal sensor elevation is 395 m, including its 10 m support. The surface interpolated through the first-layer wind cell centres is 57.2 m above this nominal height. Ground vertices and wind cell centres describe distinct surfaces over a varying slope. The GeoTIFFs have a horizontal CRS only and the station elevation is reported above sea level; a common surveyed vertical reference remains unverified. These diagnostics identify how the grid represents the valley floor at this site. Quantifying the effect on wind speed requires a separate wind solution. [Raster checks, smoothing and alternate site coordinates](data/bergalli-terrain.json) · [Regional LiDAR DTM, licence CC BY 4.0](https://www.geoportale.piemonte.it/geonetwork/auth/api/records/r_piemon:224de2ac-023e-441c-9ae0-ea493b217a8e)
+
+To repeat the spatial check, supply a cached copy of the official wind inventory and the three annual CSVs, use the [native case workflow](../../README.md), and download the exact regional 5 m WCS tile identified by `fine_raster_request` in the terrain results. The 100 m raster and 500 m vertices are in this repository. Commands are relative to this directory.
 
 ```sh
-python3 scripts/bergalli_native_fields.py ../../runs ../../assets/index.json /path/to/bergalli-2024 /tmp/bergalli-native-fields.json
+python3 scripts/bergalli_native_fields.py ../../runs ../../assets/index.json /path/to/bergalli-2024 /path/to/velv /tmp/bergalli-native-fields.json
+python3 scripts/bergalli_terrain.py /path/to/velv /path/to/regional-5m.tif ../../../../../data/processed_data/overview_100m.tif ../../assets/terrain.json /tmp/bergalli-native-fields.json /tmp/bergalli-terrain.json
 ```
 
 ## Overnight tests
