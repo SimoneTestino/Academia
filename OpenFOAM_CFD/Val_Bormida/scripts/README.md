@@ -1,0 +1,63 @@
+# Neutral wind baseline
+
+This baseline reconstructs two source-free neutral wind scenarios over a 30 × 30 km terrain window in the upper Bormida Valley, Italy. It generates OpenFOAM v2512 case dictionaries, runs the installed solvers, extracts native cell velocities, and checks continuity, numerical sensitivity and station sampling. The public baseline contains a small terrain raster, selected observations and numerical reference outputs.
+
+| Task | Entry point |
+| --- | --- |
+| Verify frozen data, catalogue and model vectors offline | [verify.py](verify.py) |
+| Capture public station data or build a local SQLite database | [sources.py](sources.py) and the [schema](../data/catalogue.sql) |
+| Select inlet conditions from the observed wind record | [weather.py](weather.py) |
+| Generate and run a terrain case | [run_case.sh](run_case.sh) and [solve.py](solve.py) |
+| Continue a primary case with tighter pressure controls | [continue_case.sh](continue_case.sh) and [continue_case.py](continue_case.py) |
+| Extract numerical fields and compare station measurements | [analyse.py](analyse.py) and [independent.py](independent.py) |
+
+## Reproduce the baseline
+
+Use Python 3.13 and the versions in `scripts/requirements.txt`. Run these commands from the Val_Bormida project root:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements.txt
+.venv/bin/python scripts/verify.py
+.venv/bin/python scripts/sources.py catalogue wind.sqlite
+sqlite3 -header -column wind.sqlite 'select * from station_coverage;'
+```
+
+The offline check verifies the frozen hashes, 720 ARPAL wind observations, 237 independent Arpa Piemonte observations, two clock alignments, terrain extraction, and 1,350 reference model vectors. The SQLite view retains calm winds with missing direction among valid speeds. To fetch current data in a new directory, run `.venv/bin/python scripts/sources.py capture captures/new`. The ARPAL endpoint supplies OPAS station 1043, the Piemonte endpoints use codes 325, 116 and 127, and the Ligurian OMIRL endpoint supplies network short codes, station IDs, locations and reported timestamps. Current service windows change. Frozen inputs reproduce the November study.
+
+## Run OpenFOAM
+
+Install an OpenFOAM **OpenCFD v2512** distribution containing `blockMesh`, `checkMesh`, `simpleFoam`, `postProcess`, and the atmospheric models library. The Python process needs NumPy, SciPy, Rasterio and PyProj. Set `FOAM_BASHRC` to that installation’s `etc/bashrc`. For example:
+
+```sh
+export WIND_PYTHON="$PWD/.venv/bin/python"
+export FOAM_BASHRC="/path/to/OpenFOAM-v2512/etc/bashrc"
+./scripts/run_case.sh runs/NW_60 --n 60 --sector NW --iterations 1100
+./scripts/continue_case.sh runs/NW_60
+./scripts/run_case.sh runs/SE_60 --n 60 --sector SE --iterations 1100
+./scripts/continue_case.sh runs/SE_60
+"$WIND_PYTHON" scripts/analyse.py --partial
+```
+
+Each new case requires an empty directory. The continuation tightens the pressure solve and requests two more snapshots, spaced 100 iterations apart. `derived/wind-vectors.json` contains projected coordinates (EPSG:32632), local ground height, height above ground and all three velocity components in m/s. The three levels are about 10, 102.5 and 430 m above the model ground. Positive velocity is grid east, grid north and up. Meteorological bearings describe where the wind comes from. The solver transforms the measured bearing to the projected frame.
+
+For the complete sensitivity suite run the following and apply `./scripts/continue_case.sh runs/CASE_NAME` to each case once, then run `"$WIND_PYTHON" scripts/analyse.py`:
+
+```sh
+./scripts/run_case.sh runs/NW_40_common --n 40 --sector NW --iterations 800
+./scripts/run_case.sh runs/SE_40 --n 40 --sector SE --iterations 800
+./scripts/run_case.sh runs/flat_NW_40 --n 40 --sector NW --flat --iterations 700
+./scripts/run_case.sh runs/NW_z0_01 --n 60 --sector NW --z0 0.1 --iterations 1100
+```
+
+`scripts/independent.py` pairs observations using CET and UTC interpretations of the OPAS timestamps. It uses local model diagnostics if available, otherwise the reference diagnostics. Empty independent SE samples remain empty. Compare results with `data/processed_data/Baseline/independent.json` and review sample displacement and AGL for each instrument. Full solver results can vary with platform and OpenFOAM builds. The reference report preserves build-specific native field hashes.
+
+## What is supported by the evidence?
+
+At Mazzucca, November 2026 has 720 hourly pairs. Above the inclusive 0.5 m/s threshold there are 393 NW and 50 SE hours. The median speeds of 1.7 and 1.8 m/s motivate the two inlets. The roughness is uniform at 0.3 m and the reference anemometer height is assumed to be 10 m. Actual instrument heights remain unconfirmed.
+
+The 500 m horizontal mesh has 46,800 cells over 13 vertical layers. The final reference runs reached 1,300 iterations, with net relative boundary-flux imbalance at most 9.60 × 10⁻⁹. Pressure did not meet the 10⁻⁴ target. The two independent station comparisons have opposite signs for NW speed mismatch. Atmospheric stratification, thermal inversions, stack geometry and pollutant sources, chemistry, deposition and human exposure lie outside this wind experiment. The work is independent, exploratory and educational. It is not an impact assessment.
+
+The [regional exploratory notice](https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf) describes waste-treatment alternatives. Annual waste throughput is distinct from stack gas flow. The [EU BAT conclusions](https://eur-lex.europa.eu/eli/dec_impl/2019/2010/oj) use their own reference conditions and averaging periods. No operator-specific emissions are assumed here.
+
+Simone Testino defined the research scope and reviewed the terrain geometry, with SKEC BIM. Design, implementation, drafting and executable checks were AI-assisted, including GPT‑6.2 Astra. Numerical checks document the results actually tested. Independent scientific review remains open. See [data attribution and terms](../DATA-LICENCES.md).

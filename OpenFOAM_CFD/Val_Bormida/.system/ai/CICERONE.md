@@ -1,0 +1,16 @@
+# Val Bormida workspace map
+
+Reviewed on 4 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
+
+| Starting question | First read | Follow the calculation |
+| --- | --- | --- |
+| What did the instruments record? | [Cairo monitoring stations](../../Observations/Cairo_Stations/) | [Frozen data and provenance](../../data/) |
+| How are terrain and valley winds reconstructed? | [Terrain inputs](../../Geography/) | [Monthly wind cases](../../Climatology/Monthly_Regimes/Neutral_Wind/) and [station checks](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/) |
+| What assumptions describe the stack? | [Stack scenarios](../../Observations/Stack_Scenarios/) | [Industrial-scale thermal case](../../Thermal/Industrial_Stack/) |
+| How does transport change with the site? | [Terrain tracer](../../Transport/Terrain_Tracer/) | [Vertical profiles](../../Transport/Vertical_Profiles/) and [near-field simulations](../../Transport/Stack_Crosswind/) |
+| Which observations test the method outside the valley? | [Bolzano replay](../../Observations/Bolzano_Replay/) | [Weather holdout](../../Observations/Bolzano_Weather_Holdout/) and [sampling windows](../../Observations/Bolzano_Sampling_Windows/) |
+| How do I reproduce a published value or figure? | [Baseline commands](../../scripts/) | [Report inputs and rendering](../../Publications/) |
+
+The [project README](../../README.md) is the human entry point. Local case READMEs govern numerical settings and explain checks and remaining uncertainties. The input manifest and provider records govern provenance. Consult the data licences before redistributing source material.
+
+GitHub contains the public code and selected data. The local research workspace also holds full solver runs and working material. The website publishes reader editions separately. File presence on one surface does not establish publication or validation on another. Older editions can be inspected at their cited Git revisions.

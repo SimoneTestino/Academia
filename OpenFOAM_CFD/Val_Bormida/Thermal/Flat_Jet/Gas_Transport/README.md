@@ -1,0 +1,5 @@
+# Dilute gas in a crosswind
+
+This flat 18 × 6 × 6 m test bench continuously supplies a dimensionless passive marker and air from a 0.60 m square mouth. The ambient temperature is fixed at 300 K. Three heated cases use 312 K supply air with 0.4, 0.7 or 1.2 m/s crosswind; the fourth holds both inlet temperatures at 300 K at 0.7 m/s. All four use 191,808 control volumes and run to 30 s. These finite-time solutions resolve development in an idealised laboratory geometry. The case output does not establish a stationary industrial plume.
+
+Set `FOAM_BASHRC` to the OpenCFD v2512 installation and run `./reproduce.sh` into an empty set of case destinations. Use the [case generator](../case.py), [web exporter](../explorer.py) and [marker recovery check](../scalar_balance.py) with the environments described in the [technical notes](../README.md). The [field summaries](../assets/audit.json), [advective recovery](../assets/scalar-budget.json) and [3D web samples](../assets/explorer.json) are committed compact outputs.
