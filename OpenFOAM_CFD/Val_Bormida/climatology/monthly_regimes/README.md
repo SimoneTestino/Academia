@@ -17,6 +17,21 @@ cmp replay.json monthly-regimes.json
 
 The published reference retains the SHA-256 of all fifteen input extracts. The provider may revise its historical series. The stand-alone offline command `python verify.py` checks the frequency denominators, ranks, sample dates and case inventory. Passing the cache also recounts measured wind classes and independently re-reads the coincident observations reported for all 36 selected hours.
 
+## Wind roses for both stations
+
+Each month in the [frequency table](wind-rose.json) contains classified hourly counts for eight 45° wind-origin sectors and calm, pooled across 2021–2025 UTC. Each percentage uses the sum of those nine counts at the selected station. The annual rose pools the counts before division. Dego contributes 40,326 classified hours and Colle di Cadibona 42,296, each out of 43,824 calendar hours. Source digests are ordered by year within each station.
+
+From this directory, install the [geographical dependencies](../../geography/requirements.txt) and run:
+
+```sh
+export BORMIDA_HISTORY_CACHE="$PWD/../cache"
+python ../acquire.py --from-year 2021 --to-year 2025
+python wind_rose.py --archive "$BORMIDA_HISTORY_CACHE" --out replay-rose.json --check
+cmp replay-rose.json wind-rose.json
+```
+
+The check compares all 216 class counts and the calendar-hour totals for all 24 station–month combinations. A changed export digest is reported separately. The final byte comparison also checks the ten source digests. The files retain the provider's original accepted-hour and missing-value flags in the local archive.
+
 ## Interpretation
 
 ARPAL's hourly archive supplies mean speed, prevailing wind direction **from** true north, air temperature in °C and mean solar irradiance in W/m². The start of each hourly interval is UTC. We retain provider-accepted data, distinguish calm below 0.5 m/s, accept 360° as north, and flag zero and negative directional codes for non-calm winds. Eight non-overlapping 45° sectors and calm form nine possible classes. The three most frequent are ranked each month. Percentages use all classified hours including calm. The full class histogram records the hours outside the leading three.
