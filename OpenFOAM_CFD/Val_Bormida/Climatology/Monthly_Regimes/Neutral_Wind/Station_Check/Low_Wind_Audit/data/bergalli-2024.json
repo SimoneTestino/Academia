@@ -1,0 +1,4813 @@
+{
+  "period": "2024-01-01/2024-12-31",
+  "attribution": "Dati forniti dall’Agenzia Regionale per la Protezione Ambientale del Piemonte",
+  "station": "Saliceto–Bergalli, 004201900 (PIE-004201-900), 434957 m E, 4917579 m N in EPSG:32632, 385 m ASL",
+  "source": "https://webgis.arpa.piemonte.it/radar/open-scripts/richiesta_dati_hh.php",
+  "terms": "https://www.arpa.piemonte.it/scheda-informativa/richieste-dati",
+  "legend": {
+    "file": "legenda_hh.pdf",
+    "sha256": "843c01ca04de1cb6bab17532fd8260ee59c1d11197cea78f253d1e211b814e03",
+    "pages": "1–2",
+    "wind": "Speed in m/s and direction from true north sampled at the expiry of the UTC hour; temperature sampled at the same deadline in degrees Celsius.",
+    "quality": "Automatic validation. Retain regular numeric values from flags 0 and Z. Report blank and uncertain (* or Y) observations separately."
+  },
+  "definition": "Pair the Piemonte point reading at t+1 h with Ligurian hourly averages starting at t (sensitivity: use the Piemonte value stamped t). Restrict to the same five observed intervals. For Bergalli <0.5 m/s denotes a subthreshold point reading, not ten or sixty minutes of calm. The calendar semesters sample different weather.",
+  "primary_temperature": "January temperature readings use matching UTC endpoints independently of five-site speed coverage; end-minus-first uses ten values. Cross-station directional differences use accepted, measurable bearings and both speeds at least 0.5 m/s. They compare two observing sites, not a model against observations.",
+  "source_digests_by_channel": {
+    "direction": {
+      "parameter": "Direzione vento (vettoriale) (gradi)",
+      "source_sha256": "aad69312cab69d9f204188844938914d989a9105d170ad561db4c009e3840844",
+      "expected_utc_slots": 8784,
+      "rows_by_flag": {
+        "*": 1161,
+        "0": 7623
+      },
+      "blank_or_missing_by_flag": {
+        "0": 1110
+      },
+      "regular_numbers": 6513,
+      "uncertain_numbers": 1161,
+      "regular_min": 0.0,
+      "regular_max": 360.0,
+      "uncertain_below_0p5": null
+    },
+    "speed": {
+      "parameter": "Velocita' vento (vettoriale) (m/s)",
+      "source_sha256": "81a99723a25c8f9d8e3f8d40bf5954066a5c0137572343632c45ef6faa123564",
+      "expected_utc_slots": 8784,
+      "rows_by_flag": {
+        "*": 218,
+        "0": 8566
+      },
+      "blank_or_missing_by_flag": {
+        "0": 8
+      },
+      "regular_numbers": 8558,
+      "uncertain_numbers": 218,
+      "regular_min": 0.0,
+      "regular_max": 7.6,
+      "uncertain_below_0p5": 218
+    },
+    "temperature": {
+      "parameter": "Temperatura dell'aria (gradi)",
+      "source_sha256": "8130296139a42aaba453e2e519d172bf58f98cc97e723a9d3bb8e3f7a5d34cce",
+      "expected_utc_slots": 8784,
+      "rows_by_flag": {
+        "*": 18,
+        "0": 8766
+      },
+      "blank_or_missing_by_flag": {
+        "0": 8
+      },
+      "regular_numbers": 8758,
+      "uncertain_numbers": 18,
+      "regular_min": -9.1,
+      "regular_max": 33.9,
+      "uncertain_below_0p5": null
+    }
+  },
+  "omirl_sha256": {
+    "ME00338_2024.csv": "a7c28d30ad2aaa3dc6aaa43a37970ae832b917929737cb28f9bd9bfd78ff3faa",
+    "ME00200_2024.csv": "b9703801f15bed2398c59972a4a00a8d53bc604f5609d4504059c209d89d155e",
+    "ME00334_2024.csv": "590aa8435a82e7e7b9d7f0c54bfd7914f45407392eefe3455b9af950f0733635",
+    "ME00214_2024.csv": "f0f19b13014cb4cac40afe7d690b7278c678981fc199c207ca57a9479f61d4b6"
+  },
+  "matched": {
+    "primary_end": {
+      "Dego_Bergalli_pair": {
+        "year": {
+          "hours": 8522,
+          "dego_low": 1008,
+          "bergalli_low": 3063,
+          "both_low": 535
+        },
+        "semesters": {
+          "January–June": {
+            "hours": 4235,
+            "dego_low": 926,
+            "bergalli_low": 1263,
+            "both_low": 483
+          },
+          "July–December": {
+            "hours": 4287,
+            "dego_low": 82,
+            "bergalli_low": 1800,
+            "both_low": 52
+          }
+        },
+        "months": {
+          "2024-01": {
+            "hours": 638,
+            "dego_low": 193,
+            "bergalli_low": 210,
+            "both_low": 91
+          },
+          "2024-02": {
+            "hours": 684,
+            "dego_low": 143,
+            "bergalli_low": 232,
+            "both_low": 74
+          },
+          "2024-03": {
+            "hours": 740,
+            "dego_low": 217,
+            "bergalli_low": 231,
+            "both_low": 99
+          },
+          "2024-04": {
+            "hours": 713,
+            "dego_low": 146,
+            "bergalli_low": 173,
+            "both_low": 78
+          },
+          "2024-05": {
+            "hours": 740,
+            "dego_low": 127,
+            "bergalli_low": 251,
+            "both_low": 93
+          },
+          "2024-06": {
+            "hours": 720,
+            "dego_low": 100,
+            "bergalli_low": 166,
+            "both_low": 48
+          },
+          "2024-07": {
+            "hours": 744,
+            "dego_low": 45,
+            "bergalli_low": 243,
+            "both_low": 25
+          },
+          "2024-08": {
+            "hours": 744,
+            "dego_low": 7,
+            "bergalli_low": 265,
+            "both_low": 5
+          },
+          "2024-09": {
+            "hours": 720,
+            "dego_low": 7,
+            "bergalli_low": 342,
+            "both_low": 6
+          },
+          "2024-10": {
+            "hours": 744,
+            "dego_low": 13,
+            "bergalli_low": 419,
+            "both_low": 13
+          },
+          "2024-11": {
+            "hours": 686,
+            "dego_low": 4,
+            "bergalli_low": 365,
+            "both_low": 3
+          },
+          "2024-12": {
+            "hours": 649,
+            "dego_low": 6,
+            "bergalli_low": 166,
+            "both_low": 0
+          }
+        }
+      },
+      "year": {
+        "shared_hours": 6344,
+        "stations": {
+          "Dego": {
+            "low_hours": 627,
+            "mean_m_s": 1.7513,
+            "median_m_s": 1.2
+          },
+          "Cadibona": {
+            "low_hours": 333,
+            "mean_m_s": 4.6722,
+            "median_m_s": 4.7
+          },
+          "Stella–Burdone": {
+            "low_hours": 108,
+            "mean_m_s": 4.2146,
+            "median_m_s": 4.0
+          },
+          "Monte Settepani": {
+            "low_hours": 242,
+            "mean_m_s": 3.9383,
+            "median_m_s": 3.4
+          },
+          "Bergalli": {
+            "low_hours": 2440,
+            "mean_m_s": 1.0201,
+            "median_m_s": 0.7
+          }
+        },
+        "low_value_coincidence": {
+          "both": 305,
+          "only_Dego": 322,
+          "only_Bergalli": 2135,
+          "neither": 3582
+        },
+        "all_five_low_hours": 0
+      },
+      "semesters": {
+        "January–June": {
+          "shared_hours": 2144,
+          "stations": {
+            "Dego": {
+              "low_hours": 559,
+              "mean_m_s": 1.8475,
+              "median_m_s": 1.0,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                110,
+                117,
+                112,
+                114,
+                106,
+                97,
+                110,
+                94,
+                88,
+                74,
+                72
+              ]
+            },
+            "Cadibona": {
+              "low_hours": 307,
+              "mean_m_s": 4.4997,
+              "median_m_s": 4.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 101,
+              "mean_m_s": 4.5679,
+              "median_m_s": 4.6
+            },
+            "Monte Settepani": {
+              "low_hours": 111,
+              "mean_m_s": 3.8945,
+              "median_m_s": 3.6
+            },
+            "Bergalli": {
+              "low_hours": 672,
+              "mean_m_s": 1.2799,
+              "median_m_s": 0.9,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                422,
+                0,
+                0,
+                129,
+                121,
+                108,
+                96,
+                106,
+                86,
+                88,
+                78
+              ]
+            }
+          },
+          "low_value_coincidence": {
+            "both": 263,
+            "only_Dego": 296,
+            "only_Bergalli": 409,
+            "neither": 1176
+          },
+          "all_five_low_hours": 0,
+          "dego_while_Bergalli_in_speed_band_m_s": {
+            "below_0p5": {
+              "shared_hours": 672,
+              "dego_low_hours": 263
+            },
+            "0p5_to_1": {
+              "shared_hours": 484,
+              "dego_low_hours": 178
+            },
+            "1_to_2": {
+              "shared_hours": 467,
+              "dego_low_hours": 92
+            },
+            "at_least_2": {
+              "shared_hours": 521,
+              "dego_low_hours": 26
+            }
+          }
+        },
+        "July–December": {
+          "shared_hours": 4200,
+          "stations": {
+            "Dego": {
+              "low_hours": 68,
+              "mean_m_s": 1.7022,
+              "median_m_s": 1.2,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                4,
+                9,
+                5,
+                7,
+                43,
+                108,
+                163,
+                285,
+                318,
+                329,
+                302
+              ]
+            },
+            "Cadibona": {
+              "low_hours": 26,
+              "mean_m_s": 4.7603,
+              "median_m_s": 4.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 7,
+              "mean_m_s": 4.0343,
+              "median_m_s": 3.8
+            },
+            "Monte Settepani": {
+              "low_hours": 131,
+              "mean_m_s": 3.9607,
+              "median_m_s": 3.3
+            },
+            "Bergalli": {
+              "low_hours": 1768,
+              "mean_m_s": 0.8874,
+              "median_m_s": 0.6,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                1188,
+                4,
+                1,
+                308,
+                267,
+                242,
+                207,
+                195,
+                178,
+                173,
+                144
+              ]
+            }
+          },
+          "low_value_coincidence": {
+            "both": 42,
+            "only_Dego": 26,
+            "only_Bergalli": 1726,
+            "neither": 2406
+          },
+          "all_five_low_hours": 0,
+          "dego_while_Bergalli_in_speed_band_m_s": {
+            "below_0p5": {
+              "shared_hours": 1768,
+              "dego_low_hours": 42
+            },
+            "0p5_to_1": {
+              "shared_hours": 995,
+              "dego_low_hours": 14
+            },
+            "1_to_2": {
+              "shared_hours": 832,
+              "dego_low_hours": 12
+            },
+            "at_least_2": {
+              "shared_hours": 605,
+              "dego_low_hours": 0
+            }
+          }
+        }
+      },
+      "months": {
+        "2024-01": {
+          "shared_hours": 633,
+          "stations": {
+            "Dego": {
+              "low_hours": 190,
+              "mean_m_s": 1.2809,
+              "median_m_s": 0.8
+            },
+            "Cadibona": {
+              "low_hours": 126,
+              "mean_m_s": 4.7765,
+              "median_m_s": 5.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 15,
+              "mean_m_s": 4.8836,
+              "median_m_s": 5.1
+            },
+            "Monte Settepani": {
+              "low_hours": 13,
+              "mean_m_s": 4.354,
+              "median_m_s": 3.9
+            },
+            "Bergalli": {
+              "low_hours": 206,
+              "mean_m_s": 1.0487,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 89,
+            "only_Dego": 101,
+            "only_Bergalli": 117,
+            "neither": 326
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-02": {
+          "shared_hours": 676,
+          "stations": {
+            "Dego": {
+              "low_hours": 143,
+              "mean_m_s": 1.874,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 122,
+              "mean_m_s": 4.226,
+              "median_m_s": 4.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 51,
+              "mean_m_s": 4.4037,
+              "median_m_s": 4.6
+            },
+            "Monte Settepani": {
+              "low_hours": 72,
+              "mean_m_s": 3.6217,
+              "median_m_s": 3.5
+            },
+            "Bergalli": {
+              "low_hours": 231,
+              "mean_m_s": 1.1908,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 74,
+            "only_Dego": 69,
+            "only_Bergalli": 157,
+            "neither": 376
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-03": {
+          "shared_hours": 740,
+          "stations": {
+            "Dego": {
+              "low_hours": 217,
+              "mean_m_s": 1.9634,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 56,
+              "mean_m_s": 4.4847,
+              "median_m_s": 4.5
+            },
+            "Stella–Burdone": {
+              "low_hours": 25,
+              "mean_m_s": 4.2741,
+              "median_m_s": 4.0
+            },
+            "Monte Settepani": {
+              "low_hours": 26,
+              "mean_m_s": 3.762,
+              "median_m_s": 3.4
+            },
+            "Bergalli": {
+              "low_hours": 231,
+              "mean_m_s": 1.3466,
+              "median_m_s": 0.9
+            }
+          },
+          "low_value_coincidence": {
+            "both": 99,
+            "only_Dego": 118,
+            "only_Bergalli": 132,
+            "neither": 391
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-04": {
+          "shared_hours": 95,
+          "stations": {
+            "Dego": {
+              "low_hours": 9,
+              "mean_m_s": 4.5326,
+              "median_m_s": 4.6
+            },
+            "Cadibona": {
+              "low_hours": 3,
+              "mean_m_s": 4.72,
+              "median_m_s": 4.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 10,
+              "mean_m_s": 5.9211,
+              "median_m_s": 6.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.8063,
+              "median_m_s": 3.6
+            },
+            "Bergalli": {
+              "low_hours": 4,
+              "mean_m_s": 2.9347,
+              "median_m_s": 3.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 8,
+            "only_Bergalli": 3,
+            "neither": 83
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-05": {
+          "shared_hours": 0,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-06": {
+          "shared_hours": 0,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-07": {
+          "shared_hours": 661,
+          "stations": {
+            "Dego": {
+              "low_hours": 31,
+              "mean_m_s": 1.9328,
+              "median_m_s": 1.3
+            },
+            "Cadibona": {
+              "low_hours": 26,
+              "mean_m_s": 3.4212,
+              "median_m_s": 3.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 3.2986,
+              "median_m_s": 2.9
+            },
+            "Monte Settepani": {
+              "low_hours": 23,
+              "mean_m_s": 2.6885,
+              "median_m_s": 2.3
+            },
+            "Bergalli": {
+              "low_hours": 212,
+              "mean_m_s": 1.3073,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 15,
+            "only_Dego": 16,
+            "only_Bergalli": 197,
+            "neither": 433
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-08": {
+          "shared_hours": 744,
+          "stations": {
+            "Dego": {
+              "low_hours": 7,
+              "mean_m_s": 1.6741,
+              "median_m_s": 1.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 4.072,
+              "median_m_s": 3.8499999999999996
+            },
+            "Stella–Burdone": {
+              "low_hours": 3,
+              "mean_m_s": 3.0297,
+              "median_m_s": 2.8
+            },
+            "Monte Settepani": {
+              "low_hours": 18,
+              "mean_m_s": 3.0534,
+              "median_m_s": 2.6
+            },
+            "Bergalli": {
+              "low_hours": 265,
+              "mean_m_s": 0.9714,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 5,
+            "only_Dego": 2,
+            "only_Bergalli": 260,
+            "neither": 477
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-09": {
+          "shared_hours": 720,
+          "stations": {
+            "Dego": {
+              "low_hours": 7,
+              "mean_m_s": 1.9163,
+              "median_m_s": 1.3
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 4.6486,
+              "median_m_s": 4.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 3.8431,
+              "median_m_s": 3.6
+            },
+            "Monte Settepani": {
+              "low_hours": 1,
+              "mean_m_s": 4.0456,
+              "median_m_s": 3.7
+            },
+            "Bergalli": {
+              "low_hours": 342,
+              "mean_m_s": 0.8043,
+              "median_m_s": 0.5
+            }
+          },
+          "low_value_coincidence": {
+            "both": 6,
+            "only_Dego": 1,
+            "only_Bergalli": 336,
+            "neither": 377
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-10": {
+          "shared_hours": 741,
+          "stations": {
+            "Dego": {
+              "low_hours": 13,
+              "mean_m_s": 1.4428,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 4.902,
+              "median_m_s": 4.9
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 4.1702,
+              "median_m_s": 4.0
+            },
+            "Monte Settepani": {
+              "low_hours": 8,
+              "mean_m_s": 3.8726,
+              "median_m_s": 3.4
+            },
+            "Bergalli": {
+              "low_hours": 418,
+              "mean_m_s": 0.5669,
+              "median_m_s": 0.4
+            }
+          },
+          "low_value_coincidence": {
+            "both": 13,
+            "only_Dego": 0,
+            "only_Bergalli": 405,
+            "neither": 323
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-11": {
+          "shared_hours": 685,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 1.4409,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.861,
+              "median_m_s": 6.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 4.8491,
+              "median_m_s": 5.2
+            },
+            "Monte Settepani": {
+              "low_hours": 2,
+              "mean_m_s": 5.3223,
+              "median_m_s": 5.0
+            },
+            "Bergalli": {
+              "low_hours": 365,
+              "mean_m_s": 0.6639,
+              "median_m_s": 0.4
+            }
+          },
+          "low_value_coincidence": {
+            "both": 3,
+            "only_Dego": 1,
+            "only_Bergalli": 362,
+            "neither": 319
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-12": {
+          "shared_hours": 649,
+          "stations": {
+            "Dego": {
+              "low_hours": 6,
+              "mean_m_s": 1.8341,
+              "median_m_s": 1.4
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.7133,
+              "median_m_s": 5.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 5.1324,
+              "median_m_s": 5.2
+            },
+            "Monte Settepani": {
+              "low_hours": 79,
+              "mean_m_s": 4.8658,
+              "median_m_s": 4.7
+            },
+            "Bergalli": {
+              "low_hours": 166,
+              "mean_m_s": 1.0575,
+              "median_m_s": 0.9
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 6,
+            "only_Bergalli": 166,
+            "neither": 477
+          },
+          "all_five_low_hours": 0
+        }
+      },
+      "january_nights": [
+        {
+          "start_utc": "2024-01-01T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 6
+          },
+          "shared_hours": 6,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.3833,
+              "median_m_s": 0.3
+            },
+            "Cadibona": {
+              "low_hours": 4,
+              "mean_m_s": 0.4,
+              "median_m_s": 0.15
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 2.3667,
+              "median_m_s": 1.9
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.4833,
+              "median_m_s": 2.3
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.9,
+              "median_m_s": 1.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 4,
+            "only_Bergalli": 1,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.81,
+            "last_minus_first_C": -1.3
+          }
+        },
+        {
+          "start_utc": "2024-01-02T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.4571,
+              "median_m_s": 0.4
+            },
+            "Cadibona": {
+              "low_hours": 1,
+              "mean_m_s": 4.7286,
+              "median_m_s": 5.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 3.8714,
+              "median_m_s": 4.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.0143,
+              "median_m_s": 3.6
+            },
+            "Bergalli": {
+              "low_hours": 5,
+              "mean_m_s": 0.2286,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 2,
+            "only_Bergalli": 3,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 0.86,
+            "last_minus_first_C": -3.8
+          }
+        },
+        {
+          "start_utc": "2024-01-03T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 0.9333,
+              "median_m_s": 0.8
+            },
+            "Cadibona": {
+              "low_hours": 7,
+              "mean_m_s": 0.7556,
+              "median_m_s": 0.0
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 2.7111,
+              "median_m_s": 2.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 7.4778,
+              "median_m_s": 7.6
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 1.1778,
+              "median_m_s": 1.3
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 9
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 0.87,
+            "last_minus_first_C": -7.4
+          }
+        },
+        {
+          "start_utc": "2024-01-04T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 2.02,
+              "median_m_s": 1.5499999999999998
+            },
+            "Cadibona": {
+              "low_hours": 5,
+              "mean_m_s": 2.07,
+              "median_m_s": 0.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 7.4,
+              "median_m_s": 7.4
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.22,
+              "median_m_s": 3.1
+            },
+            "Bergalli": {
+              "low_hours": 2,
+              "mean_m_s": 1.08,
+              "median_m_s": 1.25
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 2,
+            "neither": 8
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 6.52,
+            "last_minus_first_C": -5.1
+          }
+        },
+        {
+          "start_utc": "2024-01-05T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.3571,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.6286,
+              "median_m_s": 8.5
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 8.6571,
+              "median_m_s": 8.6
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 6.0857,
+              "median_m_s": 6.0
+            },
+            "Bergalli": {
+              "low_hours": 5,
+              "mean_m_s": 0.2429,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 4,
+            "only_Dego": 0,
+            "only_Bergalli": 1,
+            "neither": 2
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 0.33,
+            "last_minus_first_C": -1.2
+          }
+        },
+        {
+          "start_utc": "2024-01-06T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 1.08,
+              "median_m_s": 0.7
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.79,
+              "median_m_s": 6.85
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 7.24,
+              "median_m_s": 7.15
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 9.91,
+              "median_m_s": 9.8
+            },
+            "Bergalli": {
+              "low_hours": 6,
+              "mean_m_s": 0.41,
+              "median_m_s": 0.35
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 6,
+            "neither": 4
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.51,
+            "last_minus_first_C": 0.7
+          }
+        },
+        {
+          "start_utc": "2024-01-07T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 6
+          },
+          "shared_hours": 6,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 2.05,
+              "median_m_s": 1.9
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.6667,
+              "median_m_s": 8.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.9667,
+              "median_m_s": 6.95
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 8.4,
+              "median_m_s": 8.4
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.85,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 1,
+            "neither": 5
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 6,
+            "mean_C": null,
+            "last_minus_first_C": null
+          }
+        },
+        {
+          "start_utc": "2024-01-08T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.53,
+              "median_m_s": 0.5
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.91,
+              "median_m_s": 6.85
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.5,
+              "median_m_s": 6.4
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.44,
+              "median_m_s": 5.2
+            },
+            "Bergalli": {
+              "low_hours": 4,
+              "mean_m_s": 0.56,
+              "median_m_s": 0.55
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 4,
+            "only_Bergalli": 4,
+            "neither": 2
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.52,
+            "last_minus_first_C": 0.6
+          }
+        },
+        {
+          "start_utc": "2024-01-09T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 2.3333,
+              "median_m_s": 2.5
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.2111,
+              "median_m_s": 8.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 7.9444,
+              "median_m_s": 7.9
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.9222,
+              "median_m_s": 3.0
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 1.2778,
+              "median_m_s": 1.2
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 9
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 2.37,
+            "last_minus_first_C": -0.5
+          }
+        },
+        {
+          "start_utc": "2024-01-10T20:00:00Z",
+          "dego_class": "incomplete",
+          "dego_valid_hours": 8,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 8,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 1.7,
+              "median_m_s": 1.7
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.4,
+              "median_m_s": 8.25
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 8.1,
+              "median_m_s": 8.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 1.5875,
+              "median_m_s": 1.7999999999999998
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 1.3875,
+              "median_m_s": 1.55
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 1,
+            "neither": 7
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 2.02,
+            "last_minus_first_C": 1.9
+          }
+        },
+        {
+          "start_utc": "2024-01-11T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 2
+          },
+          "shared_hours": 2,
+          "stations": {
+            "Dego": {
+              "low_hours": 1,
+              "mean_m_s": 0.45,
+              "median_m_s": 0.44999999999999996
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.55,
+              "median_m_s": 8.55
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.65,
+              "median_m_s": 6.65
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.15,
+              "median_m_s": 4.15
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 0.7,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 1,
+            "only_Bergalli": 0,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -4.19,
+            "last_minus_first_C": -3.2
+          }
+        },
+        {
+          "start_utc": "2024-01-12T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 2
+          },
+          "shared_hours": 2,
+          "stations": {
+            "Dego": {
+              "low_hours": 1,
+              "mean_m_s": 0.55,
+              "median_m_s": 0.55
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.05,
+              "median_m_s": 7.05
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.15,
+              "median_m_s": 4.15
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.05,
+              "median_m_s": 4.05
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.85,
+              "median_m_s": 0.8500000000000001
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 1,
+            "only_Bergalli": 1,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -4.59,
+            "last_minus_first_C": -3.5
+          }
+        },
+        {
+          "start_utc": "2024-01-13T20:00:00Z",
+          "dego_class": "incomplete",
+          "dego_valid_hours": 6,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 6,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 5
+          },
+          "shared_hours": 3,
+          "stations": {
+            "Dego": {
+              "low_hours": 1,
+              "mean_m_s": 0.7667,
+              "median_m_s": 0.6
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 3.1333,
+              "median_m_s": 2.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 5.1,
+              "median_m_s": 4.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.4,
+              "median_m_s": 5.3
+            },
+            "Bergalli": {
+              "low_hours": 3,
+              "mean_m_s": 0.3,
+              "median_m_s": 0.3
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 0,
+            "only_Bergalli": 2,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -3.68,
+            "last_minus_first_C": -2.7
+          }
+        },
+        {
+          "start_utc": "2024-01-14T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 8,
+              "mean_m_s": 0.24,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.95,
+              "median_m_s": 7.4
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.23,
+              "median_m_s": 4.5
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.71,
+              "median_m_s": 3.8499999999999996
+            },
+            "Bergalli": {
+              "low_hours": 8,
+              "mean_m_s": 0.13,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 7,
+            "only_Dego": 1,
+            "only_Bergalli": 1,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 0.79,
+            "last_minus_first_C": 0.5
+          }
+        },
+        {
+          "start_utc": "2024-01-15T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 8
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.5875,
+              "median_m_s": 0.55
+            },
+            "Cadibona": {
+              "low_hours": 8,
+              "mean_m_s": 0.025,
+              "median_m_s": 0.0
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 1.6125,
+              "median_m_s": 1.55
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.5875,
+              "median_m_s": 3.85
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 1.025,
+              "median_m_s": 1.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 3,
+            "only_Bergalli": 0,
+            "neither": 5
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -2.05,
+            "last_minus_first_C": -2.2
+          }
+        },
+        {
+          "start_utc": "2024-01-16T20:00:00Z",
+          "dego_class": "incomplete",
+          "dego_valid_hours": 5,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 5,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 5,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.18,
+              "median_m_s": 0.3
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.1,
+              "median_m_s": 6.9
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.72,
+              "median_m_s": 6.7
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.42,
+              "median_m_s": 2.5
+            },
+            "Bergalli": {
+              "low_hours": 5,
+              "mean_m_s": 0.06,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 5,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 1.96,
+            "last_minus_first_C": -0.4
+          }
+        },
+        {
+          "start_utc": "2024-01-17T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.47,
+              "median_m_s": 0.4
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.73,
+              "median_m_s": 7.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.16,
+              "median_m_s": 6.8
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.9,
+              "median_m_s": 3.9499999999999997
+            },
+            "Bergalli": {
+              "low_hours": 6,
+              "mean_m_s": 0.45,
+              "median_m_s": 0.3
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 3,
+            "only_Bergalli": 4,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 1.81,
+            "last_minus_first_C": -2.5
+          }
+        },
+        {
+          "start_utc": "2024-01-18T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.72,
+              "median_m_s": 0.8
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.55,
+              "median_m_s": 7.05
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 3.79,
+              "median_m_s": 4.35
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.09,
+              "median_m_s": 5.300000000000001
+            },
+            "Bergalli": {
+              "low_hours": 2,
+              "mean_m_s": 0.87,
+              "median_m_s": 0.9
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 1,
+            "only_Bergalli": 0,
+            "neither": 7
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 3.9,
+            "last_minus_first_C": -4.0
+          }
+        },
+        {
+          "start_utc": "2024-01-19T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 5.0111,
+              "median_m_s": 5.0
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.4778,
+              "median_m_s": 7.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.9111,
+              "median_m_s": 7.3
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 9.6667,
+              "median_m_s": 9.9
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 2.2889,
+              "median_m_s": 2.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 9
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 1.76,
+            "last_minus_first_C": -6.2
+          }
+        },
+        {
+          "start_utc": "2024-01-20T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.7,
+              "median_m_s": 0.6
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.5333,
+              "median_m_s": 6.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.7333,
+              "median_m_s": 4.7
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 7.3556,
+              "median_m_s": 7.2
+            },
+            "Bergalli": {
+              "low_hours": 3,
+              "mean_m_s": 0.7333,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 2,
+            "only_Bergalli": 3,
+            "neither": 4
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -7.0,
+            "last_minus_first_C": -4.8
+          }
+        },
+        {
+          "start_utc": "2024-01-21T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.55,
+              "median_m_s": 0.45
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.22,
+              "median_m_s": 8.05
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 2.57,
+              "median_m_s": 2.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.83,
+              "median_m_s": 2.9
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.78,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 5,
+            "only_Bergalli": 1,
+            "neither": 4
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -7.73,
+            "last_minus_first_C": -3.6
+          }
+        },
+        {
+          "start_utc": "2024-01-22T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 8
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.825,
+              "median_m_s": 0.55
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.05,
+              "median_m_s": 6.300000000000001
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.925,
+              "median_m_s": 5.35
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 7.6125,
+              "median_m_s": 7.7
+            },
+            "Bergalli": {
+              "low_hours": 3,
+              "mean_m_s": 0.7,
+              "median_m_s": 0.55
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 2,
+            "only_Bergalli": 2,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.42,
+            "last_minus_first_C": -7.0
+          }
+        },
+        {
+          "start_utc": "2024-01-23T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 6
+          },
+          "shared_hours": 6,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.2833,
+              "median_m_s": 0.30000000000000004
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 3.7167,
+              "median_m_s": 3.35
+            },
+            "Stella–Burdone": {
+              "low_hours": 2,
+              "mean_m_s": 1.6167,
+              "median_m_s": 0.9500000000000001
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.4833,
+              "median_m_s": 2.35
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 0.8667,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 5,
+            "only_Bergalli": 0,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.17,
+            "last_minus_first_C": -0.7
+          }
+        },
+        {
+          "start_utc": "2024-01-24T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 1,
+              "mean_m_s": 0.77,
+              "median_m_s": 0.75
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 3.56,
+              "median_m_s": 3.35
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.51,
+              "median_m_s": 4.4
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.1,
+              "median_m_s": 5.2
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 1.29,
+              "median_m_s": 0.9500000000000001
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 1,
+            "only_Bergalli": 1,
+            "neither": 8
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 8.7,
+            "last_minus_first_C": -1.4
+          }
+        },
+        {
+          "start_utc": "2024-01-25T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.65,
+              "median_m_s": 0.6499999999999999
+            },
+            "Cadibona": {
+              "low_hours": 10,
+              "mean_m_s": 0.0,
+              "median_m_s": 0.0
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 2.58,
+              "median_m_s": 2.5
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.21,
+              "median_m_s": 2.75
+            },
+            "Bergalli": {
+              "low_hours": 7,
+              "mean_m_s": 0.35,
+              "median_m_s": 0.35
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 0,
+            "only_Bergalli": 5,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 6.2,
+            "last_minus_first_C": -2.6
+          }
+        },
+        {
+          "start_utc": "2024-01-26T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.61,
+              "median_m_s": 0.6499999999999999
+            },
+            "Cadibona": {
+              "low_hours": 2,
+              "mean_m_s": 4.09,
+              "median_m_s": 3.4499999999999997
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 3.06,
+              "median_m_s": 3.1500000000000004
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.81,
+              "median_m_s": 5.95
+            },
+            "Bergalli": {
+              "low_hours": 6,
+              "mean_m_s": 0.41,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 2,
+            "only_Bergalli": 4,
+            "neither": 2
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.15,
+            "last_minus_first_C": -8.1
+          }
+        },
+        {
+          "start_utc": "2024-01-27T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.5857,
+              "median_m_s": 0.6
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.8,
+              "median_m_s": 9.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 5.2286,
+              "median_m_s": 3.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.5857,
+              "median_m_s": 5.2
+            },
+            "Bergalli": {
+              "low_hours": 3,
+              "mean_m_s": 0.5571,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 2,
+            "only_Bergalli": 2,
+            "neither": 2
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.03,
+            "last_minus_first_C": 0.5
+          }
+        },
+        {
+          "start_utc": "2024-01-28T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 7,
+              "mean_m_s": 0.1857,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.0429,
+              "median_m_s": 6.9
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.0714,
+              "median_m_s": 6.0
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.1714,
+              "median_m_s": 4.0
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.7286,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 6,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -2.63,
+            "last_minus_first_C": -3.0
+          }
+        },
+        {
+          "start_utc": "2024-01-29T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 8
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 8,
+              "mean_m_s": 0.2,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.5,
+              "median_m_s": 8.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.5875,
+              "median_m_s": 4.55
+            },
+            "Monte Settepani": {
+              "low_hours": 3,
+              "mean_m_s": 1.1625,
+              "median_m_s": 1.25
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.675,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 7,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -3.16,
+            "last_minus_first_C": -3.6
+          }
+        },
+        {
+          "start_utc": "2024-01-30T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 9,
+              "mean_m_s": 0.2111,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.6667,
+              "median_m_s": 5.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 4,
+              "mean_m_s": 0.6333,
+              "median_m_s": 0.8
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.7444,
+              "median_m_s": 2.8
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 0.7556,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 9,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -3.11,
+            "last_minus_first_C": -4.0
+          }
+        }
+      ],
+      "complete_five_site_january_nights": 10,
+      "daily_consistency": {
+        "days_with_24_hourly_readings_and_accepted_daily_vmedia": 257,
+        "average_of_hourly_minus_provider_daily_bias_m_s": -0.0132,
+        "mae_m_s": 0.0696,
+        "rmse_m_s": 0.0898,
+        "daily_sha256": "8392ebc4297816fe2ba8a404cd8d32adc62b5386b73fc2f0769a8bedcf207792",
+        "scope": "A diagnostic of agreement with independent daily processing; closeness cannot establish a clock convention or an hourly averaging interval."
+      },
+      "Dego_Bergalli_pair_including_uncertain_Bergalli_speed": {
+        "January–June": {
+          "shared_hours": 4327,
+          "bergalli_low": 1355,
+          "dego_low": 968
+        },
+        "July–December": {
+          "shared_hours": 4410,
+          "bergalli_low": 1923,
+          "dego_low": 82
+        }
+      },
+      "observed_direction_difference_Dego_Bergalli": {
+        "January–June": {
+          "paired_moving_hours": 2355,
+          "median_absolute_degrees": 41.0
+        },
+        "July–December": {
+          "paired_moving_hours": 2304,
+          "median_absolute_degrees": 42.0
+        }
+      }
+    },
+    "sensitivity_start": {
+      "Dego_Bergalli_pair": {
+        "year": {
+          "hours": 8523,
+          "dego_low": 1000,
+          "bergalli_low": 3059,
+          "both_low": 516
+        },
+        "semesters": {
+          "January–June": {
+            "hours": 4235,
+            "dego_low": 918,
+            "bergalli_low": 1260,
+            "both_low": 466
+          },
+          "July–December": {
+            "hours": 4288,
+            "dego_low": 82,
+            "bergalli_low": 1799,
+            "both_low": 50
+          }
+        },
+        "months": {
+          "2024-01": {
+            "hours": 638,
+            "dego_low": 188,
+            "bergalli_low": 209,
+            "both_low": 82
+          },
+          "2024-02": {
+            "hours": 684,
+            "dego_low": 142,
+            "bergalli_low": 232,
+            "both_low": 71
+          },
+          "2024-03": {
+            "hours": 740,
+            "dego_low": 217,
+            "bergalli_low": 232,
+            "both_low": 97
+          },
+          "2024-04": {
+            "hours": 713,
+            "dego_low": 144,
+            "bergalli_low": 172,
+            "both_low": 77
+          },
+          "2024-05": {
+            "hours": 740,
+            "dego_low": 127,
+            "bergalli_low": 249,
+            "both_low": 91
+          },
+          "2024-06": {
+            "hours": 720,
+            "dego_low": 100,
+            "bergalli_low": 166,
+            "both_low": 48
+          },
+          "2024-07": {
+            "hours": 744,
+            "dego_low": 45,
+            "bergalli_low": 243,
+            "both_low": 28
+          },
+          "2024-08": {
+            "hours": 744,
+            "dego_low": 7,
+            "bergalli_low": 264,
+            "both_low": 4
+          },
+          "2024-09": {
+            "hours": 720,
+            "dego_low": 7,
+            "bergalli_low": 342,
+            "both_low": 5
+          },
+          "2024-10": {
+            "hours": 744,
+            "dego_low": 13,
+            "bergalli_low": 419,
+            "both_low": 11
+          },
+          "2024-11": {
+            "hours": 687,
+            "dego_low": 4,
+            "bergalli_low": 365,
+            "both_low": 2
+          },
+          "2024-12": {
+            "hours": 649,
+            "dego_low": 6,
+            "bergalli_low": 166,
+            "both_low": 0
+          }
+        }
+      },
+      "year": {
+        "shared_hours": 6344,
+        "stations": {
+          "Dego": {
+            "low_hours": 622,
+            "mean_m_s": 1.7516,
+            "median_m_s": 1.2
+          },
+          "Cadibona": {
+            "low_hours": 331,
+            "mean_m_s": 4.67,
+            "median_m_s": 4.7
+          },
+          "Stella–Burdone": {
+            "low_hours": 106,
+            "mean_m_s": 4.2155,
+            "median_m_s": 4.0
+          },
+          "Monte Settepani": {
+            "low_hours": 241,
+            "mean_m_s": 3.9416,
+            "median_m_s": 3.4
+          },
+          "Bergalli": {
+            "low_hours": 2437,
+            "mean_m_s": 1.0204,
+            "median_m_s": 0.7
+          }
+        },
+        "low_value_coincidence": {
+          "both": 288,
+          "only_Dego": 334,
+          "only_Bergalli": 2149,
+          "neither": 3573
+        },
+        "all_five_low_hours": 0
+      },
+      "semesters": {
+        "January–June": {
+          "shared_hours": 2143,
+          "stations": {
+            "Dego": {
+              "low_hours": 554,
+              "mean_m_s": 1.8505,
+              "median_m_s": 1.0,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                110,
+                117,
+                107,
+                115,
+                105,
+                99,
+                108,
+                96,
+                89,
+                74,
+                69
+              ]
+            },
+            "Cadibona": {
+              "low_hours": 305,
+              "mean_m_s": 4.4995,
+              "median_m_s": 4.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 99,
+              "mean_m_s": 4.5677,
+              "median_m_s": 4.6
+            },
+            "Monte Settepani": {
+              "low_hours": 109,
+              "mean_m_s": 3.8979,
+              "median_m_s": 3.6
+            },
+            "Bergalli": {
+              "low_hours": 671,
+              "mean_m_s": 1.2795,
+              "median_m_s": 0.9,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                421,
+                0,
+                0,
+                128,
+                122,
+                108,
+                97,
+                105,
+                86,
+                89,
+                78
+              ]
+            }
+          },
+          "low_value_coincidence": {
+            "both": 249,
+            "only_Dego": 305,
+            "only_Bergalli": 422,
+            "neither": 1167
+          },
+          "all_five_low_hours": 0,
+          "dego_while_Bergalli_in_speed_band_m_s": {
+            "below_0p5": {
+              "shared_hours": 671,
+              "dego_low_hours": 249
+            },
+            "0p5_to_1": {
+              "shared_hours": 485,
+              "dego_low_hours": 188
+            },
+            "1_to_2": {
+              "shared_hours": 467,
+              "dego_low_hours": 93
+            },
+            "at_least_2": {
+              "shared_hours": 520,
+              "dego_low_hours": 24
+            }
+          }
+        },
+        "July–December": {
+          "shared_hours": 4201,
+          "stations": {
+            "Dego": {
+              "low_hours": 68,
+              "mean_m_s": 1.7011,
+              "median_m_s": 1.2,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                4,
+                9,
+                5,
+                7,
+                43,
+                107,
+                163,
+                286,
+                326,
+                324,
+                308
+              ]
+            },
+            "Cadibona": {
+              "low_hours": 26,
+              "mean_m_s": 4.757,
+              "median_m_s": 4.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 7,
+              "mean_m_s": 4.0359,
+              "median_m_s": 3.8
+            },
+            "Monte Settepani": {
+              "low_hours": 132,
+              "mean_m_s": 3.964,
+              "median_m_s": 3.3
+            },
+            "Bergalli": {
+              "low_hours": 1766,
+              "mean_m_s": 0.8882,
+              "median_m_s": 0.6,
+              "counts_exactly_0p0_through_1p0_m_s_by_tenth": [
+                1187,
+                4,
+                1,
+                307,
+                267,
+                242,
+                207,
+                195,
+                178,
+                173,
+                144
+              ]
+            }
+          },
+          "low_value_coincidence": {
+            "both": 39,
+            "only_Dego": 29,
+            "only_Bergalli": 1727,
+            "neither": 2406
+          },
+          "all_five_low_hours": 0,
+          "dego_while_Bergalli_in_speed_band_m_s": {
+            "below_0p5": {
+              "shared_hours": 1766,
+              "dego_low_hours": 39
+            },
+            "0p5_to_1": {
+              "shared_hours": 995,
+              "dego_low_hours": 18
+            },
+            "1_to_2": {
+              "shared_hours": 835,
+              "dego_low_hours": 11
+            },
+            "at_least_2": {
+              "shared_hours": 605,
+              "dego_low_hours": 0
+            }
+          }
+        }
+      },
+      "months": {
+        "2024-01": {
+          "shared_hours": 632,
+          "stations": {
+            "Dego": {
+              "low_hours": 186,
+              "mean_m_s": 1.29,
+              "median_m_s": 0.8
+            },
+            "Cadibona": {
+              "low_hours": 125,
+              "mean_m_s": 4.7734,
+              "median_m_s": 5.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 14,
+              "mean_m_s": 4.8804,
+              "median_m_s": 5.0
+            },
+            "Monte Settepani": {
+              "low_hours": 11,
+              "mean_m_s": 4.3619,
+              "median_m_s": 3.9
+            },
+            "Bergalli": {
+              "low_hours": 204,
+              "mean_m_s": 1.0502,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 80,
+            "only_Dego": 106,
+            "only_Bergalli": 124,
+            "neither": 322
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-02": {
+          "shared_hours": 676,
+          "stations": {
+            "Dego": {
+              "low_hours": 142,
+              "mean_m_s": 1.8741,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 121,
+              "mean_m_s": 4.2305,
+              "median_m_s": 4.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 50,
+              "mean_m_s": 4.405,
+              "median_m_s": 4.6
+            },
+            "Monte Settepani": {
+              "low_hours": 72,
+              "mean_m_s": 3.6237,
+              "median_m_s": 3.5
+            },
+            "Bergalli": {
+              "low_hours": 231,
+              "mean_m_s": 1.1914,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 71,
+            "only_Dego": 71,
+            "only_Bergalli": 160,
+            "neither": 374
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-03": {
+          "shared_hours": 740,
+          "stations": {
+            "Dego": {
+              "low_hours": 217,
+              "mean_m_s": 1.9634,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 56,
+              "mean_m_s": 4.4831,
+              "median_m_s": 4.5
+            },
+            "Stella–Burdone": {
+              "low_hours": 25,
+              "mean_m_s": 4.2754,
+              "median_m_s": 4.0
+            },
+            "Monte Settepani": {
+              "low_hours": 26,
+              "mean_m_s": 3.7638,
+              "median_m_s": 3.4
+            },
+            "Bergalli": {
+              "low_hours": 232,
+              "mean_m_s": 1.3464,
+              "median_m_s": 0.9
+            }
+          },
+          "low_value_coincidence": {
+            "both": 97,
+            "only_Dego": 120,
+            "only_Bergalli": 135,
+            "neither": 388
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-04": {
+          "shared_hours": 95,
+          "stations": {
+            "Dego": {
+              "low_hours": 9,
+              "mean_m_s": 4.5326,
+              "median_m_s": 4.6
+            },
+            "Cadibona": {
+              "low_hours": 3,
+              "mean_m_s": 4.72,
+              "median_m_s": 4.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 10,
+              "mean_m_s": 5.9211,
+              "median_m_s": 6.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.8063,
+              "median_m_s": 3.6
+            },
+            "Bergalli": {
+              "low_hours": 4,
+              "mean_m_s": 2.9105,
+              "median_m_s": 3.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 8,
+            "only_Bergalli": 3,
+            "neither": 83
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-05": {
+          "shared_hours": 0,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-06": {
+          "shared_hours": 0,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": null,
+              "median_m_s": null
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-07": {
+          "shared_hours": 661,
+          "stations": {
+            "Dego": {
+              "low_hours": 31,
+              "mean_m_s": 1.9328,
+              "median_m_s": 1.3
+            },
+            "Cadibona": {
+              "low_hours": 26,
+              "mean_m_s": 3.4212,
+              "median_m_s": 3.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 3.2986,
+              "median_m_s": 2.9
+            },
+            "Monte Settepani": {
+              "low_hours": 23,
+              "mean_m_s": 2.6885,
+              "median_m_s": 2.3
+            },
+            "Bergalli": {
+              "low_hours": 212,
+              "mean_m_s": 1.3098,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 17,
+            "only_Dego": 14,
+            "only_Bergalli": 195,
+            "neither": 435
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-08": {
+          "shared_hours": 744,
+          "stations": {
+            "Dego": {
+              "low_hours": 7,
+              "mean_m_s": 1.6741,
+              "median_m_s": 1.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 4.072,
+              "median_m_s": 3.8499999999999996
+            },
+            "Stella–Burdone": {
+              "low_hours": 3,
+              "mean_m_s": 3.0297,
+              "median_m_s": 2.8
+            },
+            "Monte Settepani": {
+              "low_hours": 18,
+              "mean_m_s": 3.0534,
+              "median_m_s": 2.6
+            },
+            "Bergalli": {
+              "low_hours": 264,
+              "mean_m_s": 0.9723,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 4,
+            "only_Dego": 3,
+            "only_Bergalli": 260,
+            "neither": 477
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-09": {
+          "shared_hours": 720,
+          "stations": {
+            "Dego": {
+              "low_hours": 7,
+              "mean_m_s": 1.9163,
+              "median_m_s": 1.3
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 4.6486,
+              "median_m_s": 4.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 3.8431,
+              "median_m_s": 3.6
+            },
+            "Monte Settepani": {
+              "low_hours": 1,
+              "mean_m_s": 4.0456,
+              "median_m_s": 3.7
+            },
+            "Bergalli": {
+              "low_hours": 342,
+              "mean_m_s": 0.8043,
+              "median_m_s": 0.5
+            }
+          },
+          "low_value_coincidence": {
+            "both": 5,
+            "only_Dego": 2,
+            "only_Bergalli": 337,
+            "neither": 376
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-10": {
+          "shared_hours": 741,
+          "stations": {
+            "Dego": {
+              "low_hours": 13,
+              "mean_m_s": 1.4428,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 4.902,
+              "median_m_s": 4.9
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 4.1702,
+              "median_m_s": 4.0
+            },
+            "Monte Settepani": {
+              "low_hours": 8,
+              "mean_m_s": 3.8726,
+              "median_m_s": 3.4
+            },
+            "Bergalli": {
+              "low_hours": 417,
+              "mean_m_s": 0.5677,
+              "median_m_s": 0.4
+            }
+          },
+          "low_value_coincidence": {
+            "both": 11,
+            "only_Dego": 2,
+            "only_Bergalli": 406,
+            "neither": 322
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-11": {
+          "shared_hours": 686,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 1.4436,
+              "median_m_s": 1.1
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.8614,
+              "median_m_s": 6.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 4.8598,
+              "median_m_s": 5.2
+            },
+            "Monte Settepani": {
+              "low_hours": 2,
+              "mean_m_s": 5.3308,
+              "median_m_s": 5.0
+            },
+            "Bergalli": {
+              "low_hours": 365,
+              "mean_m_s": 0.6647,
+              "median_m_s": 0.4
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 2,
+            "only_Bergalli": 363,
+            "neither": 319
+          },
+          "all_five_low_hours": 0
+        },
+        "2024-12": {
+          "shared_hours": 649,
+          "stations": {
+            "Dego": {
+              "low_hours": 6,
+              "mean_m_s": 1.8245,
+              "median_m_s": 1.4
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.6898,
+              "median_m_s": 5.8
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 5.1302,
+              "median_m_s": 5.2
+            },
+            "Monte Settepani": {
+              "low_hours": 80,
+              "mean_m_s": 4.876,
+              "median_m_s": 4.8
+            },
+            "Bergalli": {
+              "low_hours": 166,
+              "mean_m_s": 1.0575,
+              "median_m_s": 0.9
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 6,
+            "only_Bergalli": 166,
+            "neither": 477
+          },
+          "all_five_low_hours": 0
+        }
+      },
+      "january_nights": [
+        {
+          "start_utc": "2024-01-01T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 6
+          },
+          "shared_hours": 6,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.4167,
+              "median_m_s": 0.35
+            },
+            "Cadibona": {
+              "low_hours": 4,
+              "mean_m_s": 0.4,
+              "median_m_s": 0.15
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 1.9,
+              "median_m_s": 1.5
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.1333,
+              "median_m_s": 1.9
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.9167,
+              "median_m_s": 1.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 4,
+            "only_Bergalli": 1,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.5,
+            "last_minus_first_C": -2.8
+          }
+        },
+        {
+          "start_utc": "2024-01-02T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.5286,
+              "median_m_s": 0.4
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.0714,
+              "median_m_s": 5.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 3.8857,
+              "median_m_s": 4.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.4143,
+              "median_m_s": 3.5
+            },
+            "Bergalli": {
+              "low_hours": 5,
+              "mean_m_s": 0.2714,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 3,
+            "only_Dego": 1,
+            "only_Bergalli": 2,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 1.36,
+            "last_minus_first_C": -6.0
+          }
+        },
+        {
+          "start_utc": "2024-01-03T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 0.97,
+              "median_m_s": 0.9
+            },
+            "Cadibona": {
+              "low_hours": 7,
+              "mean_m_s": 1.28,
+              "median_m_s": 0.0
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 2.78,
+              "median_m_s": 2.5
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 7.78,
+              "median_m_s": 7.8
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 1.22,
+              "median_m_s": 1.3
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 10
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 1.76,
+            "last_minus_first_C": -8.2
+          }
+        },
+        {
+          "start_utc": "2024-01-04T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 2.02,
+              "median_m_s": 1.5499999999999998
+            },
+            "Cadibona": {
+              "low_hours": 5,
+              "mean_m_s": 2.07,
+              "median_m_s": 0.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 7.4,
+              "median_m_s": 7.4
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.22,
+              "median_m_s": 3.1
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 1.2,
+              "median_m_s": 1.5
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 1,
+            "neither": 9
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 7.03,
+            "last_minus_first_C": -5.4
+          }
+        },
+        {
+          "start_utc": "2024-01-05T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 8
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.3125,
+              "median_m_s": 0.15000000000000002
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.6375,
+              "median_m_s": 8.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 8.6875,
+              "median_m_s": 8.649999999999999
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 6.05,
+              "median_m_s": 6.0
+            },
+            "Bergalli": {
+              "low_hours": 5,
+              "mean_m_s": 0.2875,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 4,
+            "only_Dego": 1,
+            "only_Bergalli": 1,
+            "neither": 2
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 0.42,
+            "last_minus_first_C": -0.8
+          }
+        },
+        {
+          "start_utc": "2024-01-06T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 1.08,
+              "median_m_s": 0.7
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.79,
+              "median_m_s": 6.85
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 7.24,
+              "median_m_s": 7.15
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 9.91,
+              "median_m_s": 9.8
+            },
+            "Bergalli": {
+              "low_hours": 7,
+              "mean_m_s": 0.36,
+              "median_m_s": 0.15
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 7,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.47,
+            "last_minus_first_C": 2.1
+          }
+        },
+        {
+          "start_utc": "2024-01-07T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 5
+          },
+          "shared_hours": 5,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 1.96,
+              "median_m_s": 1.8
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.66,
+              "median_m_s": 8.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.98,
+              "median_m_s": 7.0
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 8.22,
+              "median_m_s": 8.4
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.82,
+              "median_m_s": 0.6
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 1,
+            "neither": 4
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 5,
+            "mean_C": null,
+            "last_minus_first_C": null
+          }
+        },
+        {
+          "start_utc": "2024-01-08T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.53,
+              "median_m_s": 0.5
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.91,
+              "median_m_s": 6.85
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.5,
+              "median_m_s": 6.4
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.44,
+              "median_m_s": 5.2
+            },
+            "Bergalli": {
+              "low_hours": 3,
+              "mean_m_s": 0.69,
+              "median_m_s": 0.6499999999999999
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 4,
+            "only_Bergalli": 3,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.46,
+            "last_minus_first_C": 0.2
+          }
+        },
+        {
+          "start_utc": "2024-01-09T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 2.4,
+              "median_m_s": 2.5
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.3222,
+              "median_m_s": 8.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 7.9667,
+              "median_m_s": 7.9
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.9222,
+              "median_m_s": 3.0
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 1.3778,
+              "median_m_s": 1.6
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 9
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 2.47,
+            "last_minus_first_C": -1.4
+          }
+        },
+        {
+          "start_utc": "2024-01-10T20:00:00Z",
+          "dego_class": "incomplete",
+          "dego_valid_hours": 8,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 8,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 1.7,
+              "median_m_s": 1.7
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.4,
+              "median_m_s": 8.25
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 8.1,
+              "median_m_s": 8.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 1.5875,
+              "median_m_s": 1.7999999999999998
+            },
+            "Bergalli": {
+              "low_hours": 2,
+              "mean_m_s": 1.225,
+              "median_m_s": 1.5
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 2,
+            "neither": 6
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 1.87,
+            "last_minus_first_C": 1.7
+          }
+        },
+        {
+          "start_utc": "2024-01-11T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 2
+          },
+          "shared_hours": 2,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.2,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.95,
+              "median_m_s": 8.95
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.15,
+              "median_m_s": 6.15
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.8,
+              "median_m_s": 4.8
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 0.7,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 2,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -3.82,
+            "last_minus_first_C": -3.6
+          }
+        },
+        {
+          "start_utc": "2024-01-12T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 2
+          },
+          "shared_hours": 2,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.1,
+              "median_m_s": 0.1
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.15,
+              "median_m_s": 7.15
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.65,
+              "median_m_s": 4.65
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.05,
+              "median_m_s": 5.05
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.55,
+              "median_m_s": 0.55
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 1,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -4.16,
+            "last_minus_first_C": -4.0
+          }
+        },
+        {
+          "start_utc": "2024-01-13T20:00:00Z",
+          "dego_class": "incomplete",
+          "dego_valid_hours": 6,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 6,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 6
+          },
+          "shared_hours": 3,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.5667,
+              "median_m_s": 0.3
+            },
+            "Cadibona": {
+              "low_hours": 1,
+              "mean_m_s": 2.1,
+              "median_m_s": 1.7
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 5.2667,
+              "median_m_s": 5.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.5667,
+              "median_m_s": 4.1
+            },
+            "Bergalli": {
+              "low_hours": 2,
+              "mean_m_s": 0.3667,
+              "median_m_s": 0.3
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 1,
+            "only_Bergalli": 1,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -3.34,
+            "last_minus_first_C": -3.1
+          }
+        },
+        {
+          "start_utc": "2024-01-14T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 8,
+              "mean_m_s": 0.24,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.95,
+              "median_m_s": 7.4
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.23,
+              "median_m_s": 4.5
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.71,
+              "median_m_s": 3.8499999999999996
+            },
+            "Bergalli": {
+              "low_hours": 7,
+              "mean_m_s": 0.21,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 6,
+            "only_Dego": 2,
+            "only_Bergalli": 1,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 0.68,
+            "last_minus_first_C": 0.8
+          }
+        },
+        {
+          "start_utc": "2024-01-15T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.5889,
+              "median_m_s": 0.5
+            },
+            "Cadibona": {
+              "low_hours": 8,
+              "mean_m_s": 0.1111,
+              "median_m_s": 0.0
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 1.6889,
+              "median_m_s": 1.6
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.8222,
+              "median_m_s": 4.1
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 1.0667,
+              "median_m_s": 1.1
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 3,
+            "only_Bergalli": 0,
+            "neither": 6
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.74,
+            "last_minus_first_C": -2.5
+          }
+        },
+        {
+          "start_utc": "2024-01-16T20:00:00Z",
+          "dego_class": "incomplete",
+          "dego_valid_hours": 5,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 5,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 5,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.18,
+              "median_m_s": 0.3
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.1,
+              "median_m_s": 6.9
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.72,
+              "median_m_s": 6.7
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.42,
+              "median_m_s": 2.5
+            },
+            "Bergalli": {
+              "low_hours": 5,
+              "mean_m_s": 0.06,
+              "median_m_s": 0.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 5,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 2.01,
+            "last_minus_first_C": -0.4
+          }
+        },
+        {
+          "start_utc": "2024-01-17T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.47,
+              "median_m_s": 0.4
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.73,
+              "median_m_s": 7.6
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.16,
+              "median_m_s": 6.8
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.9,
+              "median_m_s": 3.9499999999999997
+            },
+            "Bergalli": {
+              "low_hours": 7,
+              "mean_m_s": 0.38,
+              "median_m_s": 0.15
+            }
+          },
+          "low_value_coincidence": {
+            "both": 3,
+            "only_Dego": 2,
+            "only_Bergalli": 4,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 2.07,
+            "last_minus_first_C": -2.4
+          }
+        },
+        {
+          "start_utc": "2024-01-18T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.72,
+              "median_m_s": 0.8
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.55,
+              "median_m_s": 7.05
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 3.79,
+              "median_m_s": 4.35
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.09,
+              "median_m_s": 5.300000000000001
+            },
+            "Bergalli": {
+              "low_hours": 2,
+              "mean_m_s": 0.85,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 2,
+            "only_Bergalli": 1,
+            "neither": 6
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.31,
+            "last_minus_first_C": -4.8
+          }
+        },
+        {
+          "start_utc": "2024-01-19T20:00:00Z",
+          "dego_class": "control",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 0,
+              "mean_m_s": 4.85,
+              "median_m_s": 4.85
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.43,
+              "median_m_s": 7.199999999999999
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.57,
+              "median_m_s": 7.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 9.35,
+              "median_m_s": 9.75
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 2.34,
+              "median_m_s": 2.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 0,
+            "only_Bergalli": 0,
+            "neither": 10
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 2.38,
+            "last_minus_first_C": -4.0
+          }
+        },
+        {
+          "start_utc": "2024-01-20T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 1,
+              "mean_m_s": 0.7667,
+              "median_m_s": 0.7
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.2444,
+              "median_m_s": 6.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.7111,
+              "median_m_s": 4.7
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 7.4222,
+              "median_m_s": 7.2
+            },
+            "Bergalli": {
+              "low_hours": 4,
+              "mean_m_s": 0.7,
+              "median_m_s": 0.5
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 0,
+            "only_Bergalli": 3,
+            "neither": 5
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -6.47,
+            "last_minus_first_C": -5.0
+          }
+        },
+        {
+          "start_utc": "2024-01-21T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 5,
+              "mean_m_s": 0.55,
+              "median_m_s": 0.45
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.22,
+              "median_m_s": 8.05
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 2.57,
+              "median_m_s": 2.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.83,
+              "median_m_s": 2.9
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.76,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 4,
+            "only_Bergalli": 0,
+            "neither": 5
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -7.28,
+            "last_minus_first_C": -4.4
+          }
+        },
+        {
+          "start_utc": "2024-01-22T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 8
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.875,
+              "median_m_s": 0.6
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 6.1875,
+              "median_m_s": 6.4
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.7125,
+              "median_m_s": 4.949999999999999
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 7.95,
+              "median_m_s": 8.0
+            },
+            "Bergalli": {
+              "low_hours": 4,
+              "mean_m_s": 0.55,
+              "median_m_s": 0.45
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 1,
+            "only_Bergalli": 3,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -0.84,
+            "last_minus_first_C": -5.4
+          }
+        },
+        {
+          "start_utc": "2024-01-23T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.3857,
+              "median_m_s": 0.4
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 3.6571,
+              "median_m_s": 3.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 2,
+              "mean_m_s": 1.7286,
+              "median_m_s": 1.1
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.6571,
+              "median_m_s": 2.1
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 0.8857,
+              "median_m_s": 1.0
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 4,
+            "only_Bergalli": 0,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -1.04,
+            "last_minus_first_C": -0.5
+          }
+        },
+        {
+          "start_utc": "2024-01-24T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 1,
+              "mean_m_s": 0.77,
+              "median_m_s": 0.75
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 3.56,
+              "median_m_s": 3.35
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.51,
+              "median_m_s": 4.4
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.1,
+              "median_m_s": 5.2
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 1.37,
+              "median_m_s": 0.9500000000000001
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 1,
+            "only_Bergalli": 1,
+            "neither": 8
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 8.8,
+            "last_minus_first_C": -0.7
+          }
+        },
+        {
+          "start_utc": "2024-01-25T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 2,
+              "mean_m_s": 0.65,
+              "median_m_s": 0.6499999999999999
+            },
+            "Cadibona": {
+              "low_hours": 10,
+              "mean_m_s": 0.0,
+              "median_m_s": 0.0
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 2.58,
+              "median_m_s": 2.5
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 3.21,
+              "median_m_s": 2.75
+            },
+            "Bergalli": {
+              "low_hours": 7,
+              "mean_m_s": 0.31,
+              "median_m_s": 0.15
+            }
+          },
+          "low_value_coincidence": {
+            "both": 2,
+            "only_Dego": 0,
+            "only_Bergalli": 5,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 6.5,
+            "last_minus_first_C": -3.2
+          }
+        },
+        {
+          "start_utc": "2024-01-26T20:00:00Z",
+          "dego_class": "mixed",
+          "dego_valid_hours": 10,
+          "network_complete": true,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 10
+          },
+          "shared_hours": 10,
+          "stations": {
+            "Dego": {
+              "low_hours": 4,
+              "mean_m_s": 0.61,
+              "median_m_s": 0.6499999999999999
+            },
+            "Cadibona": {
+              "low_hours": 2,
+              "mean_m_s": 4.09,
+              "median_m_s": 3.4499999999999997
+            },
+            "Stella–Burdone": {
+              "low_hours": 1,
+              "mean_m_s": 3.06,
+              "median_m_s": 3.1500000000000004
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 5.81,
+              "median_m_s": 5.95
+            },
+            "Bergalli": {
+              "low_hours": 6,
+              "mean_m_s": 0.44,
+              "median_m_s": 0.15
+            }
+          },
+          "low_value_coincidence": {
+            "both": 3,
+            "only_Dego": 1,
+            "only_Bergalli": 3,
+            "neither": 3
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": 4.92,
+            "last_minus_first_C": -7.5
+          }
+        },
+        {
+          "start_utc": "2024-01-27T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 7
+          },
+          "shared_hours": 7,
+          "stations": {
+            "Dego": {
+              "low_hours": 3,
+              "mean_m_s": 0.5857,
+              "median_m_s": 0.6
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.7286,
+              "median_m_s": 9.2
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.7143,
+              "median_m_s": 3.2
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.6286,
+              "median_m_s": 5.2
+            },
+            "Bergalli": {
+              "low_hours": 2,
+              "mean_m_s": 0.7571,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 3,
+            "only_Bergalli": 2,
+            "neither": 2
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -0.98,
+            "last_minus_first_C": -0.6
+          }
+        },
+        {
+          "start_utc": "2024-01-28T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 6
+          },
+          "shared_hours": 6,
+          "stations": {
+            "Dego": {
+              "low_hours": 6,
+              "mean_m_s": 0.2167,
+              "median_m_s": 0.25
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 7.0,
+              "median_m_s": 6.800000000000001
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 6.0333,
+              "median_m_s": 6.0
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 4.15,
+              "median_m_s": 4.15
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.75,
+              "median_m_s": 0.8
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 5,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -2.27,
+            "last_minus_first_C": -3.5
+          }
+        },
+        {
+          "start_utc": "2024-01-29T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 8
+          },
+          "shared_hours": 8,
+          "stations": {
+            "Dego": {
+              "low_hours": 8,
+              "mean_m_s": 0.2,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 8.925,
+              "median_m_s": 8.75
+            },
+            "Stella–Burdone": {
+              "low_hours": 0,
+              "mean_m_s": 4.675,
+              "median_m_s": 4.5
+            },
+            "Monte Settepani": {
+              "low_hours": 1,
+              "mean_m_s": 1.6375,
+              "median_m_s": 1.65
+            },
+            "Bergalli": {
+              "low_hours": 1,
+              "mean_m_s": 0.675,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 1,
+            "only_Dego": 7,
+            "only_Bergalli": 0,
+            "neither": 0
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -2.74,
+            "last_minus_first_C": -3.9
+          }
+        },
+        {
+          "start_utc": "2024-01-30T20:00:00Z",
+          "dego_class": "sustained_calm",
+          "dego_valid_hours": 10,
+          "network_complete": false,
+          "available_hours_by_site": {
+            "Dego": 10,
+            "Cadibona": 10,
+            "Stella–Burdone": 10,
+            "Monte Settepani": 10,
+            "Bergalli": 9
+          },
+          "shared_hours": 9,
+          "stations": {
+            "Dego": {
+              "low_hours": 8,
+              "mean_m_s": 0.2778,
+              "median_m_s": 0.2
+            },
+            "Cadibona": {
+              "low_hours": 0,
+              "mean_m_s": 5.7,
+              "median_m_s": 5.3
+            },
+            "Stella–Burdone": {
+              "low_hours": 4,
+              "mean_m_s": 0.6667,
+              "median_m_s": 0.8
+            },
+            "Monte Settepani": {
+              "low_hours": 0,
+              "mean_m_s": 2.7444,
+              "median_m_s": 2.8
+            },
+            "Bergalli": {
+              "low_hours": 0,
+              "mean_m_s": 0.7667,
+              "median_m_s": 0.7
+            }
+          },
+          "low_value_coincidence": {
+            "both": 0,
+            "only_Dego": 8,
+            "only_Bergalli": 0,
+            "neither": 1
+          },
+          "all_five_low_hours": 0,
+          "bergalli_screen_temperature": {
+            "available_hours": 10,
+            "mean_C": -2.64,
+            "last_minus_first_C": -4.4
+          }
+        }
+      ],
+      "complete_five_site_january_nights": 12,
+      "daily_consistency": {
+        "days_with_24_hourly_readings_and_accepted_daily_vmedia": 258,
+        "average_of_hourly_minus_provider_daily_bias_m_s": -0.012,
+        "mae_m_s": 0.0678,
+        "rmse_m_s": 0.087,
+        "daily_sha256": "8392ebc4297816fe2ba8a404cd8d32adc62b5386b73fc2f0769a8bedcf207792",
+        "scope": "A diagnostic of agreement with independent daily processing; closeness cannot establish a clock convention or an hourly averaging interval."
+      },
+      "Dego_Bergalli_pair_including_uncertain_Bergalli_speed": {
+        "January–June": {
+          "shared_hours": 4327,
+          "bergalli_low": 1352,
+          "dego_low": 968
+        },
+        "July–December": {
+          "shared_hours": 4411,
+          "bergalli_low": 1922,
+          "dego_low": 82
+        }
+      },
+      "observed_direction_difference_Dego_Bergalli": {
+        "January–June": {
+          "paired_moving_hours": 2342,
+          "median_absolute_degrees": 41.0
+        },
+        "July–December": {
+          "paired_moving_hours": 2295,
+          "median_absolute_degrees": 45.0
+        }
+      }
+    }
+  }
+}

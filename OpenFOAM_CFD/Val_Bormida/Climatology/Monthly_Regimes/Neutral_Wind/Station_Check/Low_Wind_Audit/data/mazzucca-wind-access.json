@@ -1,0 +1,19 @@
+{
+  "provider": "Regione Liguria, SIRAL",
+  "url": "https://cruscotti.regione.liguria.it/reports/powerbi/pubblico/rl/aria/monitoraggio-aria?rs:embed=true",
+  "year": "Anno\n2024",
+  "station": "Stazione\nLOCALITA' MAZZUCCA - CAIRO MONTENOTTE",
+  "parameters": [
+    "BENZ",
+    "BaP",
+    "NO2",
+    "PM10beta",
+    "PM25beta",
+    "SO2"
+  ],
+  "checked_utc": "2026-12-04T18:37:07.653Z",
+  "scope": "Options visible in the public historical air-quality dashboard for this station and year; the station wind sensors are documented separately.",
+  "dashboard_guide": "https://www.arpal.liguria.it/files/ARIA/consultazione_dati_qualit%C3%A0_aria.pdf#page=1",
+  "rolling_wind_feed_documentation": "https://opas.isprambiente.it/ws/",
+  "anemometer_evidence": "https://pm2024.iasaerosol.it/wp-content/uploads/2024/06/BiancaVallarino_29_5_24_PM2024.pdf#page=6"
+}
