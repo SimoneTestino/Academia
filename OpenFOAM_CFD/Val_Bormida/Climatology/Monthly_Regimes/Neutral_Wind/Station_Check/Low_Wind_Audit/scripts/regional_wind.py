@@ -1,6 +1,7 @@
 """Reconcile wind records across the nine OMIRL anemometers in the terrain-map extent."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
 import json
 from pathlib import Path
 import time
@@ -13,6 +14,22 @@ SITES = {
     "ME00214": "MONTE SETTEPANI", "ME00045": "SAVONA - ISTITUTO NAUTICO", "ME00055": "CASTELLARI",
     "ME00199": "PASSO DEL TURCHINO", "ME00270": "MARINA LOANO", "ME00310": "ARENZANO-PORTO",
 }
+
+
+def describe_windows(speeds, year):
+    """Use equal 70-day windows with the same calendar bounds at every station and year."""
+    split = datetime(year, 7, 10)
+    span = timedelta(days=70)
+    result = {}
+    for label, start, end in (("before", split - span, split), ("after", split, split + span)):
+        rows = sorted((t, v) for t, v in speeds.items() if start <= t < end)
+        weak = [t for t, v in rows if v <= 2]
+        result[label] = {"start_utc_inclusive": start.isoformat() + "Z", "end_utc_exclusive": end.isoformat() + "Z",
+                         "expected_hours": 1680, "observed_hours": len(rows), "hours_at_most_0p2_ms": len(weak),
+                         "hours_below_0p5_ms": sum(v < 5 for t, v in rows),
+                         "first_at_most_0p2_utc": weak[0].isoformat() + "Z" if weak else None,
+                         "last_at_most_0p2_utc": weak[-1].isoformat() + "Z" if weak else None}
+    return result
 
 
 def report_site(task):
@@ -38,6 +55,8 @@ def report_site(task):
             raise ValueError(f"Wrong station in {path}")
         local = values["speed"]
         dirs = values["bearing"]
+        if period in ("2023", "2024", "2025"):
+            result.setdefault("july_windows", {})[period] = describe_windows(local, int(period))
         result["periods"][period] = {
             "file": filename, "source_sha256": meta["source_sha256"], "requested_hours": meta["expected_hours"],
             "first_utc": meta["requested_first_utc"], "last_utc": meta["requested_last_utc"],
