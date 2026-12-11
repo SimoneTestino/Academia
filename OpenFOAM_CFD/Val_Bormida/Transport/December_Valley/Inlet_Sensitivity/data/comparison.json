@@ -1,0 +1,82 @@
+{
+  "control": {
+    "inlet_m_s": 3,
+    "early_negative_band_fraction": 0,
+    "profile_mean_change_400_to_800_m": 0.0012323862583940581,
+    "flux_mean_height_agl_m": 96.52185122019296,
+    "central_80pct_flux_band_centres_agl_m": [
+      76.510952,
+      112.024718
+    ],
+    "solver_plane_relative_closure_error": 7.65831842386433e-13,
+    "outer_boundary_relative_closure_error": -1.1181029664847584e-11,
+    "carrier_relative_imbalance": -1.6640823130293527e-10,
+    "carrier_change_400_to_800": {
+      "cell_unweighted_wind_vector_RMS_m_s": 2.9055348486895007e-05,
+      "cell_unweighted_temperature_RMS_K": 3.903143241599883e-05
+    },
+    "carrier_max_initial_residual": 9.65914231e-09
+  },
+  "control_coarse_minus_fine_height_at_3m_s_m": -1.9253408163951633,
+  "comparisons": [
+    {
+      "interval_utc": "2026-12-05T08:00Z",
+      "interpretation": "Unresolved at low wind: the heat-flow residual and 400-to-800 profile drift preclude a steady physical interpretation.",
+      "matched_profile": {
+        "inlet_m_s": 1.2293166539340628,
+        "early_negative_band_fraction": 0.0004897980874078884,
+        "profile_mean_change_400_to_800_m": 18.093196864814104,
+        "flux_mean_height_agl_m": 191.27090550393802,
+        "central_80pct_flux_band_centres_agl_m": [
+          134.618399,
+          236.909564
+        ],
+        "solver_plane_relative_closure_error": 8.996803302352419e-12,
+        "outer_boundary_relative_closure_error": 3.2510114380611927e-12,
+        "carrier_relative_imbalance": -0.00045733976910850244,
+        "carrier_change_400_to_800": {
+          "cell_unweighted_wind_vector_RMS_m_s": 0.6278989310344428,
+          "cell_unweighted_temperature_RMS_K": 1.5513595970106797
+        },
+        "carrier_max_initial_residual": 0.281789979
+      },
+      "mean_height_change_vs_same_grid_control_m": 94.74905428374507,
+      "vertical_flux_Wasserstein1_m": 94.74905428374505,
+      "footprint_column_L1_over_coarse_control_inventory": 0.07056156614139893,
+      "footprint_column_L1_coarse_vs_fine_at_3m_s_over_fine_inventory": 0.0019256756516278196,
+      "footprint_column_L1_matched_coarse_vs_fine_at_3m_s_over_fine_inventory": 0.06876928272046402,
+      "delta_fraction_inventory_beyond_10_km": 2.8872683117159292e-05,
+      "valley_max_relative_imbalance": 5.168088179629857e-13
+    },
+    {
+      "interval_utc": "2026-12-08T11:00Z",
+      "interpretation": "Small 400-to-800 numerical drift on this coarse mesh. Conditional sensitivity; independent observations of the plume remain unavailable.",
+      "matched_profile": {
+        "inlet_m_s": 5.458405015052796,
+        "early_negative_band_fraction": 0,
+        "profile_mean_change_400_to_800_m": 0.0005398741336932744,
+        "flux_mean_height_agl_m": 65.82914071517399,
+        "central_80pct_flux_band_centres_agl_m": [
+          49.973289,
+          80.11499
+        ],
+        "solver_plane_relative_closure_error": 6.800116025829084e-12,
+        "outer_boundary_relative_closure_error": 8.306742927650882e-12,
+        "carrier_relative_imbalance": 9.108136625425316e-12,
+        "carrier_change_400_to_800": {
+          "cell_unweighted_wind_vector_RMS_m_s": 4.351358086482121e-05,
+          "cell_unweighted_temperature_RMS_K": 2.9945257530634478e-05
+        },
+        "carrier_max_initial_residual": 9.59572293e-09
+      },
+      "mean_height_change_vs_same_grid_control_m": -30.692710505018965,
+      "vertical_flux_Wasserstein1_m": 30.69271050501895,
+      "footprint_column_L1_over_coarse_control_inventory": 0.014571050003508536,
+      "footprint_column_L1_coarse_vs_fine_at_3m_s_over_fine_inventory": 0.000903340908739403,
+      "footprint_column_L1_matched_coarse_vs_fine_at_3m_s_over_fine_inventory": 0.015486923070603597,
+      "delta_fraction_inventory_beyond_10_km": -0.005947018826698347,
+      "valley_max_relative_imbalance": 3.4481306698807623e-12
+    }
+  ],
+  "scope": "Two retrospective hours at Ferrania, inlet uniform in the same orientation relative to the industrial halls, with fixed jet and neutral valley winds. An episode-specific projected plant layout, observed release measurements and independent plume validation are unavailable."
+}

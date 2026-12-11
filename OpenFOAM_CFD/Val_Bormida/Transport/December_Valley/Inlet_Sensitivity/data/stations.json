@@ -1,0 +1,71 @@
+{
+  "unit": "s/m³",
+  "support": "500 m by 500 m, lowest 0–20 m AGL, continuous unit-rate inert release",
+  "cases": {
+    "5-ferrania-thermal": {
+      "1043": {
+        "name": "Mazzucca",
+        "cell_xy": [
+          35,
+          17
+        ],
+        "reference_s_m3": 1.6765669503e-28,
+        "matched_s_m3": 8.91758138806e-28,
+        "matched_minus_reference_s_m3": 7.241014437759999e-28
+      },
+      "1044": {
+        "name": "Bragno",
+        "cell_xy": [
+          38,
+          15
+        ],
+        "reference_s_m3": 6.94368906922e-20,
+        "matched_s_m3": 1.79023327395e-19,
+        "matched_minus_reference_s_m3": 1.0958643670280001e-19
+      },
+      "1187": {
+        "name": "Villa Sanguinetti",
+        "cell_xy": [
+          35,
+          21
+        ],
+        "reference_s_m3": 8.30935068397e-35,
+        "matched_s_m3": 5.2144393209e-34,
+        "matched_minus_reference_s_m3": 4.383504252503e-34
+      }
+    },
+    "8-ferrania-thermal": {
+      "1043": {
+        "name": "Mazzucca",
+        "cell_xy": [
+          35,
+          17
+        ],
+        "reference_s_m3": 1.58798856434e-07,
+        "matched_s_m3": 1.92272737147e-07,
+        "matched_minus_reference_s_m3": 3.3473880713e-08
+      },
+      "1044": {
+        "name": "Bragno",
+        "cell_xy": [
+          38,
+          15
+        ],
+        "reference_s_m3": 2.9500181083e-07,
+        "matched_s_m3": 4.07476432422e-07,
+        "matched_minus_reference_s_m3": 1.1247462159199999e-07
+      },
+      "1187": {
+        "name": "Villa Sanguinetti",
+        "cell_xy": [
+          35,
+          21
+        ],
+        "reference_s_m3": 1.3101676075e-07,
+        "matched_s_m3": 1.51973764535e-07,
+        "matched_minus_reference_s_m3": 2.0957003785000017e-08
+      }
+    }
+  },
+  "interpretation": "Differences between two calculations using the same paired winds and coarse industrial grid. The 5 December matched carrier is numerically unresolved. No station concentration measurement was used or predicted."
+}

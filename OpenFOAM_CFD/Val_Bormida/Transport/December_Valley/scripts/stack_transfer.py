@@ -12,8 +12,8 @@ from prepare import digest, write
 PATCHES = ("walls", "symmetrySides", "inlet", "outlet", "mouth", "top")
 
 
-def setup(heated, target):
-    native = heated.resolve() / "800"
+def setup(heated, target, carrier_step=800):
+    native = heated.resolve() / str(carrier_step)
     target.mkdir(parents=True, exist_ok=False)
     initial, constant, system = [target / s for s in ("0", "constant", "system")]
     for d in (initial, constant, system):
@@ -49,7 +49,7 @@ def mesh_rows(path):
     return arr
 
 
-def measure(case, output):
+def measure(case, output, signed_diagnostic=False):
     mesh=case/"constant/polyMesh"
     points, faces=mesh_rows(mesh/"points"), mesh_rows(mesh/"faces")
     intervals={p:(int(n),int(i)) for p,n,i in re.findall(r"(\w+)\s*\{[^}]*?nFaces\s+(\d+);\s*startFace\s+(\d+);",(mesh/"boundary").read_text())}
@@ -72,16 +72,22 @@ def measure(case, output):
         # The net forward tracer flux is aggregated over each native vertical band.
         heights,groups=np.unique(np.round(z,6),return_inverse=True)
         band=np.bincount(groups,weights=flux)
-        assert np.minimum(band,0).sum()>-1e-8*net
-        keep=band>0
-        heights,band=heights[keep],band[keep]
-        fractions=band/band.sum()
+        if signed_diagnostic:
+            # Retain reverse flow by layer for carrier convergence diagnostics.
+            # A signed profile is never eligible for reinjection.
+            fractions=band/net
+        else:
+            assert np.minimum(band,0).sum()>-1e-8*net
+            keep=band>0
+            heights,band=heights[keep],band[keep]
+            fractions=band/band.sum()
         records.append(dict(step=step,plane_m=150,n_faces=len(cut),mouth_kg_s=inlet,plane_kg_s=net,
                             plane_relative_error=net/inlet-1,boundary_relative_error=sum(sides.values())/inlet,
                             signed_reverse_flux_fraction=-float(np.minimum(0,flux).sum())/net,
                             height_m=heights.tolist(),flux_fraction=fractions.tolist(),
                             mean_agl_m=float(fractions@heights)))
-    assert abs(records[0]["mean_agl_m"]-records[1]["mean_agl_m"])<.05
+    if not signed_diagnostic:
+        assert abs(records[0]["mean_agl_m"]-records[1]["mean_agl_m"])<.05
     output.write_text(json.dumps(dict(records=records,source_sha256=json.loads((case/"input.json").read_text())),indent=2)+"\n")
 
 
@@ -89,5 +95,9 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("action",choices=("setup","measure"))
     cli.add_argument("source",type=Path);cli.add_argument("target",type=Path)
+    cli.add_argument("--carrier-step",type=int,choices=(400,800),default=800)
     args=cli.parse_args()
-    (setup if args.action=="setup" else measure)(args.source,args.target)
+    if args.action=="setup":
+        setup(args.source,args.target,args.carrier_step)
+    else:
+        measure(args.source,args.target)

@@ -17,6 +17,8 @@ How much does the valley solution change when it receives the vertical tracer fl
 
 The two intervals are retrospective and conditional on simultaneous observations. The driving wind on 5 December differs markedly in direction at Dego. The reference stack uses assumed geometry and operating conditions, and its crosswind differs from the valley winds at the mouth. No field tracer concentrations were available for verification at the Cairo stations. The numerical results therefore support comparisons between these specified cases. Extrapolating to seasonal frequencies, individual chemical species, ambient concentrations or exposure requires further evidence.
 
+The [Ferrania industrial inlet sensitivity](Inlet_Sensitivity/) compares these frozen valley winds with two episode-specific industrial inlet speeds on the same coarse stack mesh. It includes a separate check on the stability of each heated solution.
+
 ## Reproduce the fields
 
 Use an OpenCFD v2512 shell with `wmake`, `blockMesh`, `simpleFoam`, `checkMesh` and `postProcess`, and the [project Python dependencies](../../scripts/requirements.txt). The isosurface exporter also uses scikit-image 0.26.0. Start a Bash shell in this directory. The working directory below holds native fields and must be writable.

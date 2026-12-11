@@ -73,12 +73,16 @@ def prepare(wind, verification, case, location, agl, sc, profile=None):
         speed=np.linalg.norm(crosswind)
         if speed < .5:
             raise ValueError('Wind at stack height too weak to orient this reference cross-section')
-        ref=json.loads(profile.read_text())['records'][-1]
+        profile_meta=json.loads(profile.read_text())
+        ref=profile_meta['records'][-1]
+        reference_speed=float(profile_meta.get('reference_wind_m_s', 3.0))
+        if not np.isfinite(reference_speed) or reference_speed <= 0:
+            raise ValueError('Invalid reference crosswind speed')
         heights, fractions = ref['height_m'],ref['flux_fraction']
         if not np.isclose(sum(fractions),1.) or min(fractions)<0:
             raise ValueError('Invalid reference flux profile')
         injection += ref['plane_m']*crosswind/speed
-        handoff=dict(reference_sha256=digest(profile),reference_wind_m_s=3.,
+        handoff=dict(reference_sha256=digest(profile),reference_wind_m_s=reference_speed,
                      plane_m=ref['plane_m'],reference_flux_mean_height_agl_m=ref['mean_agl_m'],
                      valley_wind_at_mouth_xy_m_s=crosswind.tolist(),valley_wind_at_mouth_speed_m_s=float(speed))
 
