@@ -65,3 +65,15 @@ The [Ferrania stack-temperature figure](Ferrania_Stack_Figure/) combines a hypot
 ## Ferrania crosswind and dilution
 
 Two [perspectives on the Ferrania plume](Ferrania_Crosswind_Figure/) show the three-dimensional passive-tracer solution over the terrain under a 3 m/s crosswind. The images share a georeferenced field and illustrate its concentrated core and diluted fringes. Source data, camera parameters, optical transfer and reproduction commands are available with the figures.
+
+## Current wind and industrial-jet figures in the engineering report
+
+The bilingual report uses two vector figures. The wind figure pairs observed and reconstructed speed at Dego on the 49 December hours with supported inflow. Symbols show daily means and the labels report the matched hourly counts. The thermal figure projects the connected isothermal surfaces of the fine industrial OpenFOAM field onto the vertical plane parallel to the ambient wind. Both axes have the same physical scale.
+
+To regenerate the two TikZ files with Python, NumPy and Shapely 2, run the following from this directory. The report supplies the typography and language macros.
+
+```sh
+python3 current_report_figures.py \
+  ../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/december-verification.json \
+  ../Thermal/Industrial_Crosswind/data/field.json /tmp/val-bormida-report
+```
