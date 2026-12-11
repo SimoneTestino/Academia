@@ -1,6 +1,18 @@
-# Reproduce the three figures in the Val Bormida technical report
+# Reproduce figures in the Val Bormida technical report
 
 These three vector plates accompany Simone Testino’s independent terrain, wind and thermal-flow study. They show two terrain comparisons, 36 selected weather cases and three idealised tracer profiles. All plotted values and the fonts are available from the checkout.
+
+## Ferrania tracer columns for 5 and 8 December
+
+The two-panel report plate shows the thermal-reference results for Ferrania at 08:00 UTC on 5 December and 11:00 UTC on 8 December. Both maps use the same logarithmic colour scale in s/m². Each contour follows the original 61 × 61 terrain vertices. The [plot source](valley_report_figure.py) reads the [two archived columns](../Transport/December_Valley/data/) and reconstructs the ground from the public 100 m elevation raster using the original wind-mesh builder and its December filter.
+
+From this directory, with Matplotlib, TeX Live Latin Modern, `kpsewhich` and the [mesh-builder dependencies](../scripts/requirements.txt) installed, run
+
+```bash
+python3 valley_report_figure.py --case-root ../Transport/December_Valley --output-dir /tmp/valley-report
+```
+
+The output files are `valley-columns-it.pdf` and `valley-columns-en.pdf`. If a regenerated native wind mesh is available, pass `--terrain-mesh /path/to/mesh_input.npz` to read its ground vertices directly. The shared [Latin Modern plot settings](plot_typography.py) apply to both editions.
 
 ## Render the figures
 

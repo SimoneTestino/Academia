@@ -74,7 +74,8 @@ if __name__ == "__main__":
     cli.add_argument("case_root", type=Path)
     cli.add_argument(
         "key",
-        choices=[f"{d}-{s}-thermal" for d in (5, 8) for s in ("ferrania", "cengio")],
+        choices=[f"{d}-{s}-thermal" for d in (5, 8) for s in ("ferrania", "cengio")]
+        + ["8-matched", "8-reference"],
     )
     cli.add_argument("destination", type=Path)
     args = cli.parse_args(

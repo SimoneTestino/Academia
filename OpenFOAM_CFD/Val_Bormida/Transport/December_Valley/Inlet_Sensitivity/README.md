@@ -32,3 +32,16 @@ bash scripts/replay.sh "$coarse_reference" "$december_wind_root" \
 ```
 
 The last argument must name a new working directory. The script runs the two new carrier cases, extracts all six tracer profiles, solves the four valley footprints, and writes the comparison and station coefficients. It runs one solver at a time. To check the aggregate numbers without rebuilding OpenFOAM fields, run `python3 scripts/compare.py data ../data /tmp/ferrania-crosswind.json` and compare the resulting file to [comparison.json](data/comparison.json).
+
+## Blender volumes for the 8 December comparison
+
+After the replay, export the two Ferrania fields from its working directory. From this folder, run
+
+```bash
+for case_name in 8-matched 8-reference; do
+    blender --factory-startup --disable-autoexec -b --python-exit-code 1 \
+        -P ../scripts/vdb_export.py -- "$new_work_dir" "$case_name" "$new_work_dir/vdb"
+done
+```
+
+Both volumes share the [parent case coordinate system and units](../#blender-and-openvdb). The exporter verifies the native field hash, checks the inventory and reads the physical voxels back from disk. In Blender 5.2.1 the relative inventory changes were 2.98 × 10⁻¹⁰ for the speed-matched case and 1.06 × 10⁻¹⁰ for the 3 m/s reference.
