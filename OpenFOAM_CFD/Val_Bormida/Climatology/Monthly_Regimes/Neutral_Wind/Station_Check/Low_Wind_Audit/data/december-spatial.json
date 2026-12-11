@@ -1,0 +1,330 @@
+{
+  "period_utc_start_inclusive": "2026-12-05 00:00:00",
+  "period_utc_end_exclusive": "2026-12-11 00:00:00",
+  "request": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=44.45176%2C44.38325&longitude=8.33939%2C8.28381&start_date=2026-12-05&end_date=2026-12-11&hourly=wind_speed_10m%2Cwind_direction_10m&timezone=GMT&wind_speed_unit=ms&models=meteofrance_arome_france_hd&cell_selection=nearest&elevation=nan%2Cnan",
+  "forecast_cells": {
+    "Dego": {
+      "latitude": 44.45,
+      "longitude": 8.34,
+      "elevation": 425.0
+    },
+    "Mazzucca": {
+      "latitude": 44.38,
+      "longitude": 8.279999,
+      "elevation": 353.0
+    }
+  },
+  "forecast_scientific_sha256": "5267182964fa5b2a93b763d2d3f100b774a74447a0d5e46d9d7d67412df759a6",
+  "stations_and_inputs": {
+    "ME00338.csv": "3bf9c2c46b6b474e227628157be7cb126e603909d2d939ff7b1fa7ce6a82fb01",
+    "ME00200.csv": "5a6be1ddfc777b6cfe50a7eaf069820ad1f5ca2b2eded6e125d30b3c18112fa3",
+    "december-mazzucca-wind.json": "7d87258bf510d6051aa6fb7afd7f203b4c5a5a984c37361266dad64b893f9e24",
+    "model_catalog.json": "911f29331c8b93f904d323787637f24d0c0dc1ac64c9c6dac3a37083fc8eb09b",
+    "december-native-comparison.json": "43241849d33254397673e9e6e84e73d66638bba52b3ecffd2a753d60f0d24c18",
+    "december-verification.json": "22ea34da855a614d3100d0cfd1c8125de95ac7a4ae1890fcadfbd91f2eb5bad2"
+  },
+  "AROME_all_Dego": {
+    "hours": 144,
+    "methods": {
+      "AROME_Dego": {
+        "pairs": 144,
+        "observed_mean_m_s": 1.897917,
+        "model_mean_m_s": 1.405347,
+        "mae_m_s": 0.766597,
+        "bias_m_s": -0.492569,
+        "rmse_m_s": 1.102267,
+        "nmae_ratio": 0.403915,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 13,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 13,
+        "correct_noncalm": 131,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 123,
+        "direction_mae_deg": 31.165
+      }
+    },
+    "identical_moving_hours": 123,
+    "identical_moving_direction_mae_deg": {
+      "AROME_Dego": 31.165
+    }
+  },
+  "paired_donor_and_target": {
+    "hours": 119,
+    "methods": {
+      "Mazzucca_measured": {
+        "pairs": 119,
+        "observed_mean_m_s": 1.816807,
+        "model_mean_m_s": 1.744538,
+        "mae_m_s": 0.606723,
+        "bias_m_s": -0.072269,
+        "rmse_m_s": 0.723786,
+        "nmae_ratio": 0.33395,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 35,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 35,
+        "correct_noncalm": 84,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 82,
+        "direction_mae_deg": 59.862
+      },
+      "AROME_Dego": {
+        "pairs": 119,
+        "observed_mean_m_s": 1.816807,
+        "model_mean_m_s": 1.373782,
+        "mae_m_s": 0.768571,
+        "bias_m_s": -0.443025,
+        "rmse_m_s": 1.104039,
+        "nmae_ratio": 0.423034,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 6,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 6,
+        "correct_noncalm": 113,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 107,
+        "direction_mae_deg": 29.419
+      }
+    },
+    "identical_moving_hours": 79,
+    "identical_moving_direction_mae_deg": {
+      "Mazzucca_measured": 61.506,
+      "AROME_Dego": 30.017
+    }
+  },
+  "spatial_analysis_eligible": {
+    "hours": 87,
+    "methods": {
+      "Mazzucca_measured": {
+        "pairs": 87,
+        "observed_mean_m_s": 2.145977,
+        "model_mean_m_s": 2.31954,
+        "mae_m_s": 0.557471,
+        "bias_m_s": 0.173563,
+        "rmse_m_s": 0.701312,
+        "nmae_ratio": 0.259775,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 3,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 3,
+        "correct_noncalm": 84,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 82,
+        "direction_mae_deg": 59.862
+      },
+      "AROME_Dego": {
+        "pairs": 87,
+        "observed_mean_m_s": 2.145977,
+        "model_mean_m_s": 1.492356,
+        "mae_m_s": 0.936494,
+        "bias_m_s": -0.653621,
+        "rmse_m_s": 1.271541,
+        "nmae_ratio": 0.436395,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 3,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 3,
+        "correct_noncalm": 84,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 81,
+        "direction_mae_deg": 30.358
+      },
+      "spatial_analysis": {
+        "pairs": 87,
+        "observed_mean_m_s": 2.145977,
+        "model_mean_m_s": 1.903261,
+        "mae_m_s": 1.299048,
+        "bias_m_s": -0.242716,
+        "rmse_m_s": 1.506379,
+        "nmae_ratio": 0.605341,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 4,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 4,
+        "correct_noncalm": 83,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 80,
+        "direction_mae_deg": 26.508
+      }
+    },
+    "identical_moving_hours": 76,
+    "identical_moving_direction_mae_deg": {
+      "Mazzucca_measured": 62.839,
+      "AROME_Dego": 30.486,
+      "spatial_analysis": 25.436
+    }
+  },
+  "all_four_frozen_support": {
+    "hours": 49,
+    "methods": {
+      "Mazzucca_measured": {
+        "pairs": 49,
+        "observed_mean_m_s": 2.734694,
+        "model_mean_m_s": 2.936735,
+        "mae_m_s": 0.47551,
+        "bias_m_s": 0.202041,
+        "rmse_m_s": 0.603561,
+        "nmae_ratio": 0.173881,
+        "meets_project_speed_target_on_sample": true,
+        "observed_calm": 0,
+        "predicted_calm": 0,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 0,
+        "correct_noncalm": 49,
+        "calm_recall": null,
+        "false_alarm_ratio": null,
+        "direction_pairs": 49,
+        "direction_mae_deg": 39.318
+      },
+      "AROME_Dego": {
+        "pairs": 49,
+        "observed_mean_m_s": 2.734694,
+        "model_mean_m_s": 1.622449,
+        "mae_m_s": 1.291429,
+        "bias_m_s": -1.112245,
+        "rmse_m_s": 1.556174,
+        "nmae_ratio": 0.472239,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 2,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 2,
+        "correct_noncalm": 47,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 47,
+        "direction_mae_deg": 27.469
+      },
+      "spatial_analysis": {
+        "pairs": 49,
+        "observed_mean_m_s": 2.734694,
+        "model_mean_m_s": 1.699949,
+        "mae_m_s": 1.350529,
+        "bias_m_s": -1.034745,
+        "rmse_m_s": 1.599662,
+        "nmae_ratio": 0.49385,
+        "meets_project_speed_target_on_sample": false,
+        "observed_calm": 0,
+        "predicted_calm": 3,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 3,
+        "correct_noncalm": 46,
+        "calm_recall": null,
+        "false_alarm_ratio": 1.0,
+        "direction_pairs": 46,
+        "direction_mae_deg": 23.385
+      },
+      "current_CFD_response": {
+        "pairs": 49,
+        "observed_mean_m_s": 2.734694,
+        "model_mean_m_s": 2.704847,
+        "mae_m_s": 0.429454,
+        "bias_m_s": -0.029847,
+        "rmse_m_s": 0.580606,
+        "nmae_ratio": 0.157039,
+        "meets_project_speed_target_on_sample": true,
+        "observed_calm": 0,
+        "predicted_calm": 0,
+        "hits": 0,
+        "misses": 0,
+        "false_alarms": 0,
+        "correct_noncalm": 49,
+        "calm_recall": null,
+        "false_alarm_ratio": null,
+        "direction_pairs": 49,
+        "direction_mae_deg": 40.363
+      }
+    },
+    "identical_moving_hours": 45,
+    "identical_moving_direction_mae_deg": {
+      "Mazzucca_measured": 40.429,
+      "AROME_Dego": 27.698,
+      "spatial_analysis": 23.479,
+      "current_CFD_response": 41.463
+    }
+  },
+  "two_direct_cases": {
+    "2026-12-05T08:00:00Z": {
+      "Dego_observed": [
+        0.8,
+        90.0
+      ],
+      "Mazzucca_AROME": [
+        1.5350000000000001,
+        296.6031722318385
+      ],
+      "Mazzucca_measured": [
+        0.9,
+        322.4
+      ],
+      "AROME_Dego": [
+        1.2999999999999998,
+        117.69972829238561
+      ],
+      "spatial_analysis": [
+        2.0574115449454435,
+        106.33388587687894
+      ],
+      "current_CFD_response": [
+        0.8333559260834775,
+        320.5858982192496
+      ],
+      "direct_OpenFOAM": {
+        "speed": 0.840091,
+        "from_deg": 319.943
+      }
+    },
+    "2026-12-08T11:00:00Z": {
+      "Dego_observed": [
+        3.4,
+        113.0
+      ],
+      "Mazzucca_AROME": [
+        3.4,
+        140.3268456826466
+      ],
+      "Mazzucca_measured": [
+        3.7,
+        138.1
+      ],
+      "AROME_Dego": [
+        0.3,
+        328.92526460107047
+      ],
+      "spatial_analysis": [
+        0.1886205208925151,
+        50.502324179986466
+      ],
+      "current_CFD_response": [
+        3.395393834554938,
+        139.04519073098683
+      ],
+      "direct_OpenFOAM": {
+        "speed": 3.336188,
+        "from_deg": 136.963
+      }
+    }
+  }
+}
