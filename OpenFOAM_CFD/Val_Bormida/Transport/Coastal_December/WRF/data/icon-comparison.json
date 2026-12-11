@@ -1,0 +1,159 @@
+{
+  "model": "italia_meteo_arpae_icon_2i",
+  "snapshot_sha256": "bcab840be1310b0499c416e3f526f62c72a669550ee2ee0f741487a227ce319b",
+  "stations": {
+    "Dego": {
+      "hours": 96,
+      "observed_mean_m_s": 1.625,
+      "direction_common_hours": 68,
+      "observed_calms": 0,
+      "station_file_sha256": "3bf9c2c46b6b474e227628157be7cb126e603909d2d939ff7b1fa7ce6a82fb01",
+      "transport_intervals": {
+        "2026-12-05T08:00:00Z": {
+          "observed": [
+            0.8,
+            90.0
+          ],
+          "wrf": [
+            1.7409671649007543,
+            354.43455880463495
+          ],
+          "icon": [
+            0.3,
+            null
+          ]
+        },
+        "2026-12-08T11:00:00Z": {
+          "observed": [
+            3.4,
+            113.0
+          ],
+          "wrf": [
+            5.351901309276306,
+            160.8101617768696
+          ],
+          "icon": [
+            1.75,
+            165.276189773697
+          ]
+        }
+      },
+      "wrf": {
+        "bias_m_s": 1.1849819293681287,
+        "mae_m_s": 1.2256678661995357,
+        "nmae": 0.7542571484304835,
+        "false_calms": 0,
+        "direction_mae_deg": 59.61475916677305
+      },
+      "icon": {
+        "bias_m_s": -0.5046875,
+        "mae_m_s": 0.5473958333333333,
+        "nmae": 0.33685897435897433,
+        "false_calms": 14,
+        "direction_mae_deg": 23.69122560368365
+      }
+    },
+    "Cadibona": {
+      "hours": 96,
+      "observed_mean_m_s": 7.346875,
+      "direction_common_hours": 95,
+      "observed_calms": 0,
+      "station_file_sha256": "5a6be1ddfc777b6cfe50a7eaf069820ad1f5ca2b2eded6e125d30b3c18112fa3",
+      "transport_intervals": {
+        "2026-12-05T08:00:00Z": {
+          "observed": [
+            8.1,
+            293.0
+          ],
+          "wrf": [
+            5.255925081988259,
+            323.97645904499706
+          ],
+          "icon": [
+            3.55,
+            279.5070424322572
+          ]
+        },
+        "2026-12-08T11:00:00Z": {
+          "observed": [
+            4.9,
+            135.0
+          ],
+          "wrf": [
+            3.5247741497918677,
+            133.61699986385878
+          ],
+          "icon": [
+            3.45,
+            121.21794378254614
+          ]
+        }
+      },
+      "wrf": {
+        "bias_m_s": -1.3393932705110485,
+        "mae_m_s": 1.6980769032774243,
+        "nmae": 0.2311291403865486,
+        "false_calms": 0,
+        "direction_mae_deg": 29.951058276838896
+      },
+      "icon": {
+        "bias_m_s": -3.2937499999999997,
+        "mae_m_s": 3.2937499999999997,
+        "nmae": 0.44831986388770734,
+        "false_calms": 0,
+        "direction_mae_deg": 11.399342863724625
+      }
+    },
+    "Savona": {
+      "hours": 96,
+      "observed_mean_m_s": 3.6375,
+      "direction_common_hours": 96,
+      "observed_calms": 0,
+      "station_file_sha256": "828c057c713690818a3c1a1dd0f8fc34449bbf5100aceea2f45589d92e284c8d",
+      "transport_intervals": {
+        "2026-12-05T08:00:00Z": {
+          "observed": [
+            2.6,
+            315.0
+          ],
+          "wrf": [
+            4.592961504885583,
+            336.3129255903791
+          ],
+          "icon": [
+            2.05,
+            328.4873499742758
+          ]
+        },
+        "2026-12-08T11:00:00Z": {
+          "observed": [
+            2.2,
+            90.0
+          ],
+          "wrf": [
+            1.6783713841050263,
+            63.83705181562907
+          ],
+          "icon": [
+            1.9,
+            128.50497573157563
+          ]
+        }
+      },
+      "wrf": {
+        "bias_m_s": 3.853262751660631,
+        "mae_m_s": 4.075493591765879,
+        "nmae": 1.120410609420173,
+        "false_calms": 0,
+        "direction_mae_deg": 30.81585728157545
+      },
+      "icon": {
+        "bias_m_s": 0.28125,
+        "mae_m_s": 0.8010416666666667,
+        "nmae": 0.2202176403207331,
+        "false_calms": 0,
+        "direction_mae_deg": 17.39581277458783
+      }
+    }
+  }
+}
