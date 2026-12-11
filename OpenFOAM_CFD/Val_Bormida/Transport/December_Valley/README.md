@@ -80,4 +80,15 @@ The `60` and `120` snapshots are steady iteration counters. For each of the 16 r
 
 The [paired comparisons](data/sensitivity.json) report changes using identical sites, grids and wind hashes. These checks quantify numerical consistency and sensitivity on this grid. Spatial accuracy and agreement with observations require separate tests.
 
+## Blender and OpenVDB
+
+With Blender 5.2 and its bundled Python OpenVDB bindings, export the selected native result once its diagnostics have been written. From the Bash session above:
+
+```bash
+blender --factory-startup --disable-autoexec -b --python-exit-code 1 \
+  -P "$code/scripts/vdb_export.py" -- "$work" 8-ferrania-thermal "$work/vdb"
+```
+
+The VDB contains the physical normalised concentration `C_over_Q_s_m3` and an optical `density` grid for display. The exporter conserves the vertical column integral across the remap from the 13 terrain-following layers to 20 m layers. The horizontal cells stay 500 m wide. In Blender one scene unit represents one kilometre. The origin is at easting 445000 m and northing 4910000 m in EPSG:32632, with elevation in kilometres above sea level. The exporter reopens the written file and verifies every physical voxel against the remapped floating-point grid. On the four published cases the largest relative change of inventory in the remap is below 6 × 10⁻¹⁰.
+
 The [C++ solver](solver/valleyTransport.C) carries the SPDX licence GPL-3.0-or-later. The [project code licence](../../LICENCE-CODE) applies to the accompanying original scripts. See [data terms](../../DATA-LICENCES.md) for source data.
