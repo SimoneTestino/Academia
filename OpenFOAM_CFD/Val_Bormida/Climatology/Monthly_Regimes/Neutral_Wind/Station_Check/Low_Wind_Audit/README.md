@@ -15,11 +15,22 @@ python3 scripts/render_wind_figures.py --lang en --output /tmp/wind-evaluation-e
 python3 scripts/render_wind_figures.py --lang it --output /tmp/wind-evaluation-it.html
 ```
 
-The monthly frequencies use [paired station coverage](data/neighbors.json) and the [Dego audit](data/raw-audit.json). Months below 75% coverage are left as gaps. The same Dego audit supplies the distribution of low-speed readings. The other figure aligns [five Bergalli end-of-hour observations with the native CFD fields](data/bergalli-native-fields.json). The tables read the [neutral field scores](data/wind-skill.json) and the [four directly solved December fields](data/december-native-comparison.json).
+The monthly frequencies use [paired station coverage](data/neighbors.json) and the [Dego audit](data/raw-audit.json). Months below 75% coverage are left as gaps. The same Dego audit supplies the distribution of low-speed readings. For the current valley-floor model, the second figure averages the paired Dego speeds for each covered December day. The evaluation table uses the [49 matched hours](data/december-verification.json) and each comparator’s wind for the same hours. The direct-field table shows [two native runs with Mazzucca inflow](data/december-native-comparison.json). Use `--edition r57` to reproduce the archived Bergalli figure and tables from the previous handbook.
 
 To verify the four full bilingual components against a saved HTML edition of the handbook, run `python3 scripts/render_wind_figures.py --check-handbook /path/to/handbook.html`. The command checks each component byte for byte and prints its SHA-256 digest. The [chart geometry and table calculations](scripts/wind_quality_figures.py) are shared with the handbook producer.
 
 [Direct OpenFOAM tests of terrain smoothing and station forcing](NATIVE_WIND.md) give the native fields, paired errors, calm counts and solver diagnostics.
+
+### Reproduce the two native December wind fields
+
+The handbook viewer reads the [sampled streamlines](data/december-native-streamlines.json) from the Mazzucca-driven OpenFOAM solutions at 08:00 UTC on 5 December and 11:00 UTC on 8 December 2026. Each compact field records the SHA-256 digest of its original cell velocity file. Individual station observations apply at their own location and are stored separately from map-display markers at model-ground elevation.
+
+After reproducing the [native runs](NATIVE_WIND.md), the following command checks the velocity file digests and repeats the streamline integration. `EXPERIMENT_RUNS` must contain the two solved directories `5-mazzucca` and `8-mazzucca`. The same 44 Halton seeds cover the 30 km model domain in both cases. RK2 integrates forwards and backwards in the steady three-dimensional field and stops at the documented domain limits. Each vertex stores position rounded to metres and three-dimensional speed rounded to 0.001 m/s.
+
+```sh
+"$WIND_PYTHON" scripts/december_streamlines.py "$EXPERIMENT_RUNS" data/december-native-comparison.json ../../../../../scripts ../.. /tmp/december-native-streamlines.json
+cmp data/december-native-streamlines.json /tmp/december-native-streamlines.json
+```
 
 ## Observational change
 

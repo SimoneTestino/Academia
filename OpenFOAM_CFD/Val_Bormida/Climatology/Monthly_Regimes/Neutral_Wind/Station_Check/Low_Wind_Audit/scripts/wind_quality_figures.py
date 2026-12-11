@@ -114,12 +114,32 @@ def bergalli_pairs(data_dir):
     rows = sorted(report['rows'], key=lambda row: row['interval_start_utc'])
     if not rows or any(row['bergalli_end_m_s'] is None for row in rows):
         raise ValueError('Every plotted CFD field needs its accepted end-of-interval observation')
-    maximum = chart_ceiling(max(max(row['native_model_m_s'], row['bergalli_end_m_s']) for row in rows))
+    return station_pairs(rows, ('bergalli_end_m_s', 'native_model_m_s'),
+                         ('Vento a Bergalli nei cinque casi del 2024', 'Wind at Bergalli in the five 2024 cases'),
+                         ('Misura a fine ora', 'End-of-hour reading'), ('Campo CFD', 'CFD field'))
+
+
+def december_daily_pairs(data_dir):
+    report = json.loads((data_dir / 'december-verification.json').read_bytes())
+    rows = []
+    for day, cohort in sorted(report['primary_CET_start_by_UTC_date'].items()):
+        if not cohort['hours']:
+            continue
+        model = cohort['methods']['valley_CFD_response']
+        rows.append(dict(interval_start_utc=day, sample_end_utc=f"{day} UTC · n = {cohort['hours']}",
+                         observed=model['observed_mean_m_s'], predicted=model['model_mean_m_s']))
+    return station_pairs(rows, ('observed', 'predicted'),
+                         ('Dego, velocità media nelle ore confrontabili', 'Dego, mean speed during matched hours'),
+                         ('Osservata', 'Observed'), ('Ricostruita', 'Reconstructed'))
+
+
+def station_pairs(rows, keys, titles, observation_labels, model_labels):
+    maximum = chart_ceiling(max(max(row[key] for key in keys) for row in rows))
     charts = []
-    for lang in ('it','en'):
+    for index, lang in enumerate(('it','en')):
         left, right, bottom = 52, 292, len(rows) * 28 + 9
-        title = 'Vento a Bergalli nei cinque casi del 2024' if lang == 'it' else 'Wind at Bergalli in the five 2024 cases'
-        observed, modelled = ('Misura a fine ora', 'Campo CFD') if lang == 'it' else ('End-of-hour reading', 'CFD field')
+        title = titles[index]
+        observed, modelled = observation_labels[index], model_labels[index]
         axis_label = 'Velocità orizzontale (m/s)' if lang == 'it' else 'Horizontal wind speed (m/s)'
         dates = ('gen feb mar apr mag giu lug ago set ott nov dic' if lang == 'it' else 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split()
         lines = []
@@ -129,8 +149,7 @@ def bergalli_pairs(data_dir):
         for i, row in enumerate(rows):
             day = date.fromisoformat(row['interval_start_utc'][:10])
             label = f'{day.day} {dates[day.month-1]}'
-            a = row['bergalli_end_m_s']
-            b = row['native_model_m_s']
+            a, b = (row[key] for key in keys)
             y = 16 + 28 * i
             x1, x2 = (left + value / maximum * (right-left) for value in (a, b))
             lines.append(f'<g><title>{row["sample_end_utc"]} · {observed}: {decimal(a,lang)} m/s · {modelled}: {decimal(b,lang,2)} m/s</title>'
@@ -197,3 +216,52 @@ def native_inlet_table(bilingual, source):
             + bilingual('Velocità del vento (m/s) · dicembre 2026, ore UTC', 'Wind speed (m/s) · December 2026, UTC')
             + '</caption><thead><tr><th scope="col">'+bilingual('Serie','Series')+'</th>'+''.join(headings)
             + '</tr></thead><tbody>'+''.join(result)+'</tbody></table>')
+
+
+def current_wind_table(bilingual, data_dir):
+    report = json.loads((data_dir / 'december-verification.json').read_bytes())
+    sample = report['three_station_supported_by_OPAS_hours_ahead_of_utc']['1']
+    scores = [sample['methods'][key] for key in ('valley_CFD_response', 'valley_only')]
+    rows = []
+    for key, it, en, digits, unit in [
+        ('pairs', 'Ore abbinate', 'Paired hours', 0, ''),
+        ('mae_m_s', 'Errore assoluto medio (m/s)', 'Mean absolute error (m/s)', 2, ''),
+        ('bias_m_s', 'Scarto medio con segno (m/s)', 'Mean signed bias (m/s)', 2, ''),
+        ('nmae_ratio', 'Errore normalizzato', 'Normalised speed error', 1, '%'),
+        ('direction_mae_deg', 'Errore medio di direzione', 'Mean direction error', 1, '°'),
+        ('observed_calm', 'Calme osservate', 'Observed calms', 0, ''),
+        ('false_alarms', 'False calme segnalate', 'False calm alarms', 0, ''),
+    ]:
+        cells = []
+        for record in scores:
+            number = record[key] * (100 if key == 'nmae_ratio' else 1)
+            prefix = '+' if key == 'bias_m_s' and number > 0 else ''
+            cells.append('<td>' + bilingual(*(prefix + decimal(number,lang,digits) + unit for lang in ('it','en'))) + '</td>')
+        rows.append('<tr><th scope="row">' + bilingual(it,en) + '</th>' + ''.join(cells) + '</tr>')
+    caption = bilingual('Verifica a Dego–Girini · 5–10 dicembre 2026',
+                        'Evaluation at Dego–Girini · 5–10 December 2026')
+    columns = [bilingual('Indicatore', 'Metric'), bilingual('Modello','Model'), bilingual('Solo Mazzucca','Mazzucca alone')]
+    return ('<table id="wind-quality-results" class="wind-qa-results"><caption>' + caption +
+            '</caption><thead><tr>' + ''.join('<th scope="col">'+col+'</th>' for col in columns) +
+            '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
+
+
+def current_native_table(bilingual, data_dir):
+    report = json.loads((data_dir / 'december-native-comparison.json').read_bytes())
+    rows = []
+    for entry in sorted(report['rows'], key=lambda row: row['interval_start_utc']):
+        stamp = entry['interval_start_utc']
+        day, hour = int(stamp[8:10]), stamp[11:16]
+        cells = []
+        for name in ('observed','mazzucca_CFD'):
+            reading = entry[name]
+            cells.append(bilingual(*(decimal(reading['speed'],lang,2) + ' m/s<br>' +
+                                     decimal(reading['from_deg'],lang,0) + '°' for lang in ('it','en'))))
+        rows.append('<tr><th scope="row">' + bilingual(f'{day} dic',f'{day} Dec') + ' ' + hour + '</th>' +
+                    ''.join('<td>' + cell + '</td>' for cell in cells) + '</tr>')
+    caption = bilingual('Calcoli OpenFOAM con ingresso a Mazzucca · dicembre 2026',
+                        'OpenFOAM runs with the Mazzucca inlet · December 2026')
+    columns = [bilingual('Ora UTC','UTC hour'), bilingual('Misura a Dego','Dego reading'), bilingual('OpenFOAM a Dego','OpenFOAM at Dego')]
+    return ('<table id="native-december-results" class="wind-qa-results"><caption>' + caption + '</caption><thead><tr>'
+            + ''.join('<th scope="col">' + col + '</th>' for col in columns) +
+            '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
