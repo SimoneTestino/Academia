@@ -89,6 +89,34 @@ def overlap(columns, old_case, xy):
     )
 
 
+def receptor_cells(local_results, day, site, field):
+    from pyproj import Transformer
+
+    transform = Transformer.from_crs(4326, 32632, always_xy=True)
+    records = json.loads((local_results / "receptors.json").read_text())
+    stations = records["cases"][f"{day}-{site}-thermal"]["stations"]
+    sites = [(s["name"], s["longitude"], s["latitude"]) for s in stations]
+    sites.append(("Savona · Istituto Nautico", 8.48305, 44.30620))
+    rows = []
+    for name, lon, lat in sites:
+        e, n = transform.transform(lon, lat)
+        i = int((e - BOUNDS[0]) // 1000)
+        j = int((n - BOUNDS[1]) // 1000)
+        if not (1 <= i < SHAPE[1] - 1 and 1 <= j < SHAPE[0] - 1):
+            raise ValueError(f"{name} outside cell neighbourhood")
+        nine = field[j - 1 : j + 2, i - 1 : i + 2, 0]
+        rows.append(
+            dict(
+                name=name,
+                cell=[i, j],
+                value=float(field[j, i, 0]),
+                low=float(nine.min()),
+                high=float(nine.max()),
+            )
+        )
+    return rows
+
+
 def assemble(result_dir, mask_file, local_results):
     sea, coast = coastal_fractions(mask_file)
     with np.load(result_dir / "mesh.npz") as mesh:
@@ -125,6 +153,7 @@ def assemble(result_dir, mask_file, local_results):
                 np.testing.assert_allclose(
                     sum(shares[n] for n in ("sea", "coast", "inland")), 1, atol=1e-9
                 )
+                receptors = receptor_cells(local_results, day, site, field)
                 native_flux = snap["net_tracer_flux_per_patch"]
                 old_case = json.loads(
                     (local_results / f"{day}-{site}-thermal.json").read_text()
@@ -143,6 +172,7 @@ def assemble(result_dir, mask_file, local_results):
                     z=float(h),
                     shares=shares,
                     common=common,
+                    receptors=receptors,
                     patch=native_flux,
                     hash=snap["field_sha256"],
                     column=packed(encoded, "u1"),
@@ -151,6 +181,7 @@ def assemble(result_dir, mask_file, local_results):
                 audit[key] = dict(
                     shares=shares,
                     common=common,
+                    receptors=receptors,
                     net_flux=native_flux,
                     field_sha256=snap["field_sha256"],
                 )

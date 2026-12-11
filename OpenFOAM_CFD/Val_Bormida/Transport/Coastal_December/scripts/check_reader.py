@@ -34,6 +34,14 @@ def verify(data):
         )
         with np.load(data / (key + ".npz")) as f:
             field = f["scalar"]
+        assert len(case["receptors"]) == 4
+        for site in case["receptors"]:
+            i, j = site["cell"]
+            assert site["value"] == float(field[j, i, 0])
+            nine = field[j - 1 : j + 2, i - 1 : i + 2, 0]
+            assert site["low"] == float(nine.min()) and site["high"] == float(
+                nine.max()
+            )
         for shell in case["shells"]:
             points = np.frombuffer(base64.b64decode(shell["xyz"]), "<u2").reshape(-1, 3)
             faces = np.frombuffer(base64.b64decode(shell["tri"]), "<u2").reshape(-1, 3)
