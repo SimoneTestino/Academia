@@ -6,6 +6,8 @@ This audit asks whether the sharp reduction in reported low winds is visible in 
 
 [Figura in italiano](assets/dego-wind-record-it.png) · [Station checks and earlier model validation](../README.md) · [Project map](../../../../../.system/ai/CICERONE.md)
 
+[Direct OpenFOAM tests of terrain smoothing and station forcing](NATIVE_WIND.md) give the native fields, paired errors, calm counts and solver diagnostics.
+
 ## Observational change
 
 The [native station scorecard](data/wind-skill.json) compares speed, bias, measurable direction and calms on the original 36 Dego cases and all five cases coinciding with the 2024 Bergalli series. The [December time holdout](data/december-verification.json) tests previously frozen responses on 5–10 December 2026. Directions are compared by their shortest circular distance. The project speed target is a normalized mean absolute error of at most 20%, computed as the sum of absolute errors divided by the sum of observations. Evaluate each station and weather regime separately; also inspect the denominators and absolute errors. Dego uses hourly means, Bergalli instantaneous readings at the end of the hour. [Meteorological performance evaluation, §3](https://www.epa.gov/sites/production/files/2020-10/documents/wrf_mpe_12km_conus_2014_final_0.pdf#page=12)

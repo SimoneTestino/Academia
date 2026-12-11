@@ -31,9 +31,12 @@ def write(case,path,body,cls="dictionary"):
     p=case/path;p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(f"FoamFile\n{{version 2.0; format ascii; class {cls}; object {p.name};}}\n"+body+"\n")
 
-def heights(n,flat):
+def heights(n,flat,terrain_sigma_m=None):
     data=ROOT/"data/processed_data/overview_100m.tif"
     step=WIDTH/n
+    sigma = step / 2 if terrain_sigma_m is None else float(terrain_sigma_m)
+    if not math.isfinite(sigma) or sigma < 0:
+        raise ValueError("Terrain smoothing sigma must be a nonnegative distance in metres")
     # Extract a halo, smooth in physical metres, sample at the actual vertices.
     with rasterio.open(data) as d:
         box=(WEST-1000,SOUTH-1000,EAST+1000,NORTH+1000)
@@ -45,8 +48,8 @@ def heights(n,flat):
         max_gap=float(distances.max()*100)
         assert max_gap <= 650,max_gap
         filled=np.where(valid,raw.data,raw.data[tuple(nearest)])
-        val=gaussian_filter(filled.astype(float),step/200,mode="nearest")
-        weight=gaussian_filter(valid.astype(float),step/200,mode="nearest")
+        val=gaussian_filter(filled.astype(float),sigma/100,mode="nearest")
+        weight=gaussian_filter(valid.astype(float),sigma/100,mode="nearest")
         h=val
         ys=np.arange(h.shape[0])*100+box[1]+50
         xs=np.arange(h.shape[1])*100+box[0]+50
@@ -57,14 +60,14 @@ def heights(n,flat):
         assert np.isfinite(z).all()
     if flat:z.fill(350)
     return z,{"source":data.name,"sha256":hashlib.sha256(data.read_bytes()).hexdigest(),
-              "missing_100m_cells_in_halo":int((~valid).sum()),"max_gap_to_nearest_source_m":max_gap,"min_observed_kernel_support":float(weights.min()),"nodes_below_75pct_kernel_support":int((weights<.75).sum()),"gaussian_sigma_m":step/2,"flat_test":flat}
+              "missing_100m_cells_in_halo":int((~valid).sum()),"max_gap_to_nearest_source_m":max_gap,"min_observed_kernel_support":float(weights.min()),"nodes_below_75pct_kernel_support":int((weights<.75).sum()),"gaussian_sigma_m":sigma,"flat_test":flat}
 
 def float_list(values,arity):
     if arity==3:
         rows=["("+" ".join(f"{n:.9g}" for n in row)+")" for row in values]
     else:rows=[f"{v:.9g}" for v in values]
     return "nonuniform List<"+("vector" if arity==3 else "scalar")+f">\n{len(values)}\n(\n"+"\n".join(rows)+"\n)"
-def setup(case,n,sector,z0,flat,iterations,forcing=None):
+def setup(case,n,sector,z0,flat,iterations,forcing=None,terrain_sigma_m=None):
     if forcing is None:
         obs = weather()
         speed = obs["sectors"][sector]["speed_median"]
@@ -79,7 +82,7 @@ def setup(case,n,sector,z0,flat,iterations,forcing=None):
     bearing=np.radians(deg-convergence)
     direction=np.array([-np.sin(bearing),-np.cos(bearing),0])
     ust=speed*KAPPA/np.log((10+z0)/z0)
-    ground,receipt=heights(n,flat)
+    ground,receipt=heights(n,flat,terrain_sigma_m)
     levels=np.concatenate((ground[None]+LOWER[:,None,None],
                             (ground+LOWER[-1])[None]+UPPER_FRACTION[:,None,None]*(TOP-LOWER[-1]-ground)[None]),axis=0)
     np.savez_compressed(case/"mesh_input.npz",ground_m=ground,levels_m=levels)
