@@ -23,6 +23,8 @@ To verify the four full bilingual components against a saved HTML edition of the
 
 [December spatial wind analysis](DECEMBER_SPATIAL.md) compares the regional direction contrast with the frozen valley-floor CFD and Mazzucca observations on identical hours. The speed and direction conclusions are evaluated separately.
 
+[A fixed direction rule on November and December hours](DIRECTIONAL_OVERLAY.md) retains the current response speed and evaluates the regional direction separately, including calm and episode checks.
+
 ### Reproduce the two native December wind fields
 
 The handbook viewer reads the [sampled streamlines](data/december-native-streamlines.json) from the Mazzucca-driven OpenFOAM solutions at 08:00 UTC on 5 December and 11:00 UTC on 8 December 2026. Each compact field records the SHA-256 digest of its original cell velocity file. Individual station observations apply at their own location and are stored separately from map-display markers at model-ground elevation.
