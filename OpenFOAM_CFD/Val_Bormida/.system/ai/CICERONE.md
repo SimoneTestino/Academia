@@ -7,7 +7,7 @@ Reviewed on 4 December 2026 against the public project tree. This map covers the
 | What did the instruments record? | [Cairo monitoring stations](../../Observations/Cairo_Stations/) | [Frozen data and provenance](../../data/) |
 | How are terrain and valley winds reconstructed? | [Terrain inputs](../../Geography/) | [Monthly wind cases](../../Climatology/Monthly_Regimes/Neutral_Wind/) and [station checks](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/) |
 | Why do the wind models miss calms at Dego? | [Low-wind observations and overnight comparison](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/) | [Monthly counts, temporal support and source hashes](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/) |
-| What assumptions describe the stack? | [Stack scenarios](../../Observations/Stack_Scenarios/) | [Industrial-scale thermal case](../../Thermal/Industrial_Stack/) |
+| What assumptions describe the stack? | [Stack scenarios](../../Observations/Stack_Scenarios/) | [3-D heated crosswind case and two-grid check](../../Thermal/Industrial_Crosswind/) |
 | How does transport change with the site? | [Terrain tracer](../../Transport/Terrain_Tracer/) | [Vertical profiles](../../Transport/Vertical_Profiles/) and [near-field simulations](../../Transport/Stack_Crosswind/) |
 | Which observations test the method outside the valley? | [Bolzano replay](../../Observations/Bolzano_Replay/) | [Weather holdout](../../Observations/Bolzano_Weather_Holdout/) and [sampling windows](../../Observations/Bolzano_Sampling_Windows/) |
 | How do I reproduce a published value or figure? | [Baseline commands](../../scripts/) | [Report inputs and rendering](../../Publications/) |

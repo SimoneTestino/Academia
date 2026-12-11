@@ -1,0 +1,12 @@
+type surfaces;
+libs ("libsampling.so");
+writeControl writeTime;
+surfaceFormat obj;
+interpolationScheme cellPoint;
+fields (T);
+surfaces
+(
+    outer { type isoSurfaceCell; isoField T; isoValue 289.15; interpolate true; }
+    middle { type isoSurfaceCell; isoField T; isoValue 303.15; interpolate true; }
+    core { type isoSurfaceCell; isoField T; isoValue 343.15; interpolate true; }
+);
