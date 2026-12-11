@@ -339,6 +339,89 @@
         "advected_inward": 0.0
       }
     ],
+    "lid-0-5-ferrania-wrf": [
+      {
+        "interface": 1,
+        "net_total": -0.024306029197300485,
+        "net_advection": -0.03405363330117017,
+        "net_diffusion": 0.009747604103869687
+      },
+      {
+        "interface": 2,
+        "net_total": -0.048863018847699766,
+        "net_advection": -0.04723815766414326,
+        "net_diffusion": -0.0016248611835565085
+      },
+      {
+        "interface": 3,
+        "net_total": 0.09919165807837658,
+        "net_advection": -0.05181119409760819,
+        "net_diffusion": 0.15100285217598478
+      },
+      {
+        "interface": 4,
+        "net_total": 0.7852328410539269,
+        "net_advection": 0.01719936737986354,
+        "net_diffusion": 0.7680334736740634
+      },
+      {
+        "interface": 5,
+        "net_total": 0.8065321738323457,
+        "net_advection": 0.11679496601740455,
+        "net_diffusion": 0.6897372078149411
+      },
+      {
+        "interface": 6,
+        "net_total": 0.7488016846531169,
+        "net_advection": 0.21807990967193477,
+        "net_diffusion": 0.5307217749811821
+      },
+      {
+        "interface": 7,
+        "net_total": 0.6877853131592585,
+        "net_advection": 0.2865961177660322,
+        "net_diffusion": 0.4011891953932263
+      },
+      {
+        "interface": 8,
+        "net_total": 0.6138800286064474,
+        "net_advection": 0.3026464059534586,
+        "net_diffusion": 0.3112336226529888
+      },
+      {
+        "interface": 9,
+        "net_total": 0.5129498376166983,
+        "net_advection": 0.25995449240428414,
+        "net_diffusion": 0.2529953452124142
+      },
+      {
+        "interface": 10,
+        "net_total": 0.20550438040917118,
+        "net_advection": 0.08992884764869302,
+        "net_diffusion": 0.11557553276047816
+      },
+      {
+        "interface": 11,
+        "net_total": 0.06360646030364345,
+        "net_advection": 0.02897455755890578,
+        "net_diffusion": 0.034631902744737666
+      },
+      {
+        "interface": 12,
+        "net_total": 0.0157823508269728,
+        "net_advection": 0.006331813182825628,
+        "net_diffusion": 0.009450537644147172
+      },
+      {
+        "interface": 13,
+        "net_total": 0.0018820289664668944,
+        "net_advection": 0.0018820289664671281,
+        "net_diffusion": -2.3391920416671637e-16,
+        "net_diffusion_where_carrier_enters": 0.0,
+        "net_diffusion_where_carrier_leaves": -2.3391920416671637e-16,
+        "advected_inward": 0.0
+      }
+    ],
     "5-cengio-wrf": [
       {
         "interface": 1,
@@ -839,6 +922,103 @@
     ]
   },
   "sensitivity": {
+    "lid-0-5-ferrania-wrf": {
+      "reference_field_sha256": "90601f9a651d05d1a58bef63d218576a5319aa0f50ae6e1e85454e234577d9fa",
+      "field_sha256": "00fad81b6943471100217189c4df48394744ce40cb8f0baf100f90d4e83e924a",
+      "lid_diffusivity_fraction": 0,
+      "release_integral": 0.9999999999999818,
+      "net_tracer_flux_per_patch": {
+        "west": 6.766629794473252e-05,
+        "east": 4.9829327801542495e-11,
+        "south": 0.9980503046851193,
+        "north": 2.0444016879868044e-91,
+        "ground": 3.072164946452153e-17,
+        "top": 0.0018820289664668944
+      },
+      "relative_imbalance": 6.215028491851739e-13,
+      "negative_cells": 0,
+      "iteration_drift": 0.0,
+      "column_L1_over_reference_inventory": 0.0014740710719612336,
+      "inventory_over_reference": 1.0014740710719612,
+      "geography": {
+        "sea": {
+          "reference_share": 0.7307973238816954,
+          "variant_share": 0.7311559305338958,
+          "reference_inventory_s": 8636.239043159241,
+          "variant_inventory_s": 8653.213574761327
+        },
+        "coastal_land": {
+          "reference_share": 0.12882124492394745,
+          "variant_share": 0.12866581580396788,
+          "reference_inventory_s": 1522.352406945425,
+          "variant_inventory_s": 1522.7569625396345
+        },
+        "inland": {
+          "reference_share": 0.1403814311943573,
+          "variant_share": 0.14017825366213615,
+          "reference_inventory_s": 1658.965567328137,
+          "variant_inventory_s": 1659.0063990724889
+        }
+      },
+      "share_in_original_30km_window": {
+        "reference": 0.09966500549859354,
+        "variant": 0.09951830911606707
+      },
+      "receptors": [
+        {
+          "name": "Mazzucca",
+          "cell": [
+            62,
+            59
+          ],
+          "value": 1.53355700345e-22,
+          "low": 1.0271685796e-25,
+          "high": 3.65315332393e-17,
+          "reference_value": 1.53355699549e-22,
+          "change_s_m3": 7.959999880420868e-31,
+          "change_over_reference": 5.190547142251795e-09
+        },
+        {
+          "name": "Bragno",
+          "cell": [
+            64,
+            58
+          ],
+          "value": 2.00948542625e-14,
+          "low": 6.28160769131e-20,
+          "high": 3.72755232744e-08,
+          "reference_value": 2.00948542469e-14,
+          "change_s_m3": 1.5600002079784146e-23,
+          "change_over_reference": 7.763182498420327e-10
+        },
+        {
+          "name": "Villa Sanguinetti",
+          "cell": [
+            62,
+            61
+          ],
+          "value": 3.04761357404e-26,
+          "low": 9.20751499659e-29,
+          "high": 1.10450679066e-22,
+          "reference_value": 3.0476059303e-26,
+          "change_s_m3": 7.64373999979299e-32,
+          "change_over_reference": 2.5081129826521095e-06
+        },
+        {
+          "name": "Savona \u00b7 Istituto Nautico",
+          "cell": [
+            78,
+            51
+          ],
+          "value": 1.22902636631e-09,
+          "low": 1.20033136493e-10,
+          "high": 6.64085218764e-09,
+          "reference_value": 1.2290263663e-09,
+          "change_s_m3": 9.99999322030669e-21,
+          "change_over_reference": 8.136516428375577e-12
+        }
+      ]
+    },
     "lid-0-8-ferrania-wrf": {
       "reference_field_sha256": "80cf0421e94f9b56512be686b7485d0d92d3eac5b8b31a076c77491480b8e1be",
       "field_sha256": "24aef0dc48acca886048aca9baab48fb9a060426ba62324b74e78f2d44bfbc09",
@@ -877,6 +1057,10 @@
           "variant_inventory_s": 24798.294795395985
         }
       },
+      "share_in_original_30km_window": {
+        "reference": 0.32634558324282087,
+        "variant": 0.24960409599608702
+      },
       "receptors": [
         {
           "name": "Mazzucca",
@@ -887,8 +1071,9 @@
           "value": 7.0980098391e-08,
           "low": 2.27046350659e-08,
           "high": 1.19083154653e-07,
-          "reference_value": 7.060151574478368e-08,
-          "change_over_reference": 0.005362245303413257
+          "reference_value": 7.06015144962e-08,
+          "change_s_m3": 3.7858389480000947e-10,
+          "change_over_reference": 0.005362263083186212
         },
         {
           "name": "Bragno",
@@ -899,8 +1084,9 @@
           "value": 1.67372751161e-07,
           "low": 5.71605071032e-08,
           "high": 1.95520175279e-07,
-          "reference_value": 1.6693090287844825e-07,
-          "change_over_reference": 0.0026468932650144414
+          "reference_value": 1.66930908021e-07,
+          "change_s_m3": 4.418431399999989e-10,
+          "change_over_reference": 0.0026468623770045914
         },
         {
           "name": "Villa Sanguinetti",
@@ -911,8 +1097,9 @@
           "value": 8.65711407965e-08,
           "low": 5.02750097065e-08,
           "high": 1.19083154653e-07,
-          "reference_value": 8.615551649882036e-08,
-          "change_over_reference": 0.004824117068410002
+          "reference_value": 8.61555139848e-08,
+          "change_s_m3": 4.1562681170000195e-10,
+          "change_over_reference": 0.004824146389206488
         },
         {
           "name": "Savona \u00b7 Istituto Nautico",
@@ -923,8 +1110,9 @@
           "value": 8.85093174549e-10,
           "low": 8.63960146711e-10,
           "high": 9.09247357432e-10,
-          "reference_value": 2.4333909887097604e-10,
-          "change_over_reference": 2.637283028726496
+          "reference_value": 2.43339112535e-10,
+          "change_s_m3": 6.41754062014e-10,
+          "change_over_reference": 2.63728282448509
         }
       ]
     },
@@ -966,6 +1154,10 @@
           "variant_inventory_s": 20127.51939700651
         }
       },
+      "share_in_original_30km_window": {
+        "reference": 0.32634558324282087,
+        "variant": 0.32634558324282087
+      },
       "receptors": [
         {
           "name": "Mazzucca",
@@ -976,8 +1168,9 @@
           "value": 7.06015144962e-08,
           "low": 2.23856824191e-08,
           "high": 1.18644358735e-07,
-          "reference_value": 7.060151574478368e-08,
-          "change_over_reference": -1.768494164559731e-08
+          "reference_value": 7.06015144962e-08,
+          "change_s_m3": 0.0,
+          "change_over_reference": 0.0
         },
         {
           "name": "Bragno",
@@ -988,8 +1181,9 @@
           "value": 1.66930908021e-07,
           "low": 5.67863500063e-08,
           "high": 1.95035598422e-07,
-          "reference_value": 1.6693090287844825e-07,
-          "change_over_reference": 3.080646936521733e-08
+          "reference_value": 1.66930908021e-07,
+          "change_s_m3": 0.0,
+          "change_over_reference": 0.0
         },
         {
           "name": "Villa Sanguinetti",
@@ -1000,8 +1194,9 @@
           "value": 8.61555139848e-08,
           "low": 4.99168596633e-08,
           "high": 1.18644358735e-07,
-          "reference_value": 8.615551649882036e-08,
-          "change_over_reference": -2.918002775996248e-08
+          "reference_value": 8.61555139848e-08,
+          "change_s_m3": 0.0,
+          "change_over_reference": 0.0
         },
         {
           "name": "Savona \u00b7 Istituto Nautico",
@@ -1012,8 +1207,9 @@
           "value": 2.43339112535e-10,
           "low": 2.29236167637e-10,
           "high": 2.60534158377e-10,
-          "reference_value": 2.4333909887097604e-10,
-          "change_over_reference": 5.615219268751031e-08
+          "reference_value": 2.43339112535e-10,
+          "change_s_m3": 0.0,
+          "change_over_reference": 0.0
         }
       ]
     },
@@ -1055,6 +1251,10 @@
           "variant_inventory_s": 29726.87969362352
         }
       },
+      "share_in_original_30km_window": {
+        "reference": 0.3801256933563087,
+        "variant": 0.2964123076726502
+      },
       "receptors": [
         {
           "name": "Mazzucca",
@@ -1065,8 +1265,9 @@
           "value": 1.34169375746e-09,
           "low": 1.287283933e-09,
           "high": 1.39773226817e-09,
-          "reference_value": 5.526261670496524e-10,
-          "change_over_reference": 1.4278505750514912
+          "reference_value": 5.52626181265e-10,
+          "change_s_m3": 7.89067576195e-10,
+          "change_over_reference": 1.4278505125992567
         },
         {
           "name": "Bragno",
@@ -1077,8 +1278,9 @@
           "value": 1.26076460885e-09,
           "low": 1.21463276344e-09,
           "high": 1.31297195965e-09,
-          "reference_value": 4.753621385411577e-10,
-          "change_over_reference": 1.6522192379880516
+          "reference_value": 4.75362145295e-10,
+          "change_s_m3": 7.854024635549999e-10,
+          "change_over_reference": 1.6522192003058955
         },
         {
           "name": "Villa Sanguinetti",
@@ -1089,8 +1291,9 @@
           "value": 1.39012677909e-09,
           "low": 1.33608004135e-09,
           "high": 1.45331587305e-09,
-          "reference_value": 5.900457900054334e-10,
-          "change_over_reference": 1.3559642363979902
+          "reference_value": 5.90045794569e-10,
+          "change_s_m3": 8.00080984521e-10,
+          "change_over_reference": 1.3559642181763547
         },
         {
           "name": "Savona \u00b7 Istituto Nautico",
@@ -1101,8 +1304,9 @@
           "value": 8.12684314254e-10,
           "low": 7.84935675196e-10,
           "high": 8.43260140807e-10,
-          "reference_value": 1.81234652285589e-10,
-          "change_over_reference": 3.4841552319331
+          "reference_value": 1.81234650516e-10,
+          "change_s_m3": 6.314496637380001e-10,
+          "change_over_reference": 3.4841552757167347
         }
       ]
     }

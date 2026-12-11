@@ -26,9 +26,12 @@ def quantiles(values):
     return [float(v) for v in np.percentile(values, [0, 5, 50, 95, 100])]
 
 
-def make_variant(work, site, fraction):
-    base = work / f"tracer-8-{site}-wrf"
-    case = work / f"lid-{fraction}-8-{site}-wrf"
+VARIANTS = {"5": {"ferrania": (0,)}, "8": {"ferrania": (0, 1), "cengio": (0,)}}
+
+
+def make_variant(work, day, site, fraction):
+    base = work / f"tracer-{day}-{site}-wrf"
+    case = work / f"lid-{fraction}-{day}-{site}-wrf"
     (case / "constant").mkdir(parents=True)
     (case / "constant/polyMesh").symlink_to(
         base / "constant/polyMesh", target_is_directory=True
@@ -197,9 +200,10 @@ def run(project, work, data, output, solve):
     from reader_fields import coastal_fractions, receptor_cells
 
     if solve:
-        for site in ("ferrania", "cengio"):
-            make_variant(work, site, 0)
-        make_variant(work, "ferrania", 1)
+        for day, sites in VARIANTS.items():
+            for site, fractions in sites.items():
+                for fraction in fractions:
+                    make_variant(work, day, site, fraction)
     native = work / "wind-5/constant/polyMesh"
     owner = labels(native / "owner")
     neighbour = labels(native / "neighbour")
@@ -255,10 +259,8 @@ def run(project, work, data, output, solve):
                 record["wind"][day] = vertical_wind(
                     project, work, day, order, centres, top_owner, pf, ground, x, y
                 )
-            if day != "8":
-                continue
             base_col = np.asarray(report["columns"]).reshape(NY, NX)
-            for fraction in [0, 1] if site == "ferrania" else [0]:
+            for fraction in VARIANTS[day].get(site, ()):
                 case = work / f"lid-{fraction}-{name}"
                 altered = inspect(case, 1, N)
                 snap = altered["snapshots"][-1]
@@ -297,20 +299,35 @@ def run(project, work, data, output, solve):
                         "reference_inventory_s": float((base_col * mask).sum() * 1e6),
                         "variant_inventory_s": float((other_col * mask).sum() * 1e6),
                     }
-                with np.load(data / (name + ".npz")) as stored:
-                    baseline = receptor_cells(
-                        project / "Transport/December_Valley/data",
-                        day,
-                        site,
-                        stored["scalar"],
-                    )
+                reference_native = field(
+                    (base / "120/T").read_text(), "internalField", N
+                )[order]
+                baseline = receptor_cells(
+                    project / "Transport/December_Valley/data",
+                    day,
+                    site,
+                    reference_native,
+                )
                 paired = receptor_cells(
                     project / "Transport/December_Valley/data", day, site, other_field
                 )
                 for b, row in zip(baseline, paired):
                     row.update(
                         reference_value=b["value"],
+                        change_s_m3=row["value"] - b["value"],
                         change_over_reference=(row["value"] - b["value"]) / b["value"],
+                    )
+                small = read(
+                    project
+                    / f"Transport/December_Valley/data/{day}-{site}-thermal.json"
+                )
+                west, south, east, north = small["bounds_m"]
+                inside_old_grid = ((y >= south) & (y < north))[:, None] & (
+                    (x >= west) & (x < east)
+                )[None, :]
+                if inside_old_grid.sum() != 900:
+                    raise ValueError(
+                        "The matched 30 km comparison grid must have 900 one-kilometre cells"
                     )
                 record["sensitivity"][case.name] = {
                     "reference_field_sha256": report["snapshots"][-1]["field_sha256"],
@@ -326,6 +343,14 @@ def run(project, work, data, output, solve):
                     ),
                     "inventory_over_reference": float(other_col.sum() / base_col.sum()),
                     "geography": geography,
+                    "share_in_original_30km_window": {
+                        "reference": float(
+                            base_col[inside_old_grid].sum() / base_col.sum()
+                        ),
+                        "variant": float(
+                            other_col[inside_old_grid].sum() / other_col.sum()
+                        ),
+                    },
                     "receptors": paired,
                 }
                 record["upward_net_tracer_per_unit_release"][case.name] = profile
