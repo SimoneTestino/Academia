@@ -19,6 +19,21 @@ The two intervals are retrospective and conditional on simultaneous observations
 
 The [Ferrania industrial inlet sensitivity](Inlet_Sensitivity/) compares these frozen valley winds with two episode-specific industrial inlet speeds on the same coarse stack mesh. It includes a separate check on the stability of each heated solution.
 
+## Where the tracer leaves the valley domain
+
+A boundary flux measures the **rate** at which tracer leaves the grid. The first two percentage columns divide the signed net outward flux through each named boundary by the signed flux summed over all six boundaries at the final steady iteration. Each face flux includes advection and diffusion. The ground and lid have zero net tracer flux in all four cases. The unlisted lateral boundaries together account for less than 0.005% in each row.
+
+| UTC date and site | Largest boundary flux | Second boundary flux | Distance to dominant boundary | In-domain inventory at ≥10 km |
+| --- | ---: | ---: | ---: | ---: |
+| [5 Dec · Ferrania](data/5-ferrania-thermal.json) | South 90.94% | East 9.06% | 6.19 km | 0.94% |
+| [5 Dec · Cengio](data/5-cengio-thermal.json) | South 99.72% | East 0.28% | 9.61 km | 20.56% |
+| [8 Dec · Ferrania](data/8-ferrania-thermal.json) | West 53.75% | North 46.25% | 20.89 km | 63.43% |
+| [8 Dec · Cengio](data/8-cengio-thermal.json) | West 95.90% | North 4.10% | 12.00 km | 40.70% |
+
+Distance is the perpendicular horizontal distance from the reference stack to the boundary plane in UTM 32N. The last column divides the tracer inventory in cells whose horizontal centres lie at least 10 km from the stack by the inventory in **all cells inside the domain**. It describes the spatial distribution of tracer present in the steady solution.
+
+On 5 December the southern boundary is only 6.19 km from Ferrania and carries 90.94% of the net outward flux. Just 0.94% of the tracer inventory on the grid lies beyond 10 km. The calculation resolves transport up to the boundary. The subsequent path, residence time and concentration outside the grid remain unknown.
+
 ## Reproduce the fields
 
 Use an OpenCFD v2512 shell with `wmake`, `blockMesh`, `simpleFoam`, `checkMesh` and `postProcess`, and the [project Python dependencies](../../scripts/requirements.txt). The isosurface exporter also uses scikit-image 0.26.0. Start a Bash shell in this directory. The working directory below holds native fields and must be writable.
