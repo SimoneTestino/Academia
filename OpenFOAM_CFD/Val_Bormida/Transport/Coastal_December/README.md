@@ -2,6 +2,8 @@
 
 How sensitive is the down-valley tracer distribution to the wind driving the calculation, and how much of the field lay outside the previous 30 km model? Two observed hours each drive a neutral station-forced solution and a separate solution with a spatially varying WRF wind. Each carrier transports the same continuous unit release at Ferrania and, separately, at Cengio. The 121 × 130 km mesh includes both complete 50 km circles, Savona and part of the Ligurian Sea.
 
+An independent surface-wind check compares ICON-2I with WRF over the four December days and tests calm detection across all 720 hours of November at Dego, Cadibona and Savona. At Dego, four of 72 ICON calm alerts in November corresponded to observed calm hours. The regional tracer fields above retain their documented wind inputs. [December wind comparison](WRF/#a-second-meteorological-model-on-the-same-station-hours) · [November calm detection](WRF/#november-calm-detection-at-the-three-stations)
+
 ## What the two calculations represent
 
 | Quantity | Definition |

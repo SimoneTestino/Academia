@@ -1,0 +1,264 @@
+{
+  "model": "italia_meteo_arpae_icon_2i",
+  "first_interval_utc": "2026-11-01T00:00:00+00:00",
+  "end_exclusive_utc": "2026-12-01T00:00:00+00:00",
+  "expected_hours_per_station": 720,
+  "calm_strictly_below_m_s": 0.5,
+  "snapshot_sha256": "6c466f7dba4f724516e0d63e9f1a45ed7cb988fc94d70da3e68ec23fcdb0ab6d",
+  "stations": {
+    "Dego": {
+      "omirl_code": "ME00338",
+      "omirl_sha256": "1e0468bddfe024cce756381608aa3b3d2916789035e8412c83d16b8332f1b378",
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 720,
+          "Dati validi": 720
+        },
+        "bearing": {
+          "Dati letti": 720,
+          "Dati validi": 720
+        }
+      },
+      "quality_flags": {
+        "speed": {
+          "S\u00ec": 720
+        },
+        "bearing": {
+          "S\u00ec": 720
+        }
+      },
+      "rejected": {
+        "speed": {},
+        "bearing": {}
+      },
+      "unresolved_observed_bearing_codes": {
+        "-1.0": 41,
+        "0.0": 29
+      },
+      "missing_observed_speed_hours_utc": [],
+      "missing_icon_speed_hours_utc": [],
+      "icon": {
+        "paired_hours": 720,
+        "observed_mean_m_s": 1.5447222222222223,
+        "speed_mae_m_s": 0.47625,
+        "bias_m_s": -0.16319444444444445,
+        "nmae": 0.3083078582988671,
+        "observed_calms": 7,
+        "forecast_calms": 72,
+        "true_positives": 4,
+        "false_positives": 68,
+        "false_negatives": 3,
+        "true_negatives": 645,
+        "calm_recall": 0.5714285714285714,
+        "calm_precision": 0.05555555555555555,
+        "direction_pairs": 570,
+        "direction_mae_deg": 38.04646816488335
+      },
+      "same_hours_as_one_hour_persistence": {
+        "icon": {
+          "paired_hours": 719,
+          "observed_mean_m_s": 1.5456189151599444,
+          "speed_mae_m_s": 0.4760778859527121,
+          "bias_m_s": -0.16258692628650903,
+          "nmae": 0.30801763700170975,
+          "observed_calms": 7,
+          "forecast_calms": 71,
+          "true_positives": 4,
+          "false_positives": 67,
+          "false_negatives": 3,
+          "true_negatives": 645,
+          "calm_recall": 0.5714285714285714,
+          "calm_precision": 0.056338028169014086,
+          "direction_pairs": 533,
+          "direction_mae_deg": 37.01148714731194
+        },
+        "persistence": {
+          "paired_hours": 719,
+          "observed_mean_m_s": 1.5456189151599444,
+          "speed_mae_m_s": 0.36828929068150207,
+          "bias_m_s": -1.544121035639995e-19,
+          "nmae": 0.23827949248627736,
+          "observed_calms": 7,
+          "forecast_calms": 7,
+          "true_positives": 3,
+          "false_positives": 4,
+          "false_negatives": 4,
+          "true_negatives": 708,
+          "calm_recall": 0.42857142857142855,
+          "calm_precision": 0.42857142857142855,
+          "direction_pairs": 533,
+          "direction_mae_deg": 29.4577861163227
+        }
+      }
+    },
+    "Cadibona": {
+      "omirl_code": "ME00200",
+      "omirl_sha256": "3943b8840987a68b2bf01afa3bed2a804a1ec6dfda0c47b6efd9b679123f6111",
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 720,
+          "Dati validi": 720
+        },
+        "bearing": {
+          "Dati letti": 720,
+          "Dati validi": 720
+        }
+      },
+      "quality_flags": {
+        "speed": {
+          "S\u00ec": 720
+        },
+        "bearing": {
+          "S\u00ec": 720
+        }
+      },
+      "rejected": {
+        "speed": {},
+        "bearing": {}
+      },
+      "unresolved_observed_bearing_codes": {
+        "-1.0": 9
+      },
+      "missing_observed_speed_hours_utc": [],
+      "missing_icon_speed_hours_utc": [],
+      "icon": {
+        "paired_hours": 720,
+        "observed_mean_m_s": 5.7652777777777775,
+        "speed_mae_m_s": 2.145,
+        "bias_m_s": -2.0436111111111113,
+        "nmae": 0.37205492652372923,
+        "observed_calms": 0,
+        "forecast_calms": 2,
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "true_negatives": 718,
+        "calm_recall": null,
+        "calm_precision": 0.0,
+        "direction_pairs": 700,
+        "direction_mae_deg": 23.280178897817333
+      },
+      "same_hours_as_one_hour_persistence": {
+        "icon": {
+          "paired_hours": 719,
+          "observed_mean_m_s": 5.760778859527121,
+          "speed_mae_m_s": 2.139568845618915,
+          "bias_m_s": -2.038038942976356,
+          "nmae": 0.37140270400772574,
+          "observed_calms": 0,
+          "forecast_calms": 2,
+          "true_positives": 0,
+          "false_positives": 2,
+          "false_negatives": 0,
+          "true_negatives": 717,
+          "calm_recall": null,
+          "calm_precision": 0.0,
+          "direction_pairs": 690,
+          "direction_mae_deg": 22.55115579573483
+        },
+        "persistence": {
+          "paired_hours": 719,
+          "observed_mean_m_s": 5.760778859527121,
+          "speed_mae_m_s": 0.6705146036161335,
+          "bias_m_s": 0.002642559109874826,
+          "nmae": 0.11639304683727666,
+          "observed_calms": 0,
+          "forecast_calms": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_negatives": 719,
+          "calm_recall": null,
+          "calm_precision": null,
+          "direction_pairs": 690,
+          "direction_mae_deg": 13.956521739130435
+        }
+      }
+    },
+    "Savona": {
+      "omirl_code": "ME00045",
+      "omirl_sha256": "90c98af7776bb79e888c080b9982576f4fda8e2be625d9e731c5707915c8022f",
+      "provider_rows": {
+        "speed": {
+          "Dati letti": 720,
+          "Dati validi": 720
+        },
+        "bearing": {
+          "Dati letti": 720,
+          "Dati validi": 720
+        }
+      },
+      "quality_flags": {
+        "speed": {
+          "S\u00ec": 720
+        },
+        "bearing": {
+          "S\u00ec": 720
+        }
+      },
+      "rejected": {
+        "speed": {},
+        "bearing": {}
+      },
+      "unresolved_observed_bearing_codes": {
+        "-1.0": 2,
+        "0.0": 1
+      },
+      "missing_observed_speed_hours_utc": [],
+      "missing_icon_speed_hours_utc": [],
+      "icon": {
+        "paired_hours": 720,
+        "observed_mean_m_s": 4.0536111111111115,
+        "speed_mae_m_s": 0.9846527777777778,
+        "bias_m_s": 0.19840277777777776,
+        "nmae": 0.24290755841841982,
+        "observed_calms": 0,
+        "forecast_calms": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_negatives": 720,
+        "calm_recall": null,
+        "calm_precision": null,
+        "direction_pairs": 715,
+        "direction_mae_deg": 18.645096598042635
+      },
+      "same_hours_as_one_hour_persistence": {
+        "icon": {
+          "paired_hours": 719,
+          "observed_mean_m_s": 4.053824756606398,
+          "speed_mae_m_s": 0.9852573018080667,
+          "bias_m_s": 0.19944367176634212,
+          "nmae": 0.24304388101691426,
+          "observed_calms": 0,
+          "forecast_calms": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_negatives": 719,
+          "calm_recall": null,
+          "calm_precision": null,
+          "direction_pairs": 711,
+          "direction_mae_deg": 18.37341159234118
+        },
+        "persistence": {
+          "paired_hours": 719,
+          "observed_mean_m_s": 4.053824756606398,
+          "speed_mae_m_s": 0.4944367176634214,
+          "bias_m_s": 0.00013908205841446498,
+          "nmae": 0.12196795553573267,
+          "observed_calms": 0,
+          "forecast_calms": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_negatives": 719,
+          "calm_recall": null,
+          "calm_precision": null,
+          "direction_pairs": 711,
+          "direction_mae_deg": 11.886075949367088
+        }
+      }
+    }
+  }
+}

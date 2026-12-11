@@ -47,3 +47,33 @@ cmp "$WORK/icon-comparison.json" "$WRF/data/icon-comparison.json"
 ```
 
 To retrieve the same grid cells again, supply a writable snapshot path and add `--fetch`. The snapshot retains the requested source URL, UTC coverage, model grid coordinates and elevations, and all 97 endpoints at each station.
+
+## November calm detection at the three stations
+
+Does ICON identify the hours when ventilation becomes weak at Dego? We selected the full calendar month of November 2026 before calculating these ICON scores. The test uses the same stations, 10 m forecast variables, UTC intervals and strict calm threshold of 0.5 m/s as the four December days. All 720 hours at each station have both an observed speed and two forecast endpoints. No threshold or forecast parameter was adjusted. OMIRL had already provided these observations for earlier studies of the valley.
+
+| Station | Observed calm hours | Detected | Missed | False alarms | Speed MAE (m/s) | Signed bias (m/s) | NMAE | Mean bearing error (resolved hours) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Dego–Girini | 7 | 4 | 3 | 68 | 0.476 | −0.163 | 30.8% | 38.0° (570) |
+| Colle di Cadibona | 0 | 0 | 0 | 2 | 2.145 | −2.044 | 37.2% | 23.3° (700) |
+| Savona–Istituto Nautico | 0 | 0 | 0 | 0 | 0.985 | +0.198 | 24.3% | 18.6° (715) |
+
+At Dego the seven observed calm hours fell into four separate spells. Only four of 72 ICON calm alerts coincided with an observed calm. The small number of observed spells limits estimates of detection probability. Cadibona and Savona saw no calm under this threshold, leaving detection probability undefined there. All three station-level speed errors exceed the project's 20% target. The test does not establish how a plume would travel during a calm.
+
+Carrying the most recent hourly station observation forward gives a simple local reference. November provides 719 consecutive pairs at each station. At Dego, ICON detects four of seven calm hours with 67 false alarms on this common subset. Persistence detects three with four false alarms. Speed NMAE for ICON and persistence on the common hours is 30.8% and 23.8% at Dego, 37.1% and 11.6% at Cadibona, and 24.3% and 12.2% at Savona. The reference requires a working station with a recent reading. It supplies no spatial wind field. The ICON archive joins successive forecast cycles, so this is a retrospective check without a fixed lead time. Upstream use of individual local observations in assimilation was not verified. [Archive methods](https://open-meteo.com/en/docs/historical-forecast-api) · [Scores, missing hours and source hashes](data/icon-november-check.json)
+
+The score uses the arithmetic mean of the two endpoint speeds and a speed-weighted circular mean for the bearing. The aggregate speed denominator is the sum of observed speeds across the scored hours. Signed bias is forecast minus observed. Bearing errors use the shortest arc and include only resolved observed bearings and model vectors of at least 0.5 m/s. In the persistence comparison, both methods use the same set of speed pairs and the same set of bearing pairs.
+
+The [frozen ICON endpoints](data/icon-november-input.json) are credited to ItaliaMeteo–ARPAE via Open-Meteo under [CC BY 4.0](https://open-meteo.com/en/terms). The hourly observations come from [ARPAL / OMIRL, Regione Liguria](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp). The extracts are retrieved directly from the provider. The regional adapter checks each source receipt, interval, quality flag and footer. A second retrieval returned identical hashes for the three observed series and the compact ICON snapshot. [Project data licences](../../../DATA-LICENCES.md)
+
+From the Val_Bormida project root, reproduce this monthly check independently of the December WRF downloads. The second command compares the result byte for byte with the published scores.
+
+```sh
+WRF=Transport/Coastal_December/WRF
+PARSER=Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/scripts
+python "$WRF/scripts/november_icon.py" Climatology "$PARSER" "$WORK/nov-observed" \
+  "$WRF/data/icon-november-input.json" "$WORK/icon-november-check.json" --fetch-observed
+cmp "$WORK/icon-november-check.json" "$WRF/data/icon-november-check.json"
+```
+
+To refresh the model independently, use a writable snapshot path and add `--fetch-icon`. Revised provider readings or forecasts will change their digests.

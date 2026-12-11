@@ -22,11 +22,11 @@ TRANSPORT_HOURS = {
 }
 
 
-def acquire():
+def acquire(times=TIMES):
     params = dict(
         latitude=",".join(str(lat) for _, lat, _ in SITES.values()),
         longitude=",".join(str(lon) for lon, _, _ in SITES.values()),
-        start_date="2026-12-05", end_date="2026-12-09", timezone="UTC",
+        start_date=times[0].date().isoformat(), end_date=times[-1].date().isoformat(), timezone="UTC",
         hourly="wind_speed_10m,wind_direction_10m", wind_speed_unit="ms",
         models=MODEL, cell_selection="nearest", elevation="nan,nan,nan",
     )
@@ -45,13 +45,13 @@ def acquire():
         if record["hourly_units"] != dict(time="iso8601", wind_speed_10m="m/s", wind_direction_10m="°"):
             raise ValueError(f"{name}: unexpected units")
         hourly = record["hourly"]
-        if hourly["time"][:97] != [t.strftime("%Y-%m-%dT%H:%M") for t in TIMES]:
+        if hourly["time"][:len(times)] != [t.strftime("%Y-%m-%dT%H:%M") for t in times]:
             raise ValueError(f"{name}: incomplete interval endpoints")
         data[name] = {k: record[k] for k in ("latitude", "longitude", "elevation")}
-        data[name]["speed_m_s"] = hourly["wind_speed_10m"][:97]
-        data[name]["from_deg"] = hourly["wind_direction_10m"][:97]
-    return dict(model=MODEL, source=url, first_utc=TIMES[0].isoformat(),
-                last_utc=TIMES[-1].isoformat(), step_hours=1, stations=data)
+        data[name]["speed_m_s"] = hourly["wind_speed_10m"][:len(times)]
+        data[name]["from_deg"] = hourly["wind_direction_10m"][:len(times)]
+    return dict(model=MODEL, source=url, first_utc=times[0].isoformat(),
+                last_utc=times[-1].isoformat(), step_hours=1, stations=data)
 
 
 def interval(speeds, angles):
