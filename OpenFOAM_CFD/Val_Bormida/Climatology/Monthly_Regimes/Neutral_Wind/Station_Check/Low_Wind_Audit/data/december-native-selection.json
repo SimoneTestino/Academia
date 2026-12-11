@@ -1,0 +1,40 @@
+{
+  "rule": "First UTC hour on each of 5 and 8 December 2026 with speed ≥0.5 m/s and a valid bearing at both independent input sites. The primary mapping treats the reported OPAS hour as a CET interval start. Selection opens no Dego observations.",
+  "inputs": {
+    "cadibona": "5a6be1ddfc777b6cfe50a7eaf069820ad1f5ca2b2eded6e125d30b3c18112fa3",
+    "mazzucca_snapshot": "7d87258bf510d6051aa6fb7afd7f203b4c5a5a984c37361266dad64b893f9e24",
+    "mazzucca_original": "201f314715bcaf540a95737c4af2bf48036832fba2449d35a28ec2f998f22248"
+  },
+  "dates": {
+    "5": {
+      "interval_start_utc": "2026-12-05T08:00Z",
+      "cadibona": [
+        8.1,
+        293.0
+      ],
+      "mazzucca": [
+        0.9,
+        322.4
+      ],
+      "mazzucca_same_utc_if_CET_end": [
+        1.9,
+        338.5
+      ]
+    },
+    "8": {
+      "interval_start_utc": "2026-12-08T11:00Z",
+      "cadibona": [
+        4.9,
+        135.0
+      ],
+      "mazzucca": [
+        3.7,
+        138.1
+      ],
+      "mazzucca_same_utc_if_CET_end": [
+        4.5,
+        135.8
+      ]
+    }
+  }
+}

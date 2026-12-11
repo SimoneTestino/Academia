@@ -35,3 +35,35 @@ done
 ```
 
 The checker verifies the exact archived reference velocity hashes and the forcing metadata. A reconstruction on a different solver build can produce different floating-point bytes. Both the native cell value and the interpolated result are retained to expose spatial sampling sensitivity.
+
+## Direct native fields in December 2026
+
+The two dates were fixed before opening the Dego targets for this experiment. On each date, the independent input series identify the first UTC interval with at least 0.5 m/s and a resolved bearing at both Colle di Cadibona and Cairo–Mazzucca. This yielded 5 December at 08 UTC and 8 December at 11 UTC. OPAS station hours are interpreted as intervals starting in CET for the primary test. The sensitivity table reports the actual raw Mazzucca wind at the same target hour if the published time marks the end of the CET interval. [Case selection and input provenance](data/december-native-selection.json)
+
+Each hour was solved twice with OpenCFD v2512. One run used the simultaneous Cadibona wind, the other the simultaneous Mazzucca wind. Both used the same 30 km terrain, 500 m horizontal mesh, 100 m terrain filter and neutral boundary-layer assumptions. The two measured reference winds were also scored directly so that a reader can see what additional information the CFD supplied at Dego. [All four native fields, raw references and target readings](data/december-native-comparison.json)
+
+| UTC interval start | Observed at Dego | CFD forced at Cadibona | CFD forced at Mazzucca |
+|---|---:|---:|---:|
+| 5 December, 08:00 | 0.80 m/s from 90° | 6.79 m/s from 292° | 0.84 m/s from 320° |
+| 8 December, 11:00 | 3.40 m/s from 113° | 4.39 m/s from 134° | 3.34 m/s from 137° |
+
+With Mazzucca forcing, the mean absolute speed error at Dego was 0.052 m/s on these two hours, equivalent to 2.47% of the mean observed speed. The unmodified, simultaneous Mazzucca observations gave 0.20 m/s (9.52%). The mean absolute direction error with Mazzucca forcing was **77.0°**, including a **130.1° error** on 5 December despite the close agreement in speed. With Cadibona forcing, the mean absolute speed error was 3.49 m/s (166.4%) and the direction error 89.7°. Neither observation was a calm. Both dates postdate the original field catalogue. The small sample and two distinct meteorological regimes limit generalisation.
+
+Treating the OPAS timestamp as the end of the CET interval gives a raw Mazzucca wind of 1.9 m/s instead of 0.9 m/s on 5 December, and 4.5 instead of 3.7 on 8 December. Against the same Dego intervals, the raw-reference mean absolute speed error then rises to 1.10 m/s (52.38%). All four direct CFD comparisons use the initial CET interpretation. All four passed the mesh and net-flux checks and reached 1,300 iterations. The final pressure residuals of 0.00183–0.00266 exceed the original 0.0001 criterion. A close speed match over two hours provides insufficient evidence for pollutant transport or for an annual error bound.
+
+To repeat this comparison, obtain the OMIRL extracts described in the [December retrospective verification](README.md) and the frozen Mazzucca wind snapshot in this package. In a shell with the solver active, run:
+
+```sh
+"$WIND_PYTHON" scripts/december_native.py select "$DECEMBER_CACHE/ME00200.csv" \
+  data/december-mazzucca-wind.json december-native-selection.json
+for day in 5 8
+do
+  for station in cadibona mazzucca
+  do
+    "$WIND_PYTHON" scripts/december_native.py run ../../../../../scripts \
+      december-native-selection.json "$EXPERIMENT_RUNS" "$day" "$station" || exit 1
+  done
+done
+"$WIND_PYTHON" scripts/december_native.py score ../../../../../scripts \
+  december-native-selection.json "$EXPERIMENT_RUNS" "$DECEMBER_CACHE/ME00338.csv" december-native-replay.json
+```

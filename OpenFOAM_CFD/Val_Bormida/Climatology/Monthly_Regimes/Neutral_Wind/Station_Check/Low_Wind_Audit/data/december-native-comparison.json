@@ -1,0 +1,324 @@
+{
+  "selection": {
+    "rule": "First UTC hour on each of 5 and 8 December 2026 with speed ≥0.5 m/s and a valid bearing at both independent input sites. The primary mapping treats the reported OPAS hour as a CET interval start. Selection opens no Dego observations.",
+    "inputs": {
+      "cadibona": "5a6be1ddfc777b6cfe50a7eaf069820ad1f5ca2b2eded6e125d30b3c18112fa3",
+      "mazzucca_snapshot": "7d87258bf510d6051aa6fb7afd7f203b4c5a5a984c37361266dad64b893f9e24",
+      "mazzucca_original": "201f314715bcaf540a95737c4af2bf48036832fba2449d35a28ec2f998f22248"
+    },
+    "dates": {
+      "5": {
+        "interval_start_utc": "2026-12-05T08:00Z",
+        "cadibona": [
+          8.1,
+          293.0
+        ],
+        "mazzucca": [
+          0.9,
+          322.4
+        ],
+        "mazzucca_same_utc_if_CET_end": [
+          1.9,
+          338.5
+        ]
+      },
+      "8": {
+        "interval_start_utc": "2026-12-08T11:00Z",
+        "cadibona": [
+          4.9,
+          135.0
+        ],
+        "mazzucca": [
+          3.7,
+          138.1
+        ],
+        "mazzucca_same_utc_if_CET_end": [
+          4.5,
+          135.8
+        ]
+      }
+    }
+  },
+  "target": "Dego–Girini ME00338, observed mean for each UTC interval",
+  "target_source_sha256": "3bf9c2c46b6b474e227628157be7cb126e603909d2d939ff7b1fa7ce6a82fb01",
+  "interpretation": "These are four direct native solves on two previously unseen times. Dego was excluded from case selection and inflow. This diagnostic is conditional on simultaneous observations. Alternate OPAS convention changes the reference reading at the same target hour; it has no separate CFD solve. Two hours cannot certify a percentage score across an episode, season or valley.",
+  "delta_treatment": "Observed speed below 0.5 m/s is calm. Compare bearings only when both speeds are at least 0.5 m/s and the observed bearing is present.",
+  "rows": [
+    {
+      "day": "5",
+      "interval_start_utc": "2026-12-05T08:00Z",
+      "observed": {
+        "speed": 0.8,
+        "from_deg": 90.0
+      },
+      "mazzucca_same_utc_if_CET_end": [
+        1.9,
+        338.5
+      ],
+      "cadibona_raw": {
+        "speed": 8.1,
+        "from_deg": 293.0
+      },
+      "cadibona_CFD": {
+        "speed": 6.794002,
+        "from_deg": 291.682
+      },
+      "cadibona_diagnostics": {
+        "checkMesh": true,
+        "U_sha256": "c744889142f03a4d7720f2af76fbf9c7ab0a329945b6d1608546b8ca264e1b41",
+        "end_iteration": 1300,
+        "simple_termination": "iteration limit",
+        "net_flux_relative": 1.019479215579092e-08,
+        "final_initial_residual": {
+          "Ux": 6.41474345e-09,
+          "Uy": 9.36778261e-09,
+          "Uz": 5.42443786e-08,
+          "p": 0.00213388239,
+          "epsilon": 7.3867355e-09,
+          "k": 5.59390328e-08
+        },
+        "step_comparison": {
+          "previous": 1200,
+          "latest": 1300,
+          "vector_rms_change_m_s": 0.0002256712850773071,
+          "vector_p95_change_m_s": 7.722934575007755e-05,
+          "max_change_m_s": 0.01406917027649822
+        },
+        "nearest_cell_distance_m": 190.127,
+        "terrain_sha256": "6465a0f6642c061d6506a58643a4dce6c5f06d7cf3be39bc92b1725cb241eea0"
+      },
+      "mazzucca_raw": {
+        "speed": 0.9,
+        "from_deg": 322.4
+      },
+      "mazzucca_CFD": {
+        "speed": 0.840091,
+        "from_deg": 319.943
+      },
+      "mazzucca_diagnostics": {
+        "checkMesh": true,
+        "U_sha256": "e46b58c93083fe3fcfbf43baacde683a485f1e126c596a82f41224ad221ecf86",
+        "end_iteration": 1300,
+        "simple_termination": "iteration limit",
+        "net_flux_relative": 1.3267148540191179e-08,
+        "final_initial_residual": {
+          "Ux": 1.09136477e-08,
+          "Uy": 9.07140707e-09,
+          "Uz": 8.40460349e-08,
+          "p": 0.00266193592,
+          "epsilon": 8.05107647e-09,
+          "k": 6.8739026e-08
+        },
+        "step_comparison": {
+          "previous": 1200,
+          "latest": 1300,
+          "vector_rms_change_m_s": 2.9913012992680262e-05,
+          "vector_p95_change_m_s": 1.2756608901152875e-05,
+          "max_change_m_s": 0.0017076530909075265
+        },
+        "nearest_cell_distance_m": 190.127,
+        "terrain_sha256": "6465a0f6642c061d6506a58643a4dce6c5f06d7cf3be39bc92b1725cb241eea0"
+      }
+    },
+    {
+      "day": "8",
+      "interval_start_utc": "2026-12-08T11:00Z",
+      "observed": {
+        "speed": 3.4,
+        "from_deg": 113.0
+      },
+      "mazzucca_same_utc_if_CET_end": [
+        4.5,
+        135.8
+      ],
+      "cadibona_raw": {
+        "speed": 4.9,
+        "from_deg": 135.0
+      },
+      "cadibona_CFD": {
+        "speed": 4.394481,
+        "from_deg": 134.047
+      },
+      "cadibona_diagnostics": {
+        "checkMesh": true,
+        "U_sha256": "df67bfc3c633ee97c0cae62ebd3f7ada6c662fcfb71d28db061532ebdc02ee2b",
+        "end_iteration": 1300,
+        "simple_termination": "iteration limit",
+        "net_flux_relative": 3.2880352330977163e-09,
+        "final_initial_residual": {
+          "Ux": 5.68460764e-09,
+          "Uy": 5.56960058e-09,
+          "Uz": 5.93161386e-08,
+          "p": 0.00203092986,
+          "epsilon": 5.74336496e-09,
+          "k": 5.64425775e-08
+        },
+        "step_comparison": {
+          "previous": 1200,
+          "latest": 1300,
+          "vector_rms_change_m_s": 0.00013857340455047674,
+          "vector_p95_change_m_s": 5.6149646556685016e-05,
+          "max_change_m_s": 0.00914349500578975
+        },
+        "nearest_cell_distance_m": 190.127,
+        "terrain_sha256": "6465a0f6642c061d6506a58643a4dce6c5f06d7cf3be39bc92b1725cb241eea0"
+      },
+      "mazzucca_raw": {
+        "speed": 3.7,
+        "from_deg": 138.1
+      },
+      "mazzucca_CFD": {
+        "speed": 3.336188,
+        "from_deg": 136.963
+      },
+      "mazzucca_diagnostics": {
+        "checkMesh": true,
+        "U_sha256": "971a6d05f495d07ad7390d363d1abd193bb6d74a8cca33162776c324d5d2e00f",
+        "end_iteration": 1300,
+        "simple_termination": "iteration limit",
+        "net_flux_relative": 6.560703795850914e-11,
+        "final_initial_residual": {
+          "Ux": 5.44736312e-09,
+          "Uy": 4.66838608e-09,
+          "Uz": 5.09948959e-08,
+          "p": 0.00182611074,
+          "epsilon": 5.24055966e-09,
+          "k": 5.33455038e-08
+        },
+        "step_comparison": {
+          "previous": 1200,
+          "latest": 1300,
+          "vector_rms_change_m_s": 8.305524236460225e-05,
+          "vector_p95_change_m_s": 3.259519305922231e-05,
+          "max_change_m_s": 0.006584472230689075
+        },
+        "nearest_cell_distance_m": 190.127,
+        "terrain_sha256": "6465a0f6642c061d6506a58643a4dce6c5f06d7cf3be39bc92b1725cb241eea0"
+      }
+    }
+  ],
+  "scores": {
+    "cadibona_raw": {
+      "pairs": 2,
+      "observed_mean_m_s": 2.1,
+      "model_mean_m_s": 6.5,
+      "mae_m_s": 4.4,
+      "bias_m_s": 4.4,
+      "rmse_m_s": 5.269725,
+      "nmae_ratio": 2.095238,
+      "meets_project_speed_target_on_sample": false,
+      "observed_calm": 0,
+      "predicted_calm": 0,
+      "hits": 0,
+      "misses": 0,
+      "false_alarms": 0,
+      "correct_noncalm": 2,
+      "calm_recall": null,
+      "false_alarm_ratio": null,
+      "direction_pairs": 2,
+      "direction_mae_deg": 89.5
+    },
+    "cadibona_CFD": {
+      "pairs": 2,
+      "observed_mean_m_s": 2.1,
+      "model_mean_m_s": 5.594241,
+      "mae_m_s": 3.494242,
+      "bias_m_s": 3.494242,
+      "rmse_m_s": 4.296339,
+      "nmae_ratio": 1.663925,
+      "meets_project_speed_target_on_sample": false,
+      "observed_calm": 0,
+      "predicted_calm": 0,
+      "hits": 0,
+      "misses": 0,
+      "false_alarms": 0,
+      "correct_noncalm": 2,
+      "calm_recall": null,
+      "false_alarm_ratio": null,
+      "direction_pairs": 2,
+      "direction_mae_deg": 89.682
+    },
+    "mazzucca_raw": {
+      "pairs": 2,
+      "observed_mean_m_s": 2.1,
+      "model_mean_m_s": 2.3,
+      "mae_m_s": 0.2,
+      "bias_m_s": 0.2,
+      "rmse_m_s": 0.223607,
+      "nmae_ratio": 0.095238,
+      "meets_project_speed_target_on_sample": true,
+      "observed_calm": 0,
+      "predicted_calm": 0,
+      "hits": 0,
+      "misses": 0,
+      "false_alarms": 0,
+      "correct_noncalm": 2,
+      "calm_recall": null,
+      "false_alarm_ratio": null,
+      "direction_pairs": 2,
+      "direction_mae_deg": 76.35
+    },
+    "mazzucca_CFD": {
+      "pairs": 2,
+      "observed_mean_m_s": 2.1,
+      "model_mean_m_s": 2.08814,
+      "mae_m_s": 0.051951,
+      "bias_m_s": -0.01186,
+      "rmse_m_s": 0.053288,
+      "nmae_ratio": 0.024739,
+      "meets_project_speed_target_on_sample": true,
+      "observed_calm": 0,
+      "predicted_calm": 0,
+      "hits": 0,
+      "misses": 0,
+      "false_alarms": 0,
+      "correct_noncalm": 2,
+      "calm_recall": null,
+      "false_alarm_ratio": null,
+      "direction_pairs": 2,
+      "direction_mae_deg": 77.01
+    }
+  },
+  "raw_Mazzucca_clock_sensitivity_same_target_hours": {
+    "CET_end": {
+      "pairs": 2,
+      "observed_mean_m_s": 2.1,
+      "model_mean_m_s": 3.2,
+      "mae_m_s": 1.1,
+      "bias_m_s": 1.1,
+      "rmse_m_s": 1.1,
+      "nmae_ratio": 0.52381,
+      "meets_project_speed_target_on_sample": false,
+      "observed_calm": 0,
+      "predicted_calm": 0,
+      "hits": 0,
+      "misses": 0,
+      "false_alarms": 0,
+      "correct_noncalm": 2,
+      "calm_recall": null,
+      "false_alarm_ratio": null,
+      "direction_pairs": 2,
+      "direction_mae_deg": 67.15
+    },
+    "CET_start": {
+      "pairs": 2,
+      "observed_mean_m_s": 2.1,
+      "model_mean_m_s": 2.3,
+      "mae_m_s": 0.2,
+      "bias_m_s": 0.2,
+      "rmse_m_s": 0.223607,
+      "nmae_ratio": 0.095238,
+      "meets_project_speed_target_on_sample": true,
+      "observed_calm": 0,
+      "predicted_calm": 0,
+      "hits": 0,
+      "misses": 0,
+      "false_alarms": 0,
+      "correct_noncalm": 2,
+      "calm_recall": null,
+      "false_alarm_ratio": null,
+      "direction_pairs": 2,
+      "direction_mae_deg": 76.35
+    }
+  }
+}
