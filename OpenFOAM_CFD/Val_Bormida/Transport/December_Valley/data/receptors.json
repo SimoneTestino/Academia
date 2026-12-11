@@ -1,0 +1,224 @@
+{
+  "catalogue_sha256": "f6d950b1a128f748bc4bcbd7020fa3bcd03accc4946f83deba09d346ba6e9ae9",
+  "unit": "s/m³",
+  "layer_agl_m": [
+    0,
+    20
+  ],
+  "horizontal_m": 500,
+  "meaning": "Cell average conditioned on a unit continuous inert tracer release. The surrounding 3×3 range measures spatial variability, not uncertainty bounds. Very small numerical tails do not establish exposure.",
+  "cases": {
+    "5-ferrania-thermal": {
+      "field_sha256": "a281e13eb7039c85d7731a51769084dbfe032833b11039eaefc9ceb3ac07565f",
+      "stations": [
+        {
+          "id": "1043",
+          "name": "Mazzucca",
+          "longitude": 8.28381,
+          "latitude": 44.38325,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1043",
+          "cell_xy": [
+            35,
+            17
+          ],
+          "value_s_m3": 1.73969850243e-28,
+          "adjacent_3x3_range_s_m3": [
+            1.34511981236e-31,
+            2.54280239798e-25
+          ]
+        },
+        {
+          "id": "1044",
+          "name": "Bragno",
+          "longitude": 8.29868,
+          "latitude": 44.37495,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1044",
+          "cell_xy": [
+            38,
+            15
+          ],
+          "value_s_m3": 7.13780488736e-20,
+          "adjacent_3x3_range_s_m3": [
+            1.43015373315e-23,
+            4.04390780393e-16
+          ]
+        },
+        {
+          "id": "1187",
+          "name": "Villa Sanguinetti",
+          "longitude": 8.281086,
+          "latitude": 44.399593,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1187",
+          "cell_xy": [
+            35,
+            21
+          ],
+          "value_s_m3": 8.62579152676e-35,
+          "adjacent_3x3_range_s_m3": [
+            1.19218532666e-37,
+            7.92901574305e-32
+          ]
+        }
+      ]
+    },
+    "5-cengio-thermal": {
+      "field_sha256": "6dab6afee98778b34e3cd6b0277e6e6a1b409ebbda3e0f1dc9941a188739421f",
+      "stations": [
+        {
+          "id": "1043",
+          "name": "Mazzucca",
+          "longitude": 8.28381,
+          "latitude": 44.38325,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1043",
+          "cell_xy": [
+            35,
+            17
+          ],
+          "value_s_m3": 4.56527660186e-09,
+          "adjacent_3x3_range_s_m3": [
+            5.7348160129e-10,
+            3.14322022367e-08
+          ]
+        },
+        {
+          "id": "1044",
+          "name": "Bragno",
+          "longitude": 8.29868,
+          "latitude": 44.37495,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1044",
+          "cell_xy": [
+            38,
+            15
+          ],
+          "value_s_m3": 6.27980966662e-09,
+          "adjacent_3x3_range_s_m3": [
+            1.05558433538e-09,
+            2.4525244236e-08
+          ]
+        },
+        {
+          "id": "1187",
+          "name": "Villa Sanguinetti",
+          "longitude": 8.281086,
+          "latitude": 44.399593,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1187",
+          "cell_xy": [
+            35,
+            21
+          ],
+          "value_s_m3": 2.17880314665e-13,
+          "adjacent_3x3_range_s_m3": [
+            2.93727908453e-15,
+            1.39893982566e-11
+          ]
+        }
+      ]
+    },
+    "8-ferrania-thermal": {
+      "field_sha256": "803ef539c4b3865393d7585fca1d7c66ab25b1d95496ee2aa641ed2620981e14",
+      "stations": [
+        {
+          "id": "1043",
+          "name": "Mazzucca",
+          "longitude": 8.28381,
+          "latitude": 44.38325,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1043",
+          "cell_xy": [
+            35,
+            17
+          ],
+          "value_s_m3": 1.56717032952e-07,
+          "adjacent_3x3_range_s_m3": [
+            9.6083039265e-08,
+            1.98773195982e-07
+          ]
+        },
+        {
+          "id": "1044",
+          "name": "Bragno",
+          "longitude": 8.29868,
+          "latitude": 44.37495,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1044",
+          "cell_xy": [
+            38,
+            15
+          ],
+          "value_s_m3": 2.8824231566e-07,
+          "adjacent_3x3_range_s_m3": [
+            1.87320663463e-07,
+            3.50095988778e-07
+          ]
+        },
+        {
+          "id": "1187",
+          "name": "Villa Sanguinetti",
+          "longitude": 8.281086,
+          "latitude": 44.399593,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1187",
+          "cell_xy": [
+            35,
+            21
+          ],
+          "value_s_m3": 1.29700754143e-07,
+          "adjacent_3x3_range_s_m3": [
+            9.08421494337e-08,
+            1.47893692849e-07
+          ]
+        }
+      ]
+    },
+    "8-cengio-thermal": {
+      "field_sha256": "346a145066eebede4b3c30a345b408fb185c8dd0a62d44c9deebc453740280c0",
+      "stations": [
+        {
+          "id": "1043",
+          "name": "Mazzucca",
+          "longitude": 8.28381,
+          "latitude": 44.38325,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1043",
+          "cell_xy": [
+            35,
+            17
+          ],
+          "value_s_m3": 1.15493336659e-32,
+          "adjacent_3x3_range_s_m3": [
+            1.86858332465e-35,
+            2.12603875534e-30
+          ]
+        },
+        {
+          "id": "1044",
+          "name": "Bragno",
+          "longitude": 8.29868,
+          "latitude": 44.37495,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1044",
+          "cell_xy": [
+            38,
+            15
+          ],
+          "value_s_m3": 5.88638989044e-39,
+          "adjacent_3x3_range_s_m3": [
+            9.50772217825e-42,
+            5.80293978316e-37
+          ]
+        },
+        {
+          "id": "1187",
+          "name": "Villa Sanguinetti",
+          "longitude": 8.281086,
+          "latitude": 44.399593,
+          "source": "https://opas.isprambiente.it/str_dataview_station/1187",
+          "cell_xy": [
+            35,
+            21
+          ],
+          "value_s_m3": 2.98405304284e-30,
+          "adjacent_3x3_range_s_m3": [
+            3.22437466983e-32,
+            5.8241110465e-28
+          ]
+        }
+      ]
+    }
+  }
+}

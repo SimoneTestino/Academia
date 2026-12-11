@@ -1,0 +1,339 @@
+{
+  "scope": "Same grid, site and frozen winds; variations compare 100 m versus 60 m, Schmidt number 1.0 versus 0.7, or the thermal flux profile versus a point source. Differences concern steady column-integrated residence inside the computational boundary.",
+  "baseline_QA": {
+    "5-cengio": {
+      "final_relative_flux_imbalance": 1.077249400793803e-12,
+      "relative_L1_iteration_change": 0.0,
+      "negative_inventory_fraction": 3.429347967089767e-14
+    },
+    "5-ferrania": {
+      "final_relative_flux_imbalance": 2.4558133304708205e-13,
+      "relative_L1_iteration_change": 0.0,
+      "negative_inventory_fraction": 1.8376931750423746e-14
+    },
+    "8-cengio": {
+      "final_relative_flux_imbalance": 5.497824417943844e-13,
+      "relative_L1_iteration_change": 0.0,
+      "negative_inventory_fraction": 5.29998186775232e-13
+    },
+    "8-ferrania": {
+      "final_relative_flux_imbalance": 5.429212635021884e-12,
+      "relative_L1_iteration_change": 0.0,
+      "negative_inventory_fraction": 3.252076387239126e-11
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "5-cengio",
+      "variant": "5-cengio-h100",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 100.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": 3.5705395785564334e-31,
+        "east": -2.8235469432241495e-05,
+        "south": 2.823546832142476e-05,
+        "north": 1.9191233678731443e-51,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.029433937862757942,
+      "L1_column_difference_over_baseline_inventory": 0.03035314601737747,
+      "half_L1_difference_of_unit_inventory_distributions": 0.011119193120129673,
+      "inventory_fraction_beyond_10_km_change": 0.003914613950468049,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 1.4244161405939385e-13,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 2.741762939425655e-14
+      }
+    },
+    {
+      "baseline": "5-cengio",
+      "variant": "5-cengio-sc1",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": -3.427035152853844e-31,
+        "east": -5.804310401966509e-05,
+        "south": 5.804310131118928e-05,
+        "north": -2.2152081253759162e-51,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 1.0,
+      "relative_change_domain_inventory": 0.029951680167557317,
+      "L1_column_difference_over_baseline_inventory": 0.030926406678947974,
+      "half_L1_difference_of_unit_inventory_distributions": 0.00561499860728138,
+      "inventory_fraction_beyond_10_km_change": 0.00013011660128758873,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 1.631250690081763e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 2.162137044209019e-14
+      }
+    },
+    {
+      "baseline": "5-cengio",
+      "variant": "5-cengio-thermal",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": true,
+      "change_in_total_outflow_per_patch": {
+        "west": 5.231001402201241e-32,
+        "east": -8.752225333769287e-05,
+        "south": 8.752225088015653e-05,
+        "north": 7.542154403166608e-52,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.039515821437959106,
+      "L1_column_difference_over_baseline_inventory": 0.04502370690956719,
+      "half_L1_difference_of_unit_inventory_distributions": 0.028454627132805735,
+      "inventory_fraction_beyond_10_km_change": 0.006450441138594609,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 1.3461454173580651e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 9.776451743173e-15
+      }
+    },
+    {
+      "baseline": "5-ferrania",
+      "variant": "5-ferrania-h100",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 100.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": 1.325403242175484e-57,
+        "east": -0.0019122994641639635,
+        "south": 0.001912299463696976,
+        "north": 2.2392249273490537e-62,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.03980353413098391,
+      "L1_column_difference_over_baseline_inventory": 0.0406754227181527,
+      "half_L1_difference_of_unit_inventory_distributions": 0.011065347251203957,
+      "inventory_fraction_beyond_10_km_change": 9.932537165240063e-05,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 6.769029781139751e-13,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 4.278066994402592e-15
+      }
+    },
+    {
+      "baseline": "5-ferrania",
+      "variant": "5-ferrania-sc1",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": -7.554531528572273e-58,
+        "east": 0.001492374601178223,
+        "south": -0.0014923746016314299,
+        "north": -1.661156596582188e-62,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 1.0,
+      "relative_change_domain_inventory": 0.031057867586198648,
+      "L1_column_difference_over_baseline_inventory": 0.03198855362758446,
+      "half_L1_difference_of_unit_inventory_distributions": 0.006478559304844968,
+      "inventory_fraction_beyond_10_km_change": 0.00026340855485023143,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 6.988853940015288e-13,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 3.609679147641843e-07
+      }
+    },
+    {
+      "baseline": "5-ferrania",
+      "variant": "5-ferrania-thermal",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": true,
+      "change_in_total_outflow_per_patch": {
+        "west": 6.1759108950064666e-58,
+        "east": -0.0027687788720364426,
+        "south": 0.002768778872889288,
+        "north": 9.49374834325753e-63,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.05369046222355075,
+      "L1_column_difference_over_baseline_inventory": 0.05706200184205771,
+      "half_L1_difference_of_unit_inventory_distributions": 0.031701514083108756,
+      "inventory_fraction_beyond_10_km_change": 0.00022372647613722388,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 6.863398738233188e-13,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 1.18641837879744e-15
+      }
+    },
+    {
+      "baseline": "8-cengio",
+      "variant": "8-cengio-h100",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 100.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": 0.0004090078146326004,
+        "east": 4.429574611349671e-42,
+        "south": 9.497873030919546e-26,
+        "north": -0.0004090078150980614,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.02314105473627833,
+      "L1_column_difference_over_baseline_inventory": 0.02424274117854884,
+      "half_L1_difference_of_unit_inventory_distributions": 0.009642493141664559,
+      "inventory_fraction_beyond_10_km_change": 0.005987862974682068,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 1.1242118347353253e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 5.272256612422213e-13
+      }
+    },
+    {
+      "baseline": "8-cengio",
+      "variant": "8-cengio-sc1",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": 0.00026800951632199865,
+        "east": -5.951354021211769e-42,
+        "south": -1.1477891146950124e-25,
+        "north": -0.00026800951685260893,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 1.0,
+      "relative_change_domain_inventory": 0.030282223695188158,
+      "L1_column_difference_over_baseline_inventory": 0.031016061704652723,
+      "half_L1_difference_of_unit_inventory_distributions": 0.006223164016927194,
+      "inventory_fraction_beyond_10_km_change": 0.0007557453538772352,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 1.0804690475652159e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 3.239412941768952e-13
+      }
+    },
+    {
+      "baseline": "8-cengio",
+      "variant": "8-cengio-thermal",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": true,
+      "change_in_total_outflow_per_patch": {
+        "west": 0.001252001265435787,
+        "east": 3.8195719078631764e-43,
+        "south": -4.369559104333838e-26,
+        "north": -0.001252001265979151,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.028430341523947873,
+      "L1_column_difference_over_baseline_inventory": 0.040146643636115385,
+      "half_L1_difference_of_unit_inventory_distributions": 0.02552308379160978,
+      "inventory_fraction_beyond_10_km_change": 0.008805187930792546,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 1.1028955526626337e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 4.124754591869015e-13
+      }
+    },
+    {
+      "baseline": "8-ferrania",
+      "variant": "8-ferrania-h100",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 100.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": 0.0010424186656949885,
+        "east": 6.710842786928083e-23,
+        "south": 1.2089175142242246e-17,
+        "north": -0.001042418659626676,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.018482249383899453,
+      "L1_column_difference_over_baseline_inventory": 0.019417925842697678,
+      "half_L1_difference_of_unit_inventory_distributions": 0.009019339759302338,
+      "inventory_fraction_beyond_10_km_change": 0.008081666289774136,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 6.747935543671872e-13,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 2.2532810362159688e-11
+      }
+    },
+    {
+      "baseline": "8-ferrania",
+      "variant": "8-ferrania-sc1",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": false,
+      "change_in_total_outflow_per_patch": {
+        "west": -0.0005712838807484522,
+        "east": -7.85633900171819e-23,
+        "south": -1.280528790257562e-17,
+        "north": 0.0005712838820496335,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 1.0,
+      "relative_change_domain_inventory": 0.030667122480113957,
+      "L1_column_difference_over_baseline_inventory": 0.03217303369447422,
+      "half_L1_difference_of_unit_inventory_distributions": 0.006328860136988077,
+      "inventory_fraction_beyond_10_km_change": 0.0003819595620828675,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 4.128031250161214e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 3.139669736307335e-11
+      }
+    },
+    {
+      "baseline": "8-ferrania",
+      "variant": "8-ferrania-thermal",
+      "baseline_height_agl_m": 60.0,
+      "variant_height_agl_m": 60.0,
+      "thermal_transfer": true,
+      "change_in_total_outflow_per_patch": {
+        "west": 0.0002654723065144138,
+        "east": -1.7893974265375182e-23,
+        "south": -4.9292224278997685e-18,
+        "north": -0.0002654723049858032,
+        "ground": 0.0,
+        "top": 0.0
+      },
+      "baseline_schmidt": 0.7,
+      "variant_schmidt": 0.7,
+      "relative_change_domain_inventory": -0.020871829725973658,
+      "L1_column_difference_over_baseline_inventory": 0.02175229841206378,
+      "half_L1_difference_of_unit_inventory_distributions": 0.013804671085155524,
+      "inventory_fraction_beyond_10_km_change": 0.010726035185091298,
+      "variant_QA": {
+        "final_relative_flux_imbalance": 3.842592910530313e-12,
+        "relative_L1_iteration_change": 0.0,
+        "negative_inventory_fraction": 5.8757071269308256e-33
+      }
+    }
+  ]
+}
