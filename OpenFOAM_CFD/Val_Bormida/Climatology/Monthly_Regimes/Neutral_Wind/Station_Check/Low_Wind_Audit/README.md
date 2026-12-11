@@ -8,6 +8,10 @@ This audit asks whether the sharp reduction in reported low winds is visible in 
 
 ## Observational change
 
+The [native station scorecard](data/wind-skill.json) compares speed, bias, measurable direction and calms on the original 36 Dego cases and all five cases coinciding with the 2024 Bergalli series. The [December time holdout](data/december-verification.json) tests previously frozen responses on 5–10 December 2026. Directions are compared by their shortest circular distance. The project speed target is a normalized mean absolute error of at most 20%, computed as the sum of absolute errors divided by the sum of observations. Evaluate each station and weather regime separately; also inspect the denominators and absolute errors. Dego uses hourly means, Bergalli instantaneous readings at the end of the hour. [Meteorological performance evaluation, §3](https://www.epa.gov/sites/production/files/2020-10/documents/wrf_mpe_12km_conus_2014_final_0.pdf#page=12)
+
+The original fields give a normalized error of 168.4% at Dego and 582.5% at Bergalli. In the new six-day period, 144 hourly Dego and Cadibona speeds were available. On the 49 hours with both input directions supported, assuming the OPAS timestamp denotes the beginning of a CET hour, the frozen valley-driven field response gives 15.7% (0.429 m/s MAE), compared with 17.4% (0.476 m/s) using Mazzucca alone. The direction errors are 40.4° and 39.3°. No Dego calms occurred. On the other two clock alignments the valley-driven speed errors are 25.4% and 20.1%, each with 49 eligible hours; the JSON also reports the 31 identical hours across all alignments. These are simultaneous station reconstructions from prior CFD fields. The aggregate for the 49 hours characterizes the two supported Mazzucca sectors during this period.
+
 On identical January–October calendar slots, the proportion of calm hours at Dego fell from **19.30%** in 2021–23 (3,712/19,230) to **0.81%** in 2025–26 (104/12,820). Mean speed on these same samples was 1.93 and 1.94 m/s. Comparing means alone loses most of the change at the bottom of the distribution. After 09:00 UTC on 9 July 2024, 2,348 consecutive recorded speeds were at least 0.4 m/s. The next reported speed below 0.4 was 0.3 m/s on 15 October. Exact 0.5 m/s, missing hours, flag counts and each bracket can be inspected separately. These dates describe the observations. The instrument and processing history obtained so far does not establish a cause. [Hourly reconstruction and source digests](data/raw-audit.json)
 
 The network comparison uses coincident UTC hours, and an additional intersection across the three years 2023–25. The historical Bergalli comparison is at **daily** resolution, matching days with accepted published values against complete 24-hour days at Dego. Its daily count of calm minutes uses the provider’s 0.3 m/s threshold. [Paired records, quality classes and counts](data/neighbors.json)
@@ -99,6 +103,26 @@ For a stratified, time-dependent pilot, the crucial missing constraints are the 
 The public regional air dashboard for Cairo Montenotte, Località Mazzucca, listed six parameters under 2024: benzene, benzo(a)pyrene, NO₂, PM₁₀, PM₂.₅ and SO₂. Wind speed and direction are absent from this selection. The site has a documented anemometer and a separate rolling OPAS wind feed. Those facts establish neither the public availability nor the absence of an underlying historical wind record at ARPAL. To repeat the dated observation with Node.js, Playwright Core and WebKit, run `node scripts/mazzucca_archive_check.cjs /path/to/mazzucca-wind-access.json`. [Dated selector result, provider guide and instrument source](data/mazzucca-wind-access.json)
 
 ## Reproduce the audit
+
+From this directory the native scorecard runs with Python 3. The December test also requires NumPy. Acquire the two December extracts using the existing regional adapter and replay with the frozen OPAS wind snapshot. The snapshot contains only the required fields, with the original response hash in the header. Attribution: ARPAL / OPAS–ISPRA, IODL 2.0. Dati forniti dall’Agenzia Regionale per la Protezione Ambientale del Piemonte.
+
+```sh
+python3 scripts/wind_skill.py ../../assets/index.json data/bergalli-native-fields.json /tmp/wind-skill.json
+python3 -m unittest discover -s scripts -p test_wind_skill.py
+mkdir -p /tmp/bormida-december-observations
+PYTHONPATH=../../../.. python3 - <<'PY'
+import json
+from pathlib import Path
+from acquire import STATIONS, extract
+
+cache = Path("/tmp/bormida-december-observations")
+for code, name in STATIONS.items():
+    data, receipt = extract(code, name, 2026, "05/12", "10/12")
+    (cache / (code + ".csv")).write_bytes(data)
+    (cache / (code + ".json")).write_text(json.dumps(receipt))
+PY
+python3 scripts/december_verification.py /tmp/bormida-december-observations data/december-mazzucca-wind.json ../November_Vectors/model_catalog.json ../Station_Transfer/parameters.json /tmp/december-verification.json
+```
 
 Run the following commands **from this directory** using Python 3.10+ and the project dependencies (NumPy, Matplotlib, certifi). The figure uses Latin Modern OTF fonts and `kpsewhich` from TeX Live. Use storage outside the checkout for provider files. Original regional exports stay in that cache. The [data notices](../../../../../DATA-LICENCES.md) identify providers and terms.
 

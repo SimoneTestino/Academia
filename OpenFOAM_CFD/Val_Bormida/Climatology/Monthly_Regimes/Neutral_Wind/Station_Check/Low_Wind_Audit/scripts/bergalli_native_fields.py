@@ -87,7 +87,11 @@ def interpolate_first_layer(centres, velocity, target, grid, cell_spacing):
 
 
 def compare(runs, index, observations, catalogue):
+    from pyproj import Proj, Transformer
+
     (x, y), second_xy, geo = locations(catalogue)
+    lon, lat = Transformer.from_crs(32632, 4326, always_xy=True).transform(x, y)
+    convergence = Proj("EPSG:32632").get_factors(lon, lat).meridian_convergence
     series, source, _ = load_product(observations)
     rows = []
     for case in json.loads(index.read_bytes())["cases"]:
@@ -120,6 +124,10 @@ def compare(runs, index, observations, catalogue):
                      "sample_end_utc": end.strftime("%Y-%m-%dT%H:%MZ"),
                      "bergalli_end_m_s": series["speed"].get(end),
                      "bergalli_start_sensitivity_m_s": series["speed"].get(start),
+                     "bergalli_end_from_deg": series["direction"].get(end),
+                     "bergalli_start_sensitivity_from_deg": series["direction"].get(start),
+                     "native_from_deg": round((math.degrees(math.atan2(-u, -v)) + convergence) % 360, 6)
+                                        if math.hypot(u, v) > 0 else None,
                      "native_model_m_s": round(math.hypot(u, v), 6),
                      "bilinear_model_m_s": round(same_xy, 6),
                      "geographic_point_bilinear_model_m_s": round(second_speed, 6),
@@ -143,6 +151,8 @@ def compare(runs, index, observations, catalogue):
             "method": "All original solved catalogue intervals beginning in 2024. Unmodified Cadibona-forced steady neutral horizontal speed from the nearest first-layer cell (nominal 10 m above model terrain). Bergalli: instrument on a 10 m support, regular instantaneous measurement at the UTC right endpoint. The sensitivity interpolates both horizontal components bilinearly at the actual station coordinates on the same layer. Left endpoint reported separately. Both clocks are single samples, not hourly means.",
             "scope": "Independent station, hours previously selected using Dego regimes. Descriptive cases only. The pass observation is the unmodified baseline. No scaling, refitting or new solver runs.",
             "station_location": geo, "catalogue_sha256": sha256(index.read_bytes()).hexdigest(),
+            "direction_csv_sha256": source["direction"]["source_sha256"],
+            "grid_meridian_convergence_deg": convergence,
             "speed_csv_sha256": source["speed"]["source_sha256"], "rows": rows, "scores": scores}
 
 
