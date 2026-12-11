@@ -1,0 +1,83 @@
+{
+  "Dego": {
+    "hours": 96,
+    "bias_m_s": 1.1849819293681287,
+    "mae_m_s": 1.225667866199536,
+    "nmae": 0.7542571484304836,
+    "direction_hours": 87,
+    "mean_direction_error_deg": 64.39070538814512,
+    "observed_mean_m_s": 1.625,
+    "forecast_mean_m_s": 2.809981929368129,
+    "calm_hits": 0,
+    "calm_false": 0,
+    "observed_calms": 0,
+    "within_cycle": {
+      "hours": 92,
+      "bias_m_s": 1.1750454804277393,
+      "mae_m_s": 1.2175003710344248,
+      "nmae": 0.749230997559646,
+      "direction_hours": 84,
+      "mean_direction_error_deg": 63.63795452802297,
+      "observed_mean_m_s": 1.625,
+      "forecast_mean_m_s": 2.8000454804277393,
+      "calm_hits": 0,
+      "calm_false": 0,
+      "observed_calms": 0
+    },
+    "measurement_sha256": "3bf9c2c46b6b474e227628157be7cb126e603909d2d939ff7b1fa7ce6a82fb01"
+  },
+  "Cadibona": {
+    "hours": 96,
+    "bias_m_s": -1.3393932705110485,
+    "mae_m_s": 1.6980769032774246,
+    "nmae": 0.2311291403865486,
+    "direction_hours": 96,
+    "mean_direction_error_deg": 31.36719122070133,
+    "observed_mean_m_s": 7.346875000000001,
+    "forecast_mean_m_s": 6.007481729488951,
+    "calm_hits": 0,
+    "calm_false": 0,
+    "observed_calms": 0,
+    "within_cycle": {
+      "hours": 92,
+      "bias_m_s": -1.3337536485430748,
+      "mae_m_s": 1.700754120846841,
+      "nmae": 0.23194393584036369,
+      "direction_hours": 92,
+      "mean_direction_error_deg": 31.365406644330957,
+      "observed_mean_m_s": 7.332608695652175,
+      "forecast_mean_m_s": 5.998855047109099,
+      "calm_hits": 0,
+      "calm_false": 0,
+      "observed_calms": 0
+    },
+    "measurement_sha256": "5a6be1ddfc777b6cfe50a7eaf069820ad1f5ca2b2eded6e125d30b3c18112fa3"
+  },
+  "Savona": {
+    "hours": 96,
+    "bias_m_s": 3.853262751660631,
+    "mae_m_s": 4.075493591765879,
+    "nmae": 1.1204106094201727,
+    "direction_hours": 96,
+    "mean_direction_error_deg": 30.81585728157545,
+    "observed_mean_m_s": 3.6375000000000006,
+    "forecast_mean_m_s": 7.49076275166063,
+    "calm_hits": 0,
+    "calm_false": 0,
+    "observed_calms": 0,
+    "within_cycle": {
+      "hours": 92,
+      "bias_m_s": 3.799745458675439,
+      "mae_m_s": 4.031638509220046,
+      "nmae": 1.1078576548633337,
+      "direction_hours": 92,
+      "mean_direction_error_deg": 30.56060249273068,
+      "observed_mean_m_s": 3.6391304347826092,
+      "forecast_mean_m_s": 7.4388758934580475,
+      "calm_hits": 0,
+      "calm_false": 0,
+      "observed_calms": 0
+    },
+    "measurement_sha256": "828c057c713690818a3c1a1dd0f8fc34449bbf5100aceea2f45589d92e284c8d"
+  }
+}

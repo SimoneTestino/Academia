@@ -1,0 +1,29 @@
+{
+  "bounds_utm_m": [
+    380000,
+    4855000,
+    501000,
+    4985000
+  ],
+  "crs": "EPSG:32632",
+  "step_m": 40,
+  "width": 3025,
+  "height": 3250,
+  "source": "https://doi.org/10.5281/zenodo.7254221",
+  "source_tiles": [
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E006_Map.tif",
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N42E009_Map.tif",
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45E006_Map.tif",
+    "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45E009_Map.tif"
+  ],
+  "offshore_geometry": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_ocean.geojson",
+  "geometry_sha256": "f9696a1337c746a0f6c8c13bc60d0f230d2ef8d105198d5657726c8f8e763fc2",
+  "class": 80,
+  "method": "Nearest-neighbour to the Sentinel display grid; Natural Earth public-domain 1:10m marine polygons only outside the ESA classified coverage; four-connected component from the south-east offshore cell.",
+  "water_pixels": 2196876,
+  "domain_pixels": 9831250,
+  "fraction": 0.22345846153846155,
+  "licence": "CC BY 4.0",
+  "credit": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+  "sha256": "57f7a8b00e2eee7636dc99f20f20b7eedd4554c9d1c756aec6600ced4247fd44"
+}

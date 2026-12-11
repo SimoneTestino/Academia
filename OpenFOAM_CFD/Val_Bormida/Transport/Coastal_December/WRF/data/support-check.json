@@ -1,0 +1,68 @@
+{
+  "Dego": {
+    "native_5km_ground_m": 447.5743173850182,
+    "vertex_ground_m": [
+      435.40032958984375,
+      582.2454833984375,
+      499.23736572265625
+    ],
+    "weights": [
+      0.8854779512930624,
+      0.058587518546814654,
+      0.05593453016012295
+    ],
+    "regional_1km_ground_m": 432.4418363051355,
+    "5": {
+      "direction_error_before_deg": 118.49580678877015,
+      "direction_error_after_deg": 119.39458869038174
+    },
+    "8": {
+      "direction_error_before_deg": 48.38097470625169,
+      "direction_error_after_deg": 48.7954910882884
+    }
+  },
+  "Cadibona": {
+    "native_5km_ground_m": 350.3260271617194,
+    "vertex_ground_m": [
+      474.65936279296875,
+      302.5298156738281,
+      467.21142578125
+    ],
+    "weights": [
+      0.2118423741795392,
+      0.7193467880327326,
+      0.06881083778772823
+    ],
+    "regional_1km_ground_m": 298.2879277948946,
+    "5": {
+      "direction_error_before_deg": 28.66364283988878,
+      "direction_error_after_deg": 28.619840874498436
+    },
+    "8": {
+      "direction_error_before_deg": 0.20072421760843895,
+      "direction_error_after_deg": 0.6017232454481984
+    }
+  },
+  "Savona": {
+    "native_5km_ground_m": 57.512580998097135,
+    "vertex_ground_m": [
+      39.16389083862305,
+      21.184045791625977,
+      127.79463195800781
+    ],
+    "weights": [
+      0.3291064612055464,
+      0.38563807661578636,
+      0.28525546217866726
+    ],
+    "regional_1km_ground_m": 15.986935528154104,
+    "5": {
+      "direction_error_before_deg": 21.760424956832708,
+      "direction_error_after_deg": 22.284982523277847
+    },
+    "8": {
+      "direction_error_before_deg": 24.24463787380185,
+      "direction_error_after_deg": 25.494391034904936
+    }
+  }
+}
