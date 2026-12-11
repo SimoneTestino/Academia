@@ -87,15 +87,16 @@ def native_centres(path, count):
     return arr
 
 
-def raster(centres, volumes, values, n=60, layers=13, edge_m=500.0):
+def raster(centres, volumes, values, n=60, layers=13, edge_m=500.0, ny=None):
+    ny = n if ny is None else ny
     # The native mesh origin is local; recover horizontal cells from centre coordinates.
     xy = np.floor(centres[:, :2] / edge_m).astype(int)
-    if xy.min() < 0 or xy.max() >= n:
+    if xy.min() < 0 or xy[:,0].max() >= n or xy[:,1].max() >= ny:
         raise ValueError("Cell outside local mesh coordinates")
     index = xy[:, 1] * n + xy[:, 0]
-    if not np.all(np.bincount(index, minlength=n * n) == layers):
+    if not np.all(np.bincount(index, minlength=n * ny) == layers):
         raise ValueError("Missing or repeated vertical layer")
-    inventory = np.bincount(index, weights=volumes * values, minlength=n * n)
+    inventory = np.bincount(index, weights=volumes * values, minlength=n * ny)
     columns = inventory / edge_m**2
     total = float(np.dot(values, volumes))
     if not np.isclose(columns.sum() * edge_m**2, total, atol=1e-12, rtol=3e-13):
@@ -103,7 +104,7 @@ def raster(centres, volumes, values, n=60, layers=13, edge_m=500.0):
     return columns
 
 
-def radial_inventory(centres, origin, volumes, q):
+def radial_inventory(centres, origin, volumes, q, bounds=(0, 1000, 5000, 10000, float("inf"))):
     # Distances in every variant are measured from the same reference stack.
     origin = np.asarray(origin, dtype=float)
     if origin.shape != (2,) or not np.isfinite(origin).all():
@@ -112,7 +113,6 @@ def radial_inventory(centres, origin, volumes, q):
     total = float(np.dot(q, volumes))
     if total <= 0:
         raise ValueError("Empty final scalar field")
-    bounds = (0, 1000, 5000, 10000, float("inf"))
     bins = []
     for lo, hi in zip(bounds, bounds[1:]):
         keep = (lo <= distance) & (distance < hi)
@@ -240,16 +240,16 @@ def inspect(case, rate, count):
         previous_field = q
         rows.append(row)
     meta = json.loads((case / "input.json").read_text())
-    if meta["iteration_indices"] != [int(t) for t, _ in times if t > 0] or meta[
-        "grid"
-    ] != [60, 60, 13]:
+    nx,ny,nz=meta["grid"]
+    edge=meta["cell_m"]
+    if meta["iteration_indices"] != [int(t) for t,_ in times if t>0] or nx*ny*nz!=count:
         raise ValueError("Incomplete planned writes or unexpected mesh")
     if meta["normalised_source"] != rate:
         raise ValueError("Manifest rate mismatch")
     for k in ("C", "phi", "nut", "U"):
         if signature(case / "0" / k) != meta["field_sha256"][k]:
             raise ValueError(f"Native wind input hash mismatch: {k}")
-    columns = raster(centres, volumes, previous_field)
+    columns = raster(centres, volumes, previous_field,n=nx,ny=ny,layers=nz,edge_m=edge)
     report = {
         "case_id": meta["case_id"],
         "site": meta["site"],
@@ -269,6 +269,7 @@ def inspect(case, rate, count):
             np.asarray(meta["source_xy_m"]) - meta["bounds_m"][:2],
             volumes,
             previous_field,
+            bounds=tuple(meta.get("radial_edges_m",[0,1000,5000,10000]))+(float("inf"),),
         ),
         "radial_origin": "reference stack position in all variants",
         "source_xy_m": meta["source_xy_m"],
@@ -276,11 +277,11 @@ def inspect(case, rate, count):
         "heat_transfer": meta.get("heat_transfer"),
         "columns_info": {
             "units": "s/m²",
-            "cell_m": 500,
-            "rows": 60,
-            "cols": 60,
+            "cell_m": edge,
+            "rows": ny,
+            "cols": nx,
             "order": "y ascending south to north, then x ascending west to east",
-            "meaning": "column inventory divided by horizontal footprint of 250000 m²",
+            "meaning": f"column inventory divided by horizontal footprint of {edge**2:g} m²",
         },
         "columns": [float(format(v, ".10g")) for v in columns],
         "snapshots": rows,

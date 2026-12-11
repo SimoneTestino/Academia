@@ -1,0 +1,49 @@
+{
+  "case": "5-ferrania-wrf",
+  "variants": [
+    {
+      "scheme": "corrected",
+      "linear_tolerance": "1e-12",
+      "variant": "unlimited",
+      "field_sha256": "c3ea711bc08c8b38220a5a7ffd6d010a3800c6e0572881878c49c90401e91afc",
+      "negative_cells": 600,
+      "min_field": -1.13604149111e-13,
+      "negative_inventory_fraction": 3.2378975119150464e-09,
+      "volumetric_field_L1_over_unlimited_inventory": 0.0,
+      "relative_global_imbalance": 2.817746036498699e-13
+    },
+    {
+      "scheme": "corrected",
+      "linear_tolerance": "1e-14",
+      "variant": "tight",
+      "field_sha256": "3f4304dff129793d2d9077a69a2187bab18c55d7434cd60b94df6986cdf069bc",
+      "negative_cells": 591,
+      "min_field": -1.13604149111e-13,
+      "negative_inventory_fraction": 3.2378975119308625e-09,
+      "volumetric_field_L1_over_unlimited_inventory": 3.542945964545359e-13,
+      "relative_global_imbalance": 9.880984919164074e-14
+    },
+    {
+      "scheme": "uncorrected",
+      "linear_tolerance": "1e-12",
+      "variant": "uncorrected",
+      "field_sha256": "8635761a4d9dff164412c32423f46ed693ddb649ef052ab451e119189489bb38",
+      "negative_cells": 0,
+      "min_field": 1.46371296934e-126,
+      "negative_inventory_fraction": -0.0,
+      "volumetric_field_L1_over_unlimited_inventory": 0.0009232241353185911,
+      "relative_global_imbalance": 5.90505422337639e-12
+    },
+    {
+      "scheme": "limited 0.5",
+      "linear_tolerance": "1e-12",
+      "variant": "adopted",
+      "field_sha256": "90601f9a651d05d1a58bef63d218576a5319aa0f50ae6e1e85454e234577d9fa",
+      "negative_cells": 0,
+      "min_field": 1.29328921286e-126,
+      "negative_inventory_fraction": -0.0,
+      "volumetric_field_L1_over_unlimited_inventory": 0.0004888045445025019,
+      "relative_global_imbalance": 7.063238882665374e-13
+    }
+  ]
+}

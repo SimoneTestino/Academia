@@ -67,7 +67,7 @@ def float_list(values,arity):
         rows=["("+" ".join(f"{n:.9g}" for n in row)+")" for row in values]
     else:rows=[f"{v:.9g}" for v in values]
     return "nonuniform List<"+("vector" if arity==3 else "scalar")+f">\n{len(values)}\n(\n"+"\n".join(rows)+"\n)"
-def setup(case,n,sector,z0,flat,iterations,forcing=None,terrain_sigma_m=None):
+def setup(case,n,sector,z0,flat,iterations,forcing=None,terrain_sigma_m=None,domain=None,shared_mesh=None,prepare_only=False):
     if forcing is None:
         obs = weather()
         speed = obs["sectors"][sector]["speed_median"]
@@ -82,14 +82,23 @@ def setup(case,n,sector,z0,flat,iterations,forcing=None,terrain_sigma_m=None):
     bearing=np.radians(deg-convergence)
     direction=np.array([-np.sin(bearing),-np.cos(bearing),0])
     ust=speed*KAPPA/np.log((10+z0)/z0)
-    ground,receipt=heights(n,flat,terrain_sigma_m)
+    if domain is None:
+        ground,receipt=heights(n,flat,terrain_sigma_m)
+        bounds,lid=[WEST,SOUTH,EAST,NORTH],TOP
+    else:
+        ground,receipt=domain["ground"],domain["receipt"]
+        bounds,lid=domain["bounds"],domain["lid_m"]
+    ny,nx=np.array(ground.shape)-1
+    width,height=bounds[2]-bounds[0],bounds[3]-bounds[1]
+    if width/nx != height/ny or np.max(ground)+LOWER[-1] >= lid:
+        raise ValueError("Expected square horizontal cells and a positive upper layer")
     levels=np.concatenate((ground[None]+LOWER[:,None,None],
-                            (ground+LOWER[-1])[None]+UPPER_FRACTION[:,None,None]*(TOP-LOWER[-1]-ground)[None]),axis=0)
+                            (ground+LOWER[-1])[None]+UPPER_FRACTION[:,None,None]*(lid-LOWER[-1]-ground)[None]),axis=0)
     np.savez_compressed(case/"mesh_input.npz",ground_m=ground,levels_m=levels)
-    vec="(0 0 0) (30000 0 0) (30000 30000 0) (0 30000 0) (0 0 1) (30000 0 1) (30000 30000 1) (0 30000 1)"
+    vec=f"(0 0 0) ({width} 0 0) ({width} {height} 0) (0 {height} 0) (0 0 1) ({width} 0 1) ({width} {height} 1) (0 {height} 1)"
     patch={"west":"(0 4 7 3)","east":"(1 2 6 5)","south":"(0 1 5 4)","north":"(3 7 6 2)","ground":"(0 3 2 1)","top":"(4 5 6 7)"}
     bd=" ".join(f"{k} {{type {'wall' if k=='ground' else 'patch'}; faces ({v});}}" for k,v in patch.items())
-    write(case,"system/blockMeshDict",f"scale 1; vertices ({vec}); blocks (hex (0 1 2 3 4 5 6 7) ({n} {n} {LAYERS}) simpleGrading (1 1 1)); boundary ({bd});")
+    write(case,"system/blockMeshDict",f"scale 1; vertices ({vec}); blocks (hex (0 1 2 3 4 5 6 7) ({nx} {ny} {LAYERS}) simpleGrading (1 1 1)); boundary ({bd});")
     write(case,"system/controlDict",f"""application simpleFoam;
 startFrom startTime; startTime 0; stopAt endTime; endTime {iterations}; deltaT 1;
 writeControl timeStep; writeInterval {iterations}; purgeWrite 1; writeFormat ascii; writePrecision 9;
@@ -109,18 +118,26 @@ SIMPLE { nNonOrthogonalCorrectors 1; consistent no; residualControl {p 0.0001; U
 relaxationFactors {fields {p 0.25;} equations {U 0.6;k 0.5;epsilon 0.5;}}""")
     write(case,"constant/transportProperties","transportModel Newtonian; nu [0 2 -1 0 0 0 0] 1.5e-5;")
     write(case,"constant/turbulenceProperties","simulationType RAS; RAS {RASModel kEpsilon; turbulence on; printCoeffs on; kEpsilonCoeffs {Cmu 0.09; C1 1.44; C2 1.92; sigmaEps 1.11;}}")
-    native(case,["blockMesh"])
-    pts_file=case/"constant/polyMesh/points"
-    def moved(m):
-        x,y,z=map(float,m.groups())
-        i,j,k=round(x*n/WIDTH),round(y*n/WIDTH),round(z*LAYERS)
-        return f"({x} {y} {levels[k,j,i]:.8f})"
-    s,num=VEC.subn(moved,pts_file.read_text())
-    assert num==(n+1)**2*(LAYERS+1)
-    pts_file.write_text(s)
-    native(case,["checkMesh"])
-    meshlog=(case/"log.checkMesh").read_text()
-    if "Mesh OK." not in meshlog: raise ValueError(meshlog[-1400:])
+    if shared_mesh is not None:
+        with np.load(shared_mesh/"mesh_input.npz") as previous:
+            if not np.array_equal(previous["levels_m"],levels):
+                raise ValueError("Shared mesh vertices differ")
+        (case/"constant/polyMesh").symlink_to((shared_mesh/"constant/polyMesh").resolve(),target_is_directory=True)
+        for log in ["log.blockMesh","log.checkMesh"]:
+            (case/log).symlink_to((shared_mesh/log).resolve())
+    else:
+        native(case,["blockMesh"])
+        pts_file=case/"constant/polyMesh/points"
+        def moved(m):
+            x,y,z=map(float,m.groups())
+            i,j,k=round(x*nx/width),round(y*ny/height),round(z*LAYERS)
+            return f"({x} {y} {levels[k,j,i]:.8f})"
+        s,num=VEC.subn(moved,pts_file.read_text())
+        assert num==(nx+1)*(ny+1)*(LAYERS+1)
+        pts_file.write_text(s)
+        native(case,["checkMesh"])
+        meshlog=(case/"log.checkMesh").read_text()
+        if "Mesh OK." not in meshlog: raise ValueError(meshlog[-1400:])
     # Face-owner order is read explicitly; no assumptions about patch ordering.
     poly=case/"constant/polyMesh"
     patches={k:(int(a),int(b)) for k,a,b in re.findall(r"(west|east|south|north|ground|top)\s*\{[^}]*?nFaces\s+(\d+);\s*startFace\s+(\d+);",(poly/"boundary").read_text(),re.S)}
@@ -155,11 +172,13 @@ relaxationFactors {fields {p 0.25;} equations {U 0.6;k 0.5;epsilon 0.5;}}""")
             patch_fields.append(f"{side} {{ {cond} }}")
         write(case,"0/"+f,f"dimensions [{dim} 0 0 0 0]; internalField {internal}; boundaryField {{\n"+"\n".join(patch_fields)+"\n}", "volVectorField" if f=="U" else "volScalarField")
     config={"sector":sector,"wind_from_deg":deg,"speed_m_s":speed,"ustar":ust,"roughness_m":z0,"reference_height_m":10,
-            "grid":[n,n,LAYERS],"cell_m":WIDTH/n,"bounds_m":[WEST,SOUTH,EAST,NORTH],"lid_absolute_m":TOP,"solver":"simpleFoam v2512",
+            "grid":[int(nx),int(ny),LAYERS],"cell_m":width/nx,"bounds_m":bounds,"lid_absolute_m":lid,"solver":"simpleFoam v2512",
             "model":"steady dry neutral incompressible RANS k-epsilon, no emissions","ground":receipt,"inlet_sides":sorted(inlets)}
     if forcing is not None:
         config["forcing"] = forcing
     (case/"input.json").write_text(json.dumps(config,indent=2)+"\n")
+    if prepare_only:
+        return config
     native(case,["simpleFoam"])
     native(case,["postProcess","-func","writeCellCentres","-latestTime"])
     return config

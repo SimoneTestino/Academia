@@ -1,0 +1,92 @@
+# December tracer transport between Val Bormida and the coast
+
+How sensitive is the down-valley tracer distribution to the wind driving the calculation, and how much of the field lay outside the previous 30 km model? Two observed hours each drive a neutral station-forced solution and a separate solution with a spatially varying WRF wind. Each carrier transports the same continuous unit release at Ferrania and, separately, at Cengio. The 121 × 130 km mesh includes both complete 50 km circles, Savona and part of the Ligurian Sea.
+
+## What the two calculations represent
+
+| Quantity | Definition |
+| --- | --- |
+| Episodes | 5 December 2026 at 08:00 UTC and 8 December at 11:00 UTC. The [frozen station selection](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/december-native-selection.json) gives the measured hour and forcing values. |
+| Grid and terrain | 121 × 130 × 13 finite volumes, 1 km horizontal spacing, 4,000 m horizontal lid. Every second vertex of the [regional Copernicus GLO-90 surface](../../Geography/Basin_Flow/terrain.json) defines the terrain. The surface had already been smoothed at 400 m. The first nine layers reach 650 m above ground, and four more span the remaining height to the lid. UTM zone 32N coordinates range from 380,000 to 501,000 m east and 4,855,000 to 4,985,000 m north. |
+| Station-forced carrier (`rans`) | A steady neutral OpenFOAM k–ε solution uses the simultaneous speed and bearing at Mazzucca as a domain-wide reference. A logarithmic inlet profile and uniform roughness length of 0.3 m follow the smaller control case. This includes the sea, where this choice limits the realism of the neutral reference. The horizontal lid has slip boundary conditions. |
+| Meteorological carrier (`wrf`) | [UniParthenope WRF d02](WRF/) provides three spatial wind components, sampled at the beginning of each hour on a native grid of about 5 km. The extracted geographic east and north velocities are rotated into UTM coordinates, then interpolated vertically to the native CFD cell centres at corresponding heights above the terrain. For the 5,414 lowest centres slightly below 10 m AGL, the 10 m value is used. The largest adjustment of this height is 0.47 m. |
+| Air continuity | The [projection](projection/terrainProject.C) calculates fluxes from the imported wind, solves a Poisson equation for a scalar potential, then subtracts the potential flux on native faces. The lateral and upper boundaries each hold the correction potential at zero and admit flow. The ground is impermeable up to numerical precision. Discrete face fluxes drive the scalar solve. Cell-centred wind includes the reconstructed flux correction. |
+| Turbulent mixing | Each WRF carrier uses the same-hour neutral RANS eddy viscosity. The WRF source files used here supplied no exchange coefficient for the tracer. The regional calculation uses the molecular diffusivity 1.5 × 10⁻⁵ m²/s plus the local eddy viscosity divided by a turbulent Schmidt number of 0.7. WRF wind and RANS mixing together define this sensitivity experiment. |
+| Release | The fixed [heated-stack reference profile](../December_Valley/data/stack-transfer.json) is measured 150 m downstream under a 3 m/s crosswind. The modelled mouth is at 60 m AGL, and the flux-weighted height at that section is 98.45 m. The local wind at the hypothetical stack orients the profile. The profile is conservatively distributed to adjacent cells. It remains fixed in all eight runs, so local plume rise and stack buoyancy do not evolve with regional weather. |
+| Transport | Native OpenCFD v2512 scalar transport with conservative first-order upwind advection, corrected diffusive flux, zero incoming tracer, and zero normal gradient at the ground. A fixed wind persists to steady state. The saved iterations 60 and 120 measure numerical drift. Interpreting an observed hour as persistent for transport over tens of kilometres is an explicit assumption. The model does not resolve sub-kilometre plume filaments, deposition, chemistry or atmospheric evolution. |
+
+## Computed regional fields
+
+Each percentage uses the total steady tracer inventory inside the large grid for its own site, hour and carrier. The four WRF runs also admit exchange through the lid. On 8 December, upper-boundary flux is large and materially limits interpretation of the lateral footprint. [Paired cases and balances](data/summary.json)
+
+| Date | Site | Inventory at ≥50 km, RANS | Inventory at ≥50 km, WRF | WRF net flux through lid, per unit release |
+| --- | --- | ---: | ---: | ---: |
+| 5 December | Ferrania | 27.67% | 18.54% | 0.48% |
+| 5 December | Cengio | 32.61% | 24.39% | 1.15% |
+| 8 December | Ferrania | 43.04% | 20.63% | 75.48% |
+| 8 December | Cengio | 38.72% | 14.03% | 82.36% |
+
+All eight native balances close to within 7.1 × 10⁻¹³ of unit release, and their accepted native fields contain zero negative cells. The maximum relative difference on recovering the column integrals from their compact volumes is below 10⁻⁸.
+
+## Reading the fields
+
+The [native diagnostics](data/) record signed outward boundary fluxes, inventory in distance bands from the hypothetical stack, wind input hashes, source normalisation and differences from the [30 km calculation](../December_Valley/). A radial inventory fraction answers what share of the tracer currently within the whole domain is in that band. A boundary flux fraction answers what share of the continuous unit release crosses that boundary in the steady solution. Those denominators describe different quantities. The nearest model edge is 55.11 km from Ferrania (east) and 57.00 km from Cengio (west), measured perpendicular to the corresponding edge. Inventory beyond 50 km includes the part of the computed domain outside the circle.
+
+In each case `data/{day}-{site}-{method}.json` stores 15,730 column integrals in s/m². West-to-east is the inner index, and rows run south-to-north. The companion NPZ stores all 204,490 native cell values in s/m³ as float32, arranged `[south_to_north, west_to_east, bottom_to_top]`. The shared [mesh](data/mesh.npz) contains `x_m`, `y_m`, cell-centre `z_msl_m`, terrain vertices `ground_m`, and `thickness_m` exactly equal to native cell volume divided by the 1,000,000 m² footprint. Multiplication by this thickness followed by summation over the vertical index reproduces the column integral. The [native mesh receipt](data/mesh-check.json) gives the topology and coordinate hashes, mean and maximum non-orthogonality (3.63° and 24.35°) and maximum skewness (0.806). These fields are coefficients for an inert tracer with unit release.
+
+For comparison on the original footprint, each four-cell group of the 500 m result is averaged over its 1 km square. The L¹ column difference and the ratio of integrated inventories use the original 30 km inventory as denominator. Besides the forcing, the regional run changes the mesh resolution, terrain representation, diffusion correction, lid and distance to the boundaries. The differences combine these effects.
+
+The [diffusion check](data/diffusion-sensitivity.json) revisits a numerical undershoot in the Ferrania WRF run on 5 December. The full non-orthogonal correction gave negative values in 600 cells, equivalent to 3.24 × 10⁻⁹ of the domain inventory. Tightening the linear tolerance by two orders of magnitude did not reduce that negative inventory. Limiting the non-orthogonal diffusion correction to 0.5 removed all negative cells and changed the native field by 0.049% in volume-weighted L¹ relative to the original inventory. Omitting the non-orthogonal correction changed it by 0.092%. All eight accepted regional calculations use the same limited correction.
+
+The four [station checks](data/) sample the horizontal wind in the lowest native cell-centre layer, bilinearly interpolated in space. Directions are meteorological bearings clockwise from true north and are scored when both speeds reach 0.5 m/s. The reported Dego and Cadibona station elevations are 450 and 385 m; the interpolated terrain at those points is 432 and 298 m. The coastal grid gives 16 m at Savona Istituto Nautico versus the reported 24 m. The height of the wind instrument above those reference elevations remains unknown. Differences in the [raw WRF terrain and wind](WRF/data/support-check.json) persist before the projection. The two CFD samples alone do not establish annual performance. [Regional station sheets](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/raw-audit.json)
+
+| Hour and station | Observed speed and bearing | Station-driven RANS | Projected WRF |
+| --- | ---: | ---: | ---: |
+| 5 December, Dego | 0.80 m/s · 90° | 0.91 m/s · 322° | 1.26 m/s · 331° |
+| 5 December, Savona | 2.60 m/s · 315° | 0.73 m/s · 325° | 4.36 m/s · 337° |
+| 8 December, Dego | 3.40 m/s · 113° | 4.00 m/s · 142° | 5.27 m/s · 162° |
+| 8 December, Savona | 2.20 m/s · 90° | 3.81 m/s · 146° | 1.50 m/s · 65° |
+
+On 5 December the regional RANS roughly reproduces the speed at Dego but misses the bearing by 128°, nearly the same directional error as the smaller terrain calculation. On 8 December the regional RANS has the smaller bearing error at Dego and WRF has the smaller bearing error at Savona. At 1,300 iterations the RANS peak initial pressure residuals were 0.00431 and 0.00276; the unweighted RMS cell velocity changes over the final 100 iterations were 0.000025 and 0.000106 m/s. The pressure stopping target remained unmet. Conservation checks establish numerical balance for the paired tracer experiments. Forecast skill and pollution impacts at individual receptors still require independent evaluation. [Computed station checks](data/8-rans-stations.json) · [Four-day WRF verification](WRF/data/station-scores.json)
+
+## Reproduction
+
+Use an OpenCFD v2512 shell and the [pinned Python dependencies](../../scripts/requirements.txt). Obtain the two WRF NPZ extracts using the [provider and extraction record](WRF/). Start a Bash shell in this directory. The working directory must be new. A single shared native mesh services every case.
+
+```bash
+project=$(cd ../.. && pwd)
+(cd projection && wmake)
+(cd ../December_Valley/solver && wmake)
+export PATH="$FOAM_USER_APPBIN:$PATH"
+bash scripts/replay.sh "$project" /path/to/wrf-extracts /path/to/new-work /path/to/output
+```
+
+The [release check](scripts/check_release.py) runs without OpenFOAM on the published numerical outputs:
+
+```bash
+python3 scripts/check_release.py data
+```
+
+To reproduce the diffusion sensitivity after the native replay, run:
+
+```bash
+python3 scripts/diffusion_sensitivity.py "$project" /path/to/new-work /path/to/output/diffusion-sensitivity.json --solve
+```
+
+To regenerate the reader fields and the Italian and English figures, run from this directory. The reader writes its display encoding and shoreline audit to the numerical output directory. The figures use Matplotlib, and the shoreline reader uses Pillow and SciPy.
+
+```bash
+python3 scripts/reader_fields.py data data/marine-mask.png ../December_Valley/data
+python3 scripts/check_reader.py data
+python3 scripts/coastal_figure.py data data/marine-mask.png /path/to/figures
+```
+
+The [shoreline audit](data/shoreline-check.json) gives the fractions of column inventory over the sea and within the terrestrial coastal strip. It also samples the first model layer at the Cairo air-quality station coordinates and reports the range across the neighbouring cells. The [boundary audit](data/edge-flux.json) separately locates positive outward tracer flux on the four lateral boundaries using the fraction of each boundary cell edge over water. Its denominator excludes flow through the lid. To reproduce it from the eight finished native solves:
+
+```bash
+python3 scripts/edge_flux.py /path/to/new-work data/marine-mask.png ../December_Valley/scripts /path/to/output --all
+```
+
+The [mask record](data/marine-mask.json) identifies the ESA WorldCover 2021 water class (CC BY 4.0, contains modified Copernicus Sentinel data processed by the ESA WorldCover consortium) and public-domain Natural Earth marine polygons outside classified coverage. A four-connected sea component defines the offshore mask. The [OpenVDB exporter](scripts/volume.py) provides `export_volume(results, key, destination)` for a Python interpreter with OpenVDB bindings. It checks column integrals against the native values before writing and reads back the physical grid.
+
+The field digests identify the accepted run. Different compiler and solver builds can vary at floating-point precision. Compare the integral diagnostics and station samples when repeating a run. The two native C++ solvers carry GPL-3.0-or-later. See the [project code licence](../../LICENCE-CODE) and [input data terms](../../DATA-LICENCES.md).

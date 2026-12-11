@@ -1,0 +1,234 @@
+{
+  "5-cengio-rans": {
+    "lateral_outward_sea_fraction": 1.0,
+    "lateral_outward_land_fraction": 5.927691379346937e-21,
+    "positive_lateral_flux": 0.9999999999999737,
+    "top_net": 0.0,
+    "sides": {
+      "west": {
+        "land": 4.550058790928575e-77,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 5.9276913793467816e-21,
+        "sea": 0.022616335901477706,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 3.506352327007532e-39,
+        "sea": 0.977383664098496,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 5.114498654649308e-92,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "633812d56af60f5d43bb1a0084cee80a5cbb798a56e6195538f75a28bb1ed324"
+  },
+  "5-cengio-wrf": {
+    "lateral_outward_sea_fraction": 0.9830344136162872,
+    "lateral_outward_land_fraction": 0.016965586383712754,
+    "positive_lateral_flux": 0.9885365829443683,
+    "top_net": 0.011463417055719625,
+    "sides": {
+      "west": {
+        "land": 0.0005505361682674843,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 3.124281890825948e-39,
+        "sea": 2.635702951881619e-12,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 0.016220566623135424,
+        "sea": 0.9717654801503297,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 2.6807549887200086e-85,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "47393d0a079630e0545b7604927ce34a323e9cc9408cfc94592732cd79bdd559"
+  },
+  "5-ferrania-rans": {
+    "lateral_outward_sea_fraction": 1.0,
+    "lateral_outward_land_fraction": 4.5285530015967094e-21,
+    "positive_lateral_flux": 0.9999999999999211,
+    "top_net": 0.0,
+    "sides": {
+      "west": {
+        "land": 2.8290317902380177e-90,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 4.528553001596352e-21,
+        "sea": 0.0748723765692486,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 2.353470504978901e-50,
+        "sea": 0.9251276234306725,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 1.2219478131408401e-96,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "0c50afe7703ad683c1e812a1bf0bb107b243d676534063bece985f8338182f38"
+  },
+  "5-ferrania-wrf": {
+    "lateral_outward_sea_fraction": 0.996535116289245,
+    "lateral_outward_land_fraction": 0.0034648837107549933,
+    "positive_lateral_flux": 0.9951674525727453,
+    "top_net": 0.004832547426530067,
+    "sides": {
+      "west": {
+        "land": 6.766328668343238e-05,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 1.2625793202659413e-38,
+        "sea": 1.1875717801990709e-11,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 0.003380476209209415,
+        "sea": 0.9917193130649767,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 6.057834124520049e-95,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "90601f9a651d05d1a58bef63d218576a5319aa0f50ae6e1e85454e234577d9fa"
+  },
+  "8-cengio-rans": {
+    "lateral_outward_sea_fraction": 5.802424337912324e-83,
+    "lateral_outward_land_fraction": 1.0,
+    "positive_lateral_flux": 1.000000000000087,
+    "top_net": 0.0,
+    "sides": {
+      "west": {
+        "land": 0.327580296131595,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 5.195438844321267e-80,
+        "sea": 6.873263863258678e-96,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 2.112643718635519e-82,
+        "sea": 5.802424337912141e-83,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 0.672419703868492,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "f597e9f5947ac0d6091092ec1d07e21dd57fa048db50b68b2af5ae21ee5f920a"
+  },
+  "8-cengio-wrf": {
+    "lateral_outward_sea_fraction": 0.07959342393249867,
+    "lateral_outward_land_fraction": 0.9204065760675013,
+    "positive_lateral_flux": 0.17643538823450144,
+    "top_net": 0.8235646117655926,
+    "sides": {
+      "west": {
+        "land": 7.809584474999649e-09,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 0.011530086565645324,
+        "sea": 0.006791418176625543,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 5.221683392754693e-06,
+        "sea": 0.00725167847581812,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 0.15085697552343524,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "85a59756297229fe6a6203e28865e2740e00acacc77585330f2566609e34d1e2"
+  },
+  "8-ferrania-rans": {
+    "lateral_outward_sea_fraction": 3.330856716666212e-75,
+    "lateral_outward_land_fraction": 1.0,
+    "positive_lateral_flux": 1.0000000000000158,
+    "top_net": 0.0,
+    "sides": {
+      "west": {
+        "land": 0.14257511218331173,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 4.3787304530324195e-68,
+        "sea": 2.3345398656165257e-79,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 1.7993050297390322e-75,
+        "sea": 3.330623262679703e-75,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 0.8574248878167041,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "b290f8dd0240d32c68a7fed0bf1e1395b4ef662d995b935347d31f80bb1fae96"
+  },
+  "8-ferrania-wrf": {
+    "lateral_outward_sea_fraction": 0.06862580196306824,
+    "lateral_outward_land_fraction": 0.9313741980369318,
+    "positive_lateral_flux": 0.2451736672814469,
+    "top_net": 0.7548263327185534,
+    "sides": {
+      "west": {
+        "land": 6.376039873315432e-10,
+        "sea": 0.0,
+        "incoming": -0.0
+      },
+      "east": {
+        "land": 0.027072088659931392,
+        "sea": 0.010473682970670344,
+        "incoming": -0.0
+      },
+      "south": {
+        "land": 4.4766484474905174e-07,
+        "sea": 0.0063515565667454105,
+        "incoming": -0.0
+      },
+      "north": {
+        "land": 0.20127589078165103,
+        "sea": 0.0,
+        "incoming": -0.0
+      }
+    },
+    "field_sha256": "80cf0421e94f9b56512be686b7485d0d92d3eac5b8b31a076c77491480b8e1be"
+  }
+}
