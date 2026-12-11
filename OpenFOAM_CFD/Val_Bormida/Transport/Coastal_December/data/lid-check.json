@@ -1,0 +1,1110 @@
+{
+  "quantile_order_percent": [
+    0,
+    5,
+    50,
+    95,
+    100
+  ],
+  "interface_elevation_msl_m": [
+    [
+      20.0,
+      20.0,
+      278.8208770751953,
+      1246.3169067382803,
+      2518.109130859375
+    ],
+    [
+      45.0,
+      45.0,
+      303.8208770751953,
+      1271.3169067382803,
+      2543.109130859375
+    ],
+    [
+      80.0,
+      80.0,
+      338.8208770751953,
+      1306.3169067382803,
+      2578.109130859375
+    ],
+    [
+      125.0,
+      125.0,
+      383.8208770751953,
+      1351.3169067382803,
+      2623.109130859375
+    ],
+    [
+      185.0,
+      185.0,
+      443.8208770751953,
+      1411.3169067382803,
+      2683.109130859375
+    ],
+    [
+      265.0,
+      265.0,
+      523.8208770751953,
+      1491.3169067382803,
+      2763.109130859375
+    ],
+    [
+      365.0,
+      365.0,
+      623.8208770751953,
+      1591.3169067382803,
+      2863.109130859375
+    ],
+    [
+      495.0,
+      495.0,
+      753.8208770751953,
+      1721.3169067382803,
+      2993.109130859375
+    ],
+    [
+      650.0,
+      650.0,
+      908.8208770751953,
+      1876.3169067382803,
+      3148.109130859375
+    ],
+    [
+      1253.0,
+      1253.0,
+      1465.23311920166,
+      2258.57986352539,
+      3301.4494873046874
+    ],
+    [
+      1990.0,
+      1990.0,
+      2145.292526245117,
+      2725.790144042968,
+      3488.865478515625
+    ],
+    [
+      2928.0,
+      2928.0,
+      3010.822680664063,
+      3320.4214101562497,
+      3727.394921875
+    ],
+    [
+      4000.0,
+      4000.0,
+      4000.0,
+      4000.0,
+      4000.0
+    ]
+  ],
+  "wind": {
+    "5": {
+      "native_crop_sha256": "76fe8dfb76cf16da9b271f9a25404a9686974f6403f7c9c873617bad851cf8ee",
+      "wrf_source": {
+        "utc": "2026-12-05T08:00Z",
+        "wrf_npz_sha256": "a15164bd7c60b1252c82c1df8376d83c9b4e396b082985d175138a867ac237e5"
+      },
+      "upper_cell_centre_agl_m": [
+        1466.9171128515627,
+        2444.627307158203,
+        3245.189174299927,
+        3464.0,
+        3464.0
+      ],
+      "upper_cell_centre_msl_m": [
+        3464.0,
+        3464.0,
+        3505.66584,
+        3657.963974,
+        3843.87744
+      ],
+      "native_w_interpolated_to_centre_m_s": [
+        -0.03933649950665858,
+        -0.02383017158689939,
+        -0.007268105405883359,
+        0.02091568960108572,
+        0.042902637782914664
+      ],
+      "native_w_interpolated_to_actual_lid_m_s": [
+        -0.040254295826806855,
+        -0.024051319672968564,
+        -0.008705124790187296,
+        0.018947654662811748,
+        0.04510679548316383
+      ],
+      "input_cell_w_m_s": [
+        -0.0359092094,
+        -0.020557442975,
+        -0.00661767692,
+        0.019791726164999992,
+        0.0421579403
+      ],
+      "projected_cell_w_m_s": [
+        -0.266323899383,
+        -0.058866036073315,
+        -0.00886113138819,
+        0.06476059316131492,
+        0.300330333521
+      ],
+      "raw_vs_direct_native_w_rms_m_s": 0.0032521516245498814,
+      "projected_lid_face_w_m_s": [
+        -0.344473364489,
+        -0.07788326147170499,
+        -0.010975505251949999,
+        0.08367392846101998,
+        0.435281964352
+      ],
+      "rms_change_lid_normal_flux_velocity_m_s": 0.054670445063009436,
+      "area_fraction_with_incoming_air": 0.6361093452002543,
+      "top_net_air_flux_before_after_m3_s": [
+        -69971772.422,
+        -87184070.5798
+      ],
+      "top_layer_RANS_nut_m2_s": [
+        37.2263878,
+        41.745266985,
+        73.5081992,
+        125.47838405,
+        142.555552
+      ],
+      "top_layer_DT_m2_s": [
+        53.180569,
+        59.636110692857144,
+        105.01172814285715,
+        179.25484935714286,
+        203.65080357142858
+      ]
+    },
+    "8": {
+      "native_crop_sha256": "b6ed82eff86b77b60ec58e95c8e4cf53a5a8a153d3e6e9b392cff50376aec586",
+      "wrf_source": {
+        "utc": "2026-12-08T11:00Z",
+        "wrf_npz_sha256": "924eaf83b9e4c9b1a38073d6a3bae0373ece7fba54098b94e6882835e46b7a6b"
+      },
+      "upper_cell_centre_agl_m": [
+        1466.9171128515627,
+        2444.627307158203,
+        3245.189174299927,
+        3464.0,
+        3464.0
+      ],
+      "upper_cell_centre_msl_m": [
+        3464.0,
+        3464.0,
+        3505.66584,
+        3657.963974,
+        3843.87744
+      ],
+      "native_w_interpolated_to_centre_m_s": [
+        -0.07975562711130404,
+        -0.02742323211789621,
+        -0.008037028547742534,
+        0.01091045071337452,
+        0.04225018784620742
+      ],
+      "native_w_interpolated_to_actual_lid_m_s": [
+        -0.08703518086973759,
+        -0.03390819951353308,
+        -0.008648231301520933,
+        0.011955366239684552,
+        0.04285537014254024
+      ],
+      "input_cell_w_m_s": [
+        -0.0792420711,
+        -0.026008420085,
+        -0.008605377635,
+        0.008072868341999984,
+        0.0333055134
+      ],
+      "projected_cell_w_m_s": [
+        -1.3189193719,
+        -0.22650171661315,
+        -0.00923416382083,
+        0.19204409635869982,
+        1.05660922594
+      ],
+      "raw_vs_direct_native_w_rms_m_s": 0.003194503331777903,
+      "projected_lid_face_w_m_s": [
+        -1.50342560381,
+        -0.28707056534975,
+        -0.01126130318955,
+        0.2516811823917499,
+        1.3217487567700001
+      ],
+      "rms_change_lid_normal_flux_velocity_m_s": 0.1867587861122441,
+      "area_fraction_with_incoming_air": 0.6045136681500318,
+      "top_net_air_flux_before_after_m3_s": [
+        -138754053.638,
+        -165501492.972
+      ],
+      "top_layer_RANS_nut_m2_s": [
+        158.336513,
+        184.28263375,
+        336.368879,
+        545.5670424499999,
+        602.503785
+      ],
+      "top_layer_DT_m2_s": [
+        226.19503357142858,
+        263.2609203571429,
+        480.5269850000001,
+        779.3815042142857,
+        860.7197078571429
+      ]
+    }
+  },
+  "upward_net_tracer_per_unit_release": {
+    "5-ferrania-wrf": [
+      {
+        "interface": 1,
+        "net_total": -0.024306014167728058,
+        "net_advection": -0.03405363749385631,
+        "net_diffusion": 0.00974762332612825
+      },
+      {
+        "interface": 2,
+        "net_total": -0.048862981693405014,
+        "net_advection": -0.047238168740613026,
+        "net_diffusion": -0.0016248129527919875
+      },
+      {
+        "interface": 3,
+        "net_total": 0.09919172902493717,
+        "net_advection": -0.05181121193950862,
+        "net_diffusion": 0.15100294096444578
+      },
+      {
+        "interface": 4,
+        "net_total": 0.7852329594392646,
+        "net_advection": 0.01719934558048441,
+        "net_diffusion": 0.7680336138587802
+      },
+      {
+        "interface": 5,
+        "net_total": 0.8065323631725672,
+        "net_advection": 0.11679494213697474,
+        "net_diffusion": 0.6897374210355924
+      },
+      {
+        "interface": 6,
+        "net_total": 0.7488019841330952,
+        "net_advection": 0.21807988262442768,
+        "net_diffusion": 0.5307221015086675
+      },
+      {
+        "interface": 7,
+        "net_total": 0.6877858134125877,
+        "net_advection": 0.28659607366933204,
+        "net_diffusion": 0.40118973974325567
+      },
+      {
+        "interface": 8,
+        "net_total": 0.6138809887154699,
+        "net_advection": 0.30264632435723415,
+        "net_diffusion": 0.31123466435823577
+      },
+      {
+        "interface": 9,
+        "net_total": 0.5129519879172939,
+        "net_advection": 0.25995444682323915,
+        "net_diffusion": 0.25299754109405476
+      },
+      {
+        "interface": 10,
+        "net_total": 0.20552088274994174,
+        "net_advection": 0.08992929395313098,
+        "net_diffusion": 0.11559158879681075
+      },
+      {
+        "interface": 11,
+        "net_total": 0.0637147074245121,
+        "net_advection": 0.02897058879840083,
+        "net_diffusion": 0.03474411862611127
+      },
+      {
+        "interface": 12,
+        "net_total": 0.016485428042988748,
+        "net_advection": 0.006344848702839783,
+        "net_diffusion": 0.010140579340148965
+      },
+      {
+        "interface": 13,
+        "net_total": 0.004832547426530067,
+        "net_advection": 0.0017352882119060138,
+        "net_diffusion": 0.0030972592146240535,
+        "net_diffusion_where_carrier_enters": 0.003097259214624188,
+        "net_diffusion_where_carrier_leaves": -1.3498884059985044e-16,
+        "advected_inward": 0.0
+      }
+    ],
+    "5-cengio-wrf": [
+      {
+        "interface": 1,
+        "net_total": -0.015403699783210528,
+        "net_advection": -0.01558041283514913,
+        "net_diffusion": 0.00017671305193860294
+      },
+      {
+        "interface": 2,
+        "net_total": -0.02926859895655031,
+        "net_advection": -7.48444567780053e-05,
+        "net_diffusion": -0.029193754499772306
+      },
+      {
+        "interface": 3,
+        "net_total": 0.13289969563888498,
+        "net_advection": 0.021877570471997992,
+        "net_diffusion": 0.11102212516688699
+      },
+      {
+        "interface": 4,
+        "net_total": 0.8354768534836606,
+        "net_advection": 0.06560962772556016,
+        "net_diffusion": 0.7698672257581005
+      },
+      {
+        "interface": 5,
+        "net_total": 0.8758496557764982,
+        "net_advection": 0.08269851771322552,
+        "net_diffusion": 0.7931511380632726
+      },
+      {
+        "interface": 6,
+        "net_total": 0.8392369160576065,
+        "net_advection": 0.2031088585680439,
+        "net_diffusion": 0.6361280574895627
+      },
+      {
+        "interface": 7,
+        "net_total": 0.7984485801134423,
+        "net_advection": 0.34242075181159864,
+        "net_diffusion": 0.4560278283018437
+      },
+      {
+        "interface": 8,
+        "net_total": 0.7424364818425726,
+        "net_advection": 0.41351183623195975,
+        "net_diffusion": 0.32892464561061285
+      },
+      {
+        "interface": 9,
+        "net_total": 0.6520550960171831,
+        "net_advection": 0.3950685004825189,
+        "net_diffusion": 0.25698659553466424
+      },
+      {
+        "interface": 10,
+        "net_total": 0.29526863879976906,
+        "net_advection": 0.1560103213449196,
+        "net_diffusion": 0.13925831745484946
+      },
+      {
+        "interface": 11,
+        "net_total": 0.10857460038535979,
+        "net_advection": 0.06238098300675263,
+        "net_diffusion": 0.046193617378607166
+      },
+      {
+        "interface": 12,
+        "net_total": 0.03308448069968095,
+        "net_advection": 0.013359118471342853,
+        "net_diffusion": 0.019725362228338098
+      },
+      {
+        "interface": 13,
+        "net_total": 0.011463417055719625,
+        "net_advection": 0.0035484420107125087,
+        "net_diffusion": 0.007914975045007116,
+        "net_diffusion_where_carrier_enters": 0.007914975045007109,
+        "net_diffusion_where_carrier_leaves": 6.648126107822735e-18,
+        "advected_inward": 0.0
+      }
+    ],
+    "8-ferrania-wrf": [
+      {
+        "interface": 1,
+        "net_total": 0.00010971940922079385,
+        "net_advection": 0.00582596353347753,
+        "net_diffusion": -0.0057162441242567365
+      },
+      {
+        "interface": 2,
+        "net_total": 0.005818210402909189,
+        "net_advection": 0.01827032387443255,
+        "net_diffusion": -0.01245211347152336
+      },
+      {
+        "interface": 3,
+        "net_total": 0.19341779113631924,
+        "net_advection": 0.04751906004123784,
+        "net_diffusion": 0.1458987310950814
+      },
+      {
+        "interface": 4,
+        "net_total": 0.9245679875638643,
+        "net_advection": 0.10002961100649084,
+        "net_diffusion": 0.8245383765573734
+      },
+      {
+        "interface": 5,
+        "net_total": 0.9932492492396452,
+        "net_advection": 0.1409459863615505,
+        "net_diffusion": 0.8523032628780947
+      },
+      {
+        "interface": 6,
+        "net_total": 0.9773842386987535,
+        "net_advection": 0.20270465706653615,
+        "net_diffusion": 0.7746795816322173
+      },
+      {
+        "interface": 7,
+        "net_total": 0.9471570207589568,
+        "net_advection": 0.25430302111875985,
+        "net_diffusion": 0.692853999640197
+      },
+      {
+        "interface": 8,
+        "net_total": 0.8989046518072996,
+        "net_advection": 0.25453360256271007,
+        "net_diffusion": 0.6443710492445895
+      },
+      {
+        "interface": 9,
+        "net_total": 0.8474628892441589,
+        "net_advection": 0.21470699976434288,
+        "net_diffusion": 0.632755889479816
+      },
+      {
+        "interface": 10,
+        "net_total": 0.777385694769081,
+        "net_advection": -0.025379227538890322,
+        "net_diffusion": 0.8027649223079714
+      },
+      {
+        "interface": 11,
+        "net_total": 0.7667779255701045,
+        "net_advection": -0.05528941252894466,
+        "net_diffusion": 0.8220673380990492
+      },
+      {
+        "interface": 12,
+        "net_total": 0.7615997306668894,
+        "net_advection": 0.0014495834256216932,
+        "net_diffusion": 0.7601501472412676
+      },
+      {
+        "interface": 13,
+        "net_total": 0.7548263327185534,
+        "net_advection": 0.08289417505117559,
+        "net_diffusion": 0.6719321576673778,
+        "net_diffusion_where_carrier_enters": 0.6719321576673789,
+        "net_diffusion_where_carrier_leaves": -1.1127455611033429e-15,
+        "advected_inward": 0.0
+      }
+    ],
+    "lid-0-8-ferrania-wrf": [
+      {
+        "interface": 1,
+        "net_total": -0.00023559167367415493,
+        "net_advection": 0.005964929571737637,
+        "net_diffusion": -0.006200521245411792
+      },
+      {
+        "interface": 2,
+        "net_total": 0.0050143517833127205,
+        "net_advection": 0.01855939818460986,
+        "net_diffusion": -0.01354504640129714
+      },
+      {
+        "interface": 3,
+        "net_total": 0.19195200606003604,
+        "net_advection": 0.04808591312317405,
+        "net_diffusion": 0.14386609293686198
+      },
+      {
+        "interface": 4,
+        "net_total": 0.9221638207404536,
+        "net_advection": 0.10064592315476036,
+        "net_diffusion": 0.8215178975856932
+      },
+      {
+        "interface": 5,
+        "net_total": 0.9891874971407403,
+        "net_advection": 0.1404100204374209,
+        "net_diffusion": 0.8487774767033194
+      },
+      {
+        "interface": 6,
+        "net_total": 0.9702563976168308,
+        "net_advection": 0.19904045490493,
+        "net_diffusion": 0.7712159427119007
+      },
+      {
+        "interface": 7,
+        "net_total": 0.9347173562215769,
+        "net_advection": 0.2456597255167402,
+        "net_diffusion": 0.6890576307048367
+      },
+      {
+        "interface": 8,
+        "net_total": 0.8773376636893625,
+        "net_advection": 0.23913020364503632,
+        "net_diffusion": 0.6382074600443262
+      },
+      {
+        "interface": 9,
+        "net_total": 0.8127290435046515,
+        "net_advection": 0.19356993614534695,
+        "net_diffusion": 0.6191591073593046
+      },
+      {
+        "interface": 10,
+        "net_total": 0.6642502001288321,
+        "net_advection": -0.07180853186239061,
+        "net_diffusion": 0.7360587319912226
+      },
+      {
+        "interface": 11,
+        "net_total": 0.5846574968476242,
+        "net_advection": -0.09183339659987338,
+        "net_diffusion": 0.6764908934474976
+      },
+      {
+        "interface": 12,
+        "net_total": 0.4783311869855066,
+        "net_advection": -0.027354372725485153,
+        "net_diffusion": 0.5056855597109917
+      },
+      {
+        "interface": 13,
+        "net_total": 0.19314880351139685,
+        "net_advection": 0.19314880351138425,
+        "net_diffusion": 1.2623907544120499e-14,
+        "net_diffusion_where_carrier_enters": 0.0,
+        "net_diffusion_where_carrier_leaves": 1.2623907544120499e-14,
+        "advected_inward": 0.0
+      }
+    ],
+    "lid-1-8-ferrania-wrf": [
+      {
+        "interface": 1,
+        "net_total": 0.00010971940922079385,
+        "net_advection": 0.00582596353347753,
+        "net_diffusion": -0.0057162441242567365
+      },
+      {
+        "interface": 2,
+        "net_total": 0.005818210402909189,
+        "net_advection": 0.01827032387443255,
+        "net_diffusion": -0.01245211347152336
+      },
+      {
+        "interface": 3,
+        "net_total": 0.19341779113631924,
+        "net_advection": 0.04751906004123784,
+        "net_diffusion": 0.1458987310950814
+      },
+      {
+        "interface": 4,
+        "net_total": 0.9245679875638643,
+        "net_advection": 0.10002961100649084,
+        "net_diffusion": 0.8245383765573734
+      },
+      {
+        "interface": 5,
+        "net_total": 0.9932492492396452,
+        "net_advection": 0.1409459863615505,
+        "net_diffusion": 0.8523032628780947
+      },
+      {
+        "interface": 6,
+        "net_total": 0.9773842386987535,
+        "net_advection": 0.20270465706653615,
+        "net_diffusion": 0.7746795816322173
+      },
+      {
+        "interface": 7,
+        "net_total": 0.9471570207589568,
+        "net_advection": 0.25430302111875985,
+        "net_diffusion": 0.692853999640197
+      },
+      {
+        "interface": 8,
+        "net_total": 0.8989046518072996,
+        "net_advection": 0.25453360256271007,
+        "net_diffusion": 0.6443710492445895
+      },
+      {
+        "interface": 9,
+        "net_total": 0.8474628892441589,
+        "net_advection": 0.21470699976434288,
+        "net_diffusion": 0.632755889479816
+      },
+      {
+        "interface": 10,
+        "net_total": 0.777385694769081,
+        "net_advection": -0.025379227538890322,
+        "net_diffusion": 0.8027649223079714
+      },
+      {
+        "interface": 11,
+        "net_total": 0.7667779255701045,
+        "net_advection": -0.05528941252894466,
+        "net_diffusion": 0.8220673380990492
+      },
+      {
+        "interface": 12,
+        "net_total": 0.7615997306668894,
+        "net_advection": 0.0014495834256216932,
+        "net_diffusion": 0.7601501472412676
+      },
+      {
+        "interface": 13,
+        "net_total": 0.7548263327185534,
+        "net_advection": 0.08289417505117559,
+        "net_diffusion": 0.6719321576673778,
+        "net_diffusion_where_carrier_enters": 0.6719321576673789,
+        "net_diffusion_where_carrier_leaves": -1.1127455611033429e-15,
+        "advected_inward": 0.0
+      }
+    ],
+    "8-cengio-wrf": [
+      {
+        "interface": 1,
+        "net_total": 0.00016220035401854488,
+        "net_advection": 0.016564895926371597,
+        "net_diffusion": -0.016402695572353052
+      },
+      {
+        "interface": 2,
+        "net_total": 0.0059425659901705535,
+        "net_advection": 0.04539016959711549,
+        "net_diffusion": -0.039447603606944937
+      },
+      {
+        "interface": 3,
+        "net_total": 0.1936463082974386,
+        "net_advection": 0.09717013418751988,
+        "net_diffusion": 0.09647617410991871
+      },
+      {
+        "interface": 4,
+        "net_total": 0.9248521939324451,
+        "net_advection": 0.16911641998627103,
+        "net_diffusion": 0.7557357739461741
+      },
+      {
+        "interface": 5,
+        "net_total": 0.9938041969060543,
+        "net_advection": 0.21815845255547567,
+        "net_diffusion": 0.7756457443505786
+      },
+      {
+        "interface": 6,
+        "net_total": 0.9801061927332,
+        "net_advection": 0.2655971949544485,
+        "net_diffusion": 0.7145089977787515
+      },
+      {
+        "interface": 7,
+        "net_total": 0.9558444555062133,
+        "net_advection": 0.28468406704748683,
+        "net_diffusion": 0.6711603884587265
+      },
+      {
+        "interface": 8,
+        "net_total": 0.9194340574445785,
+        "net_advection": 0.2527652932525604,
+        "net_diffusion": 0.6666687641920181
+      },
+      {
+        "interface": 9,
+        "net_total": 0.8834719216623225,
+        "net_advection": 0.20334672606782153,
+        "net_diffusion": 0.6801251955945009
+      },
+      {
+        "interface": 10,
+        "net_total": 0.8402160005699575,
+        "net_advection": -0.05551728147383891,
+        "net_diffusion": 0.8957332820437964
+      },
+      {
+        "interface": 11,
+        "net_total": 0.8337118999043225,
+        "net_advection": -0.07019411879864944,
+        "net_diffusion": 0.9039060187029719
+      },
+      {
+        "interface": 12,
+        "net_total": 0.8298103387809339,
+        "net_advection": -0.0005656075663719517,
+        "net_diffusion": 0.8303759463473058
+      },
+      {
+        "interface": 13,
+        "net_total": 0.8235646117655926,
+        "net_advection": 0.10002307343232378,
+        "net_diffusion": 0.7235415383332688,
+        "net_diffusion_where_carrier_enters": 0.7235415383332648,
+        "net_diffusion_where_carrier_leaves": 3.931203532421989e-15,
+        "advected_inward": 0.0
+      }
+    ],
+    "lid-0-8-cengio-wrf": [
+      {
+        "interface": 1,
+        "net_total": -0.00011182196180477624,
+        "net_advection": 0.01772811246576141,
+        "net_diffusion": -0.017839934427566186
+      },
+      {
+        "interface": 2,
+        "net_total": 0.005304414022020969,
+        "net_advection": 0.048118467554717714,
+        "net_diffusion": -0.042814053532696746
+      },
+      {
+        "interface": 3,
+        "net_total": 0.19248129537414227,
+        "net_advection": 0.10217137036150542,
+        "net_diffusion": 0.09030992501263685
+      },
+      {
+        "interface": 4,
+        "net_total": 0.9229170848640065,
+        "net_advection": 0.17652955909065435,
+        "net_diffusion": 0.7463875257733521
+      },
+      {
+        "interface": 5,
+        "net_total": 0.9903113211558165,
+        "net_advection": 0.22696070314810132,
+        "net_diffusion": 0.7633506180077152
+      },
+      {
+        "interface": 6,
+        "net_total": 0.9734608099193294,
+        "net_advection": 0.27411222552568365,
+        "net_diffusion": 0.6993485843936458
+      },
+      {
+        "interface": 7,
+        "net_total": 0.9436669163735656,
+        "net_advection": 0.2902241154356522,
+        "net_diffusion": 0.6534428009379134
+      },
+      {
+        "interface": 8,
+        "net_total": 0.8980165901546324,
+        "net_advection": 0.25211113365309024,
+        "net_diffusion": 0.6459054565015422
+      },
+      {
+        "interface": 9,
+        "net_total": 0.8496214519113572,
+        "net_advection": 0.1965285605762613,
+        "net_diffusion": 0.6530928913350958
+      },
+      {
+        "interface": 10,
+        "net_total": 0.7415872044110106,
+        "net_advection": -0.11082435080471643,
+        "net_diffusion": 0.852411555215727
+      },
+      {
+        "interface": 11,
+        "net_total": 0.6793515211516785,
+        "net_advection": -0.12332930090599031,
+        "net_diffusion": 0.8026808220576689
+      },
+      {
+        "interface": 12,
+        "net_total": 0.5723925353349408,
+        "net_advection": -0.038265523108593734,
+        "net_diffusion": 0.6106580584435346
+      },
+      {
+        "interface": 13,
+        "net_total": 0.24953792607703584,
+        "net_advection": 0.2495379260770228,
+        "net_diffusion": 1.3030044275070087e-14,
+        "net_diffusion_where_carrier_enters": 0.0,
+        "net_diffusion_where_carrier_leaves": 1.3030044275070087e-14,
+        "advected_inward": 0.0
+      }
+    ]
+  },
+  "sensitivity": {
+    "lid-0-8-ferrania-wrf": {
+      "reference_field_sha256": "80cf0421e94f9b56512be686b7485d0d92d3eac5b8b31a076c77491480b8e1be",
+      "field_sha256": "24aef0dc48acca886048aca9baab48fb9a060426ba62324b74e78f2d44bfbc09",
+      "lid_diffusivity_fraction": 0,
+      "release_integral": 0.9999999999999769,
+      "net_tracer_flux_per_patch": {
+        "west": 1.440847858228134e-09,
+        "east": 0.24493366690269336,
+        "south": 0.3405271750973333,
+        "north": 0.22139035304772464,
+        "ground": -2.0908481492138343e-17,
+        "top": 0.19314880351139685
+      },
+      "relative_imbalance": 1.9095836023553134e-14,
+      "negative_cells": 0,
+      "iteration_drift": 0.0,
+      "column_L1_over_reference_inventory": 0.5624936933525869,
+      "inventory_over_reference": 1.5624936933525868,
+      "geography": {
+        "sea": {
+          "reference_share": 0.04058969438353653,
+          "variant_share": 0.2186396951139148,
+          "reference_inventory_s": 868.4949485063037,
+          "variant_inventory_s": 7309.687347952631
+        },
+        "coastal_land": {
+          "reference_share": 0.01873717628131027,
+          "variant_share": 0.03961974125869916,
+          "reference_inventory_s": 400.9180950175028,
+          "variant_inventory_s": 1324.5898520713713
+        },
+        "inland": {
+          "reference_share": 0.9406731293351533,
+          "variant_share": 0.7417405636273862,
+          "reference_inventory_s": 20127.51939700651,
+          "variant_inventory_s": 24798.294795395985
+        }
+      },
+      "receptors": [
+        {
+          "name": "Mazzucca",
+          "cell": [
+            62,
+            59
+          ],
+          "value": 7.0980098391e-08,
+          "low": 2.27046350659e-08,
+          "high": 1.19083154653e-07,
+          "reference_value": 7.060151574478368e-08,
+          "change_over_reference": 0.005362245303413257
+        },
+        {
+          "name": "Bragno",
+          "cell": [
+            64,
+            58
+          ],
+          "value": 1.67372751161e-07,
+          "low": 5.71605071032e-08,
+          "high": 1.95520175279e-07,
+          "reference_value": 1.6693090287844825e-07,
+          "change_over_reference": 0.0026468932650144414
+        },
+        {
+          "name": "Villa Sanguinetti",
+          "cell": [
+            62,
+            61
+          ],
+          "value": 8.65711407965e-08,
+          "low": 5.02750097065e-08,
+          "high": 1.19083154653e-07,
+          "reference_value": 8.615551649882036e-08,
+          "change_over_reference": 0.004824117068410002
+        },
+        {
+          "name": "Savona \u00b7 Istituto Nautico",
+          "cell": [
+            78,
+            51
+          ],
+          "value": 8.85093174549e-10,
+          "low": 8.63960146711e-10,
+          "high": 9.09247357432e-10,
+          "reference_value": 2.4333909887097604e-10,
+          "change_over_reference": 2.637283028726496
+        }
+      ]
+    },
+    "lid-1-8-ferrania-wrf": {
+      "reference_field_sha256": "80cf0421e94f9b56512be686b7485d0d92d3eac5b8b31a076c77491480b8e1be",
+      "field_sha256": "80cf0421e94f9b56512be686b7485d0d92d3eac5b8b31a076c77491480b8e1be",
+      "lid_diffusivity_fraction": 1,
+      "release_integral": 0.9999999999999769,
+      "net_tracer_flux_per_patch": {
+        "west": 6.376039873315434e-10,
+        "east": 0.037545771630601736,
+        "south": 0.006352004231590159,
+        "north": 0.20127589078165106,
+        "ground": -2.0972443602424372e-17,
+        "top": 0.7548263327185534
+      },
+      "relative_imbalance": 2.3314683517128827e-14,
+      "negative_cells": 0,
+      "iteration_drift": 0.0,
+      "column_L1_over_reference_inventory": 0.0,
+      "inventory_over_reference": 1.0,
+      "geography": {
+        "sea": {
+          "reference_share": 0.04058969438353653,
+          "variant_share": 0.04058969438353653,
+          "reference_inventory_s": 868.4949485063037,
+          "variant_inventory_s": 868.4949485063037
+        },
+        "coastal_land": {
+          "reference_share": 0.01873717628131027,
+          "variant_share": 0.01873717628131027,
+          "reference_inventory_s": 400.9180950175028,
+          "variant_inventory_s": 400.9180950175028
+        },
+        "inland": {
+          "reference_share": 0.9406731293351533,
+          "variant_share": 0.9406731293351533,
+          "reference_inventory_s": 20127.51939700651,
+          "variant_inventory_s": 20127.51939700651
+        }
+      },
+      "receptors": [
+        {
+          "name": "Mazzucca",
+          "cell": [
+            62,
+            59
+          ],
+          "value": 7.06015144962e-08,
+          "low": 2.23856824191e-08,
+          "high": 1.18644358735e-07,
+          "reference_value": 7.060151574478368e-08,
+          "change_over_reference": -1.768494164559731e-08
+        },
+        {
+          "name": "Bragno",
+          "cell": [
+            64,
+            58
+          ],
+          "value": 1.66930908021e-07,
+          "low": 5.67863500063e-08,
+          "high": 1.95035598422e-07,
+          "reference_value": 1.6693090287844825e-07,
+          "change_over_reference": 3.080646936521733e-08
+        },
+        {
+          "name": "Villa Sanguinetti",
+          "cell": [
+            62,
+            61
+          ],
+          "value": 8.61555139848e-08,
+          "low": 4.99168596633e-08,
+          "high": 1.18644358735e-07,
+          "reference_value": 8.615551649882036e-08,
+          "change_over_reference": -2.918002775996248e-08
+        },
+        {
+          "name": "Savona \u00b7 Istituto Nautico",
+          "cell": [
+            78,
+            51
+          ],
+          "value": 2.43339112535e-10,
+          "low": 2.29236167637e-10,
+          "high": 2.60534158377e-10,
+          "reference_value": 2.4333909887097604e-10,
+          "change_over_reference": 5.615219268751031e-08
+        }
+      ]
+    },
+    "lid-0-8-cengio-wrf": {
+      "reference_field_sha256": "85a59756297229fe6a6203e28865e2740e00acacc77585330f2566609e34d1e2",
+      "field_sha256": "cc47f05dd1f63e014982564643128ada76f07862537a251420090c6763cab6cf",
+      "lid_diffusivity_fraction": 0,
+      "release_integral": 1.0000000000000768,
+      "net_tracer_flux_per_patch": {
+        "west": 1.536470515686768e-08,
+        "east": 0.1791759914695551,
+        "south": 0.39539571260045425,
+        "north": 0.17589035448834361,
+        "ground": -7.243280943338425e-18,
+        "top": 0.24953792607703584
+      },
+      "relative_imbalance": 1.7097434579226098e-14,
+      "negative_cells": 0,
+      "iteration_drift": 1.838473221945009e-14,
+      "column_L1_over_reference_inventory": 0.5711933436015024,
+      "inventory_over_reference": 1.5711933436015024,
+      "geography": {
+        "sea": {
+          "reference_share": 0.02838580216970802,
+          "variant_share": 0.18221604664273966,
+          "reference_inventory_s": 688.3890552079231,
+          "variant_inventory_s": 6943.029901113258
+        },
+        "coastal_land": {
+          "reference_share": 0.013536682339956137,
+          "variant_share": 0.03761815053853885,
+          "reference_inventory_s": 328.28045199992437,
+          "variant_inventory_s": 1433.3750996460983
+        },
+        "inland": {
+          "reference_share": 0.9580775154903359,
+          "variant_share": 0.7801658028187215,
+          "reference_inventory_s": 23234.505467249604,
+          "variant_inventory_s": 29726.87969362352
+        }
+      },
+      "receptors": [
+        {
+          "name": "Mazzucca",
+          "cell": [
+            62,
+            59
+          ],
+          "value": 1.34169375746e-09,
+          "low": 1.287283933e-09,
+          "high": 1.39773226817e-09,
+          "reference_value": 5.526261670496524e-10,
+          "change_over_reference": 1.4278505750514912
+        },
+        {
+          "name": "Bragno",
+          "cell": [
+            64,
+            58
+          ],
+          "value": 1.26076460885e-09,
+          "low": 1.21463276344e-09,
+          "high": 1.31297195965e-09,
+          "reference_value": 4.753621385411577e-10,
+          "change_over_reference": 1.6522192379880516
+        },
+        {
+          "name": "Villa Sanguinetti",
+          "cell": [
+            62,
+            61
+          ],
+          "value": 1.39012677909e-09,
+          "low": 1.33608004135e-09,
+          "high": 1.45331587305e-09,
+          "reference_value": 5.900457900054334e-10,
+          "change_over_reference": 1.3559642363979902
+        },
+        {
+          "name": "Savona \u00b7 Istituto Nautico",
+          "cell": [
+            78,
+            51
+          ],
+          "value": 8.12684314254e-10,
+          "low": 7.84935675196e-10,
+          "high": 8.43260140807e-10,
+          "reference_value": 1.81234652285589e-10,
+          "change_over_reference": 3.4841552319331
+        }
+      ]
+    }
+  }
+}

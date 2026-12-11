@@ -49,6 +49,21 @@ The four [station checks](data/) sample the horizontal wind in the lowest native
 
 On 5 December the regional RANS roughly reproduces the speed at Dego but misses the bearing by 128°, nearly the same directional error as the smaller terrain calculation. On 8 December the regional RANS has the smaller bearing error at Dego and WRF has the smaller bearing error at Savona. At 1,300 iterations the RANS peak initial pressure residuals were 0.00431 and 0.00276; the unweighted RMS cell velocity changes over the final 100 iterations were 0.000025 and 0.000106 m/s. The pressure stopping target remained unmet. Conservation checks establish numerical balance for the paired tracer experiments. Forecast skill and pollution impacts at individual receptors still require independent evaluation. [Computed station checks](data/8-rans-stations.json) · [Four-day WRF verification](WRF/data/station-scores.json)
 
+## Sensitivity to exchange through the 4 km lid
+
+The 8 December result depends strongly on how the steady transport calculation exchanges tracer with air above its lid. To isolate the effect, the [native solver](../December_Valley/solver/valleyTransport.C) sets the diffusive face coefficient to zero only on the top boundary. Upwind advection stays open, incoming air carries zero tracer, and the original wind, eddy viscosity, source, mesh and lateral conditions are retained. The control with the same face formulation and full lid diffusivity reproduces the original Ferrania columns exactly. Both zero-diffusion solves conserve the normalised source to within 2 × 10⁻¹⁴. [Boundary sensitivity and profiles](data/lid-check.json)
+
+| 8 December | Original top flux, advection + diffusion | Top flux with zero lid diffusion | Change in total inventory | Sea share, original → variant |
+| --- | ---: | ---: | ---: | ---: |
+| Ferrania | 8.29% + 67.19% | 19.31% | +56.25% | 4.06% → 21.86% |
+| Cengio | 10.00% + 72.35% | 24.95% | +57.12% | 2.84% → 18.22% |
+
+Percentages of top flux use the unit source rate as denominator. Sea shares use each run’s own in-domain inventory. The original lid loses tracer by diffusion on faces where the wind actually enters: the prescribed concentration is zero there, and diffusion carries tracer out across that gradient. On 5 December, the total lid loss is 0.48% from Ferrania and 1.15% from Cengio. The 8 December diffusivity is larger: in the highest layer the domain-wide median RANS eddy viscosity rises from 73.5 to 336.4 m²/s between the two hours. Both the vertical distribution and the boundaries differ in their effects across the episodes. Interior layer fluxes are signed upward through the terrain-following faces, so they also reflect terrain slope. The [full profiles](data/lid-check.json) give the native advection and diffusion contribution across every layer interface and the lid.
+
+At the three Cairo station cells, suppressing lid diffusion increases the Ferrania coefficients by 0.26–0.54%. For Cengio the baseline coefficients are much smaller (4.75–5.90 × 10⁻¹⁰ s/m³), and rise to 1.26–1.39 × 10⁻⁹ s/m³. The numerical experiment diagnoses sensitivity to the upper boundary. Neither closure has an independent measurement of the actual tracer exchange across that altitude.
+
+The [source NetCDF headers](data/native-w-attributes.json) identify W as the vertically staggered z component in m/s. A second interpolation starts directly from its geopotential face heights and original vertical velocities at the surrounding WRF vertices. All top-cell centres and the physical lid are bracketed by the native heights. RMS discrepancies between the direct and staged interpolations at the highest CFD centres are 0.00325 and 0.00319 m/s. The actual boundary uses zero normal gradient of the input wind, so its initial normal velocity comes from centres between 3,464 and 3,844 m above sea level. The continuity projection subsequently alters the velocity corresponding to the top face flux by 0.055 and 0.187 m/s RMS. The lid is therefore a numerical boundary with model-dependent exchange. [WRF variable definitions](https://www2.mmm.ucar.edu/wrf/site/users_guide/output_variables.html)
+
 ## Reproduction
 
 Use an OpenCFD v2512 shell and the [pinned Python dependencies](../../scripts/requirements.txt). Obtain the two WRF NPZ extracts using the [provider and extraction record](WRF/). Start a Bash shell in this directory. The working directory must be new. A single shared native mesh services every case.
@@ -71,6 +86,12 @@ To reproduce the diffusion sensitivity after the native replay, run:
 
 ```bash
 python3 scripts/diffusion_sensitivity.py "$project" /path/to/new-work /path/to/output/diffusion-sensitivity.json --solve
+```
+
+In the same native working directory, reproduce the two 8 December zero-diffusion runs, the Ferrania unit-coefficient control, and the vertical wind and flux audit:
+
+```bash
+python3 scripts/lid_check.py "$project" /path/to/new-work /path/to/output /path/to/output/lid-check.json --solve
 ```
 
 To regenerate the reader fields and the Italian and English figures, run from this directory. The reader writes its display encoding and shoreline audit to the numerical output directory. The figures use Matplotlib, and the shoreline reader uses Pillow and SciPy.

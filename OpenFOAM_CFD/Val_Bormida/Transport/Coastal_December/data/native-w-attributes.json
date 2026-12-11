@@ -1,0 +1,38 @@
+{
+  "5": {
+    "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0800.nc",
+    "etag": "\"6b126e2c-b2805f3\"",
+    "bytes": 187172339,
+    "sha256_original": "b1c1d78c078225c3d29f5c12c14cff6602a8b703d2521d380294bf736335190a",
+    "W": {
+      "description": "z-wind component",
+      "units": "m s-1",
+      "stagger": "Z",
+      "coordinates": "XLONG XLAT XTIME"
+    },
+    "dimensions": [
+      1,
+      56,
+      335,
+      360
+    ]
+  },
+  "8": {
+    "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1100.nc",
+    "etag": "\"6b1662b4-ba437f1\"",
+    "bytes": 195311601,
+    "sha256_original": "18f3e5a01c2cbe870bc2f221e033fa00dd702220ebdaab445acb94205b84f0bb",
+    "W": {
+      "description": "z-wind component",
+      "units": "m s-1",
+      "stagger": "Z",
+      "coordinates": "XLONG XLAT XTIME"
+    },
+    "dimensions": [
+      1,
+      56,
+      335,
+      360
+    ]
+  }
+}

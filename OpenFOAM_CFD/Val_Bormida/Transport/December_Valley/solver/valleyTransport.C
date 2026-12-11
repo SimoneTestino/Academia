@@ -33,6 +33,16 @@ int main(int argc, char *argv[])
         FatalErrorInFunction << "Unexpected flux dimensions " << phi.dimensions() << exit(FatalError);
     }
     const volScalarField DT("DT",diffusivity);
+    const bool scaleLidDiffusion=props.found("lidDiffusivityFraction");
+    surfaceScalarField faceDT("faceDT",fvc::interpolate(DT));
+    if (scaleLidDiffusion)
+    {
+        const label lid=mesh.boundaryMesh().findPatchID("top");
+        if (lid < 0) FatalErrorInFunction << "Open lid patch top is required" << exit(FatalError);
+        const scalar fraction=props.get<scalar>("lidDiffusivityFraction");
+        if (fraction < 0 || fraction > 1) FatalErrorInFunction << "Invalid lid diffusivity fraction " << fraction << exit(FatalError);
+        faceDT.boundaryFieldRef()[lid] *= fraction;
+    }
     mesh.setFluxRequired(T.name());
     while (simple.loop())
     {
@@ -41,7 +51,7 @@ int main(int argc, char *argv[])
         {
             fvScalarMatrix transport
             (
-                fvm::div(phi,T) - fvm::laplacian(DT,T) == source
+                fvm::div(phi,T) - (scaleLidDiffusion ? fvm::laplacian(faceDT,T) : fvm::laplacian(DT,T)) == source
             );
             transport.solve();
             if (simple.finalNonOrthogonalIter() && runTime.writeTime())
