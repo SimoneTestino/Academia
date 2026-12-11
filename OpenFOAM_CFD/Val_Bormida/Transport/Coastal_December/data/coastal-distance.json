@@ -1,0 +1,70 @@
+{
+  "definition": "Straight-line distance from the reference stack to the 1 km cell centre. Quantiles are weighted by vertically integrated tracer times the land area within 5 km of the sea. They describe the coastal airborne inventory inside the domain. Conditional distances are omitted below a 0.1% domain share.",
+  "marine_mask_sha256": "57f7a8b00e2eee7636dc99f20f20b7eedd4554c9d1c756aec6600ced4247fd44",
+  "cases": {
+    "5-ferrania-rans": {
+      "coastal_land_fraction": 0.10021091410009493,
+      "coastal_distance_km_p10_p50_p90": [
+        9.403581883397065,
+        12.568162325405874,
+        16.17204879530575
+      ],
+      "field_sha256": "0c50afe7703ad683c1e812a1bf0bb107b243d676534063bece985f8338182f38"
+    },
+    "5-ferrania-wrf": {
+      "coastal_land_fraction": 0.12882124492394745,
+      "coastal_distance_km_p10_p50_p90": [
+        10.343068028286025,
+        16.35374422686589,
+        35.9405518076412
+      ],
+      "field_sha256": "90601f9a651d05d1a58bef63d218576a5319aa0f50ae6e1e85454e234577d9fa"
+    },
+    "5-cengio-rans": {
+      "coastal_land_fraction": 0.08421435308677734,
+      "coastal_distance_km_p10_p50_p90": [
+        20.23094932672976,
+        23.197884529859742,
+        26.438464075295755
+      ],
+      "field_sha256": "633812d56af60f5d43bb1a0084cee80a5cbb798a56e6195538f75a28bb1ed324"
+    },
+    "5-cengio-wrf": {
+      "coastal_land_fraction": 0.15348053961401223,
+      "coastal_distance_km_p10_p50_p90": [
+        22.354423335454364,
+        30.11049914333373,
+        51.641525990821506
+      ],
+      "field_sha256": "47393d0a079630e0545b7604927ce34a323e9cc9408cfc94592732cd79bdd559"
+    },
+    "8-ferrania-rans": {
+      "coastal_land_fraction": 2.013293758763451e-22,
+      "coastal_distance_km_p10_p50_p90": null,
+      "field_sha256": "b290f8dd0240d32c68a7fed0bf1e1395b4ef662d995b935347d31f80bb1fae96"
+    },
+    "8-ferrania-wrf": {
+      "coastal_land_fraction": 0.01873717628131027,
+      "coastal_distance_km_p10_p50_p90": [
+        10.73069998824644,
+        16.70245192292883,
+        33.054118506439444
+      ],
+      "field_sha256": "80cf0421e94f9b56512be686b7485d0d92d3eac5b8b31a076c77491480b8e1be"
+    },
+    "8-cengio-rans": {
+      "coastal_land_fraction": 4.293663055856409e-40,
+      "coastal_distance_km_p10_p50_p90": null,
+      "field_sha256": "f597e9f5947ac0d6091092ec1d07e21dd57fa048db50b68b2af5ae21ee5f920a"
+    },
+    "8-cengio-wrf": {
+      "coastal_land_fraction": 0.013536682339956137,
+      "coastal_distance_km_p10_p50_p90": [
+        20.260806515553792,
+        24.9837286380697,
+        38.13575622248362
+      ],
+      "field_sha256": "85a59756297229fe6a6203e28865e2740e00acacc77585330f2566609e34d1e2"
+    }
+  }
+}
