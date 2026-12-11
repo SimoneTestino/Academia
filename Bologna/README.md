@@ -22,3 +22,5 @@ The public reading guide includes a worked trace and a map of the literature. [P
 ## Forcing with Urelements
 
 I may also return to a question about names and witnesses. If the required witness differs on the two branches of a finite forcing order, how can a single name chosen in advance represent it? The existing project contains the worked example, a presentation and an Isabelle/HOL teaching companion. [Forcing with Urelements](../Forcing_with_Urelements/)
+
+[Authorship and reuse](../RIGHTS.md) · Simone Testino
