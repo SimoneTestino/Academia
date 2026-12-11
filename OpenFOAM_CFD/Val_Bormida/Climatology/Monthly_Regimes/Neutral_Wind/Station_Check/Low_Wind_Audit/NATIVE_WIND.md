@@ -67,3 +67,5 @@ done
 "$WIND_PYTHON" scripts/december_native.py score ../../../../../scripts \
   december-native-selection.json "$EXPERIMENT_RUNS" "$DECEMBER_CACHE/ME00338.csv" december-native-replay.json
 ```
+
+[Geodetic, station and AROME checks on both December directions](DECEMBER_DIRECTION.md) trace the 130° error at Dego to a large observed difference between sites.
