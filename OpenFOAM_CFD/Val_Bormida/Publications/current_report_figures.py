@@ -40,7 +40,7 @@ def thermal_plate(data):
     for tick in [-120,-80,-40,0,40]:
         output.append(rf'\node[below] at ({tick},-2) {{{tick}}};')
     for left,right,_,_,roof in geometry['halls_m']:
-        output.append(rf'\path[fill=EEInk!18,draw=EEInk!65,line width=.4pt] ({left},0) rectangle ({right},{roof});')
+        output.append(rf'\path[fill=EEInk!3!BormidaReaderPaper,draw=EEInk!32,line width=.35pt] ({left},0) rectangle ({right},{roof});')
     radius=geometry['radius_m']
     output.append(rf'\path[fill=EEInk!62] ({-radius:.2f},0) rectangle ({radius:.2f},{geometry["height_m"]});')
     for shell,colour in zip(field['shells'],['orange!38!yellow!50!white','orange!65!brown','red!42!brown']):

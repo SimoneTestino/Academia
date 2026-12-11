@@ -82,6 +82,8 @@ Two [perspectives on the Ferrania plume](Ferrania_Crosswind_Figure/) show the th
 
 The bilingual report uses two vector figures. The wind figure pairs observed and reconstructed speed at Dego on the 49 December hours with supported inflow. Symbols show daily means and the labels report the matched hourly counts. The thermal figure projects the connected isothermal surfaces of the fine industrial OpenFOAM field onto the vertical plane parallel to the ambient wind. Both axes have the same physical scale.
 
+The report's LaTeX style defines the page colour with `\definecolor{BormidaReaderPaper}{HTML}{FFF8E7}` and supplies `EEInk` for linework. The two industrial halls use a 0.35 pt `EEInk!32` outline and a fill of 3% ink mixed into the page colour (`EEInk!3!BormidaReaderPaper`). The stack uses `EEInk!62`. The three warm colours match the 16, 30 and 70 °C isotherms in the legend. In the wind plate the dark circle denotes the observation and the blue-ink diamond denotes the reconstruction.
+
 To regenerate the two TikZ files with Python, NumPy and Shapely 2, run the following from this directory. The report supplies the typography and language macros.
 
 ```sh
