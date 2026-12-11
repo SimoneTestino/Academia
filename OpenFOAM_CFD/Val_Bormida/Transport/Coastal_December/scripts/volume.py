@@ -50,22 +50,41 @@ def export_volume(results, key, destination):
             1,
         ],
     ]
+    destination.mkdir(parents=True, exist_ok=True)
+    source_sha = qa["snapshots"][-1]["field_sha256"]
+    file = destination / (key + "-" + source_sha[:12] + ".vdb")
+    channels = {
+        "C_over_Q_s_m3": result,
+        "density": np.minimum(0.30 * np.sqrt(np.maximum(result, 0) / 1e-7), 2),
+    }
+
+    def verify(path):
+        test = np.zeros_like(result)
+        for name, value in channels.items():
+            obj = vdb.read(str(path), name)
+            test.fill(0)
+            obj.copyToArray(test)
+            if (
+                not np.array_equal(test, value)
+                or obj["source_sha256"] != source_sha
+                or not np.allclose(obj.transform.indexToWorld((0, 0, 0)), affine[3][:3])
+            ):
+                raise ValueError(f"{path.name}: OpenVDB readback failed for {name}")
+
+    if file.exists():
+        verify(file)
+        return file, qa, error
     grids = []
-    for name, value in [
-        ("C_over_Q_s_m3", result),
-        ("density", np.minimum(0.30 * np.sqrt(np.maximum(result, 0) / 1e-7), 2)),
-    ]:
+    for name, value in channels.items():
         grid = vdb.FloatGrid()
         grid.name = name
         grid.gridClass = vdb.GridClass.FOG_VOLUME
         grid.transform = vdb.createLinearTransform(affine)
+        grid["source_sha256"] = source_sha
         grid.copyFromArray(np.ascontiguousarray(value))
         grids.append(grid)
-    destination.mkdir(parents=True, exist_ok=True)
-    file = destination / (key + ".vdb")
-    vdb.write(str(file), grids=grids)
-    test = np.zeros_like(result)
-    vdb.read(str(file), "C_over_Q_s_m3").copyToArray(test)
-    if not np.array_equal(test, result):
-        raise ValueError("Physical OpenVDB readback failed")
+    candidate = file.with_suffix(".writing.vdb")
+    vdb.write(str(candidate), grids=grids)
+    verify(candidate)
+    candidate.replace(file)
     return file, qa, error
