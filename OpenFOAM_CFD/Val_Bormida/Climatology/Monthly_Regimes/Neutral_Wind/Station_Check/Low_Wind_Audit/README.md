@@ -181,3 +181,5 @@ python3 scripts/verify.py
 Use `shasum -a 256 -c data/SHA256SUMS` to compare with the exact distributed JSON and PNG bytes; render hashes may depend on Matplotlib, fonts and FreeType. `scripts/verify.py` checks the scientific accounting without requiring matching image bytes.
 
 The [Ferrere browser response](data/ferrere-chart.json) records the station page, exact dated chart query, HTTP status and returned array. To repeat that check in the browser, open device 230, select the 30-day chart and inspect the request for the November 4–December 4 range. A different displayed period is a different observation. Feed this small record to `scripts/ferrere.py --chart` if it differs from the frozen one. Exact offline replay of Ferrere minute/daily counts requires the Cumulus responses with the digests in [the saved results](data/ferrere.json); the provider can replace the source. Their raw time series are not redistributed. The same source-revision caveat applies to the live VELV station inventory.
+
+[Wind transfer across Dego and Bergalli in 2024](CHANNELING.md) compares terrain channeling, neutral OpenFOAM response and the other valley station on common hours.
