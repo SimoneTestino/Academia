@@ -41,6 +41,10 @@ Four compressed native OpenFOAM fields suffice to reproduce the three profiles: 
 
 After running the [Bolzano replay and site-sensitivity analysis](../Observations/Bolzano_Replay/), run `python validation_figures.py /path/to/processed_data/results.json /path/to/figures`. This reconstructs the two transparent figures in the Italian and English handbook using six aggregate coefficients and the same Latin Modern fonts as the report.
 
+## Handbook wind evaluation
+
+The [wind-audit renderer](../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/#reproduce-the-handbook-figures-and-tables) reproduces the observed calm frequencies, the five Bergalli pairs and the two CFD performance tables from published JSON in English or Italian. It also checks the generated components against a saved HTML edition.
+
 ## Reproduce the interactive case catalogue
 
 From this directory, the Python standard library is sufficient to recreate the numerical catalogue used on the air-quality page. The 36 source-free wind cases include the time of the observation at the pass, the wind speed measured and modelled at Dego, and the digest of the original velocity field. Each of the three near-field runs supplies a temperature and vertical velocity profile at four heights. The two calculations have different domains and boundary conditions.

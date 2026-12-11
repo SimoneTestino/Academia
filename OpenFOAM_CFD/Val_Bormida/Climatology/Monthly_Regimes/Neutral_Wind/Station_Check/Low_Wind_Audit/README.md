@@ -6,6 +6,19 @@ This audit asks whether the sharp reduction in reported low winds is visible in 
 
 [Figura in italiano](assets/dego-wind-record-it.png) · [Station checks and earlier model validation](../README.md) · [Project map](../../../../../.system/ai/CICERONE.md)
 
+### Reproduce the handbook figures and tables
+
+From this directory, Python 3 can render the four components in either language using the local data, without additional packages or a network connection. The HTML embeds the plots, styles and KaTeX font.
+
+```sh
+python3 scripts/render_wind_figures.py --lang en --output /tmp/wind-evaluation-en.html
+python3 scripts/render_wind_figures.py --lang it --output /tmp/wind-evaluation-it.html
+```
+
+The monthly frequencies use [paired station coverage](data/neighbors.json) and the [Dego audit](data/raw-audit.json). Months below 75% coverage are left as gaps. The same Dego audit supplies the distribution of low-speed readings. The other figure aligns [five Bergalli end-of-hour observations with the native CFD fields](data/bergalli-native-fields.json). The tables read the [neutral field scores](data/wind-skill.json) and the [four directly solved December fields](data/december-native-comparison.json).
+
+To verify the four full bilingual components against a saved HTML edition of the handbook, run `python3 scripts/render_wind_figures.py --check-handbook /path/to/handbook.html`. The command checks each component byte for byte and prints its SHA-256 digest. The [chart geometry and table calculations](scripts/wind_quality_figures.py) are shared with the handbook producer.
+
 [Direct OpenFOAM tests of terrain smoothing and station forcing](NATIVE_WIND.md) give the native fields, paired errors, calm counts and solver diagnostics.
 
 ## Observational change

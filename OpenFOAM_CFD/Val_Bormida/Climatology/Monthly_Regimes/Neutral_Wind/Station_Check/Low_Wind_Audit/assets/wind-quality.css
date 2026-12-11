@@ -1,0 +1,44 @@
+html {--ink:#2d1e17;--accent:#753f1b;--line:#eadcaf;--muted:#66594e;--serif:"Times New Roman",Times,serif;background:#fff8e7;color:var(--ink);font:1rem/1.5 var(--serif)}
+body {max-width:48rem;margin:2rem auto;padding:0 1rem}
+section {margin:2rem 0}
+.wind-audit-plots, .wind-qa-figure {container-type:inline-size; color:var(--ink)}
+.wind-audit-plots[hidden], .wind-audit-plots [hidden] {display:none!important}
+.wind-audit-plots strong, .wind-qa-figure strong {font:600 1rem/1.35 var(--serif)}
+.plot-heading, .plot-legend {display:flex; align-items:baseline; flex-wrap:wrap; gap:.3rem 1.1rem}
+.plot-heading {justify-content:space-between; margin-block:1.15rem .8rem}
+.plot-date-key, .plot-legend, .plot-axis {font:normal .85rem/1.4 KaTeX_Main,var(--serif); color:var(--muted)}
+.plot-date-key::before {content:""; display:inline-block; width:1.5rem; border-top:1px dashed currentColor; margin-right:.4rem; vertical-align:middle}
+.wind-facets {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.1rem 1.5rem}
+.wind-facet {min-width:0}
+.wind-audit-plots svg {display:block; width:100%; overflow:visible; height:auto; background:transparent; color:var(--ink)}
+.wind-facet strong {display:block; margin-bottom:.2em}
+.plot-rule {fill:none; stroke:var(--line); stroke-width:1; vector-effect:non-scaling-stroke}
+.plot-tick {font:normal 14px KaTeX_Main,Georgia,serif; fill:var(--ink)}
+.plot-series {fill:none; stroke:var(--accent); stroke-width:1.6; vector-effect:non-scaling-stroke}
+.plot-sample {fill:var(--accent)}
+.plot-marker {stroke:var(--muted); stroke-dasharray:3 3; fill:none; vector-effect:non-scaling-stroke}
+.wind-distribution {max-width:31rem; margin:1.3rem auto .5rem}
+.wind-distribution .plot-axis {text-align:center}
+.plot-legend {margin:.3rem 0 .45rem; color:var(--ink)}
+.plot-legend i {display:inline-block; margin-right:.4rem; width:.72em; height:.72em; vertical-align:baseline}
+.plot-legend .earlier {background:var(--accent)}
+.plot-legend .later {background:#365b72}
+.plot-bar.earlier {fill:var(--accent)}
+.plot-bar.later {fill:#365b72}
+@container (max-width:530px){.wind-facets{grid-template-columns:1fr}.wind-audit-plots .wind-facet{max-width:27rem}}
+.wind-qa-results {margin:1.15rem 0 1.3rem; width:100%; border-collapse:collapse; font:normal 1rem/1.35 KaTeX_Main,var(--serif); font-variant-numeric:tabular-nums}
+.wind-qa-results caption {text-align:left; font:600 1.08rem/1.35 var(--serif); color:var(--ink); margin-bottom:.5rem}
+.wind-qa-results th, .wind-qa-results td {text-align:right; color:var(--ink); vertical-align:baseline; border:0; border-bottom:1px solid var(--line); background:transparent; padding:.45rem .25rem; overflow-wrap:normal}
+.wind-qa-results th:first-child {text-align:left; padding-left:0; font-family:var(--serif)}
+.wind-qa-results th:last-child, .wind-qa-results td:last-child {padding-right:0}
+.wind-qa-results thead th {font-weight:600; border-bottom-color:var(--muted)}
+.wind-qa-results tbody th {font-weight:400}
+@media (max-width:480px){.wind-qa-results{font-size:.92rem}.wind-qa-results th,.wind-qa-results td{padding:.44rem .16rem}}
+.wind-station-pairs {max-width:29rem; margin:.9rem auto .5rem}
+.wind-station-pairs svg {display:block; width:100%; height:auto; background:transparent}
+.wind-station-pairs .plot-axis {text-align:center}
+.plot-pair {stroke:var(--muted); stroke-width:1.6; vector-effect:non-scaling-stroke}
+.plot-dot {fill:var(--ink)}
+.plot-diamond {fill:#365b72}
+.plot-legend .pair-observed {background:var(--ink);border-radius:50%}
+.plot-legend .pair-model {background:#365b72;transform:rotate(45deg);width:.63em;height:.63em;margin-left:.1em}
