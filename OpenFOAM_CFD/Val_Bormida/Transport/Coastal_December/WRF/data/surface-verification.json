@@ -1,0 +1,3541 @@
+{
+  "start_utc": "2026-12-05T00:00:00Z",
+  "end_exclusive_utc": "2026-12-09T00:00:00Z",
+  "calm_below_m_s": 0.5,
+  "surface_only": true,
+  "station_invariance_test": true,
+  "excluded": {},
+  "stations": {
+    "ME00026": {
+      "name": "Ranzo",
+      "network": "OMIRL",
+      "latitude": 44.06542,
+      "longitude": 8.00433,
+      "elevation_m": 343,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 297.7983883951914,
+      "wrf_ground_m": 548.4773203851,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00027": 210.15238950944706,
+        "ME00055": 282.652288659676,
+        "ME00270": 229.21334279003582,
+        "ME00310": 498.25510398741704,
+        "ME00334": 558.408631343227,
+        "ME00349": 528.3477095706278
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 3.9570554493845194,
+        "observed_m_s": 2.3145833333333337,
+        "bias_m_s": 1.6424721160511861,
+        "mae_m_s": 2.429037841635512,
+        "nmae": 1.0494492925157926,
+        "rmse_m_s": 3.3624692548153767,
+        "over_hours": 60,
+        "direction_hours": 82,
+        "direction_mae_deg": 66.78775289271479,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 4,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 3.4391266269228673
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 4.1572995360363105
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.1307871510784155
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9889380525044542
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 3.9560603896068156,
+        "observed_m_s": 2.3145833333333337,
+        "bias_m_s": 1.6414770562734822,
+        "mae_m_s": 2.4218753186589193,
+        "nmae": 1.0463547731379668,
+        "rmse_m_s": 3.353438715612217,
+        "over_hours": 60,
+        "direction_hours": 82,
+        "direction_mae_deg": 66.77118114196553,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 3,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 3.4268056277740917
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 4.1464489176922115
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.130906639009992
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9833400901593814
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 2.660798117557072,
+        "observed_m_s": 2.3145833333333337,
+        "bias_m_s": 0.3462147842237384,
+        "mae_m_s": 1.5068384639261894,
+        "nmae": 0.6510193183479485,
+        "rmse_m_s": 1.8896868220621306,
+        "over_hours": 45,
+        "direction_hours": 82,
+        "direction_mae_deg": 62.58573776226854,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 5,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.077955550901557
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.072652191414042
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.9180586256229825
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9586874877661756
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 2.8833646783590177,
+        "observed_m_s": 2.3145833333333337,
+        "bias_m_s": 0.5687813450256843,
+        "mae_m_s": 1.6828941917090419,
+        "nmae": 0.7270829991182178,
+        "rmse_m_s": 2.193234840701946,
+        "over_hours": 45,
+        "direction_hours": 82,
+        "direction_mae_deg": 60.82797592614058,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 6,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.362569420627422
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.446343406920177
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.9614682349345826
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9611957043539866
+          }
+        ]
+      }
+    },
+    "ME00027": {
+      "name": "Pornassio",
+      "network": "OMIRL",
+      "latitude": 44.06393,
+      "longitude": 7.86644,
+      "elevation_m": 475,
+      "anemometer_height_m": null,
+      "fold": "group4",
+      "mesh_ground_m": 554.4657762943164,
+      "wrf_ground_m": 947.2231857826885,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00026": 210.15238950944706,
+        "ME00041": 526.4634956908765,
+        "ME00055": 329.2517325978829,
+        "ME00199": 629.4930648136544,
+        "ME00205": 501.01263200388485,
+        "ME00270": 302.73643773952904,
+        "ME00305": 384.49270138154816,
+        "ME00309": 513.5787597398248,
+        "ME00331": 536.5913381842643,
+        "ME00334": 674.934082991291
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 2.3962861075762967,
+        "observed_m_s": 0.8604166666666666,
+        "bias_m_s": 1.5358694409096298,
+        "mae_m_s": 1.606387247515541,
+        "nmae": 1.8669876000180623,
+        "rmse_m_s": 2.698844431202698,
+        "over_hours": 74,
+        "direction_hours": 72,
+        "direction_mae_deg": 74.43495570358446,
+        "observed_calms": 1,
+        "calm_hits": 1,
+        "false_calms": 8,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.1927658036592454
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 3.0401005950069866
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.7616153537058508
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.43106723769008104
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 2.393248105038422,
+        "observed_m_s": 0.8604166666666666,
+        "bias_m_s": 1.5328314383717547,
+        "mae_m_s": 1.6010968835256258,
+        "nmae": 1.8608389929595652,
+        "rmse_m_s": 2.6910525615433563,
+        "over_hours": 74,
+        "direction_hours": 72,
+        "direction_mae_deg": 74.44883665647765,
+        "observed_calms": 1,
+        "calm_hits": 1,
+        "false_calms": 7,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.188094204183877
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 3.0307847700704493
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.7603960090414622
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.42511255080671523
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 2.204658434015778,
+        "observed_m_s": 0.8604166666666666,
+        "bias_m_s": 1.3442417673491116,
+        "mae_m_s": 1.3972531449265364,
+        "nmae": 1.6239261732802361,
+        "rmse_m_s": 2.099715692801589,
+        "over_hours": 81,
+        "direction_hours": 72,
+        "direction_mae_deg": 79.39890396829007,
+        "observed_calms": 1,
+        "calm_hits": 1,
+        "false_calms": 8,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.8153918728532101
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.559173512073586
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.7182286902873808
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.49621850449196886
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 2.391721880559789,
+        "observed_m_s": 0.8604166666666666,
+        "bias_m_s": 1.5313052138931227,
+        "mae_m_s": 1.5995668639537024,
+        "nmae": 1.85906076198009,
+        "rmse_m_s": 2.686566606969812,
+        "over_hours": 74,
+        "direction_hours": 72,
+        "direction_mae_deg": 74.49878581235598,
+        "observed_calms": 1,
+        "calm_hits": 1,
+        "false_calms": 8,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.184078247843823
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 3.0283025286282097
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.7595533834525278
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.4263332958902489
+          }
+        ]
+      }
+    },
+    "ME00041": {
+      "name": "Genova - Castellaccio",
+      "network": "OMIRL",
+      "latitude": 44.42797,
+      "longitude": 8.93433,
+      "elevation_m": 360,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 191.27199938378308,
+      "wrf_ground_m": 133.4587800287104,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00027": 526.4634956908765
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 4.751940328619667,
+        "observed_m_s": 3.1520833333333336,
+        "bias_m_s": 1.599856995286333,
+        "mae_m_s": 1.6289230803361558,
+        "nmae": 0.5167766547001684,
+        "rmse_m_s": 2.0529009310504227,
+        "over_hours": 89,
+        "direction_hours": 96,
+        "direction_mae_deg": 44.89295812683729,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.1673940269269827
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.8452599570274872
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.9030998351281774
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.5999385022619754
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 4.754950613264217,
+        "observed_m_s": 3.1520833333333336,
+        "bias_m_s": 1.6028672799308843,
+        "mae_m_s": 1.630249310115384,
+        "nmae": 0.5171974017550458,
+        "rmse_m_s": 2.049769710077248,
+        "over_hours": 89,
+        "direction_hours": 96,
+        "direction_mae_deg": 44.61821237032799,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.165494336172863
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.837000796965226
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.9010258366122663
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.6174762707111808
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 3.629140224815061,
+        "observed_m_s": 3.1520833333333336,
+        "bias_m_s": 0.4770568914817274,
+        "mae_m_s": 0.9061205417783231,
+        "nmae": 0.287467191046659,
+        "rmse_m_s": 1.1583726861560666,
+        "over_hours": 66,
+        "direction_hours": 96,
+        "direction_mae_deg": 40.2096105518749,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.0734527078452443
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.0389757261131487
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.9614493579278344
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.5506043752270654
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 3.629140224815061,
+        "observed_m_s": 3.1520833333333336,
+        "bias_m_s": 0.4770568914817274,
+        "mae_m_s": 0.9061205417783231,
+        "nmae": 0.287467191046659,
+        "rmse_m_s": 1.1583726861560666,
+        "over_hours": 66,
+        "direction_hours": 96,
+        "direction_mae_deg": 40.2096105518749,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.0734527078452443
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.0389757261131487
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.9614493579278344
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.5506043752270654
+          }
+        ]
+      }
+    },
+    "ME00045": {
+      "name": "Savona - Istituto Nautico",
+      "network": "OMIRL",
+      "latitude": 44.3062,
+      "longitude": 8.48305,
+      "elevation_m": 24,
+      "anemometer_height_m": null,
+      "fold": "holdout",
+      "mesh_ground_m": 15.986935528154106,
+      "wrf_ground_m": 57.512580998097135,
+      "wrf_sea_weight": 0.7147445378213327,
+      "screened_paths_m": {
+        "ME00026": 543.2050333388634,
+        "ME00027": 571.4419131291247,
+        "ME00058": 292.6646286247253,
+        "ME00197": 217.23710068366182,
+        "ME00199": 275.8336018204533,
+        "ME00270": 266.85133330743446
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 7.490762734509303,
+        "observed_m_s": 3.6375000000000006,
+        "bias_m_s": 3.8532627345093027,
+        "mae_m_s": 4.0754935746823175,
+        "nmae": 1.120410604723661,
+        "rmse_m_s": 4.5477082504833435,
+        "over_hours": 87,
+        "direction_hours": 96,
+        "direction_mae_deg": 30.815857182204898,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 4.33218863273668
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 4.615475980726429
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 5.366908218778882
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9874014664872792
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 7.490770484699143,
+        "observed_m_s": 3.6375000000000006,
+        "bias_m_s": 3.853270484699143,
+        "mae_m_s": 4.075501769162582,
+        "nmae": 1.1204128575017405,
+        "rmse_m_s": 4.547717178458398,
+        "over_hours": 87,
+        "direction_hours": 96,
+        "direction_mae_deg": 30.815846060029923,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 4.332198691061179
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 4.615487293402761
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 5.366919171725513
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9874019204608764
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 5.581768832057368,
+        "observed_m_s": 3.6375000000000006,
+        "bias_m_s": 1.9442688320573673,
+        "mae_m_s": 2.167003340928638,
+        "nmae": 0.5957397500834742,
+        "rmse_m_s": 2.529838566301658,
+        "over_hours": 84,
+        "direction_hours": 96,
+        "direction_mae_deg": 27.022164120874056,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.442365114614986
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.7076616950610475
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 3.0123729924294245
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.505613561609093
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 5.69224187423045,
+        "observed_m_s": 3.6375000000000006,
+        "bias_m_s": 2.05474187423045,
+        "mae_m_s": 2.267436194559261,
+        "nmae": 0.6233501565798655,
+        "rmse_m_s": 2.6481413745263627,
+        "over_hours": 85,
+        "direction_hours": 96,
+        "direction_mae_deg": 27.171010463370823,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.5664348374532486
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.8547880741899891
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 3.1243925297328907
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.5241293368609161
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 6.684044342839198,
+        "observed_m_s": 3.6375000000000006,
+        "bias_m_s": 3.0465443428391974,
+        "mae_m_s": 3.2787701731875583,
+        "nmae": 0.9013801163402221,
+        "rmse_m_s": 3.6084718120311092,
+        "over_hours": 88,
+        "direction_hours": 95,
+        "direction_mae_deg": 29.288136949521203,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 3.7820790229401546
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 3.4068566798494806
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 4.317300624992867
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.608844364967731
+          }
+        ]
+      }
+    },
+    "ME00055": {
+      "name": "Castellari",
+      "network": "OMIRL",
+      "latitude": 44.14665,
+      "longitude": 8.26235,
+      "elevation_m": 91,
+      "anemometer_height_m": null,
+      "fold": "group0",
+      "mesh_ground_m": 100.37519351587551,
+      "wrf_ground_m": 177.08823246697858,
+      "wrf_sea_weight": 0.8218173503217949,
+      "screened_paths_m": {
+        "ME00026": 282.652288659676,
+        "ME00027": 329.2517325978829,
+        "ME00058": 247.52139662047057,
+        "ME00199": 273.79214916562853
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 7.375270569156427,
+        "observed_m_s": 0.9229166666666666,
+        "bias_m_s": 6.452353902489761,
+        "mae_m_s": 6.452353902489761,
+        "nmae": 6.9912638221108026,
+        "rmse_m_s": 7.464908459561115,
+        "over_hours": 96,
+        "direction_hours": 84,
+        "direction_mae_deg": 64.00577409308434,
+        "observed_calms": 4,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 4,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 6.4745541850221775
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 9.404020705372188
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.604021477087513
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.326819242477164
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 7.322251192729783,
+        "observed_m_s": 0.9229166666666666,
+        "bias_m_s": 6.399334526063115,
+        "mae_m_s": 6.399334526063115,
+        "nmae": 6.9338161907681615,
+        "rmse_m_s": 7.403003855780783,
+        "over_hours": 96,
+        "direction_hours": 84,
+        "direction_mae_deg": 64.03553547544838,
+        "observed_calms": 4,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 4,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 6.4336283964997785
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 9.32061376326517
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.54264922850502
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.300446715982496
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 6.15607770481289,
+        "observed_m_s": 0.9229166666666666,
+        "bias_m_s": 5.233161038146224,
+        "mae_m_s": 5.233161038146224,
+        "nmae": 5.670242208375141,
+        "rmse_m_s": 5.9717515157760825,
+        "over_hours": 96,
+        "direction_hours": 84,
+        "direction_mae_deg": 62.42068961889373,
+        "observed_calms": 4,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 4,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.345321454984334
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 7.3684053907901195
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 6.164760278283089
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.0541570285273543
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 6.966047888275477,
+        "observed_m_s": 0.9229166666666666,
+        "bias_m_s": 6.04313122160881,
+        "mae_m_s": 6.04313122160881,
+        "nmae": 6.547862271720607,
+        "rmse_m_s": 6.996434065866975,
+        "over_hours": 96,
+        "direction_hours": 84,
+        "direction_mae_deg": 62.94837798946868,
+        "observed_calms": 4,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 4,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 6.069364924966379
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.766135769050178
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.223393741847649
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.1136304505710357
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 6.577416397985104,
+        "observed_m_s": 0.9229166666666666,
+        "bias_m_s": 5.654499731318438,
+        "mae_m_s": 5.667922951898025,
+        "nmae": 6.141316065261969,
+        "rmse_m_s": 6.501496021980182,
+        "over_hours": 92,
+        "direction_hours": 84,
+        "direction_mae_deg": 58.474746774646505,
+        "observed_calms": 4,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 4,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 6.610170897030801
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 7.9545718547183455
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 6.683520058807228
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4234289970357288
+          }
+        ]
+      }
+    },
+    "ME00058": {
+      "name": "Cenesi",
+      "network": "OMIRL",
+      "latitude": 44.07678,
+      "longitude": 8.13421,
+      "elevation_m": 110,
+      "anemometer_height_m": null,
+      "fold": "group4",
+      "mesh_ground_m": 172.98942088384078,
+      "wrf_ground_m": 245.5004601952898,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00055": 247.52139662047057,
+        "ME00197": 218.03560314631426,
+        "ME00199": 304.8890546303272
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 4.865929194364237,
+        "observed_m_s": 0.8614583333333333,
+        "bias_m_s": 4.004470861030903,
+        "mae_m_s": 4.004470861030903,
+        "nmae": 4.648478871329706,
+        "rmse_m_s": 4.691243312703701,
+        "over_hours": 96,
+        "direction_hours": 61,
+        "direction_mae_deg": 37.82582127530803,
+        "observed_calms": 23,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 23,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 4.481632540005907
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 5.729076188905527
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 4.377657526923545
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4295171882886344
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 4.865360048496707,
+        "observed_m_s": 0.8614583333333333,
+        "bias_m_s": 4.003901715163374,
+        "mae_m_s": 4.003901715163374,
+        "nmae": 4.6478181941436985,
+        "rmse_m_s": 4.691060389965931,
+        "over_hours": 96,
+        "direction_hours": 61,
+        "direction_mae_deg": 37.83547570223111,
+        "observed_calms": 23,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 23,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 4.482231498339027
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 5.729519266439809
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 4.376827232143941
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.42702886373072
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 2.410592435056873,
+        "observed_m_s": 0.8614583333333333,
+        "bias_m_s": 1.5491341017235394,
+        "mae_m_s": 1.5706222720859107,
+        "nmae": 1.8232132783584936,
+        "rmse_m_s": 1.801685922328064,
+        "over_hours": 93,
+        "direction_hours": 61,
+        "direction_mae_deg": 45.98255266807248,
+        "observed_calms": 23,
+        "calm_hits": 2,
+        "false_calms": 2,
+        "missed_calms": 21,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.8397386122917434
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.5550717435890578
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.9842331031066969
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9034456293561446
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 3.124751145976115,
+        "observed_m_s": 0.8614583333333333,
+        "bias_m_s": 2.263292812642782,
+        "mae_m_s": 2.263292812642782,
+        "nmae": 2.6272806531282593,
+        "rmse_m_s": 2.5295277395497457,
+        "over_hours": 96,
+        "direction_hours": 61,
+        "direction_mae_deg": 43.60439069496649,
+        "observed_calms": 23,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 23,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.4077196090316937
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.4447028200721177
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 2.7982232461574448
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4025255753098709
+          }
+        ]
+      }
+    },
+    "ME00197": {
+      "name": "Alassio",
+      "network": "OMIRL",
+      "latitude": 44.00624,
+      "longitude": 8.1693,
+      "elevation_m": 25,
+      "anemometer_height_m": null,
+      "fold": "group2",
+      "mesh_ground_m": 67.91410592477665,
+      "wrf_ground_m": 95.63240728208481,
+      "wrf_sea_weight": 0.28890101879880836,
+      "screened_paths_m": {
+        "ME00058": 218.03560314631426
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 3.6316705556455537,
+        "observed_m_s": 1.8645833333333333,
+        "bias_m_s": 1.7670872223122196,
+        "mae_m_s": 1.8652173547167001,
+        "nmae": 1.0003400338145432,
+        "rmse_m_s": 2.3019137701003465,
+        "over_hours": 85,
+        "direction_hours": 82,
+        "direction_mae_deg": 58.421635183831455,
+        "observed_calms": 2,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 2,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.228792410104067
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.1115279256753516
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.718786385598223
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4017626974891602
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 3.595946494719371,
+        "observed_m_s": 1.8645833333333333,
+        "bias_m_s": 1.7313631613860379,
+        "mae_m_s": 1.831566263439574,
+        "nmae": 0.9822925211742967,
+        "rmse_m_s": 2.272883051902528,
+        "over_hours": 85,
+        "direction_hours": 82,
+        "direction_mae_deg": 58.63945059272395,
+        "observed_calms": 2,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 2,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.210644026360455
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.0834327628462446
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.7013640305437583
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.3308242340078382
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 1.7595472178498361,
+        "observed_m_s": 1.8645833333333333,
+        "bias_m_s": -0.10503611548349752,
+        "mae_m_s": 1.2027209336759679,
+        "nmae": 0.6450346906865526,
+        "rmse_m_s": 1.5240061602672499,
+        "over_hours": 47,
+        "direction_hours": 82,
+        "direction_mae_deg": 66.26641899459361,
+        "observed_calms": 2,
+        "calm_hits": 0,
+        "false_calms": 3,
+        "missed_calms": 2,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.817563618341599
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.7544448492687066
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.1860185643330208
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.052856702760545
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 1.993143801129655,
+        "observed_m_s": 1.8645833333333333,
+        "bias_m_s": 0.12856046779632174,
+        "mae_m_s": 1.1319084136915298,
+        "nmae": 0.6070570263373568,
+        "rmse_m_s": 1.4278507973623946,
+        "over_hours": 53,
+        "direction_hours": 82,
+        "direction_mae_deg": 58.43721844116584,
+        "observed_calms": 2,
+        "calm_hits": 0,
+        "false_calms": 3,
+        "missed_calms": 2,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8103945515804624
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.477790466153867
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0610850143345398
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.178363622697251
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 3.307664214624115,
+        "observed_m_s": 1.8645833333333333,
+        "bias_m_s": 1.443080881290781,
+        "mae_m_s": 1.5248431721451923,
+        "nmae": 0.8177929861784272,
+        "rmse_m_s": 1.972209791324397,
+        "over_hours": 85,
+        "direction_hours": 81,
+        "direction_mae_deg": 56.44665287813871,
+        "observed_calms": 2,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 2,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.91261521647243
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.590945321621249
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.3583617900469804
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.2374503604401101
+          }
+        ]
+      }
+    },
+    "ME00199": {
+      "name": "Passo del Turchino",
+      "network": "OMIRL",
+      "latitude": 44.48613,
+      "longitude": 8.73602,
+      "elevation_m": 590,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 522.2058689685014,
+      "wrf_ground_m": 532.4659935438392,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00027": 629.4930648136544,
+        "ME00055": 273.79214916562853,
+        "ME00058": 304.8890546303272,
+        "ME00270": 250.3381492978591,
+        "ME00334": 576.4549439353336
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 5.205575567787219,
+        "observed_m_s": 3.9489583333333336,
+        "bias_m_s": 1.256617234453885,
+        "mae_m_s": 1.8523481025930246,
+        "nmae": 0.46907258730923335,
+        "rmse_m_s": 2.0684246157972415,
+        "over_hours": 75,
+        "direction_hours": 96,
+        "direction_mae_deg": 49.33412772511743,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.8745315342320925
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.4078054546414727
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.8539539141989305
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.2731015072996021
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 5.230615519449356,
+        "observed_m_s": 3.9489583333333336,
+        "bias_m_s": 1.2816571861160218,
+        "mae_m_s": 1.8770558368790804,
+        "nmae": 0.4753293599060715,
+        "rmse_m_s": 2.0947233161445795,
+        "over_hours": 75,
+        "direction_hours": 96,
+        "direction_mae_deg": 49.34025882610958,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.8991549958679432
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.4451367543971503
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.887074493568911
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.2768571036823178
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 4.993308159845937,
+        "observed_m_s": 3.9489583333333336,
+        "bias_m_s": 1.0443498265126032,
+        "mae_m_s": 1.3183948304991742,
+        "nmae": 0.33385888611954817,
+        "rmse_m_s": 1.5709277496313052,
+        "over_hours": 77,
+        "direction_hours": 96,
+        "direction_mae_deg": 46.49331741620523,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.4498203448224836
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.063808086375035
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0892196187598406
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.6707312720393372
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 4.94246453060781,
+        "observed_m_s": 3.9489583333333336,
+        "bias_m_s": 0.9935061972744771,
+        "mae_m_s": 1.3132410988868142,
+        "nmae": 0.33255379977086297,
+        "rmse_m_s": 1.5550225980630177,
+        "over_hours": 71,
+        "direction_hours": 96,
+        "direction_mae_deg": 44.07511300515218,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.4632434123589675
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.0176400050710748
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0761546145832683
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.6959263635339464
+          }
+        ]
+      }
+    },
+    "ME00200": {
+      "name": "Colle di Cadibona",
+      "network": "OMIRL",
+      "latitude": 44.33297,
+      "longitude": 8.38289,
+      "elevation_m": 385,
+      "anemometer_height_m": null,
+      "fold": "holdout",
+      "mesh_ground_m": 298.2879277948946,
+      "wrf_ground_m": 350.3260271617194,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00026": 752.6507141545094,
+        "ME00027": 630.6483638302482,
+        "ME00055": 298.7183523632782,
+        "ME00058": 435.1070020074941,
+        "ME00197": 299.927994172578,
+        "ME00199": 471.1709378628118,
+        "ME00270": 289.2037892826853
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 6.007481714112615,
+        "observed_m_s": 7.346875000000001,
+        "bias_m_s": -1.3393932858873867,
+        "mae_m_s": 1.6980769095127553,
+        "nmae": 0.23112914123525377,
+        "rmse_m_s": 2.0446840338337946,
+        "over_hours": 20,
+        "direction_hours": 96,
+        "direction_mae_deg": 31.367191150364665,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.6055043462726415
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.25222499794964
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.6820014054365953
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.252576888392145
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 6.002922008280435,
+        "observed_m_s": 7.346875000000001,
+        "bias_m_s": -1.343952991719565,
+        "mae_m_s": 1.703097525121824,
+        "nmae": 0.23181250873627549,
+        "rmse_m_s": 2.05272592983964,
+        "over_hours": 20,
+        "direction_hours": 96,
+        "direction_mae_deg": 31.357026990398406,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.61383028724732
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.2521984162341833
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.681170601440875
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.265190795564917
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 5.7389738793461404,
+        "observed_m_s": 7.346875000000001,
+        "bias_m_s": -1.6079011206538592,
+        "mae_m_s": 1.7439669902294497,
+        "nmae": 0.2373753453311033,
+        "rmse_m_s": 2.077970032182212,
+        "over_hours": 13,
+        "direction_hours": 96,
+        "direction_mae_deg": 26.206808015915566,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.5034256215700494
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.4834316174067663
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.9354012898811936
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.053609432059789
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 6.022624621137585,
+        "observed_m_s": 7.346875000000001,
+        "bias_m_s": -1.3242503788624147,
+        "mae_m_s": 1.6195435320456226,
+        "nmae": 0.2204397831793276,
+        "rmse_m_s": 1.934621607020867,
+        "over_hours": 17,
+        "direction_hours": 96,
+        "direction_mae_deg": 27.02608618155884,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.535342146247099
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.2768303843180393
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.6817440523161145
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9842575453012365
+          }
+        ]
+      }
+    },
+    "ME00205": {
+      "name": "Genova - Centro Funzionale",
+      "network": "OMIRL",
+      "latitude": 44.40035,
+      "longitude": 8.94591,
+      "elevation_m": 30,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 24.32098771782038,
+      "wrf_ground_m": 84.76889447423842,
+      "wrf_sea_weight": 0.24875126523170532,
+      "screened_paths_m": {
+        "ME00027": 501.01263200388485
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 5.063125373783774,
+        "observed_m_s": 3.1281249999999994,
+        "bias_m_s": 1.9350003737837735,
+        "mae_m_s": 1.9768099438370186,
+        "nmae": 0.631947234793053,
+        "rmse_m_s": 2.279848261971626,
+        "over_hours": 88,
+        "direction_hours": 96,
+        "direction_mae_deg": 26.130051546922488,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.491268183249051
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.062872375988181
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.8987377110870447
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4543615050237975
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 5.053565145355294,
+        "observed_m_s": 3.1281249999999994,
+        "bias_m_s": 1.9254401453552938,
+        "mae_m_s": 1.9709110534175984,
+        "nmae": 0.6300614756180136,
+        "rmse_m_s": 2.275120050594752,
+        "over_hours": 88,
+        "direction_hours": 96,
+        "direction_mae_deg": 26.23524560812459,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.4810261242076224
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.0586710979578045
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.8915244967991682
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4524224947057975
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 3.822153475184536,
+        "observed_m_s": 3.1281249999999994,
+        "bias_m_s": 0.694028475184536,
+        "mae_m_s": 1.1203233454966004,
+        "nmae": 0.35814532523367854,
+        "rmse_m_s": 1.353542157608693,
+        "over_hours": 69,
+        "direction_hours": 96,
+        "direction_mae_deg": 23.22045720643156,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.3664132043394706
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.8602510615919536
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.8604434907736139
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.394185625281363
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 3.822153475184536,
+        "observed_m_s": 3.1281249999999994,
+        "bias_m_s": 0.694028475184536,
+        "mae_m_s": 1.1203233454966004,
+        "nmae": 0.35814532523367854,
+        "rmse_m_s": 1.353542157608693,
+        "over_hours": 69,
+        "direction_hours": 96,
+        "direction_mae_deg": 23.22045720643156,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.3664132043394706
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.8602510615919536
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.8604434907736139
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.394185625281363
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 4.661316260148383,
+        "observed_m_s": 3.1281249999999994,
+        "bias_m_s": 1.533191260148383,
+        "mae_m_s": 1.654704889085534,
+        "nmae": 0.5289765879194516,
+        "rmse_m_s": 1.952582552851893,
+        "over_hours": 84,
+        "direction_hours": 96,
+        "direction_mae_deg": 26.812142986448006,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.225446964093102
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.7314000408097867
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.5601696228359
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.1018029286033475
+          }
+        ]
+      }
+    },
+    "ME00214": {
+      "name": "Monte Settepani",
+      "network": "OMIRL",
+      "latitude": 44.24398,
+      "longitude": 8.19581,
+      "elevation_m": 1375,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 1134.7519705407974,
+      "wrf_ground_m": 832.5356541134582,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {},
+      "native": {
+        "hours": 96,
+        "mean_m_s": 5.116291298770645,
+        "observed_m_s": 6.434375,
+        "bias_m_s": -1.318083701229355,
+        "mae_m_s": 1.6095992315368395,
+        "nmae": 0.25015626716454037,
+        "rmse_m_s": 2.0013557599337863,
+        "over_hours": 21,
+        "direction_hours": 95,
+        "direction_mae_deg": 17.996720472523787,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.7595233329919147
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.9106397678715012
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0392095165806003
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.7290243087033413
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 5.113881192087674,
+        "observed_m_s": 6.434375,
+        "bias_m_s": -1.3204938079123258,
+        "mae_m_s": 1.6128519224644489,
+        "nmae": 0.25066178493862246,
+        "rmse_m_s": 2.0041100539292898,
+        "over_hours": 21,
+        "direction_hours": 95,
+        "direction_mae_deg": 17.963081990938825,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.7607278655182577
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.9148172803827623
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0464173678533362
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.729445176103439
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 5.113852742632817,
+        "observed_m_s": 6.434375,
+        "bias_m_s": -1.3205222573671829,
+        "mae_m_s": 1.6128696928554938,
+        "nmae": 0.25066454672839145,
+        "rmse_m_s": 2.0041307904193437,
+        "over_hours": 21,
+        "direction_hours": 95,
+        "direction_mae_deg": 17.962949658865977,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.7608256669743896
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.914888471523802
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0463357812899396
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.7294288516338434
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 5.113852742632817,
+        "observed_m_s": 6.434375,
+        "bias_m_s": -1.3205222573671829,
+        "mae_m_s": 1.6128696928554938,
+        "nmae": 0.25066454672839145,
+        "rmse_m_s": 2.0041307904193437,
+        "over_hours": 21,
+        "direction_hours": 95,
+        "direction_mae_deg": 17.962949658865977,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.7608256669743896
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.914888471523802
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0463357812899396
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.7294288516338434
+          }
+        ]
+      }
+    },
+    "ME00270": {
+      "name": "Marina Loano",
+      "network": "OMIRL",
+      "latitude": 44.13386,
+      "longitude": 8.26713,
+      "elevation_m": 25,
+      "anemometer_height_m": null,
+      "fold": "group0",
+      "mesh_ground_m": 15.4307717899575,
+      "wrf_ground_m": 95.21905590079832,
+      "wrf_sea_weight": 0.8958350369264227,
+      "screened_paths_m": {
+        "ME00026": 229.21334279003582,
+        "ME00027": 302.73643773952904,
+        "ME00199": 250.3381492978591,
+        "ME00310": 258.4655380271715,
+        "ME00349": 233.32762449737706
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 7.201802360725701,
+        "observed_m_s": 1.4020833333333333,
+        "bias_m_s": 5.799719027392367,
+        "mae_m_s": 5.833794986723386,
+        "nmae": 4.160804745359918,
+        "rmse_m_s": 6.785679966028055,
+        "over_hours": 95,
+        "direction_hours": 75,
+        "direction_mae_deg": 80.83514760398742,
+        "observed_calms": 6,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 6,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.61830322235252
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.157364865698376
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.20034587239918
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.359165986443464
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 7.217973320794954,
+        "observed_m_s": 1.4020833333333333,
+        "bias_m_s": 5.815889987461621,
+        "mae_m_s": 5.850108119171097,
+        "nmae": 4.172439668948182,
+        "rmse_m_s": 6.808775635720595,
+        "over_hours": 95,
+        "direction_hours": 75,
+        "direction_mae_deg": 80.88747686692324,
+        "observed_calms": 6,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 6,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.62536471192077
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.193598632494957
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.229688509701653
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.3517806225670093
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 6.11946242324144,
+        "observed_m_s": 1.4020833333333333,
+        "bias_m_s": 4.717379089908106,
+        "mae_m_s": 4.7449957910286935,
+        "nmae": 3.3842466265880726,
+        "rmse_m_s": 5.4932619972371475,
+        "over_hours": 95,
+        "direction_hours": 75,
+        "direction_mae_deg": 79.40644958068101,
+        "observed_calms": 6,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 6,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 4.594432143539772
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 6.372807156305382
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 5.950120216879832
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.062623647389785
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 6.141090872128637,
+        "observed_m_s": 1.4020833333333333,
+        "bias_m_s": 4.7390075387953035,
+        "mae_m_s": 4.766421174478684,
+        "nmae": 3.3995277321690467,
+        "rmse_m_s": 5.527137080382118,
+        "over_hours": 95,
+        "direction_hours": 75,
+        "direction_mae_deg": 79.65370565655994,
+        "observed_calms": 6,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 6,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 4.640579863901075
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 6.431301050120148
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 5.954281423132575
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.0395223607609396
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 4.521846705453025,
+        "observed_m_s": 1.4020833333333333,
+        "bias_m_s": 3.119763372119692,
+        "mae_m_s": 3.1735675747221124,
+        "nmae": 2.2634657293708975,
+        "rmse_m_s": 3.8890058094183764,
+        "over_hours": 94,
+        "direction_hours": 75,
+        "direction_mae_deg": 79.68667485828419,
+        "observed_calms": 6,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 6,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 3.4118491651798237
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 4.484051294443639
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 3.487191726388856
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.311178112876132
+          }
+        ]
+      }
+    },
+    "ME00305": {
+      "name": "Monte Pennello",
+      "network": "OMIRL",
+      "latitude": 44.48017,
+      "longitude": 8.79867,
+      "elevation_m": 980,
+      "anemometer_height_m": null,
+      "fold": "group2",
+      "mesh_ground_m": 792.1962777562355,
+      "wrf_ground_m": 453.4335209238601,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00027": 384.49270138154816,
+        "ME00334": 233.6646726031306
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 6.137676369154749,
+        "observed_m_s": 6.736458333333334,
+        "bias_m_s": -0.5987819641785845,
+        "mae_m_s": 1.9066883908983587,
+        "nmae": 0.2830401817322443,
+        "rmse_m_s": 2.3779476817762735,
+        "over_hours": 37,
+        "direction_hours": 93,
+        "direction_mae_deg": 21.84185242084892,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 2,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.1793973245656144
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.15858005445184
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.770210653019772
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 3.518565531556207
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 6.11727569748039,
+        "observed_m_s": 6.736458333333334,
+        "bias_m_s": -0.619182635852945,
+        "mae_m_s": 1.904728879551503,
+        "nmae": 0.28274930019629546,
+        "rmse_m_s": 2.3710527917728923,
+        "over_hours": 37,
+        "direction_hours": 93,
+        "direction_mae_deg": 21.750255073771015,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 2,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.191086383711137
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.1793683185150186
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.7451676125914977
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 3.5032932033883584
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 5.577332978800712,
+        "observed_m_s": 6.736458333333334,
+        "bias_m_s": -1.1591253545326223,
+        "mae_m_s": 2.033245615061825,
+        "nmae": 0.30182708991176,
+        "rmse_m_s": 2.4239091824272223,
+        "over_hours": 31,
+        "direction_hours": 93,
+        "direction_mae_deg": 13.974262842079327,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.641589407874118
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.9067504828364925
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.1952471777555218
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 3.3893953917811683
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 5.572527739451079,
+        "observed_m_s": 6.736458333333334,
+        "bias_m_s": -1.1639305938822542,
+        "mae_m_s": 2.035489992088503,
+        "nmae": 0.30216025860599394,
+        "rmse_m_s": 2.428486310458783,
+        "over_hours": 31,
+        "direction_hours": 93,
+        "direction_mae_deg": 13.723922456839807,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.647011600989476
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.9100101806146366
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.1918060034853293
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 3.3931321832645707
+          }
+        ]
+      }
+    },
+    "ME00309": {
+      "name": "Genova - Porto Antico",
+      "network": "OMIRL",
+      "latitude": 44.40816,
+      "longitude": 8.92317,
+      "elevation_m": 25,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 27.73481031519691,
+      "wrf_ground_m": 74.05990037704811,
+      "wrf_sea_weight": 0.07410022361693769,
+      "screened_paths_m": {
+        "ME00027": 513.5787597398248
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 4.7737228445325135,
+        "observed_m_s": 3.3635416666666664,
+        "bias_m_s": 1.4101811778658468,
+        "mae_m_s": 1.5787880938390753,
+        "nmae": 0.4693826479050828,
+        "rmse_m_s": 2.015579737345452,
+        "over_hours": 81,
+        "direction_hours": 93,
+        "direction_mae_deg": 20.670407063660868,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.4081942316471476
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.441783725301388
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.4258688002429405
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.0393056181648253
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 4.773723917568522,
+        "observed_m_s": 3.3635416666666664,
+        "bias_m_s": 1.4101822509018562,
+        "mae_m_s": 1.578788173726874,
+        "nmae": 0.46938267165617814,
+        "rmse_m_s": 2.015578766731415,
+        "over_hours": 81,
+        "direction_hours": 93,
+        "direction_mae_deg": 20.670405738122206,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.4081954693201006
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.4417811297334382
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.4258679383266226
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.0393081575273353
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 3.1756420233609055,
+        "observed_m_s": 3.3635416666666664,
+        "bias_m_s": -0.1878996433057616,
+        "mae_m_s": 1.4235285669125668,
+        "nmae": 0.4232231106336526,
+        "rmse_m_s": 1.691996753252674,
+        "over_hours": 52,
+        "direction_hours": 93,
+        "direction_mae_deg": 20.617418577367864,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.4976380722958076
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.098295368392188
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0813151628468554
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.016865664115416
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 3.1756420233609055,
+        "observed_m_s": 3.3635416666666664,
+        "bias_m_s": -0.1878996433057616,
+        "mae_m_s": 1.4235285669125668,
+        "nmae": 0.4232231106336526,
+        "rmse_m_s": 1.691996753252674,
+        "over_hours": 52,
+        "direction_hours": 93,
+        "direction_mae_deg": 20.617418577367864,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.4976380722958076
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 2.098295368392188
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.0813151628468554
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.016865664115416
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 4.645398026827412,
+        "observed_m_s": 3.3635416666666664,
+        "bias_m_s": 1.2818563601607462,
+        "mae_m_s": 1.4978381312705213,
+        "nmae": 0.44531576525850125,
+        "rmse_m_s": 1.9284335280866198,
+        "over_hours": 76,
+        "direction_hours": 93,
+        "direction_mae_deg": 20.882838193747858,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 2.3312828382413717
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.421452660644653
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.3249967293806526
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9136202968154086
+          }
+        ]
+      }
+    },
+    "ME00310": {
+      "name": "Arenzano-Porto",
+      "network": "OMIRL",
+      "latitude": 44.3981,
+      "longitude": 8.68775,
+      "elevation_m": 3,
+      "anemometer_height_m": null,
+      "fold": "group4",
+      "mesh_ground_m": 23.82281543732238,
+      "wrf_ground_m": 138.82601285887898,
+      "wrf_sea_weight": 0.9592998631450502,
+      "screened_paths_m": {
+        "ME00026": 498.25510398741704,
+        "ME00270": 258.4655380271715
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 8.22588411154814,
+        "observed_m_s": 2.5260416666666665,
+        "bias_m_s": 5.699842444881473,
+        "mae_m_s": 6.144588736514777,
+        "nmae": 2.432496984352242,
+        "rmse_m_s": 7.108126358749066,
+        "over_hours": 79,
+        "direction_hours": 88,
+        "direction_mae_deg": 70.21695814798645,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 4,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.896788231205488
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.973187228110119
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 8.174871633638869
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.5335078531046282
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 8.178237504195955,
+        "observed_m_s": 2.5260416666666665,
+        "bias_m_s": 5.6521958375292884,
+        "mae_m_s": 6.1091672781443345,
+        "nmae": 2.4184744688736335,
+        "rmse_m_s": 7.057809511865757,
+        "over_hours": 79,
+        "direction_hours": 88,
+        "direction_mae_deg": 70.21578597042732,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 4,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.856191950793601
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.902595443398795
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 8.13025225948928
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.5476294588956614
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 7.624656764247298,
+        "observed_m_s": 2.5260416666666665,
+        "bias_m_s": 5.098615097580633,
+        "mae_m_s": 5.5936880003318095,
+        "nmae": 2.21440844549218,
+        "rmse_m_s": 6.4912708469308535,
+        "over_hours": 81,
+        "direction_hours": 88,
+        "direction_mae_deg": 70.71384514844615,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.149311914774643
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.227677202177547
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.428013336628301
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.569749547746741
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 7.624810757205168,
+        "observed_m_s": 2.5260416666666665,
+        "bias_m_s": 5.098769090538501,
+        "mae_m_s": 5.593834047637922,
+        "nmae": 2.214466262157693,
+        "rmse_m_s": 6.491454391440059,
+        "over_hours": 81,
+        "direction_hours": 88,
+        "direction_mae_deg": 70.71399486531476,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.149481410295836
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.22794769024452
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.428179800177392
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.5697272898339378
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 5.885905856198884,
+        "observed_m_s": 2.5260416666666665,
+        "bias_m_s": 3.3598641895322174,
+        "mae_m_s": 3.9950654614111065,
+        "nmae": 1.5815516878163556,
+        "rmse_m_s": 4.636932245411267,
+        "over_hours": 78,
+        "direction_hours": 88,
+        "direction_mae_deg": 70.55433552447684,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 1,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 3.415523532057828
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 5.79978927149929
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 5.268864226553524
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.4960848155337823
+          }
+        ]
+      }
+    },
+    "ME00331": {
+      "name": "Genova - Certosa",
+      "network": "OMIRL",
+      "latitude": 44.42439,
+      "longitude": 8.88997,
+      "elevation_m": 30,
+      "anemometer_height_m": null,
+      "fold": "group1",
+      "mesh_ground_m": 65.61610384432873,
+      "wrf_ground_m": 96.89543520118184,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00027": 536.5913381842643
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 4.83247112702707,
+        "observed_m_s": 4.5062500000000005,
+        "bias_m_s": 0.3262211270270701,
+        "mae_m_s": 0.7713544180345769,
+        "nmae": 0.17117435074276324,
+        "rmse_m_s": 0.9453567134403407,
+        "over_hours": 69,
+        "direction_hours": 96,
+        "direction_mae_deg": 17.08324627202285,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8170578503701131
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.8613459662127924
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.7651393655408217
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.6418744900145806
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 4.843926694602735,
+        "observed_m_s": 4.5062500000000005,
+        "bias_m_s": 0.337676694602735,
+        "mae_m_s": 0.7768045967934313,
+        "nmae": 0.17238382175721081,
+        "rmse_m_s": 0.949516836435143,
+        "over_hours": 69,
+        "direction_hours": 96,
+        "direction_mae_deg": 17.06662290137333,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8273483461639056
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.8661440070649138
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.769758777078489
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.6439672568664166
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 2.6182939168432777,
+        "observed_m_s": 4.5062500000000005,
+        "bias_m_s": -1.8879560831567221,
+        "mae_m_s": 2.054069160413818,
+        "nmae": 0.45582672075757397,
+        "rmse_m_s": 2.327084840278665,
+        "over_hours": 11,
+        "direction_hours": 96,
+        "direction_mae_deg": 25.883785593155306,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.808632050885308
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 3.088451436911642
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 2.4282047630053856
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.8909883908529371
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 2.6182939168432777,
+        "observed_m_s": 4.5062500000000005,
+        "bias_m_s": -1.8879560831567221,
+        "mae_m_s": 2.054069160413818,
+        "nmae": 0.45582672075757397,
+        "rmse_m_s": 2.327084840278665,
+        "over_hours": 11,
+        "direction_hours": 96,
+        "direction_mae_deg": 25.883785593155306,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 1.808632050885308
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 3.088451436911642
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 2.4282047630053856
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.8909883908529371
+          }
+        ]
+      }
+    },
+    "ME00334": {
+      "name": "Stella - Burdone",
+      "network": "OMIRL",
+      "latitude": 44.4061,
+      "longitude": 8.50244,
+      "elevation_m": 570,
+      "anemometer_height_m": null,
+      "fold": "group3",
+      "mesh_ground_m": 506.4189472062053,
+      "wrf_ground_m": 575.2052967500974,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00026": 558.408631343227,
+        "ME00027": 674.934082991291,
+        "ME00199": 576.4549439353336,
+        "ME00305": 233.6646726031306
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 5.870157571135628,
+        "observed_m_s": 6.1468750000000005,
+        "bias_m_s": -0.27671742886437106,
+        "mae_m_s": 1.0782743993541477,
+        "nmae": 0.17541830594475202,
+        "rmse_m_s": 1.3780524296048657,
+        "over_hours": 45,
+        "direction_hours": 96,
+        "direction_mae_deg": 24.425174059577756,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8251613498365562
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.47498939151224545
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.109304212584112
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9036426434836766
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 5.8701591420839785,
+        "observed_m_s": 6.1468750000000005,
+        "bias_m_s": -0.2767158579160217,
+        "mae_m_s": 1.078275175170654,
+        "nmae": 0.17541843215791014,
+        "rmse_m_s": 1.3780532662693794,
+        "over_hours": 45,
+        "direction_hours": 96,
+        "direction_mae_deg": 24.425149047274157,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8251627089929087
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.4749889180510967
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 1.109305577086986
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9036434965516247
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 5.389501200234986,
+        "observed_m_s": 6.1468750000000005,
+        "bias_m_s": -0.7573737997650137,
+        "mae_m_s": 1.0544541942912502,
+        "nmae": 0.17154313277742758,
+        "rmse_m_s": 1.3715611471376632,
+        "over_hours": 25,
+        "direction_hours": 96,
+        "direction_mae_deg": 27.510313867388405,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.6497111828953962
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.7124544079097131
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.8703815295643494
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9852696567955423
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 5.4784410051296275,
+        "observed_m_s": 6.1468750000000005,
+        "bias_m_s": -0.6684339948703721,
+        "mae_m_s": 1.0534198006220188,
+        "nmae": 0.17137485317694254,
+        "rmse_m_s": 1.364554907403478,
+        "over_hours": 31,
+        "direction_hours": 96,
+        "direction_mae_deg": 24.746469311546857,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.6676490957896067
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 0.6443609123347043
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.9502906766663776
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9513785176973866
+          }
+        ]
+      }
+    },
+    "ME00338": {
+      "name": "Dego - Girini",
+      "network": "OMIRL",
+      "latitude": 44.45176,
+      "longitude": 8.33939,
+      "elevation_m": 450,
+      "anemometer_height_m": null,
+      "fold": "holdout",
+      "mesh_ground_m": 432.4418363051355,
+      "wrf_ground_m": 447.5743173850183,
+      "wrf_sea_weight": 0.0,
+      "screened_paths_m": {
+        "ME00026": 575.4002059351917,
+        "ME00027": 871.3888570538425,
+        "ME00041": 710.2911796242429,
+        "ME00055": 377.3690761115317,
+        "ME00058": 626.0518357774545,
+        "ME00197": 408.75258714516923,
+        "ME00199": 381.5219749952971,
+        "ME00205": 713.976216294855,
+        "ME00270": 353.1523065310144,
+        "ME00309": 733.5202620020648,
+        "ME00310": 483.4499978038994,
+        "ME00331": 721.0125167548815,
+        "ME00349": 517.636463301692
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 2.8099819254738065,
+        "observed_m_s": 1.625,
+        "bias_m_s": 1.1849819254738065,
+        "mae_m_s": 1.2256678623791624,
+        "nmae": 0.7542571460794846,
+        "rmse_m_s": 1.5833412821470625,
+        "over_hours": 89,
+        "direction_hours": 84,
+        "direction_mae_deg": 64.00539133521836,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.9358590721596022
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.1152969828788095
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.8815098942600125
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.9700055002182253
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 2.795637253205791,
+        "observed_m_s": 1.625,
+        "bias_m_s": 1.1706372532057907,
+        "mae_m_s": 1.2116470300297906,
+        "nmae": 0.7456289415567942,
+        "rmse_m_s": 1.5749331021115949,
+        "over_hours": 87,
+        "direction_hours": 84,
+        "direction_mae_deg": 63.86629354894157,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.9140141008903088
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.07815338892713
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.8648660743046398
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.989554555997084
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 2.7430240031806186,
+        "observed_m_s": 1.625,
+        "bias_m_s": 1.1180240031806188,
+        "mae_m_s": 1.2409385417211694,
+        "nmae": 0.7636544872130273,
+        "rmse_m_s": 1.684802519097647,
+        "over_hours": 77,
+        "direction_hours": 84,
+        "direction_mae_deg": 73.99053637171225,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 4,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8688565837688441
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.0406118034288778
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.7653731476777453
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.288912632009211
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 2.7833446891083136,
+        "observed_m_s": 1.625,
+        "bias_m_s": 1.1583446891083131,
+        "mae_m_s": 1.2696011997190524,
+        "nmae": 0.7812930459809553,
+        "rmse_m_s": 1.706025189631403,
+        "over_hours": 79,
+        "direction_hours": 84,
+        "direction_mae_deg": 74.15685537198507,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 4,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 0.8949594916509728
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 1.0913110053908623
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 0.8005678872525829
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 2.2915664145817924
+          }
+        ]
+      }
+    },
+    "ME00349": {
+      "name": "Arenzano - Cambiaso",
+      "network": "OMIRL",
+      "latitude": 44.40196,
+      "longitude": 8.68227,
+      "elevation_m": 24,
+      "anemometer_height_m": null,
+      "fold": "group4",
+      "mesh_ground_m": 53.3689572796147,
+      "wrf_ground_m": 191.34102169646061,
+      "wrf_sea_weight": 0.7855234886343304,
+      "screened_paths_m": {
+        "ME00026": 528.3477095706278,
+        "ME00270": 233.32762449737706
+      },
+      "native": {
+        "hours": 96,
+        "mean_m_s": 7.877007579790195,
+        "observed_m_s": 2.0375,
+        "bias_m_s": 5.839507579790195,
+        "mae_m_s": 6.111305913671413,
+        "nmae": 2.9994139453602027,
+        "rmse_m_s": 7.0975853724160345,
+        "over_hours": 83,
+        "direction_hours": 88,
+        "direction_mae_deg": 83.74698819664117,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 5,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.912735345392282
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 9.132506542933998
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 8.068200137048334
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.331781629311038
+          }
+        ]
+      },
+      "grid": {
+        "hours": 96,
+        "mean_m_s": 7.877004925948914,
+        "observed_m_s": 2.0375,
+        "bias_m_s": 5.839504925948915,
+        "mae_m_s": 6.111303350152578,
+        "nmae": 2.9994126871914495,
+        "rmse_m_s": 7.097582203590912,
+        "over_hours": 83,
+        "direction_hours": 88,
+        "direction_mae_deg": 83.74690695552191,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 5,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.91273212876668
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 9.132502420180343
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 8.068196836375684
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.3317820152876096
+          }
+        ]
+      },
+      "analysis": {
+        "hours": 96,
+        "mean_m_s": 7.319387202785094,
+        "observed_m_s": 2.0375,
+        "bias_m_s": 5.281887202785093,
+        "mae_m_s": 5.542593066145945,
+        "nmae": 2.7202910754090524,
+        "rmse_m_s": 6.4989491054936614,
+        "over_hours": 83,
+        "direction_hours": 88,
+        "direction_mae_deg": 84.53535300568501,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.2108446914981466
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.449800967739264
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.366562266947118
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.1431643383992496
+          }
+        ]
+      },
+      "screened": {
+        "hours": 96,
+        "mean_m_s": 7.319540086438811,
+        "observed_m_s": 2.0375,
+        "bias_m_s": 5.282040086438812,
+        "mae_m_s": 5.542743235017042,
+        "nmae": 2.7203647779224744,
+        "rmse_m_s": 6.4991356369840965,
+        "over_hours": 83,
+        "direction_hours": 88,
+        "direction_mae_deg": 84.53540245276383,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 5.211013094870553
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 8.450069114881208
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 7.36672736501776
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 1.1431633652986426
+          }
+        ]
+      },
+      "land_only": {
+        "hours": 96,
+        "mean_m_s": 5.885905856198884,
+        "observed_m_s": 2.0375,
+        "bias_m_s": 3.848405856198884,
+        "mae_m_s": 4.173160942664802,
+        "nmae": 2.048177149774136,
+        "rmse_m_s": 4.953622098910195,
+        "over_hours": 79,
+        "direction_hours": 88,
+        "direction_mae_deg": 83.55490966081506,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 1,
+        "missed_calms": 0,
+        "daily": [
+          {
+            "utc_day": 5,
+            "n": 24,
+            "mae_m_s": 3.7571901987244942
+          },
+          {
+            "utc_day": 6,
+            "n": 24,
+            "mae_m_s": 6.445622604832624
+          },
+          {
+            "utc_day": 7,
+            "n": 24,
+            "mae_m_s": 5.577197559886855
+          },
+          {
+            "utc_day": 8,
+            "n": 24,
+            "mae_m_s": 0.9126334072152357
+          }
+        ]
+      }
+    }
+  }
+}

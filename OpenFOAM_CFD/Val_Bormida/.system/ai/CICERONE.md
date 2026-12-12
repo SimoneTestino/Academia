@@ -1,6 +1,6 @@
 # Val Bormida workspace map
 
-Reviewed on 4 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
+Reviewed on 12 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
 
 | Starting question | First read | Follow the calculation |
 | --- | --- | --- |
@@ -9,6 +9,7 @@ Reviewed on 4 December 2026 against the public project tree. This map covers the
 | Why do the wind models miss calms at Dego? | [Low-wind observations and overnight comparison](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/) | [Monthly counts, temporal support and source hashes](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/) |
 | What assumptions describe the stack? | [Stack scenarios](../../Observations/Stack_Scenarios/) | [3-D heated crosswind case and two-grid check](../../Thermal/Industrial_Crosswind/) |
 | How is the heated reference coupled to the December valley winds? | [Reference and terrain cases](../../Transport/December_Valley/) | [Station samples, native mass balance and sensitivities](../../Transport/December_Valley/data/) |
+| Which anemometers are independent of the regional reconstruction? | [Sampling, coordinates and flags](../../Transport/Coastal_December/WRF/Network/) | [Four-day surface diagnostics](../../Transport/Coastal_December/WRF/) and [held-out 3-D fields](../../Transport/Coastal_December/Conditioning/) |
 | What changes when the domain reaches the sea and covers both 50 km circles? | [Paired station-driven RANS and WRF transport](../../Transport/Coastal_December/) | [Native scalar volumes, radial inventories and wind checks](../../Transport/Coastal_December/data/) |
 | How does transport change with the site? | [Terrain tracer](../../Transport/Terrain_Tracer/) | [Vertical profiles](../../Transport/Vertical_Profiles/) and [near-field simulations](../../Transport/Stack_Crosswind/) |
 | Which observations test the method outside the valley? | [Bolzano replay](../../Observations/Bolzano_Replay/) | [Weather holdout](../../Observations/Bolzano_Weather_Holdout/) and [sampling windows](../../Observations/Bolzano_Sampling_Windows/) |

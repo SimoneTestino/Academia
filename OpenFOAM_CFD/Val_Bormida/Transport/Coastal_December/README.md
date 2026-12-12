@@ -4,7 +4,13 @@ How sensitive is the down-valley tracer distribution to the wind driving the cal
 
 An independent surface-wind check compares ICON-2I with WRF over the four December days and tests calm detection across all 720 hours of November at Dego, Cadibona and Savona. At Dego, four of 72 ICON calm alerts in November corresponded to observed calm hours. The regional tracer fields above retain their documented wind inputs. [December wind comparison](WRF/#a-second-meteorological-model-on-the-same-station-hours) · [November calm detection](WRF/#november-calm-detection-at-the-three-stations)
 
-## What the two calculations represent
+## Wind verification and four additional transport cases
+
+The [station inventory](WRF/Network/) documents 19 Ligurian and 12 Piedmont wind stations within 50 km of either source. The [four-day surface analysis](WRF/#independent-surface-checks-at-19-ligurian-sites) distinguishes model error from sampling on the finer terrain grid. For the two selected hours the [third carrier](Conditioning/) adjusts WRF with neighbouring observations, holds out Dego, Cadibona and Savona together and recomputes conservative OpenFOAM fluxes. The new four tracer volumes supplement the eight reference runs. All twelve use the same terrain and source normalisation.
+
+On the six withheld site-hours, the pooled speed error falls from 42.1% to 37.9% compared with projected WRF. No individual speed is within 20% of its observation after adjustment. At six external stations in Piedmont at 11 UTC on 8 December the adjusted field has a pooled error of 136.7%. The [3-D verification](Conditioning/data/network-check.json) and [external samples](WRF/Network/data/piemonte-check.json) are separate from the [96-hour diagnostics](WRF/data/surface-verification.json). The [interactive handbook](https://colivingliguria.pages.dev/library/environment/incinerator/handbook?lang=en#coastal-transport) pairs every tracer calculation with measurements at the three reserved stations.
+
+## What the two reference calculations represent
 
 | Quantity | Definition |
 | --- | --- |

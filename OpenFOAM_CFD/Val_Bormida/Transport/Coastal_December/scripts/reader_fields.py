@@ -117,7 +117,7 @@ def receptor_cells(local_results, day, site, field):
     return rows
 
 
-def assemble(result_dir, mask_file, local_results):
+def assemble(result_dir, mask_file, local_results, drivers=("rans", "wrf")):
     sea, coast = coastal_fractions(mask_file)
     with np.load(result_dir / "mesh.npz") as mesh:
         heights = mesh["z_msl_m"]
@@ -128,7 +128,7 @@ def assemble(result_dir, mask_file, local_results):
     audit = {}
     for day in [5, 8]:
         for site in ["ferrania", "cengio"]:
-            for driver in ["rans", "wrf"]:
+            for driver in drivers:
                 key = f"{day}-{site}-{driver}"
                 qa = json.loads((result_dir / (key + ".json")).read_text())
                 assert qa["bounds_m"] == BOUNDS

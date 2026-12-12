@@ -1,0 +1,171 @@
+{
+  "stations": {
+    "1043": {
+      "name": "SV-MAZZUCCA-MONTENOTTE",
+      "network": "ARPAL/OPAS",
+      "source": {
+        "url": "https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json",
+        "sha256": "5a7e8aaa8c97ef423855491695e6ea78aa86b2d42e13669f479993edb169d7c2"
+      },
+      "longitude": 8.28381,
+      "latitude": 44.38325,
+      "elevation_m": null,
+      "x_m": 442950.972,
+      "y_m": 4914690.407,
+      "distance_m": {
+        "Ferrania": 3860.1,
+        "Cengio": 6022.9
+      },
+      "grid_convergence_deg": -0.500955739359934,
+      "anemometer_height_m": null,
+      "eligible": false,
+      "available_labels": 96,
+      "valid_pairs": 96,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.9,
+          "from_deg": 322.4
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 3.7,
+          "from_deg": 138.1
+        }
+      },
+      "reason": "Forcing site, excluded"
+    },
+    "1044": {
+      "name": "SV-BRAGNO-MONTENOTTE",
+      "network": "ARPAL/OPAS",
+      "source": {
+        "url": "https://opas.isprambiente.it/ws/val/SV-BRAGNO-MONTENOTTE.json",
+        "sha256": "f09561ce68cfecb69a94af7e3eb7c7b39da43dec68c8aae9f0cd1c7fbf8acde8"
+      },
+      "longitude": 8.29868,
+      "latitude": 44.37495,
+      "elevation_m": null,
+      "x_m": 444127.569,
+      "y_m": 4913758.232,
+      "distance_m": {
+        "Ferrania": 2360.4,
+        "Cengio": 7365.0
+      },
+      "grid_convergence_deg": -0.4904814195505389,
+      "anemometer_height_m": null,
+      "eligible": false,
+      "available_labels": 96,
+      "valid_pairs": 0,
+      "hours": {},
+      "reason": "No speed and bearing pairs"
+    },
+    "1045": {
+      "name": "SV-CARCARE",
+      "network": "ARPAL/OPAS",
+      "source": {
+        "url": "https://opas.isprambiente.it/ws/val/SV-CARCARE.json",
+        "sha256": "d92b35a8f108713eedca70ef0f84183a6887143a524c1a37b232662ede4780bc"
+      },
+      "longitude": 8.29011,
+      "latitude": 44.36533,
+      "elevation_m": null,
+      "x_m": 443435.559,
+      "y_m": 4912695.569,
+      "distance_m": {
+        "Ferrania": 2508.6,
+        "Cengio": 7064.9
+      },
+      "grid_convergence_deg": -0.4963901259420551,
+      "anemometer_height_m": null,
+      "eligible": false,
+      "available_labels": 96,
+      "valid_pairs": 0,
+      "hours": {},
+      "reason": "No speed and bearing pairs"
+    },
+    "1047": {
+      "name": "SV-PARASACCO-CENGIO",
+      "network": "ARPAL/OPAS",
+      "source": {
+        "url": "https://opas.isprambiente.it/ws/val/SV-PARASACCO-CENGIO.json",
+        "sha256": "b4447888f5a700c3e2e0b3a84bc95486ae863c68e26fa86d4806e7495dce8945"
+      },
+      "longitude": 8.20605,
+      "latitude": 44.39704,
+      "elevation_m": null,
+      "x_m": 436771.74,
+      "y_m": 4916279.239,
+      "distance_m": {
+        "Ferrania": 9995.4,
+        "Cengio": 710.0
+      },
+      "grid_convergence_deg": -0.5554867419889539,
+      "anemometer_height_m": null,
+      "eligible": false,
+      "available_labels": 96,
+      "valid_pairs": 0,
+      "hours": {},
+      "reason": "No speed and bearing pairs"
+    },
+    "1187": {
+      "name": "SV-CAIRO-SANGUINETTI",
+      "network": "ARPAL/OPAS",
+      "source": {
+        "url": "https://opas.isprambiente.it/ws/val/SV-CAIRO-SANGUINETTI.json",
+        "sha256": "f077396f1dd524007fe10a5821222fd1f499d118fe29186acd5b6cd6d189cb64"
+      },
+      "longitude": 8.281086,
+      "latitude": 44.399593,
+      "elevation_m": null,
+      "x_m": 442749.923,
+      "y_m": 4916507.617,
+      "distance_m": {
+        "Ferrania": 5339.3,
+        "Cengio": 5821.9
+      },
+      "grid_convergence_deg": -0.5030077367302027,
+      "anemometer_height_m": null,
+      "eligible": false,
+      "available_labels": 96,
+      "valid_pairs": 0,
+      "hours": {},
+      "reason": "No speed and bearing pairs"
+    },
+    "LIMET-Ferrere": {
+      "name": "CairoMontenotte - Strada Ferrere",
+      "network": "LIMET",
+      "source": {
+        "websitedata": {
+          "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/websitedata.json",
+          "sha256": "828bc83bd69904bb531078c3eb0bea3a88a572a322a8c4eb897b1844eac4edbb"
+        },
+        "graphconfig": {
+          "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/graphconfig.json",
+          "sha256": "b690f7c8cf2b9b63bd586dfa0667610a8199b95113ff8a3f835537e619cfa957"
+        },
+        "winddata": {
+          "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/winddata.json",
+          "sha256": "e1ab0fb42f2ad98ab6425d596fbe2504be209bfd6b414762e6c92a84156d0880"
+        },
+        "wdirdata": {
+          "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/data/cu/wdirdata.json",
+          "sha256": "5e0a04b8115d8ef334993bdf004aa788e75b0f8eb42e73630a4665aa6c8f3d28"
+        }
+      },
+      "longitude": 8.251111111111111,
+      "latitude": 44.4125,
+      "elevation_m": 357.0,
+      "x_m": 440376.009,
+      "y_m": 4917962.667,
+      "distance_m": {
+        "Ferrania": 7984.0,
+        "Cengio": 4118.5
+      },
+      "grid_convergence_deg": -0.5241022076169297,
+      "station_clock_updated": "11/06/2026 19:15:01",
+      "latest_wspeed_timestamp_ms": 1781205300000,
+      "latest_avgbearing_timestamp_ms": 1781205300000,
+      "eligible": false,
+      "reason": "No December samples in the Cumulus wind feeds"
+    }
+  },
+  "assumption": "OPAS row hour interpreted as CET interval start"
+}

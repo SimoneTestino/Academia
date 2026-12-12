@@ -1,0 +1,547 @@
+{
+  "utc": "2026-12-08T11:00:00Z",
+  "transport_check": {
+    "native_wind_sha256": {
+      "wrf_openfoam": "a30a3ce4e6cc70d5029f701780b8a567c9b15d4bb467ed5368ed10e3cbe6207f",
+      "rans": "ffc87157226fc603f03b536a1eb02f632dee133ad189794af083f948b358006a",
+      "conditioned": "3bc8853800dbf3dcf4dfe341e846f89522c46140a9cbcc8fb32d36e1d3334634"
+    },
+    "sources_per_field": 2,
+    "nearest_conditioning_donor_m": 12804.2
+  },
+  "stations": {
+    "PIE-004010900": {
+      "name": "BALDISSERO D'ALBA",
+      "elevation_m": 265.0,
+      "anemometer_height_m": 10.0,
+      "wrf_ground_m": 301.428168724658,
+      "foam_ground_m": 303.9741456715129,
+      "foam_height_agl_m": 10.000480787139997,
+      "observed": {
+        "speed_m_s": 0.7,
+        "from_deg": 157,
+        "speed_flag": "OK/0",
+        "direction_flag": "OK/0"
+      },
+      "predicted": {
+        "wrf10": {
+          "speed_m_s": 0.8258941610885046,
+          "from_deg": 12.91622625995482,
+          "bias_m_s": 0.1258941610885046,
+          "abs_pct": 17.984880155500658,
+          "dir_error_deg": 144.0837737400452,
+          "vector_error_m_s": 1.452074806689036
+        },
+        "wrf_openfoam": {
+          "speed_m_s": 0.8384868253471799,
+          "from_deg": 12.130659916426897,
+          "bias_m_s": 0.13848682534717993,
+          "abs_pct": 19.783832192454277,
+          "dir_error_deg": 144.8693400835731,
+          "vector_error_m_s": 1.467347840309659
+        },
+        "rans": {
+          "speed_m_s": 4.025129523830472,
+          "from_deg": 142.14569395859857,
+          "bias_m_s": 3.325129523830472,
+          "abs_pct": 475.01850340435317,
+          "dir_error_deg": 14.85430604140143,
+          "vector_error_m_s": 3.3533281062764337
+        },
+        "conditioned": {
+          "speed_m_s": 0.8384868212563968,
+          "from_deg": 12.130663684991141,
+          "bias_m_s": 0.13848682125639689,
+          "abs_pct": 19.7838316080567,
+          "dir_error_deg": 144.86933631500887,
+          "vector_error_m_s": 1.4673478212363493
+        }
+      }
+    },
+    "PIE-004089900": {
+      "name": "FOSSANO",
+      "elevation_m": 403.0,
+      "anemometer_height_m": 10.0,
+      "wrf_ground_m": 361.4238163574897,
+      "foam_ground_m": 394.5414452169846,
+      "foam_height_agl_m": 9.9999815990726,
+      "observed": {
+        "speed_m_s": 0.4,
+        "from_deg": null,
+        "speed_flag": "OK/0",
+        "direction_flag": "OK/0"
+      },
+      "predicted": {
+        "wrf10": {
+          "speed_m_s": 1.1846477708347016,
+          "from_deg": 325.7702562036375,
+          "bias_m_s": 0.7846477708347016,
+          "abs_pct": 196.1619427086754,
+          "dir_error_deg": null,
+          "vector_error_m_s": null
+        },
+        "wrf_openfoam": {
+          "speed_m_s": 1.194542638715512,
+          "from_deg": 325.7830928606537,
+          "bias_m_s": 0.794542638715512,
+          "abs_pct": 198.635659678878,
+          "dir_error_deg": null,
+          "vector_error_m_s": null
+        },
+        "rans": {
+          "speed_m_s": 4.327265957421404,
+          "from_deg": 141.16725442778758,
+          "bias_m_s": 3.927265957421404,
+          "abs_pct": 981.816489355351,
+          "dir_error_deg": null,
+          "vector_error_m_s": null
+        },
+        "conditioned": {
+          "speed_m_s": 1.1945426662005607,
+          "from_deg": 325.7830860547533,
+          "bias_m_s": 0.7945426662005607,
+          "abs_pct": 198.63566655014017,
+          "dir_error_deg": null,
+          "vector_error_m_s": null
+        }
+      }
+    },
+    "PIE-004091900": {
+      "name": "MONTE MALANOTTE",
+      "elevation_m": 1735.0,
+      "anemometer_height_m": 10.0,
+      "wrf_ground_m": 1228.6067327690416,
+      "foam_ground_m": 1491.923909156026,
+      "foam_height_agl_m": 9.999582014085693,
+      "observed": {
+        "speed_m_s": 0.5,
+        "from_deg": 285,
+        "speed_flag": "OK/0",
+        "direction_flag": "OK/0"
+      },
+      "predicted": {
+        "wrf10": {
+          "speed_m_s": 0.4788134196281998,
+          "from_deg": null,
+          "bias_m_s": -0.021186580371800212,
+          "abs_pct": 4.237316074360042,
+          "dir_error_deg": null,
+          "vector_error_m_s": 0.8346411667723916
+        },
+        "wrf_openfoam": {
+          "speed_m_s": 0.5054021849868083,
+          "from_deg": 19.744349221248942,
+          "bias_m_s": 0.005402184986808334,
+          "abs_pct": 1.0804369973616668,
+          "dir_error_deg": 94.74434922124897,
+          "vector_error_m_s": 0.7397520824265292
+        },
+        "rans": {
+          "speed_m_s": 5.3447130353716625,
+          "from_deg": 130.13412074881688,
+          "bias_m_s": 4.8447130353716625,
+          "abs_pct": 968.9426070743325,
+          "dir_error_deg": 154.86587925118312,
+          "vector_error_m_s": 5.801259497799212
+        },
+        "conditioned": {
+          "speed_m_s": 0.50724352383188,
+          "from_deg": 19.741447457909242,
+          "bias_m_s": 0.007243523831879983,
+          "abs_pct": 1.4487047663759967,
+          "dir_error_deg": 94.74144745790926,
+          "vector_error_m_s": 0.7410967971724636
+        }
+      }
+    },
+    "PIE-004095901": {
+      "name": "COLLE SAN BERNARDO",
+      "elevation_m": 980.0,
+      "anemometer_height_m": 10.0,
+      "wrf_ground_m": 889.7032158716619,
+      "foam_ground_m": 883.400626583857,
+      "foam_height_agl_m": 9.994903683838833,
+      "observed": {
+        "speed_m_s": 7.3,
+        "from_deg": 144,
+        "speed_flag": "OK/0",
+        "direction_flag": "OK/0"
+      },
+      "predicted": {
+        "wrf10": {
+          "speed_m_s": 3.709622604949303,
+          "from_deg": 160.35461842949223,
+          "bias_m_s": -3.5903773950506968,
+          "abs_pct": 49.18325198699585,
+          "dir_error_deg": 16.354618429492234,
+          "vector_error_m_s": 3.883592314172794
+        },
+        "wrf_openfoam": {
+          "speed_m_s": 3.666340327475926,
+          "from_deg": 159.2638890783037,
+          "bias_m_s": -3.633659672524074,
+          "abs_pct": 49.776159897590055,
+          "dir_error_deg": 15.263889078303691,
+          "vector_error_m_s": 3.884814197593434
+        },
+        "rans": {
+          "speed_m_s": 6.111548909886573,
+          "from_deg": 147.41040709559053,
+          "bias_m_s": -1.1884510901134266,
+          "abs_pct": 16.28015191936201,
+          "dir_error_deg": 3.4104070955905286,
+          "vector_error_m_s": 1.2531705290531028
+        },
+        "conditioned": {
+          "speed_m_s": 3.509033241491704,
+          "from_deg": 157.3492066601148,
+          "bias_m_s": -3.790966758508296,
+          "abs_pct": 51.93105148641501,
+          "dir_error_deg": 13.349206660114788,
+          "vector_error_m_s": 3.9693407757431673
+        }
+      }
+    },
+    "PIE-006022901": {
+      "name": "BRIC CASTELLARO",
+      "elevation_m": 415.0,
+      "anemometer_height_m": 10.0,
+      "wrf_ground_m": 372.58966613852306,
+      "foam_ground_m": 357.3039960783439,
+      "foam_height_agl_m": 10.000050956398178,
+      "observed": {
+        "speed_m_s": 1.3,
+        "from_deg": 267,
+        "speed_flag": "OK/0",
+        "direction_flag": "OK/0"
+      },
+      "predicted": {
+        "wrf10": {
+          "speed_m_s": 5.811452572066332,
+          "from_deg": 164.95300745045745,
+          "bias_m_s": 4.511452572066332,
+          "abs_pct": 347.0348132358717,
+          "dir_error_deg": 102.04699254954255,
+          "vector_error_m_s": 6.214225696402288
+        },
+        "wrf_openfoam": {
+          "speed_m_s": 5.672909136245291,
+          "from_deg": 164.96622926586937,
+          "bias_m_s": 4.372909136245291,
+          "abs_pct": 336.3776258650224,
+          "dir_error_deg": 102.03377073413063,
+          "vector_error_m_s": 6.078405041356233
+        },
+        "rans": {
+          "speed_m_s": 3.0301689603446706,
+          "from_deg": 134.93879771363288,
+          "bias_m_s": 1.7301689603446706,
+          "abs_pct": 133.0899200265131,
+          "dir_error_deg": 132.06120228636712,
+          "vector_error_m_s": 4.018691303740419
+        },
+        "conditioned": {
+          "speed_m_s": 5.785950632059858,
+          "from_deg": 168.93097407775946,
+          "bias_m_s": 4.485950632059859,
+          "abs_pct": 345.07312554306606,
+          "dir_error_deg": 98.06902592224054,
+          "vector_error_m_s": 6.105638110113437
+        }
+      }
+    },
+    "PIE-006136900": {
+      "name": "PONZONE BRIC BERTON",
+      "elevation_m": 773.0,
+      "anemometer_height_m": 10.0,
+      "wrf_ground_m": 602.554213175334,
+      "foam_ground_m": 666.9623813197925,
+      "foam_height_agl_m": 9.99625562790348,
+      "observed": {
+        "speed_m_s": 1.1,
+        "from_deg": 24,
+        "speed_flag": "OK/0",
+        "direction_flag": "OK/0"
+      },
+      "predicted": {
+        "wrf10": {
+          "speed_m_s": 6.942167704842767,
+          "from_deg": 176.43483600850618,
+          "bias_m_s": 5.842167704842767,
+          "abs_pct": 531.1061549857061,
+          "dir_error_deg": 152.43483600850618,
+          "vector_error_m_s": 7.933648250653428
+        },
+        "wrf_openfoam": {
+          "speed_m_s": 7.108369957893918,
+          "from_deg": 178.12990595306158,
+          "bias_m_s": 6.008369957893917,
+          "abs_pct": 546.2154507176288,
+          "dir_error_deg": 154.12990595306155,
+          "vector_error_m_s": 8.112345151339824
+        },
+        "rans": {
+          "speed_m_s": 4.316710107680765,
+          "from_deg": 143.40195786661593,
+          "bias_m_s": 3.216710107680765,
+          "abs_pct": 292.4281916073423,
+          "dir_error_deg": 119.40195786661593,
+          "vector_error_m_s": 4.950380298833998
+        },
+        "conditioned": {
+          "speed_m_s": 7.330597319427039,
+          "from_deg": 176.69238372604372,
+          "bias_m_s": 6.230597319427039,
+          "abs_pct": 566.4179381297308,
+          "dir_error_deg": 152.69238372604372,
+          "vector_error_m_s": 8.323321627415226
+        }
+      }
+    }
+  },
+  "excluded_at_target": {
+    "PIE-004003900": "sensor height differs from 10 m",
+    "PIE-004029900": "sensor height differs from 10 m",
+    "PIE-004124900": "sensor height differs from 10 m",
+    "PIE-004190900": "sensor height differs from 10 m",
+    "PIE-004201900": "speed flag MMM/1",
+    "PIE-005074900": "speed flag VSD/0"
+  },
+  "target_scores": {
+    "wrf10": {
+      "n": 6,
+      "obs_mean_m_s": 1.8833333333333335,
+      "bias_m_s": 1.2754330389016348,
+      "mae_m_s": 2.4792876973758005,
+      "rmse_m_s": 3.3666726396563185,
+      "nmae_percent": 131.64359455092745,
+      "nonzero_observed": 6,
+      "within_20pct": 2,
+      "matched_bearings": 4,
+      "mean_abs_angle_deg": 103.73005518189655,
+      "obs_calm": 1,
+      "calm_hits": 0,
+      "calm_false_alarms": 1,
+      "shared_bearings": 4,
+      "common_mean_abs_angle_deg": 103.73005518189655,
+      "top3_abs_error_share": 0.9373658468329974
+    },
+    "wrf_openfoam": {
+      "n": 6,
+      "obs_mean_m_s": 1.8833333333333335,
+      "bias_m_s": 1.2810085117774392,
+      "mae_m_s": 2.4922284026187973,
+      "rmse_m_s": 3.3930525162858354,
+      "nmae_percent": 132.33071164347595,
+      "nonzero_observed": 6,
+      "within_20pct": 2,
+      "matched_bearings": 5,
+      "mean_abs_angle_deg": 102.20825101406358,
+      "obs_calm": 1,
+      "calm_hits": 0,
+      "calm_false_alarms": 0,
+      "shared_bearings": 4,
+      "common_mean_abs_angle_deg": 104.07422646226723,
+      "top3_abs_error_share": 0.9372428005887282
+    },
+    "rans": {
+      "n": 6,
+      "obs_mean_m_s": 1.8833333333333335,
+      "bias_m_s": 2.6425894157559244,
+      "mae_m_s": 3.038739779127067,
+      "rmse_m_s": 3.2839070527715855,
+      "nmae_percent": 161.3490148209062,
+      "nonzero_observed": 6,
+      "within_20pct": 1,
+      "matched_bearings": 5,
+      "mean_abs_angle_deg": 84.91875050823162,
+      "obs_calm": 1,
+      "calm_hits": 0,
+      "calm_false_alarms": 0,
+      "shared_bearings": 4,
+      "common_mean_abs_angle_deg": 67.43196832249376,
+      "top3_abs_error_share": 0.6634937175666208
+    },
+    "conditioned": {
+      "n": 6,
+      "obs_mean_m_s": 1.8833333333333335,
+      "bias_m_s": 1.31097570071124,
+      "mae_m_s": 2.5746312868806718,
+      "rmse_m_s": 3.5110789915864147,
+      "nmae_percent": 136.70608602906222,
+      "nonzero_observed": 6,
+      "within_20pct": 2,
+      "matched_bearings": 5,
+      "mean_abs_angle_deg": 100.74428001626343,
+      "obs_calm": 1,
+      "calm_hits": 0,
+      "calm_false_alarms": 0,
+      "shared_bearings": 4,
+      "common_mean_abs_angle_deg": 102.24498815585198,
+      "top3_abs_error_share": 0.93913218978318
+    }
+  },
+  "surface_first_utc": "2026-12-05T00:00:00Z",
+  "surface_last_utc": "2026-12-08T23:00:00Z",
+  "wrf10_per_station": {
+    "PIE-004010900": {
+      "name": "BALDISSERO D'ALBA",
+      "n": 26,
+      "obs_mean_m_s": 0.7884615384615384,
+      "bias_m_s": 0.47573426786300654,
+      "mae_m_s": 0.5430878678213714,
+      "rmse_m_s": 0.7266072219539056,
+      "nmae_percent": 68.87943689441785,
+      "nonzero_observed": 26,
+      "within_20pct": 9,
+      "matched_bearings": 17,
+      "mean_abs_angle_deg": 93.91083214895087,
+      "obs_calm": 7,
+      "calm_hits": 1,
+      "calm_false_alarms": 1
+    },
+    "PIE-004089900": {
+      "name": "FOSSANO",
+      "n": 71,
+      "obs_mean_m_s": 1.8140845070422538,
+      "bias_m_s": -0.44106309265282073,
+      "mae_m_s": 0.7800675356171962,
+      "rmse_m_s": 0.9093173617251858,
+      "nmae_percent": 43.00061725840134,
+      "nonzero_observed": 71,
+      "within_20pct": 15,
+      "matched_bearings": 46,
+      "mean_abs_angle_deg": 54.263586343277645,
+      "obs_calm": 2,
+      "calm_hits": 0,
+      "calm_false_alarms": 2
+    },
+    "PIE-004091900": {
+      "name": "MONTE MALANOTTE",
+      "n": 71,
+      "obs_mean_m_s": 2.395774647887324,
+      "bias_m_s": -0.4149816990770594,
+      "mae_m_s": 0.9813402735367811,
+      "rmse_m_s": 1.1873288708638055,
+      "nmae_percent": 40.96129301652643,
+      "nonzero_observed": 71,
+      "within_20pct": 16,
+      "matched_bearings": 63,
+      "mean_abs_angle_deg": 47.98189338972791,
+      "obs_calm": 3,
+      "calm_hits": 0,
+      "calm_false_alarms": 5
+    },
+    "PIE-004095901": {
+      "name": "COLLE SAN BERNARDO",
+      "n": 72,
+      "obs_mean_m_s": 7.050000000000001,
+      "bias_m_s": -2.294030089677172,
+      "mae_m_s": 2.294030089677172,
+      "rmse_m_s": 2.6196764956863903,
+      "nmae_percent": 32.5394338961301,
+      "nonzero_observed": 72,
+      "within_20pct": 23,
+      "matched_bearings": 72,
+      "mean_abs_angle_deg": 24.628653028078936,
+      "obs_calm": 0,
+      "calm_hits": 0,
+      "calm_false_alarms": 0
+    },
+    "PIE-004201900": {
+      "name": "BERGALLI",
+      "n": 3,
+      "obs_mean_m_s": 1.4666666666666668,
+      "bias_m_s": 2.1337404801392497,
+      "mae_m_s": 2.1337404801392497,
+      "rmse_m_s": 2.1446166096783372,
+      "nmae_percent": 145.4823054640397,
+      "nonzero_observed": 3,
+      "within_20pct": 0,
+      "matched_bearings": 3,
+      "mean_abs_angle_deg": 35.16483387513736,
+      "obs_calm": 0,
+      "calm_hits": 0,
+      "calm_false_alarms": 0
+    },
+    "PIE-005074900": {
+      "name": "MONTALDO SCARAMPI",
+      "n": 33,
+      "obs_mean_m_s": 2.6818181818181817,
+      "bias_m_s": -0.8055095603070518,
+      "mae_m_s": 1.1598657062088973,
+      "rmse_m_s": 1.3068936680246257,
+      "nmae_percent": 43.24922972304363,
+      "nonzero_observed": 33,
+      "within_20pct": 4,
+      "matched_bearings": 32,
+      "mean_abs_angle_deg": 31.004138768679727,
+      "obs_calm": 0,
+      "calm_hits": 0,
+      "calm_false_alarms": 1
+    },
+    "PIE-006022901": {
+      "name": "BRIC CASTELLARO",
+      "n": 65,
+      "obs_mean_m_s": 1.843076923076923,
+      "bias_m_s": 1.4312718773465063,
+      "mae_m_s": 1.6622710710232007,
+      "rmse_m_s": 2.9182329991566522,
+      "nmae_percent": 90.18999967988985,
+      "nonzero_observed": 65,
+      "within_20pct": 28,
+      "matched_bearings": 65,
+      "mean_abs_angle_deg": 33.3170180432594,
+      "obs_calm": 0,
+      "calm_hits": 0,
+      "calm_false_alarms": 0
+    },
+    "PIE-006136900": {
+      "name": "PONZONE BRIC BERTON",
+      "n": 71,
+      "obs_mean_m_s": 2.3845070422535213,
+      "bias_m_s": 0.3942905898912523,
+      "mae_m_s": 1.774282252022081,
+      "rmse_m_s": 2.4442385568929077,
+      "nmae_percent": 74.4087654421546,
+      "nonzero_observed": 71,
+      "within_20pct": 15,
+      "matched_bearings": 71,
+      "mean_abs_angle_deg": 45.11764188184408,
+      "obs_calm": 0,
+      "calm_hits": 0,
+      "calm_false_alarms": 0
+    }
+  },
+  "wrf10_all_points": {
+    "n": 412,
+    "obs_mean_m_s": 2.9344660194174756,
+    "bias_m_s": -0.27362511127440015,
+    "mae_m_s": 1.4151671231199796,
+    "rmse_m_s": 2.0399665148937776,
+    "nmae_percent": 48.22571172253363,
+    "nonzero_observed": 412,
+    "within_20pct": 110,
+    "matched_bearings": 369,
+    "mean_abs_angle_deg": 41.61332549740768,
+    "obs_calm": 12,
+    "calm_hits": 1,
+    "calm_false_alarms": 9
+  },
+  "sensitivity_including_flagged_zeros": {
+    "n": 466,
+    "obs_mean_m_s": 2.5944206008583692,
+    "bias_m_s": -0.07016318719248495,
+    "mae_m_s": 1.4229320930016878,
+    "rmse_m_s": 2.020971201662567,
+    "nmae_percent": 54.84585238534214,
+    "nonzero_observed": 412,
+    "within_20pct": 110,
+    "matched_bearings": 369,
+    "mean_abs_angle_deg": 41.61332549740768,
+    "obs_calm": 66,
+    "calm_hits": 6,
+    "calm_false_alarms": 9
+  },
+  "extra_flagged_zero_count": 54
+}

@@ -4,6 +4,39 @@ Two archived three-dimensional WRF fields from the University of Naples Partheno
 
 The source receipts include the original HTTPS URLs, timestamps, forecast metadata, byte lengths and SHA-256 digests. Native grid-relative vectors are destaggered and rotated to true east and north. The angle of grid east is checked independently against the geodesic between neighbouring mass points. Height is derived from geopotential. Remapping uses height above local ground and horizontal barycentric interpolation. Interpolating a 5 km forecast onto 1 km cells preserves the finer transport geometry but adds no independent meteorological resolution.
 
+## Independent surface checks at 19 Ligurian sites
+
+The [network inventory](Network/) identifies stations and the support of each observation. The [surface experiment](data/surface-verification.json) covers all 1,824 station-hours from 00 UTC on 5 December through 23 UTC on 8 December 2026. A second [forecast comparison](data/alternate-scores.json) uses the same intervals and frozen [ICON-2I and AROME HD cells](data/alternate-input.json). The three stations below were withheld together from the spatial analysis. The other stations were tested in geographic groups. Every test excludes potential donors at or within 1 km of the held group. Neither the withheld observations nor their error scores determine the spatial weights.
+
+| Site | WRF 5 km | On 1 km grid | Neighbour observations | With ridge screen | ICON-2I | AROME HD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Dego | 75.4% | 74.6% | 76.4% | 78.1% | 33.7% | 39.5% |
+| Cadibona | 23.1% | 23.2% | 23.7% | 22.0% | 44.8% | 46.0% |
+| Savona | 112.0% | 112.0% | 59.6% | 62.3% | 22.0% | 19.4% |
+
+NMAE is the sum of absolute speed errors divided by the sum of measured speeds at each station. A zero denominator has no percentage. No tested product meets 20% at every station. Only one of 19 station scores meets the target with the neighbour analysis. It detects 3 of 36 observed hours below 0.5 m/s and raises 22 false alarms. For paired bearing checks the measurement must be resolved and both observation and mean model vectors must reach 0.5 m/s. Common directional samples are calculated separately for the WRF family and the two alternative forecasts. The observations give prevailing directions, so the vector derived from speed and direction is an approximation to the hourly mean vector.
+
+At Savona 71.47% of the barycentric weight falls on vertices classified as sea. Renormalising the weights over the land vertex alone changes NMAE from 112.0% to 90.1%. The change tests spatial sampling and cannot isolate the physical cause of the residual. At Dego the reduced directional skill after adding nearby stations and the [single-donor and nine-cell checks](../Conditioning/) indicate a local representativeness problem. Neither coarser-grid sampling nor a common multiplicative bias explains all sites. AROME HD improves Savona but exceeds 40% at the pass. It supplies no three-dimensional forcing here.
+
+The operator compares the mean of two endpoint speeds to each observed hourly speed. For the network analysis the hourly vector difference from the two-endpoint mean is applied to both endpoint fields using the spatial kernel in [the three-dimensional experiment](../Conditioning/). The ridge sensitivity excludes station pairs whose interpolated terrain exceeds the higher endpoint by more than 200 m. Sampling intervals along each transect are at most 250 m on the same 1 km grid. This was an exploratory test prompted by the Dego discrepancy. The analysis uses contemporary measurements and cannot be scored as a future forecast. OpenFOAM projection and scalar transport are run separately on only two instants. The interpolation and conservation steps do not create subgrid weather information.
+
+### Reproduce the four-day test
+
+Use an empty WORK directory. The reduced OMIRL example has only the two transport hours. Acquire all 96 intervals with the network script before reproducing the surface analysis. The archived WRF subset contains 97 georeferenced endpoint fields of east and north wind at 10 m above terrain, with source URLs and entity tags in [hourly-input.json](data/hourly-input.json). Array coordinates and native land mask are in [native-5.npz](data/native-5.npz). The complete surface check verifies prior station scores and applies synthetic perturbations to withheld observations to detect leakage.
+
+```sh
+C=Transport/Coastal_December
+W="$C/WRF"
+mkdir -p "$WORK/check"
+cp "$W"/data/{hourly-input.json,station-scores.json,native-5.npz,native-8.npz,source-5.json,surface-series.npz,alternate-input.json} "$WORK/check/"
+python "$W/Network/scripts/network.py" "$WORK/network-cache" "$WORK/stations.json"
+python "$W/scripts/surface_verification.py" "$WORK/check" "$WORK/stations.json" "$C/data/mesh.npz"
+python "$W/scripts/other_forecasts.py" "$WORK/check" "$WORK/stations.json"
+python -m unittest discover -s "$W/scripts" -p test_surface.py
+```
+
+To reconstruct the WRF array independently, run `python "$W/scripts/surface_archive.py" "$WORK/check" "$WORK/wrf-cache" --workers 2` in the scratch copy. It requires HTTP range support. The two complete 3-D case times serve as cross-checks. The optional `--fetch` mode of `other_forecasts.py` requires a destination with no previous forecast snapshot. Archive revisions may prevent byte-for-byte reproduction. Forecast providers are [UniParthenope WRF](https://meteo.uniparthenope.it/open-data/), ItaliaMeteo–ARPAE and Météo-France via the [Open-Meteo historical forecast API](https://open-meteo.com/en/docs/historical-forecast-api). Observations are from Regione Liguria and ARPAL. [ARPA Piemonte](Network/) instantaneous data are evaluated separately.
+
 ## Reproduce the inputs and station checks
 
 Run these commands from the Val_Bormida project root with Python, NumPy, h5py, SciPy, pyproj, certifi and curl. Set WORK to a writable working directory. Two compressed native crops, 97 small station-vector records and source receipts are distributed in this directory's data folder.

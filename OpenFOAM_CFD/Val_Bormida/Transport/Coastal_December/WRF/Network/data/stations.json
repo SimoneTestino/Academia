@@ -1,0 +1,1266 @@
+{
+  "crs": "EPSG:32632",
+  "pilot_sites_m": {
+    "Ferrania": [
+      445893.014,
+      4912191.419
+    ],
+    "Cengio": [
+      436998.168,
+      4915606.317
+    ]
+  },
+  "bounds_m": [
+    380000,
+    4855000,
+    501000,
+    4985000
+  ],
+  "radius_m": 50000,
+  "interval": "UTC start, one hour",
+  "targets": [
+    "2026-12-05T08:00:00Z",
+    "2026-12-08T11:00:00Z"
+  ],
+  "providers": {
+    "omirl-Vento.json": {
+      "url": "https://omirl.regione.liguria.it/Omirl/rest/stations/Vento",
+      "sha256": "7fc9628c1ef641846e72eac2025551ce6e43d83872755297df3e7c6480c34699"
+    },
+    "ligmeteo": {
+      "url": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=M1042%3AL2590&srsName=EPSG%3A4326&outputFormat=application%2Fjson",
+      "sha256": "f0d7b5c8554ec486cbd99adecaf6d658dcc0349487de30909a3ec56207103691"
+    }
+  },
+  "stations": {
+    "ME00026": {
+      "name": "Ranzo",
+      "network": "OMIRL",
+      "short_code": "RANZO",
+      "longitude": 8.00433,
+      "latitude": 44.06542,
+      "elevation_m": 343,
+      "x_m": 420260.67,
+      "y_m": 4879620.821,
+      "distance_m": {
+        "Ferrania": 41447.1,
+        "Cengio": 39687.5
+      },
+      "grid_convergence_deg": -0.6925041975647586,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00026",
+      "card_sha256": "e9f7f13bdccab4ab39799f615578774936d41cd71094b77b0a55f8445431bd05",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 2.1,
+          "from_deg": 270.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 2.1,
+          "from_deg": 135.0
+        }
+      },
+      "qa": {
+        "station_name": "RANZO",
+        "source_sha256": "88b4c8d2e8e9cf83670b8f7eea7fb373eaf91d63da967e0282cce795e35cc643",
+        "bytes": 12851,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 2
+        }
+      }
+    },
+    "ME00027": {
+      "name": "Pornassio",
+      "network": "OMIRL",
+      "short_code": "PORNA",
+      "longitude": 7.86644,
+      "latitude": 44.06393,
+      "elevation_m": 475,
+      "x_m": 409215.274,
+      "y_m": 4879598.051,
+      "distance_m": {
+        "Ferrania": 49067.1,
+        "Cengio": 45480.6
+      },
+      "grid_convergence_deg": -0.7883999503353101,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00027",
+      "card_sha256": "d514addea30f98b65b89490e55f215ba28f0b645ba98f88fd7ef3132c19f35ef",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.8,
+          "from_deg": 158.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 1.3,
+          "from_deg": 124.0
+        }
+      },
+      "qa": {
+        "station_name": "PORNASSIO",
+        "source_sha256": "060aa1a3f0d44b1976e1b854640dffd45fdba0f4f36d2a35861e6b67d311353e",
+        "bytes": 12747,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 7,
+          "0.0": 7
+        }
+      }
+    },
+    "ME00041": {
+      "name": "Genova - Castellaccio",
+      "network": "OMIRL",
+      "short_code": "RIGHI",
+      "longitude": 8.93433,
+      "latitude": 44.42797,
+      "elevation_m": 360,
+      "x_m": 494772.959,
+      "y_m": 4919410.41,
+      "distance_m": {
+        "Ferrania": 49410.1,
+        "Cengio": 57899.9
+      },
+      "grid_convergence_deg": -0.045969801059060886,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00041",
+      "card_sha256": "8cec540dd159031b172d7fc274600c537367c67ee79f6deecb8e359e46856df1",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 1.6,
+          "from_deg": 68.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 2.3,
+          "from_deg": 101.0
+        }
+      },
+      "qa": {
+        "station_name": "GENOVA - CASTELLACCIO",
+        "source_sha256": "3f40e431e821f97f91825e1ab2722a1ccf9b4efc1f68b89f30e5901306128e7a",
+        "bytes": 12801,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00045": {
+      "name": "Savona - Istituto Nautico",
+      "network": "OMIRL",
+      "short_code": "INASV",
+      "longitude": 8.48305,
+      "latitude": 44.3062,
+      "elevation_m": 24,
+      "x_m": 458767.726,
+      "y_m": 4906012.643,
+      "distance_m": {
+        "Ferrania": 14280.6,
+        "Cengio": 23789.8
+      },
+      "grid_convergence_deg": -0.36109088491094427,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00045",
+      "card_sha256": "da099a0a08b2dd0ea0b3d80cdc8d15b1d7c3cb27c366a04211cf8e7eecea3dd8",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 2.6,
+          "from_deg": 315.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 2.2,
+          "from_deg": 90.0
+        }
+      },
+      "qa": {
+        "station_name": "SAVONA - ISTITUTO NAUTICO",
+        "source_sha256": "828c057c713690818a3c1a1dd0f8fc34449bbf5100aceea2f45589d92e284c8d",
+        "bytes": 12901,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00055": {
+      "name": "Castellari",
+      "network": "OMIRL",
+      "short_code": "CLARI",
+      "longitude": 8.26235,
+      "latitude": 44.14665,
+      "elevation_m": 91,
+      "x_m": 441005.38,
+      "y_m": 4888425.653,
+      "distance_m": {
+        "Ferrania": 24263.2,
+        "Cengio": 27474.5
+      },
+      "grid_convergence_deg": -0.513785973456189,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00055",
+      "card_sha256": "6eec30f23ad353291608a5f32996c2dfc48b42d5be71c96b1a004a8f65d9ac2e",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.6,
+          "from_deg": null
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 1.2,
+          "from_deg": 113.0
+        }
+      },
+      "qa": {
+        "station_name": "CASTELLARI",
+        "source_sha256": "e2c21ad95f5f02bc401e761f5ba0469b14c90b8b64d4f18d4be571bc66da7f49",
+        "bytes": 12750,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 4,
+          "0.0": 8
+        }
+      }
+    },
+    "ME00058": {
+      "name": "Cenesi",
+      "network": "OMIRL",
+      "short_code": "CENES",
+      "longitude": 8.13421,
+      "latitude": 44.07678,
+      "elevation_m": 110,
+      "x_m": 430675.545,
+      "y_m": 4880765.049,
+      "distance_m": {
+        "Ferrania": 34916.9,
+        "Cengio": 35410.3
+      },
+      "grid_convergence_deg": -0.6022862248612018,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00058",
+      "card_sha256": "6806203b072417550f589ab0feb119d265a956412cfb84db243fa6c99d8136af",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.5,
+          "from_deg": null
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 1.1,
+          "from_deg": 79.0
+        }
+      },
+      "qa": {
+        "station_name": "CENESI",
+        "source_sha256": "a93e20a0af1d5bf26a391dfbd5ddfc4dbe38c7fbcc6f9cc0ac199edbd50ac394",
+        "bytes": 12722,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 3,
+          "0.0": 29
+        }
+      }
+    },
+    "ME00197": {
+      "name": "Alassio",
+      "network": "OMIRL",
+      "short_code": "ALASS",
+      "longitude": 8.1693,
+      "latitude": 44.00624,
+      "elevation_m": 25,
+      "x_m": 433406.262,
+      "y_m": 4872901.302,
+      "distance_m": {
+        "Ferrania": 41226.6,
+        "Cengio": 42855.8
+      },
+      "grid_convergence_deg": -0.5771389237549605,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00197",
+      "card_sha256": "f2f193afa24c93db37a325fa21aadc2653c78b6973fff9093d4c83c4192ccefd",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.4,
+          "from_deg": null
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 1.6,
+          "from_deg": 45.0
+        }
+      },
+      "qa": {
+        "station_name": "ALASSIO",
+        "source_sha256": "967c00d5d7e91d518bd4288c6011658d8de29981819f0a5fcb8073655872a9e4",
+        "bytes": 12833,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "0.0": 4
+        }
+      }
+    },
+    "ME00199": {
+      "name": "Passo del Turchino",
+      "network": "OMIRL",
+      "short_code": "PTURC",
+      "longitude": 8.73602,
+      "latitude": 44.48613,
+      "elevation_m": 590,
+      "x_m": 479009.208,
+      "y_m": 4925902.42,
+      "distance_m": {
+        "Ferrania": 35842.3,
+        "Cengio": 43254.3
+      },
+      "grid_convergence_deg": -0.18498111601404787,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00199",
+      "card_sha256": "cf89b0d0d9d5fcac8e38f1777b237ee8c7b5f3b49993453d078b3315973691b9",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 3.7,
+          "from_deg": 23.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 4.7,
+          "from_deg": 203.0
+        }
+      },
+      "qa": {
+        "station_name": "PASSO DEL TURCHINO",
+        "source_sha256": "0b1ff0989c00115214281ba48a25132deda5127c3ec56d3cf50e2ab6783ef27f",
+        "bytes": 12790,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00200": {
+      "name": "Colle di Cadibona",
+      "network": "OMIRL",
+      "short_code": "CCADB",
+      "longitude": 8.38289,
+      "latitude": 44.33297,
+      "elevation_m": 385,
+      "x_m": 450801.267,
+      "y_m": 4909041.325,
+      "distance_m": {
+        "Ferrania": 5832.2,
+        "Cengio": 15284.8
+      },
+      "grid_convergence_deg": -0.4312617534358992,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00200",
+      "card_sha256": "6d6df4de6f8ccfbc0c2a3950b7bd4da76b3f8f931f362bbbd868177c607c2175",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 8.1,
+          "from_deg": 293.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 4.9,
+          "from_deg": 135.0
+        }
+      },
+      "qa": {
+        "station_name": "COLLE DI CADIBONA",
+        "source_sha256": "9f680a91f245d69ad1c920203d41dd0b9966e408303111b641633d36308fc23a",
+        "bytes": 12872,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00205": {
+      "name": "Genova - Centro Funzionale",
+      "network": "OMIRL",
+      "short_code": "CFUNZ",
+      "longitude": 8.94591,
+      "latitude": 44.40035,
+      "elevation_m": 30,
+      "x_m": 495692.649,
+      "y_m": 4916341.82,
+      "distance_m": {
+        "Ferrania": 49972.3,
+        "Cengio": 58699.1
+      },
+      "grid_convergence_deg": -0.03784503196364485,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00205",
+      "card_sha256": "c9a0199a6af8d9697e05b6c2079ef569bfde269df9fd58fd60ddbf31aa89cedc",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 2.8,
+          "from_deg": 360.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 2.8,
+          "from_deg": 135.0
+        }
+      },
+      "qa": {
+        "station_name": "GENOVA - CENTRO FUNZIONALE",
+        "source_sha256": "02d87083cb30645ba3c6815edc09e39d8d088228f0da53e311c781f89c8cc03f",
+        "bytes": 12828,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00214": {
+      "name": "Monte Settepani",
+      "network": "OMIRL",
+      "short_code": "MSETT",
+      "longitude": 8.19581,
+      "latitude": 44.24398,
+      "elevation_m": 1375,
+      "x_m": 435789.52,
+      "y_m": 4899286.159,
+      "distance_m": {
+        "Ferrania": 16389.8,
+        "Cengio": 16364.9
+      },
+      "grid_convergence_deg": -0.5611146887731662,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00214",
+      "card_sha256": "01f647aaa5e0bd9dece86304e04bcc7274847103471bae888712abdb5b43bdce",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 8.7,
+          "from_deg": 338.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 3.4,
+          "from_deg": 180.0
+        }
+      },
+      "qa": {
+        "station_name": "MONTE SETTEPANI",
+        "source_sha256": "a6d0ce8106dcb66271df9ff33f6afc1886e17094a7c247104b0c1a552a9ef004",
+        "bytes": 12879,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 1
+        }
+      }
+    },
+    "ME00270": {
+      "name": "Marina Loano",
+      "network": "OMIRL",
+      "short_code": "MALOA",
+      "longitude": 8.26713,
+      "latitude": 44.13386,
+      "elevation_m": 25,
+      "x_m": 441375.013,
+      "y_m": 4887001.64,
+      "distance_m": {
+        "Ferrania": 25591.7,
+        "Cengio": 28937.6
+      },
+      "grid_convergence_deg": -0.5103390311468536,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00270",
+      "card_sha256": "b0408784ec25d264d5baac85808b842a182a8e44fecec1eade9af96fe49951ad",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.4,
+          "from_deg": null
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 1.5,
+          "from_deg": 180.0
+        }
+      },
+      "qa": {
+        "station_name": "MARINA LOANO",
+        "source_sha256": "3c76c431d9182a476b67141543ee839f096ab77ba1b25f2655fbef47bca7d55e",
+        "bytes": 12793,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 10,
+          "0.0": 11
+        }
+      }
+    },
+    "ME00305": {
+      "name": "Monte Pennello",
+      "network": "OMIRL",
+      "short_code": "MOPEN",
+      "longitude": 8.79867,
+      "latitude": 44.48017,
+      "elevation_m": 980,
+      "x_m": 483989.293,
+      "y_m": 4925226.225,
+      "distance_m": {
+        "Ferrania": 40264.5,
+        "Cengio": 47965.7
+      },
+      "grid_convergence_deg": -0.141064653012658,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00305",
+      "card_sha256": "7080ca858d475ab4735056e85dbfe4e8f12521e2317ecce04c2507c7987d7362",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 5.1,
+          "from_deg": 360.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 5.9,
+          "from_deg": 180.0
+        }
+      },
+      "qa": {
+        "station_name": "MONTE PENNELLO",
+        "source_sha256": "f75b7d00a7aff64c5f0f23ad1a830b24f4eb358c2da1efe7448d5ccf735995a0",
+        "bytes": 12864,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 1
+        }
+      }
+    },
+    "ME00309": {
+      "name": "Genova - Porto Antico",
+      "network": "OMIRL",
+      "short_code": "GEPOA",
+      "longitude": 8.92317,
+      "latitude": 44.40816,
+      "elevation_m": 25,
+      "x_m": 493882.608,
+      "y_m": 4917210.769,
+      "distance_m": {
+        "Ferrania": 48251.4,
+        "Cengio": 56907.1
+      },
+      "grid_convergence_deg": -0.05376296831656464,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00309",
+      "card_sha256": "ed944fcf691d30419d1b904c8f9c9200a296b38b6aa7dd2d2ed73657295be42e",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 1.0,
+          "from_deg": 68.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 3.2,
+          "from_deg": 124.0
+        }
+      },
+      "qa": {
+        "station_name": "GENOVA - PORTO ANTICO",
+        "source_sha256": "8cfc9ebc429f922b9ad3568cb2060fbb315452c305b74973a43e2e31c041069f",
+        "bytes": 12804,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 1,
+          "0.0": 2
+        }
+      }
+    },
+    "ME00310": {
+      "name": "Arenzano-Porto",
+      "network": "OMIRL",
+      "short_code": "AREPO",
+      "longitude": 8.68775,
+      "latitude": 44.3981,
+      "elevation_m": 3,
+      "x_m": 475133.629,
+      "y_m": 4916137.884,
+      "distance_m": {
+        "Ferrania": 29505.7,
+        "Cengio": 38139.2
+      },
+      "grid_convergence_deg": -0.2184635954360184,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00310",
+      "card_sha256": "e5e95e17aaa809bf319df3105a18e0f906708ae541ece0f25e919e90a6921597",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 1.1,
+          "from_deg": 338.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 0.7,
+          "from_deg": 180.0
+        }
+      },
+      "qa": {
+        "station_name": "ARENZANO-PORTO",
+        "source_sha256": "ee3f024fb83f1ab82df8076cc15d57d95e0e98767b2bfd9732e4843763bcc3b1",
+        "bytes": 12863,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 2,
+          "0.0": 1
+        }
+      }
+    },
+    "ME00331": {
+      "name": "Genova - Certosa",
+      "network": "OMIRL",
+      "short_code": "GECER",
+      "longitude": 8.88997,
+      "latitude": 44.42439,
+      "elevation_m": 30,
+      "x_m": 491241.565,
+      "y_m": 4919016.548,
+      "distance_m": {
+        "Ferrania": 45859.3,
+        "Cengio": 54350.5
+      },
+      "grid_convergence_deg": -0.0770174637973107,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00331",
+      "card_sha256": "3a16d57056abff77b236a48efc65007d93d018400de07b4a683ec604ce28d8fa",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 3.7,
+          "from_deg": 34.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 2.9,
+          "from_deg": 158.0
+        }
+      },
+      "qa": {
+        "station_name": "GENOVA - CERTOSA",
+        "source_sha256": "e614ff2598eaf9c7f9e25434b58b135469316eaa2192a6d360d100a7d17e6ab6",
+        "bytes": 12843,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00334": {
+      "name": "Stella - Burdone",
+      "network": "OMIRL",
+      "short_code": "STBUR",
+      "longitude": 8.50244,
+      "latitude": 44.4061,
+      "elevation_m": 570,
+      "x_m": 460381.656,
+      "y_m": 4917099.456,
+      "distance_m": {
+        "Ferrania": 15297.4,
+        "Cengio": 23431.1
+      },
+      "grid_convergence_deg": -0.34816685029256594,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00334",
+      "card_sha256": "cd40b9e376e06c0b653f72df8605f0eb66decb4520c732022c78ae7d14470df8",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 4.7,
+          "from_deg": 338.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 5.5,
+          "from_deg": 113.0
+        }
+      },
+      "qa": {
+        "station_name": "STELLA - BURDONE",
+        "source_sha256": "6163c60b9c81157691b34351a4aef92b45571f12fd79764eff4a5ac6cb084f9e",
+        "bytes": 12873,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {}
+      }
+    },
+    "ME00338": {
+      "name": "Dego - Girini",
+      "network": "OMIRL",
+      "short_code": "DEGIR",
+      "longitude": 8.33939,
+      "latitude": 44.45176,
+      "elevation_m": 450,
+      "x_m": 447439.683,
+      "y_m": 4922263.023,
+      "distance_m": {
+        "Ferrania": 10189.7,
+        "Cengio": 12382.9
+      },
+      "grid_convergence_deg": -0.46264135051227145,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00338",
+      "card_sha256": "b5cfc1d2c84016c0e74b53319e9a3a8857d18c9c10cdf6a6fe24d3fb8be4fa17",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 0.8,
+          "from_deg": 90.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 3.4,
+          "from_deg": 113.0
+        }
+      },
+      "qa": {
+        "station_name": "DEGO - GIRINI",
+        "source_sha256": "e2d7f91095e47e08d7673e1452dd959a2fa628fab53e753919ed264e758307ea",
+        "bytes": 12787,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 5,
+          "0.0": 2
+        }
+      }
+    },
+    "ME00349": {
+      "name": "Arenzano - Cambiaso",
+      "network": "OMIRL",
+      "short_code": "ARECA",
+      "longitude": 8.68227,
+      "latitude": 44.40196,
+      "elevation_m": 24,
+      "x_m": 474698.886,
+      "y_m": 4916568.315,
+      "distance_m": {
+        "Ferrania": 29136.5,
+        "Cengio": 37713.0
+      },
+      "grid_convergence_deg": -0.2223129739434375,
+      "anemometer_height_m": null,
+      "eligible": true,
+      "sira_card": "https://ambientepub.regione.liguria.it/SiraQualMeteo/script_annali/StazioneCMIRL.asp?stazione=ME00349",
+      "card_sha256": "3afc49acc1bee6b83f7395fc63e926760fe09924e1b3adfa3f1e69674c89e0c1",
+      "wfs_coordinate_rejected": true,
+      "hours": {
+        "2026-12-05T08:00:00Z": {
+          "speed_m_s": 1.4,
+          "from_deg": 270.0
+        },
+        "2026-12-08T11:00:00Z": {
+          "speed_m_s": 1.2,
+          "from_deg": 113.0
+        }
+      },
+      "qa": {
+        "station_name": "ARENZANO - CAMBIASO",
+        "source_sha256": "77cb4808a8fb6785cf89232e77b495415af94be2542d99a08bcac80e3805fb5f",
+        "bytes": 12881,
+        "requested_first_utc": "2026-12-05T00:00Z",
+        "requested_last_utc": "2026-12-08T23:00Z",
+        "expected_hours": 96,
+        "provider_rows": {
+          "speed": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          },
+          "bearing": {
+            "Dati letti": 96,
+            "Dati validi": 96
+          }
+        },
+        "validity_flags": {
+          "speed": {
+            "Sì": 96
+          },
+          "bearing": {
+            "Sì": 96
+          }
+        },
+        "excluded_rows": {
+          "speed": {},
+          "bearing": {}
+        },
+        "absent_speed_rows": 0,
+        "absent_bearing_rows": 0,
+        "direction_codes_outside_1_to_360": {
+          "-1.0": 2,
+          "0.0": 1
+        }
+      }
+    }
+  }
+}
