@@ -63,7 +63,7 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def curlopen(url, data=None, timeout=90):
+def curlopen(url, data=None, timeout=90, *, context=None):
     # curl uses the operating system trust store, including on macOS.
     if not url.startswith("https://"):
         raise ValueError("An HTTPS source is required")

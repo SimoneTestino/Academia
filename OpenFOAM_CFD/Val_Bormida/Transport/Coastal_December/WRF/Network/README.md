@@ -62,3 +62,28 @@ python "$NETWORK/scripts/check_piemonte.py" "$COASTAL" "$WRF_DATA" "$WORK/piemon
 Adding `--native PATH_TO_NATIVE_CASES --conditioned PATH_TO_CONDITIONED_CASES` resamples the original velocity matrices using the [conditioning code](../../Conditioning/scripts/condition.py). Without those paths the script verifies the saved east/north samples against transport field identities and reproduces the error statistics. Small floating-point differences between library versions are possible.
 
 Observation credits belong to Regione Liguria / ARPAL, ISPRA OPAS, Arpa Piemonte and LIMET. The forecast comes from [University of Naples Parthenope](https://data.meteo.uniparthenope.it/). See [data terms](../../../../DATA-LICENCES.md) and [Arpa Piemonte terms](https://www.arpa.piemonte.it/note-legali). The public Piemonte extract is a transformation of the agency's CC BY 4.0 data. The MIT code licence does not alter provider terms.
+
+## When do Stella and Dego disagree?
+
+A [single-station exclusion](../../Conditioning/data/donor-check.json) showed that Stella–Burdone strongly influenced the Dego adjustment on 5 December. The following comparison tests whether the two instruments report similar **directions** at the same time. It does not use either temperature to correct the model. The two sites are about 14 km apart and differ in altitude and exposure. A contrast between their screen temperatures is a horizontal comparison, not a sounding above Dego.
+
+[Reproducible calculations](scripts/station_contrasts.py) · [Results and sample counts](data/station-contrasts.json) · [ARPAL / Regione Liguria hourly measurements](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp)
+
+| Period | Stella warmer than Dego · mean angular separation (hours) | Stella cooler or equal (hours) | Days with larger separation when Stella was warmer |
+| --- | ---: | ---: | ---: |
+| 5–8 December 2026 | 99.1° (61) | 32.3° (28) | 4 / 4 |
+| November 2026 | 92.9° (277) | 37.5° (371) | 22 / 24 |
+| January 2024 | 81.8° (165) | 40.6° (247) | 16 / 23 |
+
+Use accepted UTC hourly readings of both temperatures, speeds and prevailing bearings. Speeds must reach 0.5 m/s at both sites and bearings must be resolved. Each hourly separation is the shorter angle on the compass. The last column compares the two conditional means within a single UTC day and counts only dates with usable observations in both groups. The December cases motivated this exploratory test. The additional periods were already in the project archive, so this is a retrospective check.
+
+In November, even restricting Dego to speeds from 0.5 to below 2 m/s, separation averages 97.5° against 47.6°. It is larger with a warmer Stella on 19 of 23 comparable days. For January that contrast weakens to 83.4° against 68.7° and 12 of 20 days. Temperature differences, time of day and wind exposure can covary. A mechanism involving decoupled valley flow remains plausible and unproven. Testing it requires vertical observations and new episodes. These results do not alter any of the twelve tracer fields.
+
+To repeat the check from the Val_Bormida project root, choose a new local cache. The script reuses the [screen-temperature adapter](../../../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/scripts/temperature_sources.py) and the wind adapter, validates station identities, checksums, units and flags, and writes aggregate diagnostics. The December temperature query requests a full calendar month and uses only the four stated dates. Later archive revisions may alter the source files.
+
+```sh
+NETWORK=Transport/Coastal_December/WRF/Network
+python "$NETWORK/scripts/station_contrasts.py" "$WORK/contrasts" "$WORK/contrasts.json" --fetch
+```
+
+Omit `--fetch` for offline replay. The three historical comparisons were checked against both the existing wind archive and new period-specific downloads. Their aggregate results were identical.

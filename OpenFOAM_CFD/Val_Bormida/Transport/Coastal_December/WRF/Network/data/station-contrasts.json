@@ -1,0 +1,290 @@
+{
+  "2026-12-05 to 2026-12-08": {
+    "all": {
+      "stella_warmer": {
+        "speed_pairs": 68,
+        "mean_dego_m_s": 1.2470588235294118,
+        "mean_stella_m_s": 6.054411764705883,
+        "bearing_pairs": 61,
+        "mean_abs_angle_deg": 99.06557377049181,
+        "difference_above_90_deg": 46
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 28,
+        "mean_dego_m_s": 2.5428571428571427,
+        "mean_stella_m_s": 6.371428571428571,
+        "bearing_pairs": 28,
+        "mean_abs_angle_deg": 32.285714285714285,
+        "difference_above_90_deg": 1
+      }
+    },
+    "dego_0.5_to_below_2": {
+      "stella_warmer": {
+        "speed_pairs": 60,
+        "mean_dego_m_s": 1.0333333333333334,
+        "mean_stella_m_s": 6.01,
+        "bearing_pairs": 53,
+        "mean_abs_angle_deg": 107.90566037735849,
+        "difference_above_90_deg": 45
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 7,
+        "mean_dego_m_s": 1.4857142857142858,
+        "mean_stella_m_s": 6.185714285714286,
+        "bearing_pairs": 7,
+        "mean_abs_angle_deg": 48.0,
+        "difference_above_90_deg": 1
+      }
+    },
+    "dego_at_least_2": {
+      "stella_warmer": {
+        "speed_pairs": 8,
+        "mean_dego_m_s": 2.85,
+        "mean_stella_m_s": 6.3875,
+        "bearing_pairs": 8,
+        "mean_abs_angle_deg": 40.5,
+        "difference_above_90_deg": 1
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 21,
+        "mean_dego_m_s": 2.895238095238095,
+        "mean_stella_m_s": 6.433333333333334,
+        "bearing_pairs": 21,
+        "mean_abs_angle_deg": 27.047619047619047,
+        "difference_above_90_deg": 0
+      }
+    },
+    "night_20_to_06_utc": {
+      "stella_warmer": {
+        "speed_pairs": 36,
+        "mean_dego_m_s": 1.1083333333333334,
+        "mean_stella_m_s": 5.944444444444445,
+        "bearing_pairs": 33,
+        "mean_abs_angle_deg": 110.36363636363636,
+        "difference_above_90_deg": 29
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 4,
+        "mean_dego_m_s": 3.275,
+        "mean_stella_m_s": 6.35,
+        "bearing_pairs": 4,
+        "mean_abs_angle_deg": 24.75,
+        "difference_above_90_deg": 0
+      }
+    },
+    "paired_days": {
+      "all": {
+        "days": 4,
+        "positive": 4,
+        "mean_difference_deg": 59.542219708396175
+      },
+      "dego_0.5_to_below_2": {
+        "days": 4,
+        "positive": 3,
+        "mean_difference_deg": 46.910267857142856
+      },
+      "dego_at_least_2": {
+        "days": 3,
+        "positive": 1,
+        "mean_difference_deg": 1.1111111111111096
+      },
+      "night_20_to_06_utc": {
+        "days": 1,
+        "positive": 1,
+        "mean_difference_deg": 82.85
+      }
+    }
+  },
+  "2026-11-01 to 2026-11-30": {
+    "all": {
+      "stella_warmer": {
+        "speed_pairs": 316,
+        "mean_dego_m_s": 1.1632911392405063,
+        "mean_stella_m_s": 4.2025316455696204,
+        "bearing_pairs": 277,
+        "mean_abs_angle_deg": 92.87003610108303,
+        "difference_above_90_deg": 159
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 404,
+        "mean_dego_m_s": 1.8430693069306932,
+        "mean_stella_m_s": 5.812376237623762,
+        "bearing_pairs": 371,
+        "mean_abs_angle_deg": 37.455525606469,
+        "difference_above_90_deg": 30
+      }
+    },
+    "dego_0.5_to_below_2": {
+      "stella_warmer": {
+        "speed_pairs": 295,
+        "mean_dego_m_s": 1.0745762711864406,
+        "mean_stella_m_s": 4.135593220338983,
+        "bearing_pairs": 257,
+        "mean_abs_angle_deg": 97.47859922178988,
+        "difference_above_90_deg": 157
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 242,
+        "mean_dego_m_s": 1.2975206611570247,
+        "mean_stella_m_s": 5.598347107438016,
+        "bearing_pairs": 216,
+        "mean_abs_angle_deg": 47.601851851851855,
+        "difference_above_90_deg": 29
+      }
+    },
+    "dego_at_least_2": {
+      "stella_warmer": {
+        "speed_pairs": 20,
+        "mean_dego_m_s": 2.51,
+        "mean_stella_m_s": 5.15,
+        "bearing_pairs": 20,
+        "mean_abs_angle_deg": 33.65,
+        "difference_above_90_deg": 2
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 156,
+        "mean_dego_m_s": 2.746153846153846,
+        "mean_stella_m_s": 6.1782051282051285,
+        "bearing_pairs": 155,
+        "mean_abs_angle_deg": 23.316129032258065,
+        "difference_above_90_deg": 1
+      }
+    },
+    "night_20_to_06_utc": {
+      "stella_warmer": {
+        "speed_pairs": 177,
+        "mean_dego_m_s": 1.0480225988700564,
+        "mean_stella_m_s": 4.171186440677966,
+        "bearing_pairs": 151,
+        "mean_abs_angle_deg": 101.91390728476821,
+        "difference_above_90_deg": 100
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 123,
+        "mean_dego_m_s": 1.5097560975609756,
+        "mean_stella_m_s": 5.889430894308943,
+        "bearing_pairs": 105,
+        "mean_abs_angle_deg": 41.838095238095235,
+        "difference_above_90_deg": 12
+      }
+    },
+    "paired_days": {
+      "all": {
+        "days": 24,
+        "positive": 22,
+        "mean_difference_deg": 46.515267150469356
+      },
+      "dego_0.5_to_below_2": {
+        "days": 23,
+        "positive": 19,
+        "mean_difference_deg": 34.356051933289784
+      },
+      "dego_at_least_2": {
+        "days": 6,
+        "positive": 2,
+        "mean_difference_deg": 8.67989417989418
+      },
+      "night_20_to_06_utc": {
+        "days": 15,
+        "positive": 13,
+        "mean_difference_deg": 48.701904761904764
+      }
+    }
+  },
+  "2024-01-01 to 2024-01-31": {
+    "all": {
+      "stella_warmer": {
+        "speed_pairs": 421,
+        "mean_dego_m_s": 0.5724465558194775,
+        "mean_stella_m_s": 4.2752969121140145,
+        "bearing_pairs": 165,
+        "mean_abs_angle_deg": 81.82424242424243,
+        "difference_above_90_deg": 77
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 297,
+        "mean_dego_m_s": 2.1117845117845118,
+        "mean_stella_m_s": 5.707744107744108,
+        "bearing_pairs": 247,
+        "mean_abs_angle_deg": 40.57085020242915,
+        "difference_above_90_deg": 34
+      }
+    },
+    "dego_0.5_to_below_2": {
+      "stella_warmer": {
+        "speed_pairs": 220,
+        "mean_dego_m_s": 0.8322727272727273,
+        "mean_stella_m_s": 4.418181818181818,
+        "bearing_pairs": 159,
+        "mean_abs_angle_deg": 83.35220125786164,
+        "difference_above_90_deg": 76
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 121,
+        "mean_dego_m_s": 1.2338842975206612,
+        "mean_stella_m_s": 5.11404958677686,
+        "bearing_pairs": 106,
+        "mean_abs_angle_deg": 68.71698113207547,
+        "difference_above_90_deg": 34
+      }
+    },
+    "dego_at_least_2": {
+      "stella_warmer": {
+        "speed_pairs": 6,
+        "mean_dego_m_s": 2.8666666666666667,
+        "mean_stella_m_s": 6.366666666666667,
+        "bearing_pairs": 6,
+        "mean_abs_angle_deg": 41.333333333333336,
+        "difference_above_90_deg": 1
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 142,
+        "mean_dego_m_s": 3.3140845070422533,
+        "mean_stella_m_s": 6.453521126760563,
+        "bearing_pairs": 141,
+        "mean_abs_angle_deg": 19.411347517730498,
+        "difference_above_90_deg": 0
+      }
+    },
+    "night_20_to_06_utc": {
+      "stella_warmer": {
+        "speed_pairs": 227,
+        "mean_dego_m_s": 0.5290748898678415,
+        "mean_stella_m_s": 4.102643171806167,
+        "bearing_pairs": 80,
+        "mean_abs_angle_deg": 65.25,
+        "difference_above_90_deg": 25
+      },
+      "stella_cooler_or_equal": {
+        "speed_pairs": 72,
+        "mean_dego_m_s": 1.8763888888888889,
+        "mean_stella_m_s": 6.998611111111111,
+        "bearing_pairs": 53,
+        "mean_abs_angle_deg": 27.49056603773585,
+        "difference_above_90_deg": 5
+      }
+    },
+    "paired_days": {
+      "all": {
+        "days": 23,
+        "positive": 16,
+        "mean_difference_deg": 28.723391499338433
+      },
+      "dego_0.5_to_below_2": {
+        "days": 20,
+        "positive": 12,
+        "mean_difference_deg": 14.022162698412698
+      },
+      "dego_at_least_2": {
+        "days": 3,
+        "positive": 1,
+        "mean_difference_deg": 24.42063492063492
+      },
+      "night_20_to_06_utc": {
+        "days": 11,
+        "positive": 8,
+        "mean_difference_deg": 28.26111111111111
+      }
+    }
+  }
+}
