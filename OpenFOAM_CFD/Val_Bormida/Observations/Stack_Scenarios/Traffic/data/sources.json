@@ -32,7 +32,7 @@
     },
     "arlir": {
       "url": "https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf#page=6",
-      "loc": "ARLIR, 15 April 2026. Minimum treatment capacity for the proposals, not measured throughput.",
+      "loc": "ARLIR 15 April 2026, p. 3, initial expressions of interest and options. Page 6, minimum capacity in the subsequent notice.",
       "sha256": "376c34b2789b5663900edd7784efeb9a758240a004808d09bcc037cc6d283d12"
     },
     "parma": {
@@ -52,5 +52,13 @@
   },
   "base_km": 10949,
   "comparison_t": 220000,
-  "diesel_km": 13383
+  "diesel_km": 13383,
+  "early_capacity_t": [
+    268000,
+    350000
+  ],
+  "early_options_t": [
+    200000,
+    400000
+  ]
 }

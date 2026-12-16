@@ -1,5 +1,7 @@
 # Coastal WRF winds and hourly station checks
 
+See the [subsequent five-day check](Verification/) and [twelve months of hourly tests](Verification/ICON/). A station history can improve estimated surface speeds. The largest gains require observations at that location. We test the three-dimensional winds separately before using them in transport experiments.
+
 Two archived three-dimensional WRF fields from the University of Naples Parthenope drive the terrain-following OpenFOAM scalar calculation. They are valid at 08:00 UTC on 5 December and 11:00 UTC on 8 December 2026. Each run holds its respective meteorological field steady. The original domain uses 5 km grid spacing and 55 mass levels. The compact geographic crops retain the vertical range needed for the 4 km transport lid.
 
 The source receipts include the original HTTPS URLs, timestamps, forecast metadata, byte lengths and SHA-256 digests. Native grid-relative vectors are destaggered and rotated to true east and north. The angle of grid east is checked independently against the geodesic between neighbouring mass points. Height is derived from geopotential. Remapping uses height above local ground and horizontal barycentric interpolation. Interpolating a 5 km forecast onto 1 km cells preserves the finer transport geometry but adds no independent meteorological resolution.

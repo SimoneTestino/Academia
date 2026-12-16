@@ -20,6 +20,18 @@ For Modena in 2023, 62,404 kg of NOₓ correspond to 249.41 million vehicle-km. 
 * Use the combined cycle for annual mileage. Compare the [urban factors](../../Cairo_Stations/road-factors-20261216.json) only on an explicitly urban trip. Use aggregate NOₓ expressed as NO₂ mass throughout. The [stack convention](https://eur-lex.europa.eu/eli/dir/2010/75/oj?locale=it) is in Annex VI, Part 3, §1.1. The ambient NO₂ concentration is a different quantity. Emissions from a stack and tailpipes have different heights, chemistry and dilution.
 * The [ARLIR notice, p. 6](https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf#page=6) specifies a minimum treatment capacity. For a conditional calculation only, assume 220,000 tonnes actually treated in one year. Multiply each of ten annual ratios of mass to tonnage recorded at Modena in 2014–23 by that same assumed quantity. The median result is 69.19 tonnes of NOₓ (range 63.24–86.74) and 8.84 tonnes of CO (6.72–9.97). The operating years for a single plant are correlated. The span is neither a confidence interval nor a prediction for Liguria. We also retain the three Torino intensities using waste incinerated rather than total deliveries. The operating comparisons use declared masses and do not assume perpetual operation at an emission limit.
 
+## Throughput sensitivity
+
+The [market consultation summarised on page 3 of the ARLIR notice](https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf#page=3) reports 268,000–350,000 tonnes per year and optional reductions or extensions to 200,000 or 400,000. The minimum in the later notice is 220,000. Neither document establishes realised throughput or stack emissions. For each of these three examples we assume the stated tonnage is actually processed. The kg per tonne for NOₓ and CO are held at their respective 2014–23 Modena medians. These medians need not refer to the same calendar year.
+
+| Assumed tonnes processed per year | NOₓ, tonnes | Car-years for NOₓ | CO, tonnes | Car-years for CO |
+|---:|---:|---:|---:|---:|
+| 220,000 | 69.19 | 25,256 | 8.84 | 2,299 |
+| 268,000 | 84.28 | 30,766 | 10.77 | 2,800 |
+| 350,000 | 110.07 | 40,180 | 14.06 | 3,657 |
+
+The [calculation file](data/comparison.json) also reports the separate diesel comparison and the low and high annual factors. All rows describe stack emission mass. To compare breathing-zone concentrations, the road and stack would each require a transport and chemistry calculation.
+
 ## Reproduce
 
 Run from this directory. The [versioned input values](data/inputs.json) and [source ledger](data/sources.json) contain the units, cell addresses, page numbers and checksums. The calculations need only Python 3.11 or later.

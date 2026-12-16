@@ -6,6 +6,8 @@ Reviewed on 12 December 2026 against the public project tree. This map covers th
 | --- | --- | --- |
 | What did the instruments record? | [Cairo monitoring stations](../../Observations/Cairo_Stations/) | [Frozen data and provenance](../../data/) |
 | How are terrain and valley winds reconstructed? | [Terrain inputs](../../Geography/) | [Monthly wind cases](../../Climatology/Monthly_Regimes/Neutral_Wind/) and [station checks](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/) |
+| How does skill change with season or site? | [Twelve calendar blocks, 19 stations](../../Transport/Coastal_December/WRF/Verification/ICON/) | [Five later days and the Piedmont network](../../Transport/Coastal_December/WRF/Verification/) |
+| How can a reader check the public examples? | [Airborne particles and annual benchmarks](../../Observations/Cairo_Stations/Annual_Context/) | [Concurrent wind and benzene](../../Observations/Cairo_Stations/Wind_Pairing/) and [traffic equivalents](../../Observations/Stack_Scenarios/Traffic/) |
 | Why do the wind models miss calms at Dego? | [Low-wind observations and overnight comparison](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/) | [Monthly counts, temporal support and source hashes](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/) |
 | What assumptions describe the stack? | [Stack scenarios](../../Observations/Stack_Scenarios/) | [3-D heated crosswind case and two-grid check](../../Thermal/Industrial_Crosswind/) |
 | How is the heated reference coupled to the December valley winds? | [Reference and terrain cases](../../Transport/December_Valley/) | [Station samples, native mass balance and sensitivities](../../Transport/December_Valley/data/) |

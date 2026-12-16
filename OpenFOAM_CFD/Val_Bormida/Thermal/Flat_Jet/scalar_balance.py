@@ -3,9 +3,10 @@ import json,re
 from pathlib import Path
 import numpy as np
 from explorer import CASE_LIST, HERE, field
+from volume import field_text
 
 def patch_values(time,name,patch,count):
-    content=(time/name).read_text().split('boundaryField',1)[1]
+    content=field_text(time/name).split('boundaryField',1)[1]
     part=re.search(r'\b'+patch+r'\s*\{([^{}]+)\}',content)[1]
     values=re.search(r'\bvalue\s+nonuniform List<scalar>\s+(\d+)\s*\(([^()]*)\)',part)
     if values:

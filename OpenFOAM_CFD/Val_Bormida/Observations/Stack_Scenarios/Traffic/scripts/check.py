@@ -45,6 +45,20 @@ for gas in ("NOx", "CO"):
         d["other_plants"]["Torino"], o["torino_intensity_kg_t"][gas], strict=True
     ):
         close(k * r["waste_t"], r[gas + "_kg"])
+for case, amount in zip(o["throughput"], [220000, 268000, 350000], strict=True):
+    assert case["tonnes"] == amount
+    for gas in ("NOx", "CO"):
+        g = case["gases"][gas]
+        for bound in ("min", "median", "max"):
+            close(
+                g["kg"][bound],
+                o["gases"][gas]["comparison_kg"][bound] * amount / 220000,
+            )
+            for fleet, km in (("fleet", 10949), ("diesel", 13383)):
+                close(
+                    g[fleet][bound] * km * d["g_per_km"][fleet][gas] / 1000,
+                    g["kg"][bound],
+                )
 print(
-    "12 inventory-to-distance identities, three plant records and two ten-year scenarios checked"
+    "Checked three plant records, two fleet assumptions and three ten-year throughput sensitivities."
 )

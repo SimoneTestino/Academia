@@ -11,12 +11,12 @@ import openvdb as vdb
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
-from volume import field
+from volume import field, field_text
 
 
 def boundary_flux(time_dir, case):
     mesh_boundary = (case / 'constant/polyMesh/boundary').read_text()
-    boundary = (time_dir / 'phi').read_text().split('boundaryField', 1)[1]
+    boundary = field_text(time_dir / 'phi').split('boundaryField', 1)[1]
     result = {}
     for patch, body in re.findall(r'(\w+)\s*\{([^{}]+)\}', boundary):
         count = int(re.search(r'\b' + patch + r'\s*\{[^}]*nFaces\s+(\d+)', mesh_boundary)[1])

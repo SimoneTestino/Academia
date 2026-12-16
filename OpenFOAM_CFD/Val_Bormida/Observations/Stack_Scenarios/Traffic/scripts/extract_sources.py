@@ -163,6 +163,17 @@ def main():
     minimum = re.search(r"minimo ([0-9.]+) t/anno", capacity)
     if not minimum or int(minimum[1].replace(".", "")) != META["comparison_t"]:
         raise ValueError("Check consultation capacity against the public notice")
+    initial = " ".join(page(verified(src / "arlir-wte-avviso.pdf", "arlir"), 3).split())
+    band = re.search(r"compresa tra ([0-9.]+) e ([0-9.]+) tonnellate/anno", initial)
+    options = re.search(
+        r"riducibili a ([0-9.]+) t/anno od espandibili fino a ([0-9.]+) t/anno", initial
+    )
+    for found, label in ((band, "early_capacity_t"), (options, "early_options_t")):
+        if (
+            not found
+            or [int(v.replace(".", "")) for v in found.groups()] != META[label]
+        ):
+            raise ValueError(f"{label} differs from page 3 of the ARLIR notice")
     fleet_factors = fleet(verified(src / "isprafleet.xlsx", "ispra"), False)
     out = ROOT / "data/inputs.json"
     frozen = json.loads(out.read_text()) if out.exists() else {}

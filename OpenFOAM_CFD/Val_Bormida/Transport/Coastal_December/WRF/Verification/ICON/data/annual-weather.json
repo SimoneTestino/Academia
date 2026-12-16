@@ -1,0 +1,4302 @@
+[
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5098.om",
+    "etag": "\"747b837713d3aaa88d9024546fbb924b-4\"",
+    "bytes": 28136296,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7cec56c7526b1acc536e39df552f8457c4e28c901fbafeda81b4735b3ff660a7",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5098.om",
+    "etag": "\"8f55ac631d065f91afafcb32bdbc772c-5\"",
+    "bytes": 41411872,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "2115896502d3d9e9b49d9f784bfe2fc71444104729076dc8cd9395c171fe6f5c",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5099.om",
+    "etag": "\"11fbb7c837b7192f78d362d417d53d3a-4\"",
+    "bytes": 27527528,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "aaf1ff633cdb17e56ddb88b36581c5c3fd364d11320b77a1c7444e4b2d579e2b",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5099.om",
+    "etag": "\"29c02f092cd49dac6fef6dece8c790e3-5\"",
+    "bytes": 41555488,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8534c6f373b002e0e3ed9d5a3a998a443f714954dc1ac8873a2039753c9e6a88",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5100.om",
+    "etag": "\"6217e2fe97b6d42d8fe3aa00e36f7dc1-4\"",
+    "bytes": 28303224,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9a3854e04aa1fd6830b0eadfd6faa8963b31fa31cf0f884bb18bd7b0329be271",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5100.om",
+    "etag": "\"e04405ef4f766d277e27052dc5c7184b-6\"",
+    "bytes": 41943952,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "72957ea31da3df2ede102b549641120bb0fd0a79d553e7d328f00cc5637f1f15",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5101.om",
+    "etag": "\"2af1d2ab7307e1a7481961fc9800da83-4\"",
+    "bytes": 26487776,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6f0070d765dee73cdfe0f969ff5d4f858581da8587769340a4fb9bd7296194d0",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5101.om",
+    "etag": "\"9571a5263dc0305d16bf39b284231041-5\"",
+    "bytes": 39664504,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f9fe2e4e6166fef6a1c42e4042088e431d794efa584cc7f43bb8cb84d775b61a",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5102.om",
+    "etag": "\"faaa194f179cbc4bd22c699ecc87c6ed-4\"",
+    "bytes": 28937376,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "4ecc1981db0dd4717076e34f07f2645abe7febae985d956bf6c601d2ab221214",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5102.om",
+    "etag": "\"e038f278bd79a2b78e5313caf0c301eb-5\"",
+    "bytes": 40461224,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "46eafa5b75509d0a944d18764efce6a1f2209d219e2781b7c9517b4c6526c4fc",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5103.om",
+    "etag": "\"f2d06a5c52fae04d3e08b4745f12050a-4\"",
+    "bytes": 31253472,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b3d4e00582a41e6f7fee55dffc30e30474ef9a25f06a098dedc73a0aa4d77301",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5103.om",
+    "etag": "\"02beb8c5d257858a5c98c647c595f569-5\"",
+    "bytes": 39883680,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b08a4e3b2127f03269ecf6a0ec1cead8685b12e5f3155572ed9f4e665050df3d",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5104.om",
+    "etag": "\"b856783de978ba1c1fb1f8189bb4ff72-4\"",
+    "bytes": 31210432,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "477d56d8fe3e5550461fba84ebb081a8c027f6c443c2f5bfa6b2f28a4dcebdcc",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5104.om",
+    "etag": "\"f0c3e7b3dad8f93d552d2905772a4392-5\"",
+    "bytes": 39335616,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "190523d5c8877cd9d7ff052b93372a6a442728120b0bc632349ba55e17a36e7f",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5105.om",
+    "etag": "\"e25cd2a4046eb3c29f9754aa7ce874a5-4\"",
+    "bytes": 28616968,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "18cbb302981717c5b7cba440c8ad13e23d6cbb38e4c994414a23867d1ace9672",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5105.om",
+    "etag": "\"e93540141951b859348d8af5d63063dd-6\"",
+    "bytes": 42449392,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f1242ba90eabf1598e645361147eac88e859e2ed45016fdc1d919e742c575a56",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5106.om",
+    "etag": "\"789bd360ddae5517acf04e52f7448ae6-4\"",
+    "bytes": 29954864,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "90be53781b441cd32d637df1054e51bd01c74b927205281841d0e81cb2711a0c",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5106.om",
+    "etag": "\"f544c9222b58da82d1796d4f56b5f8dc-5\"",
+    "bytes": 41471048,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "dde0c9eee9f5c929907ad74ddefdb6c30ab5aee310322ef83a1c803a191ba2ab",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5107.om",
+    "etag": "\"3bb7e921be0c3fa3ae360650acf80d0c-4\"",
+    "bytes": 26967528,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "4386f54e577383d47d84f332d1eb4eef422206789ecfa6a3abc9c55b73523b5b",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5107.om",
+    "etag": "\"af9853807d97cd911c99af6998358185-5\"",
+    "bytes": 40602608,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "1a02dfb947964f45867cc97301089ada8192771b73026a39a7e7be93b75c33ea",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5108.om",
+    "etag": "\"425b737caad4903892969433000aa99c-4\"",
+    "bytes": 25832672,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "2a7c6a2e4bf595730b4bcb54a5aa99e626870f45888e5a0507df18707b974cc6",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5108.om",
+    "etag": "\"56134344d5eb687a5bbf6de327b17799-6\"",
+    "bytes": 43173248,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "15d655f5be170d68c92fdef8d5233cc3a3d5969ec5aa4d2f10568e88fb1aa61b",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5109.om",
+    "etag": "\"a11bc480fab6a54450686e08a3176ceb-4\"",
+    "bytes": 27479616,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "a2d1105c50016fb22bb194694c68538ad0dfb9c66bb8fadaf57f8e00611c7301",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5109.om",
+    "etag": "\"7992f3b7f8e17afba6a1f0718203c621-5\"",
+    "bytes": 40970264,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "a3c9cc7757a0b6ca9b267d7c46c077721f71a5028ec8e9cd816ed545bc0b2da5",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5110.om",
+    "etag": "\"9c6600d63f9e3b12c882d17f5bb1bb7e-4\"",
+    "bytes": 27890912,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "0847572288fc76056208996fcfd5566b76a4a5c7d7241471b0e3fc2512cd221b",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5110.om",
+    "etag": "\"96fe0ada7d96b0b71e7b81286d492b47-5\"",
+    "bytes": 41423440,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "2268f9559cab61e324338c41a72a436a7d8983ba1aa128ef5135d906431b6a12",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5111.om",
+    "etag": "\"36bf600b28f5949e4d32919ad256c2de-4\"",
+    "bytes": 29680184,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "865b9e86b3348bca41ed9dc27a41b339b98ebc97f2c650cecca81aa7ab971681",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5111.om",
+    "etag": "\"0a9ec204775f9d0e60f77cfe56912df3-5\"",
+    "bytes": 38576352,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "64085f671348fe96bb8541cee628e9e45c5f51bfd79d59f5274467a6ee02a8d2",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5112.om",
+    "etag": "\"6378f014f910a5157c5529751d99bd63-4\"",
+    "bytes": 27994200,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9481993b0604283ba4937f92e14d17f68a05e8c58b06cdb3ea88d5b135081da8",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5112.om",
+    "etag": "\"41e68d4526a1085576af52d1fa307e50-5\"",
+    "bytes": 41386488,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "0315453fe1274557aa116489a8f35fa0d9ad4e91e7194fed56257868ea4dd5aa",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5113.om",
+    "etag": "\"265e3fcc97596468924987b315caa0c9-4\"",
+    "bytes": 28957088,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8296067a055a4de32c44e85285acfcaf7fc2a8b39ecaab4d39d68e50a30bbff4",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5113.om",
+    "etag": "\"0e28b2fac791232e928bf8c54f0f6f6d-5\"",
+    "bytes": 38804976,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "929c4b4011effa9ff7386139102d2814a4295d1654506f6692e419aafaca80f8",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5114.om",
+    "etag": "\"b9c735473741a55be4127c12ceaa064e-4\"",
+    "bytes": 27488504,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "ae156e4c86447d28f0c25a4b23ce73f8fabad7ba12463a4d77aa0584a0b3cce3",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 17.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5114.om",
+    "etag": "\"8904eb3ce8d683e51960541241bba516-5\"",
+    "bytes": 36876352,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "ae39639494c2ab11a10df4d01115c023b6e8450873740e19dc055e75f36ad627",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5115.om",
+    "etag": "\"71f518aa9c2d72b9f47dfcfff80754b9-4\"",
+    "bytes": 30679336,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "e60d73d610da9f22e604436a56b1bc727a688a614cf9ed2f6bf0420ebd40034d",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 18.5,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5115.om",
+    "etag": "\"35c1d6bcae9240caa1d6ae3d13dd408f-5\"",
+    "bytes": 36161152,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9ca311e4fe883913caeed277f1d6bd19973c5075f97c189618a315c2852b7581",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5116.om",
+    "etag": "\"cb92a2417d9a56d19758ed0ab1d152be-4\"",
+    "bytes": 28106328,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7dbc16b9b07ca01dc7c1d716a3e70b78698aa536f65dc84f6776354cd9d740bf",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5116.om",
+    "etag": "\"8c1e14b748eef165763aed7a7ce52845-5\"",
+    "bytes": 39115544,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "69095e583b9067a2b60d300ca9f2359ec7cb3c009eb5d3ea205af05ed9057db9",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5117.om",
+    "etag": "\"c83527c783488c7af0f2dde29ba6ad5a-4\"",
+    "bytes": 27626528,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8cfbc74685aaaf0b215e1f4da13e6bb231d7916c4e4df15be358a798e02be4f7",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 17.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5117.om",
+    "etag": "\"d20691bf1b930e0df01db656c6ebcaca-5\"",
+    "bytes": 39057744,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "01f2867863a4a2513dd8a9cc93afa69adeb1e7d0057d584d2d9a01c5d9f9b7d6",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5118.om",
+    "etag": "\"13968d793288fd2cad124e2d9767e75f-4\"",
+    "bytes": 29161352,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7a188f5408750fbb1f83256d66fa1177f96d135ba5ed26f5eddfb0c623b36bad",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5118.om",
+    "etag": "\"db397caf1aacd2344ebc788b9590d663-5\"",
+    "bytes": 38335688,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b898cbadce64c3661a58d3efb31aaa79c3dfe87b1975a3d33e37cab4ebf616eb",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5119.om",
+    "etag": "\"ad5c3c354d989d90b87ecd1e562d6f92-4\"",
+    "bytes": 30964520,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "914ab2520b5330b2ab367e0345047d1eb59721f75dcb4481d406ade83b265be1",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 17.200000762939453,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5119.om",
+    "etag": "\"cca5234d3830d79076ebf719bd852399-5\"",
+    "bytes": 40238632,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "31e63e173af7045bbe182b7b45808580c0ef05900bc40c92c059d2d12959fc40",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5120.om",
+    "etag": "\"edd7ad18a77a94909f257c83d9f0c740-4\"",
+    "bytes": 29470288,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "94cab6d3cb1647d70e68eb5fd8e7444db235960acd70273ad6f363c37fb526fa",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 18.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5120.om",
+    "etag": "\"ef0bb980f5a5cd3724eff07d5c9464d7-5\"",
+    "bytes": 38137240,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8b75e9a98c51654163521c3e9ab18b6302ac81e0f3933a3977c189508f42fcf3",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5121.om",
+    "etag": "\"173101e93de98a05784e84d4e018e1b7-4\"",
+    "bytes": 29486408,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "04ec6ee5d8648a97a2c1cd173097f7bdd3c89d448afd1481ce1e0250177e3353",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 16.200000762939453,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5121.om",
+    "etag": "\"401813168d9ed15702cd78c49dad824a-5\"",
+    "bytes": 38419712,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "4195adea6dda41b4eb208a25af507d18ae52b48781bd237c61fd6ffd95a6b73a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5122.om",
+    "etag": "\"b110ca480cc80d494c6d72c34a9f779e-4\"",
+    "bytes": 29121672,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "efeb2143197bacda2e1d04aebfd85a71cef2f95fe0e71c5bb28b80943023ab8c",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 22.200000762939453,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5122.om",
+    "etag": "\"758929fca3f0a5acf8f5e002a15c880b-5\"",
+    "bytes": 37522496,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "499c36e997a7ef881ced3130b532a7e274f8c739e2bbb4b18e477b1e4ce957cb",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5123.om",
+    "etag": "\"557f33805034e8b86f74af74a63d59d1-4\"",
+    "bytes": 29482464,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "df2f15373503bb356053003187127991915684923627c005659627604a87d8b3",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 12.800000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5123.om",
+    "etag": "\"e534d49d4ecb983a98da52f57fcd2177-5\"",
+    "bytes": 38777064,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b72dca1b848c0af8c5955c03ec12259d2bc9125b8f68d2397367fc3e9050355e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5124.om",
+    "etag": "\"55f556e9fc48c90124506f4ec2f83b99-4\"",
+    "bytes": 31157296,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "44b15d5f709f2dd94fe56ef5d391f72558fa76a15602f23d8427448644013fa1",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.799999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5124.om",
+    "etag": "\"9d3ca9679d1c86f9f3663198e13f3da1-5\"",
+    "bytes": 37524688,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "74a72dd77fa717932889909a961a9d921f8a4f244f88057f32ba1c1402725a10",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5125.om",
+    "etag": "\"8833c084f352a88ccad1b6099059dc17-4\"",
+    "bytes": 30172928,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "4522fd4aae432b3728bf8b391e9e33723406bc04b1e5940ceb47071d5f4637fd",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.200000762939453,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5125.om",
+    "etag": "\"0a70266fc0d7da1ffa2b53cc8ca4d5f5-5\"",
+    "bytes": 35846112,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7ddfc282e7f86f493e8f85c8c14da0309b1ea41bb00f0c49cf2e78b339a8f1bb",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5126.om",
+    "etag": "\"b1d13666c14430b11071a926048d7a4c-4\"",
+    "bytes": 28420008,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d8657d4321990aaf9d2c4660fe0932aceb9839bb77ec2390fb155cd0dddf4a3a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5126.om",
+    "etag": "\"941dc10cd22a285ffc228ede30ced0dc-5\"",
+    "bytes": 37855256,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c39c1f71b56212e4608fed2b08e3d26ba51b4c66591706d22f10fcf26e628c80",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5127.om",
+    "etag": "\"ce602c56480416a3d67053b59ca7df25-3\"",
+    "bytes": 24966624,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "ba6407e6cf911ba848956d087c5aefbfa2f34205b2c81821fcfa8744375bdf42",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 9.699999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5127.om",
+    "etag": "\"a8be33cc15c34f33781813c2805de11f-5\"",
+    "bytes": 40185752,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "08070da1e4f5b01873ce9a71bd0629c085277b265813cd9f9f52d20dcb1702ba",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5128.om",
+    "etag": "\"c6be2d4caecc8dc79099d7ac6c82fcb4-4\"",
+    "bytes": 26374600,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "648e2820076bc1e7875e3d47d65938cfb5a6f5b1f29bf3428c08b9456b3e3974",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5128.om",
+    "etag": "\"86912cd132c8fbcb3ab707b5235f9a8c-5\"",
+    "bytes": 41682168,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "932d19ca121e8cf5d66fc71b3e8fefd4a9309071502442488f79eb894aaa635f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5129.om",
+    "etag": "\"7bed6243d2ec1873d88bc18362511295-4\"",
+    "bytes": 27305456,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d683b2586a3040f6b198c682bc162f18ab36d622efaccc329fc0d257848d75fc",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 14.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5129.om",
+    "etag": "\"0bb8dd2b074fb58e04411f81d1396d3e-5\"",
+    "bytes": 40205720,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "315355d90287173414515727d2547e96af4184b97c5f2808e3021313c9dfaae3",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5130.om",
+    "etag": "\"bf5f09be724c84ae67dbff625529b28d-4\"",
+    "bytes": 27058944,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "1811c7427169aaf2629958ebc8a0b63fb37c1ecb47b1551540b9758a6f9c9f3f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.199999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5130.om",
+    "etag": "\"2ca58f30dd4ae855c3f1bb3366739a82-5\"",
+    "bytes": 39506104,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "92da3a0e5a2e1d2234daf790960718d0faecd2655e3eb3de6fd4e045195d4901",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5131.om",
+    "etag": "\"67b7b39f67ef352265a72fe7dd9c9c21-4\"",
+    "bytes": 29205872,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "cfe83f5e771de541a1406f3020ae983d4a41a1133b3fbd9581065a5f9a3b3b3f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5131.om",
+    "etag": "\"14bfa0ef2856355c91bcc986f184c1e1-5\"",
+    "bytes": 41414336,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6d9169b1829948e4c45ac34623acd50bb8e6dba8504fac295c56444043784440",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5132.om",
+    "etag": "\"ce2e5431e5c428bde97aeb4a38428881-4\"",
+    "bytes": 29653608,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "bcbd163e06453615c7809eccb88148a49823f7baa9f80d0d306a5f3a64de9c9e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5132.om",
+    "etag": "\"2fbfcbf3737927970b44997c4f10d834-5\"",
+    "bytes": 39950664,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "e4af602e9137c47c969100369d7296454446ca4fbf420f865092c7721a3336b3",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5133.om",
+    "etag": "\"c648903e8faa85ec9449261a8f55a8d4-4\"",
+    "bytes": 28487040,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "84cb479f236415e96c6e85d63c9c4321245e3c11b92db3d4c794e8557e9871aa",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5133.om",
+    "etag": "\"0b3bdc41f27093c9e80cf9941701e3aa-6\"",
+    "bytes": 44209072,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "09c3749b64ef5bc5d94b2a19a7184da2dada1268fe461e6cbaede682a5f27eb9",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5134.om",
+    "etag": "\"4cd6fbf2e427bf45ea6ba089081b7b26-4\"",
+    "bytes": 30689456,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "2ce5d853c3fa8becef8c612097b92ed99df78da75c98f4506e66e569acea64f3",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 23.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5134.om",
+    "etag": "\"bd82451afc74f6359865bcc5d7ffa7d5-5\"",
+    "bytes": 39271952,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "af7691ca5013f76cdd8dc390828e7c619186a202962c80e54e91312afbde3b00",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5135.om",
+    "etag": "\"e3b3e355434b1d171340ee9cbcc66fde-4\"",
+    "bytes": 30529840,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f5b0c76b5b0d38b391fafb9a67b9c4f25caf864aa3fed30bd30400a401a79a9e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.5,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5135.om",
+    "etag": "\"790222d7b957f20d8df95e72cc3612a6-5\"",
+    "bytes": 38865424,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6c14f7f65955b9ef9ea7c92c6fa71551dd1b5e6955fc6fe13e7325435446f1b2",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5136.om",
+    "etag": "\"3e00e1449b4bc17c6d883e6b3ac45fe8-4\"",
+    "bytes": 30039800,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "576b4cbe0affd90324a7d10638baaf80db49cd61213300f8ff8111c418da6d0d",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 16.100000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5136.om",
+    "etag": "\"ddd5d82a609f31db77262ce1a3c138e8-5\"",
+    "bytes": 38484208,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "11337b61e346538790493c3a48998cc53581887175be5cbc4aab06cd2c9ffd5f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5137.om",
+    "etag": "\"8eff17b0b446ce2d429f6b29067fa7f1-3\"",
+    "bytes": 24438760,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "37b19099601e103b4624f3bcdf0fdefb80bdc9f89dea039df0278c6cb1979e8a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 7.800000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5137.om",
+    "etag": "\"4ae65b69d07342f17ce546d27d4ad174-5\"",
+    "bytes": 38607440,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "2e74e3daf67642da6593985a4a0c973d53f036926bb59e20d923dc7f98f54980",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5138.om",
+    "etag": "\"547036ff3aa65696b1896b26b951d368-4\"",
+    "bytes": 26898512,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "5999e38b461cd11180b91fd7b086ffe20fa907f166b2dafa6862e2c454b93969",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 11.800000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5138.om",
+    "etag": "\"fa4eb0fed73a425983c8328e91f418e1-5\"",
+    "bytes": 39826976,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "3ec89eac615b099b73bd23180bd516f3cef026180943748e680157f46bece7c2",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5139.om",
+    "etag": "\"6b0363811f869f249e363070a022d948-4\"",
+    "bytes": 29207704,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "29200c6c363f8e6512f5aa71ceb3cd8612852dfc4c40d1a457011389fd5383ce",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 15.699999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5139.om",
+    "etag": "\"67bef586c2fa327ec4deb07e063edaa8-5\"",
+    "bytes": 40736624,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d1ecb58ff4ff84badf34610791c934eefd20753538f7aec7d5a1ef8e8ed14939",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5140.om",
+    "etag": "\"3ce8b80a19bdb58a95f4be3a2c26bc71-4\"",
+    "bytes": 26116960,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f3165b6529b0982110bccf82cfd001ac8b93ff87437826fcb81e10b58df2c362",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 7.900000095367432,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5140.om",
+    "etag": "\"0f66620751588dd9cc457fe6d1629222-5\"",
+    "bytes": 40568984,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "e34b45cf2c5d81c2d07b2b970f86bf9222fbffa59bff2a690921e4f92a250ba5",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5141.om",
+    "etag": "\"813a19701827cbeade5436fef6bd7948-4\"",
+    "bytes": 26941584,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "5c776bf1e07340e313ea68c53c9cdfe6a425d65c36615bf307d19459f8f2055a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 14.300000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5141.om",
+    "etag": "\"d6f8cd9d3555cec2068075fe9d7dd55b-5\"",
+    "bytes": 38956632,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7fd04923c666e9de29ec60eff7ea98552cfad3029670ba7e218f74c32bc0a941",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5142.om",
+    "etag": "\"63a09fead9199e1ce9ac28cabd03433b-4\"",
+    "bytes": 25280920,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d0abd00588c96b11e944749daad8558eb55420fb88d2ec9c2bf5db5f5d96aba0",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 7.400000095367432,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5142.om",
+    "etag": "\"880761d72a281f884faaca4d81db7984-5\"",
+    "bytes": 39795144,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "2b67089db008bc5028af2b182dbbfe5708712d868c18110145355ee78ce56968",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5143.om",
+    "etag": "\"0da258d9545da18edf6f26e9073b451d-4\"",
+    "bytes": 28138272,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "5e9d44b04e729b3a393d90510bd413b722d3e10aec4d78ed1193968b25da909e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 16.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5143.om",
+    "etag": "\"d022358b99b5aef676d6355ebcc25540-5\"",
+    "bytes": 39643584,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9793447768a0bd99d9f171ad491bc4b442c2ee03d7f5c276313ae590748d5fce",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5144.om",
+    "etag": "\"9472a20d853cc7b19b0f7724a4d3f12a-4\"",
+    "bytes": 27767152,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "be1736dba3f80d9eb34d340d7b73dbd077b56f5d600ff019d1187580fd702f17",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 14.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5144.om",
+    "etag": "\"c2fbd4b933eca473c49c16dd21b0ecb9-5\"",
+    "bytes": 39142192,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c93d5dc42ef5f7bad98742526991df06aeeb5c9a88032e6abdfe47dda3f22181",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5145.om",
+    "etag": "\"20a30c8f4dc14c6ef66f25d36f03f476-4\"",
+    "bytes": 28729792,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b46a12c0e90e14ae23bdd6a2772ff69852f157cc0ef880640cd8989100f29156",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.5,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5145.om",
+    "etag": "\"b7e4ec3e8ab8df87e5a22c61da2c8071-5\"",
+    "bytes": 41673920,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "307a0363023cc44e8df263ae6d6f667d36999157560e1cce89658892a7282d49",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5146.om",
+    "etag": "\"9b212f75a69e74a74cb2e61465db8775-4\"",
+    "bytes": 28595616,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6472913146291ae3fba1c0096e4ee9f773d7fa3a1b7b152e89aa3695b3bd56df",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 20.600000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5146.om",
+    "etag": "\"be5ff1094320f21608b3cbc3369e1c27-5\"",
+    "bytes": 37569336,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "553375d7f4a77bd5bccd021558c52293a362925aacd44e9e054014fe611d3958",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5147.om",
+    "etag": "\"702cdd6f1b1de5dc9f00f6a0032684a5-4\"",
+    "bytes": 28781664,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "231bb979e1ad4622b4e124a7502286a643b664bd110d657ff13ee495e3be84a9",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 16.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5147.om",
+    "etag": "\"c63afdbb0c1fa1929f84bbc809599faa-5\"",
+    "bytes": 39883304,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "5e00c089c2ab6cb4e155f04a1fee0bf4adab474ddb5e62a22d71f59ea7db986f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5148.om",
+    "etag": "\"69da25bc760ca948e22ae1b49b7ad335-4\"",
+    "bytes": 26458288,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c6a2ee218c5c6a64599c94c6f66308eb773cd76e5444610b5067937de4ad6f18",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 7.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5148.om",
+    "etag": "\"401c6f2967472b0d06457f1f2b05a19e-5\"",
+    "bytes": 39241272,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d1b520a49a2d3d0efc605a03fa5d56921d3e4c86179cf421bea13ba3aa24f4e1",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5149.om",
+    "etag": "\"6a233024bd5fc5cb598c0bdaa8de34f3-4\"",
+    "bytes": 25514104,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6eff3f50c08076d426ad3666ad92488c9c8c939fcf24888a4047e51ccabbacbc",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 7.300000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5149.om",
+    "etag": "\"483f2d62a9150b3820417f2ef13b38d5-5\"",
+    "bytes": 40955968,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c373527cb1327dcd49697d74bd13d3b36ed252b1a209243b2e22ef32a22a8c5a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5150.om",
+    "etag": "\"9a16c90613e0df9aa4a9d92e0d4b18c7-4\"",
+    "bytes": 27023776,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "de21cfe377bad6402b4e823335c84ef23a8719fc5ab204124fb4219c8d83aa2f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 12.800000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5150.om",
+    "etag": "\"9c36028380b2ec2b8b9fb398bc043ea5-6\"",
+    "bytes": 42143688,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "788edca238cdc4f7b0867ea65394283fc48f5331317001578f6d1476251e9c94",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5151.om",
+    "etag": "\"c0e40126f487c763e718ab8f6a763651-4\"",
+    "bytes": 27821200,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f7fca9db28e9095272aa96b83e9646a4d930d504b124f849b64e4f37fbf5e3b1",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 16.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5151.om",
+    "etag": "\"186b8f19f1339c59f056ba392862a96d-5\"",
+    "bytes": 40102704,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "afea45c69ebfdddd4861676d1b54addfd3e3e78c8abc1f920fcb652625c70bdd",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5152.om",
+    "etag": "\"49f58ee9d3a06600e8056c2ecf7ff64a-4\"",
+    "bytes": 26285432,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6b7b30962951a7857667c2594c1a0ca45c40425aa1e88208588f1f359c33eb0e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.5,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5152.om",
+    "etag": "\"f0caec2d6ab9dd1c5f08a0d99621fb6f-5\"",
+    "bytes": 39862400,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "61f5f41a75e988d7994ab324ddfe254b70d26d5b12b3bbe227acb3eb533ee009",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5153.om",
+    "etag": "\"d71add52d13da52d0d2680898629dde5-4\"",
+    "bytes": 27443416,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d4efb09a36f48ae5466cb30eae9f78c0b7cde41cffd4b82509b93489685f096e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 12.600000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5153.om",
+    "etag": "\"237728812acae9b2f2e42db8678f9da6-6\"",
+    "bytes": 40459576,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6b8d04e62299aafef48fb44e5dab7b9470b6e75c698fdb990fd80afbaed1dcff",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5154.om",
+    "etag": "\"817643744cfa0f1d0c07a2a9cd50b5d6-4\"",
+    "bytes": 27183824,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "166f47b45d617cbeda3f82b98d212108b31349aea4dc475f6090f1b96fc6baab",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5154.om",
+    "etag": "\"ee8f9d8125568b10bf40abf19deb8058-5\"",
+    "bytes": 39487280,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "68e0e7fa7970e042df84a5e51259112b2186fbdecffd464fc7796b0f496173c9",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5155.om",
+    "etag": "\"67cb143456a092be523bb3e3fa1448b6-4\"",
+    "bytes": 26391608,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7deab4d945c09db466ae52d99d37d36df259596db810b905e1ab12c045b071c7",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 12.199999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5155.om",
+    "etag": "\"3fbd2db560567655a8cbbe4384849704-6\"",
+    "bytes": 41841040,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "77f1d2e2574a170a16887e983dbf857d83df9d3b1722caf5d4e2d1281005f775",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5156.om",
+    "etag": "\"a939bb6ca007afb74f79cb03bfd590eb-4\"",
+    "bytes": 26575064,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "fb43df6cb1ae5084cd64e18b13b6797dd3023fd4aebecaa77265ea70b43b3a2d",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 15.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5156.om",
+    "etag": "\"5180fff1e58dbc547599ea1e42e29204-6\"",
+    "bytes": 43197984,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "ec6b165dffad25233860d3d7e0887bfc3a4b39289a2a189565555ff2d89e9bf9",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5157.om",
+    "etag": "\"09537c13e4940d315634929474f1eb8c-4\"",
+    "bytes": 27008144,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "4cdd2fca4f7ebc5f06c43f5eacb05f0dbfb3880c9d8983a3dc55808a05f02e52",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 17.100000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5157.om",
+    "etag": "\"e12ecff7faca3195414b16a6e1a43c72-6\"",
+    "bytes": 43021088,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7bd264e7d450389b83091bb3f5307a307ab8a170948d960b0a790e9e9ecdb283",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5158.om",
+    "etag": "\"916193180941aba071475f50a067803b-4\"",
+    "bytes": 29401904,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "14abac359274859657afeb0c7f60ceb90e39c15496c8db4aa1723c45496d9670",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 18.200000762939453,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5158.om",
+    "etag": "\"3269409486fbd05e20dbeef1708652c5-6\"",
+    "bytes": 43666864,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "fa0d224c74c6a8c0add204575830dc007425fe3a3b866322b1092e1d9eab44b4",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5159.om",
+    "etag": "\"c70add6bf349fd07db1394104cad0707-4\"",
+    "bytes": 28664888,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8df2702d20c355542080bbcc33533d3f33a63d612195994adfd12913c291ee10",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 18.100000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5159.om",
+    "etag": "\"a53de31a3a2af97b761304cd33900e90-6\"",
+    "bytes": 40146560,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "3c9c9b7fcf73d9e97d56f80ff36f83d42e89f494331e882255ead458a051587a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5160.om",
+    "etag": "\"dd50b7f752ae049e156a8373f197080c-4\"",
+    "bytes": 26677456,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "09efb096a02af3e292bcf0c13880fb467d761be5c504c16d2a16471a6a99b094",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 8.199999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5160.om",
+    "etag": "\"3057d6de2627e24a8517cee8c5634c2d-6\"",
+    "bytes": 40090792,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9ffb77d80fee6b7527aa2df281cdc7e49d85be577891c3548c1839cf28e41c34",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5161.om",
+    "etag": "\"77b7af974adadc32d34c69c8daf54a05-4\"",
+    "bytes": 27656592,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b3fadf1cd0a6410298304a71f5aef023d920175f7f667e255ba8aa1044d0f28b",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.199999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5161.om",
+    "etag": "\"7f28dd4d9fb4f2c1ce1ef3135cc465d3-6\"",
+    "bytes": 41265568,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "40c12aa277417f12044e340178981ef201e8499c532c8be79d7d51c2eded4720",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5162.om",
+    "etag": "\"bb6b6a1964923366bedbbb9159b7a704-4\"",
+    "bytes": 27663352,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7e68312e2af5f92ae3d44c852150b1e0f9a4037ce2065483b4c0b6807427740d",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 17.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5162.om",
+    "etag": "\"4432c36c278fca033f753fbd7077c889-6\"",
+    "bytes": 43279600,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "182225d7ce546d95a2ce0fe347ae2df1f444175801d70a2a033475a8ccfc8299",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5163.om",
+    "etag": "\"1d904128e2754c9f961a2d7c9a677893-4\"",
+    "bytes": 27708224,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "56b7989868adfc7ebde80de146da51f64db49b6c4333df512da8ccc3568e3796",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5163.om",
+    "etag": "\"40969de2c7c18e9841e7640878610562-6\"",
+    "bytes": 42916160,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "92f0bead7e1400570fe0fad651aae330de6a6f4ba3a04bf8b43858367234bb3c",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5164.om",
+    "etag": "\"d91651d2ed5d0dff300bd6c2f988841d-4\"",
+    "bytes": 28124008,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6d56368f1463468da51c47c79d2b37d96ecb206c44b53553b340ba808b6a5006",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 14.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5164.om",
+    "etag": "\"79eb70c2e03b1b02d84239e9f2795c21-6\"",
+    "bytes": 41042840,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "3add57032eb9a9ede5f2448e7e087de61541affba939902e6a2c5216c91560db",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5165.om",
+    "etag": "\"e116aa752d66b4de1a8767d03344a689-4\"",
+    "bytes": 28416464,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "385086386ef015870a52ecd4c06ed649546fbc8a9adf616fbadfb66acb471648",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 20.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5165.om",
+    "etag": "\"9c02c96967a05471e4baf44494ba8f4c-6\"",
+    "bytes": 41623240,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "89f97189013935c88cc9214b2825917f531582d25e83d3badb9629fbc9995881",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5166.om",
+    "etag": "\"5f1d57bd161f1fa2ba1fe9067dc7e09d-4\"",
+    "bytes": 27138952,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8f8da81afaf1f6a5bede6c2f23e6a560c298e221748d885ab22f2680551b7841",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 12.699999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5166.om",
+    "etag": "\"e5c1e339051bbc4faf8817839ae0bc57-6\"",
+    "bytes": 42308816,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "38b91e951b872f86080b1c0f68822527f4f78ca5bb98545ba441eb1e288bcb7c",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5167.om",
+    "etag": "\"dd34fd0b94bba3a2fcf73ad54c05f4ac-4\"",
+    "bytes": 28354872,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "cfdf5c427625460841c488c4e9b866b1a6dad1e419b53a24beff4abc0dbfbbdb",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5167.om",
+    "etag": "\"8fed9fd48492030233da89b4ac4d4c43-6\"",
+    "bytes": 43042576,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "0803da7738e0f7b18171ed1691cc36def1c57a425374e59b3dbe1868e666a8e4",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5168.om",
+    "etag": "\"10b8fd6c9ec5cbc9b4e245685f200c23-4\"",
+    "bytes": 26831072,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "81d09fd87eb81a116e600814be910cfd9c0004d71e3f6e5cde79f5d89b851b74",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 11.300000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5168.om",
+    "etag": "\"613b11377cac01b1ad5dc1c5e589707a-5\"",
+    "bytes": 41378184,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "90fe15ce25edfdfa82d35333a3d03cd7da93b4af63718041a8a3697b3ffac3be",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5169.om",
+    "etag": "\"f1e466bb448be2617657ba3a11974a0e-4\"",
+    "bytes": 27592912,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "64b6e3e216e2cbffe0d094b317f910e0a0b42b1e6e8290d3efde262f640b17d7",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 17.600000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5169.om",
+    "etag": "\"43d50160ce996da6efd566004e8c97c9-6\"",
+    "bytes": 42576888,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7df5f82a9bab4e1a8325667a30132f5f3795221e3cbe0abf1b71e5ff09135a7a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5170.om",
+    "etag": "\"db5882fd36b8d0f63decc71d20063465-4\"",
+    "bytes": 28461208,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "af2a92ac1166fb4a73b91e13134f5a69d17e0b5825973ebbd4e5c5f32196397d",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5170.om",
+    "etag": "\"82e7cc5409b8d40b28347790f003d58a-6\"",
+    "bytes": 43029608,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8394d0e91bbbd56e30fade4e5cf968f24a85309a243fb8e1c3b8ed8e8dc33037",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5171.om",
+    "etag": "\"8021295f6285c4b5655b9e62984325a3-4\"",
+    "bytes": 28897384,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "3724974b2ffe327348d0dc4b8eba10c0d5421608f254ab49d4d36058b729089c",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.700000762939453,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5171.om",
+    "etag": "\"ac746d4663b89a5f70517f11995d9299-5\"",
+    "bytes": 41766816,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9f0da98ca05a716bfaaf1c8733f95e2610b7698cd226b4ac51d9e018e48343f8",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5172.om",
+    "etag": "\"f1c1b07b986086e498b8f5c32a4dcfb5-4\"",
+    "bytes": 27571008,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "21f263076aafcdaf4dd130fbbe28a65073f21240429e1fec5a78e3dca31d5898",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.699999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5172.om",
+    "etag": "\"c0ff9100a79edf2d60f598e4ddb05554-5\"",
+    "bytes": 40787008,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "0b50c3488324d60a6b9a07014831459754e31bff9bb5335ee4574866ff290131",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5173.om",
+    "etag": "\"934e787414c5ff29049f691cfc4b33a6-4\"",
+    "bytes": 28934784,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "0557e9d3fca2ce6ded089cb780a91593114d9180eab2f02845981ef7b67f58e8",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 15.699999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5173.om",
+    "etag": "\"c84185f0628dcd6b9ffd40e87f4f6fd8-6\"",
+    "bytes": 42420344,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "14d5fcc4750c2d51f715b07470093f5c4311c6a868e20269373b750469b1515d",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5174.om",
+    "etag": "\"537fb300a8806da2d8ce67ee0a88f2e2-4\"",
+    "bytes": 26801760,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f0d5c6b429e75523bc9947714bc18fa1a862a7d2704ea1295900519a56844927",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 8.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5174.om",
+    "etag": "\"364d68c3c9e00ba24669b9e122dbf7b1-5\"",
+    "bytes": 41273760,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "993b8ab93fe1332b39d0a246cbfc8ed03e4de5677795dfeabf9fb3d672fb4f9e",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5175.om",
+    "etag": "\"54200b2858ac06980a573affa1b4226a-4\"",
+    "bytes": 25735688,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b60eab9cc1c3bfeaa86e83d00d4e7c13ae7d174beb2c1efa123d8a2918a8ab06",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 14.199999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5175.om",
+    "etag": "\"73bb45799947409f9baa3be38fb9e001-5\"",
+    "bytes": 40556864,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "908c9de7d1d854fe970a583a7fffd74c8ade92ee241f90dc929418c19600c21f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5176.om",
+    "etag": "\"d158a18e5e9b24e5235bb164fd7944da-4\"",
+    "bytes": 28644552,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "91b71a27a0ea26f933a29f8ac3c8560aca3f6603ad38b46d41675bf64028da0a",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5176.om",
+    "etag": "\"a81fd89aa3cb579ea6c5b827b9fc255e-6\"",
+    "bytes": 42147496,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "60311634dfbeed4ab1d2deb674313ea76e2293312f066ded860408053b6b9f73",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5177.om",
+    "etag": "\"d4721afdd43be72b633d19770d8e3ea6-4\"",
+    "bytes": 27981400,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "27a130177b0cb487a09711a8149d39c1c6a23c70c2dfae9f0d327f1e5f7465ea",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 9.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5177.om",
+    "etag": "\"930201d1c4265f6546277ef1c140e684-6\"",
+    "bytes": 43186456,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "cb7e4cba5adca3645d945398ee651fd0c39d4f161c0e66ebdd59ea4b1fb56ca2",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5178.om",
+    "etag": "\"f64c96ec4116c96925b09a1928edbca5-4\"",
+    "bytes": 28631840,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "ad0b6143ba0fc07b567e6a3a1c1f3e126990b19640c4a67703b5f21a408c0dc9",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.100000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5178.om",
+    "etag": "\"70d3ab2d0a4a8259c20a67692815647f-6\"",
+    "bytes": 43786552,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "27b49dbcb0c685ac2b5d725fb63bc2bdf5d2d7629514d6e610bdf5b504d608a7",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5179.om",
+    "etag": "\"355fb8c006d69d4c42baf1aea38ff0c4-4\"",
+    "bytes": 27980416,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "e00a40355bdaf6bc9ac71161b10d3ff2e5cf491446a353f9f304e70a7e26e193",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 11.199999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5179.om",
+    "etag": "\"4b1608e9df756229fcf29dd6a39db88f-6\"",
+    "bytes": 42295344,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "e2164133018405de1df31f4a90282e8a540c5358007dc373e35179f4cc20a1d4",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5180.om",
+    "etag": "\"fbff933e4ffe648a2521e54ece92415a-4\"",
+    "bytes": 28602752,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "996948da1eb2d469206a9bc5fcce8a55ff8469e2904f3a3194de0b4d8845f9d8",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 10.899999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5180.om",
+    "etag": "\"85b32d07e4033298289b4815ab74af48-6\"",
+    "bytes": 43499608,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f838aa42383aa212cc9e5fae3b2395445ab8d7438b16d057a5cc9d273d10fbc8",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5181.om",
+    "etag": "\"a99b0f96be9dc7cbd8f1e07a696b2e11-4\"",
+    "bytes": 27435400,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "160950a40ef3ab23e01b2ecfe3b76d1ae4b4811b4c7f4a33dd747a5ba40aa2ce",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 9.399999618530273,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5181.om",
+    "etag": "\"cfa4ee7e692c0d91d1f1546f91c00107-5\"",
+    "bytes": 40584656,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "9f55042c37716ffc611ac3a36b7a90d60094e94f43e767d03ae227acb6820f28",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5182.om",
+    "etag": "\"fb76713b09b1d607a8b4f80f5365308c-4\"",
+    "bytes": 27089408,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "1b7f4b1fdeb0b322582c7b64bc5a3a427b816545c7c5fb6724c0a42772dae067",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 15.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5182.om",
+    "etag": "\"0b3b2f337016e9b987b1476917aca22b-5\"",
+    "bytes": 41906048,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "0a790d5d11e4eb2b152643dfee4e0240c869e62552b3f702ae242041cc39754f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5183.om",
+    "etag": "\"6a2e22bd03c313434038fc06481ed5df-4\"",
+    "bytes": 28681712,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "843af8b55e91b0ca3c5ce63df560fda25eeee23fe7a046ada9c152292634beea",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 19.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5183.om",
+    "etag": "\"de437b6b96ef1b0bc9eef5a4dc422fd8-5\"",
+    "bytes": 41513152,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d79b6bfd09fac87a5c5b0f31219c7b72adf7d4194d9e6788ec89178656bfdca5",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5184.om",
+    "etag": "\"d7c7cd0e9835fcdf15a0e7b6adb60bae-4\"",
+    "bytes": 29057976,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "8f2fcde706e4370b77922e6d5f8b767c5b221894fb170c4507985d0b7a5f4385",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 9.800000190734863,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5184.om",
+    "etag": "\"45f1fcbd916f88838fc6ba2d5182740e-5\"",
+    "bytes": 41638280,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "d26d08012a23c39537cebbc85eda39b25a9dbded3efe29548a4106694d8aa41b",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5185.om",
+    "etag": "\"2a8bc4b0498bad73982dacaff77953bb-4\"",
+    "bytes": 27101840,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b7ce0514e638ad7ee1a9a322ce6f39895677607024ae4514a8fbb09648d03b08",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 9.600000381469727,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5185.om",
+    "etag": "\"009da5796f30fc1d4207132a20ca4f28-6\"",
+    "bytes": 43128432,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "a3e7b2bf560b3f97befa9b00bca61af8efbd0d1125e3abf926a0eec267393331",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5186.om",
+    "etag": "\"99c5de8d0dd5c4940b0b8b0aab386fec-4\"",
+    "bytes": 28380448,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c12054affed887062b767d9f3bab82e4b40af4ffc0ab02ca0e6acff8e09476ce",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 20.299999237060547,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5186.om",
+    "etag": "\"e96207ba8080738cbf8ae2d6ee0627e4-5\"",
+    "bytes": 39441424,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c4692e6602bb23603d58024ef4bdfcbb9566da1aa6982f4d06a886b240c5eea8",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5187.om",
+    "etag": "\"a84bf1d7df2ac40f74bebaeaf6647311-4\"",
+    "bytes": 29119128,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "15d8719ba6db8e15080386a2057e415e6c2064c72ed50314cae84341401a7484",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 13.699999809265137,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5187.om",
+    "etag": "\"2d8bf82c90102640b902f8faeaae4366-5\"",
+    "bytes": 39630848,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "ad545563b764e28cb1011e34f2bbc8eee65109c19bbf3ebe718ad9c8410b8f77",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5188.om",
+    "etag": "\"49efbe4d8b2b065f0352ae2c0104aaa9-4\"",
+    "bytes": 27763960,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "66004a0f5279d454fa66beafe1607512c64e47b30963acdcae5c47cc0dcf6912",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 12.5,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5188.om",
+    "etag": "\"66b64dc8b3b8e1752ca2b833bdc8cf4f-6\"",
+    "bytes": 42232112,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "eac7954a7e8bcd9f17d27f0a43d49004c43ac876700366e966f6dc965d46fd4f",
+    "finite": 145824,
+    "count": 145824,
+    "maximum": 360.0,
+    "above_360": 0
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5189.om",
+    "etag": "\"3d4895f769c2b56183e414f78a9138dc-4\"",
+    "bytes": 29801624,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7c5ebb02a6d9ddae50ebe3b5ac99c7e63314b81c10e713844660312bcd51c5e3",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5189.om",
+    "etag": "\"1ef6641e4284f2652c55c6ca0d02f78d-5\"",
+    "bytes": 41713496,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "246f9183530201f91db500fdb9e450a84d5c632aa24b000b43a86a07e521470d",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5190.om",
+    "etag": "\"b565ca903a867a7d9604a18ce6a80bae-4\"",
+    "bytes": 27724752,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "a7582c86056b62c7833088c95b5c16f9d66d55de916163d614cb18f3b90f2d79",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5190.om",
+    "etag": "\"c12f6b0ff192e6bc918d561e410ccf7b-5\"",
+    "bytes": 41131776,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "f3135fc1ca042448ef608bbbd9191b9ea5afcfe7428d9df1fc090b14fa93166c",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5191.om",
+    "etag": "\"53e247696e80936b20c9e94dfe661530-4\"",
+    "bytes": 26771440,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "dce8f14e3138e24b57984698190b12f2f1df742fb365d2830de5d09608c1a7f1",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5191.om",
+    "etag": "\"b89653101ef9932b97d4b8e6a3be7895-5\"",
+    "bytes": 41362648,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "dc1190ea06470e8c017007e1eca002e9b58ccd4e3090960a4b13fb8154ecdd1e",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5192.om",
+    "etag": "\"890f45e9eacd30b07f0a85e3da3be4cc-4\"",
+    "bytes": 27235232,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "eaa004d55bf1f9da8863d5a6adb4b3459fbb939bbdf1a171cc1f02f1cb9bbcc5",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5192.om",
+    "etag": "\"a2149c1a2a54582720aa4d69a78cb651-5\"",
+    "bytes": 36722608,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "6785d5d7510d646860a213c140425372fd291801e6c8fc31c7242219d8ad8d5b",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5193.om",
+    "etag": "\"e023746ce5125f158bbdeb47fb4f41b3-4\"",
+    "bytes": 28193184,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "bd1f7ef27ebe7fd0824851a96f309bd424756861928a5ddc04556e1f6ffcd13f",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5193.om",
+    "etag": "\"36e4872428b6bf499c9ad87665c38deb-5\"",
+    "bytes": 36036120,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "c491a95a6977e03b34543b752ec90d82e2de12ac8d61aa390c1ce5190870e407",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5194.om",
+    "etag": "\"c91c25210dc60841580ea0ccd6ae14bd-4\"",
+    "bytes": 28629816,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "67133fa79493e237e74c8aefdb123887570a9f701ebad950526bfa0465396c24",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5194.om",
+    "etag": "\"0d05db8b7ed28c417eeea5e3add62841-5\"",
+    "bytes": 35805600,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "676a2025bc3ab63fb223c17c9278f1a28a90bf05496218c7385196264e6eb9f5",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5195.om",
+    "etag": "\"16245041c772b6674183c9ad90884143-4\"",
+    "bytes": 28694856,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "b7d452fdf47123e19ce5c8acd8daba0b222bc9a736c5c48905c6311a61884f68",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5195.om",
+    "etag": "\"e693ff383568a4cde603996289f3ee8b-5\"",
+    "bytes": 38702664,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "15012cbd8e2ff6386f65d66e51205cf5404494f7ca932fba08632b4a1b02abe8",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5196.om",
+    "etag": "\"30aa7d106340a86b90b48942b34d1787-4\"",
+    "bytes": 28460520,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "5563e235e5287a432f1a21a6808faabe0f3c89537cb6e427debfe0cdabe08cfd",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5196.om",
+    "etag": "\"64cd0a2e045358002b404248f1839615-5\"",
+    "bytes": 41465640,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "27c7e7401d636da13eed9101e1739b55fa3b2590bca6e44ff00cb7b26c0b6fae",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_speed_10m/chunk_5197.om",
+    "etag": "\"a8afc9b2ba605ed9f3508d8b15e6fb40-4\"",
+    "bytes": 26802992,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 10.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "99a746eb889d6524aa9968773ee016defc2d9e830f0c14ce64fd9dbe613f6842",
+    "finite": 145824,
+    "count": 145824
+  },
+  {
+    "url": "https://openmeteo.s3.amazonaws.com/data/italia_meteo_arpae_icon_2i/wind_direction_10m/chunk_5197.om",
+    "etag": "\"86817428cf084438f64e2bc6204e1f55-6\"",
+    "bytes": 42951000,
+    "shape": [
+      761,
+      761,
+      96
+    ],
+    "scale": 1.0,
+    "crop": [
+      193,
+      242,
+      512,
+      543
+    ],
+    "digest": "7dc18158b12960cee03225804ed06bb271ceab89ff6e3209c889fa3d85e70dfd",
+    "finite": 145824,
+    "count": 145824
+  }
+]

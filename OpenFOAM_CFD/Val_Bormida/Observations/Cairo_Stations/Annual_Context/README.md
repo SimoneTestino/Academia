@@ -18,3 +18,9 @@ Read [WHO Table 0.1](https://www.ncbi.nlm.nih.gov/books/NBK574582/table/fm-ch1.t
 ## Reproduction
 
 Run `python -B annual_context.py` from this folder to recalculate the comparisons from the [regional values](../region-2025.json) and the [dated BaP series](bap.json). Run `python -B verify_series.py REPORTS` with Poppler and the two files arpal25.pdf and region25.pdf in REPORTS to check source identities and reproduce the discrepancy. [Reference metadata](references.json) distinguish the dates and quantities. See the [complete annual series](../) for earlier monitoring sites and coverage.
+
+## The same PM₁₀ mass can have different chemical composition
+
+Bragno and Saliceto–Moizo both recorded 21 µg/m³ of PM₁₀ in 2025. Benzo[a]pyrene in the PM₁₀ fraction averaged 2.4 and 0.7 ng/m³ respectively. The stations have different settings and sampling coverage. These two annual indicators cannot identify an emitting source or determine individual risk.
+
+For Saliceto–Moizo, see the Cuneo report by Arpa Piemonte, [table 9](https://www.arpa.piemonte.it/media/10087#page=25) and [table 17](https://www.arpa.piemonte.it/media/10087#page=57). The [coverage note](https://www.arpa.piemonte.it/media/10087#page=118) explains why NO₂ is excluded. Its 2025 cell in table 12 is blank. Run `python3 cross_border.py cuneo-2025.pdf` with Poppler installed to verify the report digest and compare both indicators with aggregation 711 from the [regional air service](../external-stations.json). The [derived record](saliceto.json) distinguishes the Moizo air station from the Bergalli wind instrument.

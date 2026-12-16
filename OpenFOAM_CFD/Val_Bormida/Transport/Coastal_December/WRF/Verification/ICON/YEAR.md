@@ -1,0 +1,18 @@
+# Year-round wind verification
+
+Decision recorded on 16 December before extracting the January–October 2026 station panel or the corresponding ICON-2I fields. The winter exercise has already been inspected. This is a dated internal protocol.
+
+## Questions
+
+1. Can a reconstruction that omits an entire group of three sites recover both their speeds and their directions? How often does it actually resolve weak winds?
+2. At an operating station, how much is gained by using historical observations from that instrument? How useful is a previous reading alone?
+3. Is the difference between an hourly speed check and a daily mean check large? Compute both, without substituting a daily check for an hourly one.
+
+## Scope and separation
+
+* Show a continuous December 2025 to November 2026 cycle. Add November 2025 as the initial fitting period. Keep December 2026 out of this analysis. The December 2025 and November 2026 results already examined are descriptive. January–October 2026 is the additional test period. Report each month, each station and missing values.
+* Take all 19 instruments in the original network. For the primary spatial test omit Dego–Girini, Colle di Cadibona and Savona–Istituto Nautico together, as well as donors within 1 km. For each of the 16 remaining sites also perform a local leave-one-site-out check with the same clearance. Compare ICON nearest, bilinear vector interpolation, the original 10 km / 200 m innovation analysis applied to ICON and a local inverse-distance interpolation of observations with no target speed input. Keep all directions meteorological. The new surface comparison does not extend the verified 3-D hours.
+* Independently compute the existing instrument-specific eight-sector response from the preceding calendar month only. Require 80% of that month's valid speed pairs, 24-hour sector shrinkage and the same direction fit as before. Estimate at an instrument only. Compare one-hour persistence on the subset where it is defined. No arbitrary slope changes, wind speed floors or detection threshold changes.
+* For a second instrument-specific reconstruction use empirical neighbours from the preceding two calendar months (one for December 2025). The inputs are simulated local speed and horizontal vector, the simultaneous terrain-weighted observed innovation and the local hour. Standardise from training only. Use the median speed of the closest 24 training hours and their vector mean for direction. No test-month fitting or hyperparameter search. This is a reconstruction for instrumented locations, not a meteorological forecast. Keep all three test instruments out of the donor measurements.
+* Score paired speed MAE, NMAE, bias, RMSE, counts within 20%, calm hits, missed and false calms (<0.5 m/s), vector error and absolute circular differences on common resolved directions. Require a gain in speed and direction, at least as many calm hits and no additional false alarms before calling a correction better overall. The 20% NMAE objective is a project target, separate from the proportion within ±20%. Report hourly speed errors for every station and errors in complete UTC daily means on exactly the same complete days. Document calmer and windier days. Show uncertainty in the primary paired comparison using a fixed-seed block resampling of UTC days. Daily means conceal within-day errors and cannot replace hourly winds for dispersion.
+* If the open archive contains a gap, retain the gap. If a direction is undefined, keep the speed and omit the bearing. No imputed observations. Use all valid common hours for the main comparisons, documenting any additional restrictions for particular controls. Publish coverage and derived metrics, not raw local instrument records.

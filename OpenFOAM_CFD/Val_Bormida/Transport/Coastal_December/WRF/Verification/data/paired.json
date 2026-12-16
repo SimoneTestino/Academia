@@ -1,0 +1,617 @@
+{
+  "network": {
+    "ME00026": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 94,
+        "sha256": "4be3d211724fc8c5e64da28d07f50ca54dbe488e6c7a5580163c068e19aa36c7"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 118,
+        "sha256": "29a26cfaf8ec9580bd691fa0dcbb8acabe72dd0bdaa31886d6ba10288098b904"
+      }
+    },
+    "ME00027": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 82,
+        "sha256": "c511ce24b90bc57f0e3c86ec7f6d7ee077bed09004c8ed87d66fe731727d7f6d"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 97,
+        "sha256": "68e8e55f109b5a2f0413c4fe18d7b037bd44312009e4b0f29c8f0de9202f5d1e"
+      }
+    },
+    "ME00041": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "1553ecc909860eb984a0618749c4d952864b7c48403521757fe7fee2796d4cd6"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 117,
+        "sha256": "ed1c71d529817b3de54e48428078283bdc07ee802a99b6434e52d15d6960de91"
+      }
+    },
+    "ME00045": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "4002609cce63726e1ef87618183891472890c7420e2f1bc9312a5b17b46db41a"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 117,
+        "sha256": "818d80c457a220650c052cbb2bd3ea9d8108e7ba283b5ef14b84ce531960a7de"
+      }
+    },
+    "ME00055": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 84,
+        "sha256": "b8db6ddcde0b31409e963ceee21f4e64695192ea465258a38f6137ff14dad59f"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 99,
+        "sha256": "1c5b338e854426de08d7491d4a8ca9b39c0885508fd0bd10fa477f6f97420354"
+      }
+    },
+    "ME00058": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 64,
+        "sha256": "ed83e7db93fe95f3b461ae24191b9dc55f1295a2221ece3f93d806a2d277f777"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 26,
+        "sha256": "53484311751eeab9953ca1e47902d8a0864971a37b41225e764ae3fe5352add5"
+      }
+    },
+    "ME00197": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 92,
+        "sha256": "5d9cd9d86f1937383a5c037b14851a2ec6fbd2c3fe15841ffcf4ad7a0dfe92d2"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 117,
+        "sha256": "537dda09f77ebbd8025061f4d325c27d226da9e1ac9d49df8f281cd34e0168a7"
+      }
+    },
+    "ME00199": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "a41fd3acbae6ddd188d32c61b788e0fd05ec768904f1c04d6aca303dd45f78eb"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 120,
+        "sha256": "b6e9f43ff8391e7c15fb20634894f2c8e5579a5c777421fcb2999e84e3921dfe"
+      }
+    },
+    "ME00200": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "9991f3a0698035e1b5234260d72a6e6a603c275d941ae4cbff05c1dec48dc35e"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 118,
+        "sha256": "c5cd120ba1d4391e72e3e28b97f6b98de1cd1faf4ef0974b040f8f0530938c14"
+      }
+    },
+    "ME00205": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "06b66a32fcde51729c6981f65d2660d2291107e4ed79e77c40f1e53bc6d64160"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 113,
+        "sha256": "b763333c57d79b06c37258045cc18685a653a3d0a4906920475b8fe5ba57c01a"
+      }
+    },
+    "ME00214": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 95,
+        "sha256": "0f981c0cef8b11a1f21a3e90d29d7034f102c03f50c5dbaa58f5f20f7dd7b160"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 120,
+        "sha256": "1739ef76397bd8d4ccd485c3597c04150b230b363b701f0be363295deea07940"
+      }
+    },
+    "ME00270": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 75,
+        "sha256": "419e367045f99c486787b4bd57e10e06b1026530cec76cd135884e82cfe979ea"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 95,
+        "sha256": "bacc5c5470a96fe8e90dcbe070cb9da465952cd4b1a3785a3fcdf01d29b8411b"
+      }
+    },
+    "ME00305": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 95,
+        "sha256": "0825d1be573d35b2706de43899cde8bb95dd71810808e8bf930ef787e384fb48"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 120,
+        "sha256": "157d114c793707ae800713577a5cce98c7e5ad8d5164666b745b8d8dc5d4857e"
+      }
+    },
+    "ME00309": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 93,
+        "sha256": "8f7dad0a7d1dc6bf35ead34248fc9facd6601f64dc08c5f9f308e4c125a94c1e"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 115,
+        "sha256": "e4c1edf98687b1c8cae5132ac12f1564c80fc5356999af2854e62fce9d7419e2"
+      }
+    },
+    "ME00310": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 93,
+        "sha256": "a70dd9f83e30481e57dc8e142ececd813a95303637deab6698c07f3f16745d21"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 120,
+        "sha256": "beac0a48e415e9999c59df886d311e40a8bcef86a4d9e9b28821ef0e636c6ab9"
+      }
+    },
+    "ME00331": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "304483b9e6e5b42281ab47bdd6156c0c3ca6987a4feeebe83acfba8081bdb931"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 119,
+        "sha256": "8bfd3ee62ab7bb9877647c7761b099576ea99c4c0bdf3899dae6357b5091b24f"
+      }
+    },
+    "ME00334": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 96,
+        "sha256": "2316210b3822c619fa1372f381ad60f8087a1cc0872a9b6eeec4b703c68798f4"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 117,
+        "sha256": "206ae0d8c0b049daed482321c0f8a6a8633030589227ebdcfe9f61a7f81feabd"
+      }
+    },
+    "ME00338": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 89,
+        "sha256": "2e3d71db6cb25005c575f2ea139f724284f003c9600934139dca8ea428e7c034"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 115,
+        "sha256": "4f6137227873b59ab65bdc7eb12f92f4cf38a216946678e55c9738344c963205"
+      }
+    },
+    "ME00349": {
+      "development": {
+        "start": "2026-12-05T00:00:00Z",
+        "last": "2026-12-08T23:00:00Z",
+        "scheduled": 96,
+        "available_speed": 96,
+        "available_direction": 93,
+        "sha256": "31c22535cc66563f70019146277216e55a4e8a9f1961fc31e129da97fc4bf8cc"
+      },
+      "later_days": {
+        "start": "2026-12-09T00:00:00Z",
+        "last": "2026-12-13T23:00:00Z",
+        "scheduled": 120,
+        "available_speed": 120,
+        "available_direction": 117,
+        "sha256": "84555fb884028cea092b81477710e08f00b25d1af4e48d0e567eefd5740b1869"
+      }
+    }
+  },
+  "hour_marker": "UTC interval start, OPAS treated as CET interval starts",
+  "primary": "ME00338",
+  "roles": "Same-hour reconstructions at a withheld station. Each metric has its own common support.",
+  "development": {
+    "scores": {
+      "native": {
+        "pairs": 96,
+        "mean_observed_m_s": 1.625,
+        "mean_estimated_m_s": 2.8099819254738065,
+        "bias_m_s": 1.1849819254738065,
+        "mae_m_s": 1.2256678623791624,
+        "rmse_m_s": 1.5833412821470625,
+        "nmae": 0.7542571460794846,
+        "within20": 19,
+        "positive": 96,
+        "direction_pairs": 59,
+        "direction_mae_deg": 54.06862243953861,
+        "vector_pairs": 61,
+        "vector_mae_m_s": 2.254845796304465,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          0.9358590721596022,
+          1.1152969828788095,
+          0.8815098942600125,
+          1.9700055002182253
+        ],
+        "mae_m_s_excluding_each_day": [
+          1.322270792452349,
+          1.2624581555459466,
+          1.3403871850855458,
+          0.9775553164328079
+        ]
+      },
+      "regional": {
+        "pairs": 96,
+        "mean_observed_m_s": 1.625,
+        "mean_estimated_m_s": 2.7430240031806186,
+        "bias_m_s": 1.1180240031806188,
+        "mae_m_s": 1.2409385417211696,
+        "rmse_m_s": 1.684802519097647,
+        "nmae": 0.7636544872130274,
+        "within20": 22,
+        "positive": 96,
+        "direction_pairs": 59,
+        "direction_mae_deg": 59.4244947309044,
+        "vector_pairs": 61,
+        "vector_mae_m_s": 2.34548883616684,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 4,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          0.868856583768844,
+          1.0406118034288778,
+          0.7653731476777453,
+          2.288912632009211
+        ],
+        "mae_m_s_excluding_each_day": [
+          1.3649658610386113,
+          1.3077141211519334,
+          1.3994603397356444,
+          0.891613844958489
+        ]
+      },
+      "anchor": {
+        "pairs": 96,
+        "mean_observed_m_s": 1.625,
+        "mean_estimated_m_s": 2.309292233563713,
+        "bias_m_s": 0.6842922335637126,
+        "mae_m_s": 0.9982755646603828,
+        "rmse_m_s": 1.3717818610090204,
+        "nmae": 0.6143234244063894,
+        "within20": 18,
+        "positive": 96,
+        "direction_pairs": 59,
+        "direction_mae_deg": 50.46503425520502,
+        "vector_pairs": 61,
+        "vector_mae_m_s": 1.872730798121985,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 3,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          0.6927236585981918,
+          0.5922071492155355,
+          0.8192284021529508,
+          1.8889430486748526
+        ],
+        "mae_m_s_excluding_each_day": [
+          1.1001262000144463,
+          1.1336317031419985,
+          1.05795795216286,
+          0.7013864033222261
+        ]
+      },
+      "mazzucca": {
+        "pairs": 96,
+        "mean_observed_m_s": 1.625,
+        "mean_estimated_m_s": 1.5718749999999997,
+        "bias_m_s": -0.053125,
+        "mae_m_s": 0.5947916666666667,
+        "rmse_m_s": 0.6982865935034602,
+        "nmae": 0.36602564102564106,
+        "within20": 34,
+        "positive": 96,
+        "direction_pairs": 59,
+        "direction_mae_deg": 64.71694915254237,
+        "vector_pairs": 61,
+        "vector_mae_m_s": 1.8653104802617562,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 35,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          0.7624999999999998,
+          0.3833333333333333,
+          0.5916666666666667,
+          0.6416666666666667
+        ],
+        "mae_m_s_excluding_each_day": [
+          0.5388888888888889,
+          0.6652777777777779,
+          0.5958333333333333,
+          0.5791666666666667
+        ]
+      }
+    },
+    "omitted_speed_hours": []
+  },
+  "later_days": {
+    "scores": {
+      "native": {
+        "pairs": 119,
+        "mean_observed_m_s": 1.8890756302521012,
+        "mean_estimated_m_s": 4.4060064511806845,
+        "bias_m_s": 2.516930820928584,
+        "mae_m_s": 2.56921571166764,
+        "rmse_m_s": 2.95817707607219,
+        "nmae": 1.3600385662297558,
+        "within20": 10,
+        "positive": 119,
+        "direction_pairs": 81,
+        "direction_mae_deg": 66.09542555695964,
+        "vector_pairs": 83,
+        "vector_mae_m_s": 3.508354955486988,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          1.9400984223296451,
+          2.2712660520422583,
+          1.984059167552802,
+          3.4567570297015133,
+          3.2210579812791247
+        ],
+        "mae_m_s_excluding_each_day": [
+          2.7281506058161855,
+          2.64448720462563,
+          2.7170447333387564,
+          2.344994747111713,
+          2.4130451679065548
+        ]
+      },
+      "regional": {
+        "pairs": 119,
+        "mean_observed_m_s": 1.8890756302521012,
+        "mean_estimated_m_s": 4.433016786742556,
+        "bias_m_s": 2.543941156490454,
+        "mae_m_s": 2.5977149379211357,
+        "rmse_m_s": 2.9841552011229187,
+        "nmae": 1.3751249004119888,
+        "within20": 9,
+        "positive": 119,
+        "direction_pairs": 81,
+        "direction_mae_deg": 65.28508512692953,
+        "vector_pairs": 83,
+        "vector_mae_m_s": 3.636667567562469,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          2.2126985707706144,
+          2.6779986619496996,
+          1.974803574982471,
+          2.5488623803214643,
+          3.6166678739144835
+        ],
+        "mae_m_s_excluding_each_day": [
+          2.694982230674951,
+          2.5774327339560243,
+          2.7550820190845875,
+          2.610056636683158,
+          2.3535907970060626
+        ]
+      },
+      "anchor": {
+        "pairs": 119,
+        "mean_observed_m_s": 1.8890756302521012,
+        "mean_estimated_m_s": 3.794055433376937,
+        "bias_m_s": 1.9049798031248366,
+        "mae_m_s": 2.0086821455533848,
+        "rmse_m_s": 2.4094272558159977,
+        "nmae": 1.0633148368365335,
+        "within20": 15,
+        "positive": 119,
+        "direction_pairs": 81,
+        "direction_mae_deg": 64.3377597450711,
+        "vector_pairs": 83,
+        "vector_mae_m_s": 2.7780401930880685,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 0,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          1.7441514037765318,
+          2.363577879177798,
+          1.4610417699038454,
+          1.9127811260132546,
+          2.585909696866891
+        ],
+        "mae_m_s_excluding_each_day": [
+          2.07551096452859,
+          1.9190242760061647,
+          2.1470333983490577,
+          2.03290977154247,
+          1.8703880447178574
+        ]
+      },
+      "mazzucca": {
+        "pairs": 119,
+        "mean_observed_m_s": 1.8890756302521012,
+        "mean_estimated_m_s": 1.813445378151261,
+        "bias_m_s": -0.07563025210084033,
+        "mae_m_s": 0.8067226890756304,
+        "rmse_m_s": 0.9678009379320651,
+        "nmae": 0.42704626334519574,
+        "within20": 31,
+        "positive": 119,
+        "direction_pairs": 81,
+        "direction_mae_deg": 52.84074074074074,
+        "vector_pairs": 83,
+        "vector_mae_m_s": 1.5775183281918461,
+        "observed_calms": 0,
+        "calm_hits": 0,
+        "false_calms": 33,
+        "missed_calms": 0,
+        "mae_m_s_by_utc_day": [
+          0.6625,
+          0.9708333333333333,
+          0.7958333333333334,
+          0.7208333333333333,
+          0.8869565217391304
+        ],
+        "mae_m_s_excluding_each_day": [
+          0.8431578947368422,
+          0.765263157894737,
+          0.8094736842105263,
+          0.8284210526315792,
+          0.7875
+        ]
+      }
+    },
+    "omitted_speed_hours": [
+      "2026-12-13T23:00:00Z"
+    ]
+  }
+}

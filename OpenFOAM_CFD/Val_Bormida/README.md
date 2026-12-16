@@ -9,6 +9,7 @@ The terrain simulations compare the transport of a continuous release per unit e
 | When were local benzene concentrations higher? | [Paired hours at Cairo](Observations/Cairo_Stations/Wind_Pairing/) · [Annual background and health guidance](Observations/Cairo_Stations/Annual_Context/) |
 | How many car journeys would emit the same mass? | [Published annual stacks, vehicle factors and conversion](Observations/Stack_Scenarios/Traffic/) |
 | Regional terrain, river geometry and elevation sources | [Geography](Geography/) |
+| Does an annual average hide wind errors? | [Twelve months, nineteen instruments](Transport/Coastal_December/WRF/Verification/ICON/) · [Five later days and a cross-border comparison](Transport/Coastal_December/WRF/Verification/) |
 | How accurate are the winds used for the regional tracer calculations? | [Network observations](Transport/Coastal_December/WRF/Network/) · [Four-day comparison](Transport/Coastal_December/WRF/) · [3-D tests and tracer fields](Transport/Coastal_December/Conditioning/) |
 | Wind regimes, inlet conditions and comparison with anemometers | [Climatology](Climatology/) |
 | Air-quality measurements and independent tracer experiments | [Observations](Observations/) |

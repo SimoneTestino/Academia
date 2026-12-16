@@ -1,13 +1,23 @@
 """Convert physically solved cell temperatures to a sparse OpenVDB sequence for Blender."""
 import argparse
+import gzip
 import hashlib
 import json
 import re
 from pathlib import Path
 import numpy as np
 
+def field_text(path):
+    """Read the OpenFOAM plain or gzip representation of a solver field."""
+    plain=Path(path)
+    if plain.exists():
+        return plain.read_text()
+    with gzip.open(plain.with_name(plain.name+'.gz'),'rt',encoding='utf-8') as stream:
+        return stream.read()
+
+
 def field(path,n,components):
-    text=path.read_text()
+    text=field_text(path)
     m=re.search(r'internalField\s+nonuniform\s+List<\w+>\s+(\d+)\s*\(\s*([\s\S]*?)\n\)\s*;',text)
     if not m or int(m.group(1))!=n: raise ValueError(f'Unsupported field {path.name}')
     v=np.fromstring(m.group(2).replace('(',' ').replace(')',' '),sep=' ').reshape(n,components)

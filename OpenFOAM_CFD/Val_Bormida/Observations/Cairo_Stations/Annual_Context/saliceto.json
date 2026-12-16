@@ -1,0 +1,28 @@
+{
+  "station": "Saliceto–Moizo",
+  "eoi": "IT1519A",
+  "year": 2025,
+  "report": "https://www.arpa.piemonte.it/media/10087",
+  "report_sha256": "4e97eaf140b5ed0051cec12a1808c44dba7cc2f0b33b8e1c45010c203753f072",
+  "methods": "Annual indicators in the report and regional service, aggregation 711",
+  "annual": {
+    "PM10": {
+      "observed": 21.0,
+      "unit": "µg/m³",
+      "page": 25,
+      "table": 9
+    },
+    "BaP": {
+      "observed": 0.7,
+      "unit": "ng/m³",
+      "page": 57,
+      "table": 17
+    }
+  },
+  "missing": {
+    "NO2": {
+      "page": 118,
+      "reason": "Less than 85% availability, table 12 incomplete"
+    }
+  }
+}

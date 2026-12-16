@@ -68,6 +68,28 @@ def build():
                 ),
             }
         output["gases"][gas] = result
+    # Three scenarios under an explicit full-throughput assumption. Page 3 describes
+    # a market consultation and cannot establish the rating of a winning proposal.
+    output["throughput"] = []
+    for amount in (tonnes, *meta["early_capacity_t"]):
+        cases = {}
+        for gas in GASES:
+            by_year = [r[gas + "_kg"] / r["waste_t"] * amount for r in d["annual"]]
+            cases[gas] = {"kg": describe(by_year)}
+            for group, km_y in (("fleet", km), ("diesel", meta["diesel_km"])):
+                cases[gas][group] = describe(
+                    [
+                        equivalence(v, d["g_per_km"][group][gas], km_y)["cars_at_km"]
+                        for v in by_year
+                    ]
+                )
+        output["throughput"].append(
+            dict(
+                tonnes=amount,
+                basis="minimum" if amount == tonnes else "exploratory",
+                gases=cases,
+            )
+        )
     nox, co = [
         output["gases"][k]["by_vehicle"]["fleet"]["reference"]["cars_at_km"]
         for k in GASES

@@ -47,6 +47,7 @@ def read_export(path, site):
     reported = {field: {} for field in labels.values()}
     seen = {field: set() for field in labels.values()}
     field = None
+    empty = set()
     for row in csv.reader(io.StringIO(data.decode('cp1252'))):
         if not row:
             continue
@@ -56,6 +57,14 @@ def read_export(path, site):
                 raise ValueError(f'Station label differs from receipt: {path.name}')
         elif key == 'Parametro':
             field = labels[row[1]]
+        elif row == ['Nessun dato presente']:
+            if field not in labels.values() or seen[field] or reported[field]:
+                raise ValueError(f'Inconsistent empty parameter: {path.name}, {field}')
+            # Explicit absence of a parameter is not an hourly measurement of zero.
+            reported[field] = {'Dati letti': 0, 'Dati validi': 0}
+            empty.add(field)
+        elif field in empty:
+            raise ValueError(f'Rows after an empty parameter: {path.name}, {field}')
         elif key == 'Inizio rilevazione':
             if row != ['Inizio rilevazione', 'Fine rilevazione', 'Valore', 'Dataset', 'Valido']:
                 raise ValueError(f'Unexpected schema: {row}')
