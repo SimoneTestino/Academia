@@ -1,0 +1,1206 @@
+{
+  "observation": "modelled 0–20 m layer in the cell containing the station, not an instrument reading",
+  "unit": "microgram per cubic metre per gram per second of passive tracer",
+  "windows": {
+    "5": "2026-12-05 02–14 UTC",
+    "8": "2026-12-08 05–17 UTC"
+  },
+  "label": "one paired variant contains four site × window runs, including the time-step refinement",
+  "qualification": "Correlated sensitivity tests. Counts are not probabilistic weights. Near-zero differences do not imply detectability.",
+  "variants": [
+    "adaptive_tag-60",
+    "analytic_tag-60",
+    "anchor_tag-60",
+    "blend_tag-60",
+    "elevated_tag-60",
+    "host_tag-60",
+    "icon_levels_tag-60",
+    "icon_surface_tag-60",
+    "insulated_tag-60",
+    "pbl_adaptive_tag-60",
+    "pbl_elevated_tag-60",
+    "pbl_levels_tag-60",
+    "pbl_sc1_tag-60",
+    "pbl_tag-60",
+    "rotate_tag-60",
+    "sc1_tag-60",
+    "stationary_tag-30",
+    "stationary_tag-60",
+    "tag-30",
+    "tag-60"
+  ],
+  "days": {
+    "5": {
+      "Bragno": {
+        "summary": {
+          "ferrania": {
+            "reference": 2.839234092e-08,
+            "minimum": 4.624701288e-09,
+            "maximum": 1.225444808e-06,
+            "smallest_case": "blend_tag-60",
+            "largest_case": "pbl_levels_tag-60"
+          },
+          "cengio": {
+            "reference": 0.0261044955,
+            "minimum": 0.01301175042,
+            "maximum": 0.0611014424,
+            "smallest_case": "pbl_adaptive_tag-60",
+            "largest_case": "stationary_tag-30"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 0,
+            "cengio": 20,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 3.933515739e-08,
+            "cengio": 0.02187739058,
+            "difference_F_minus_C": -0.021877351244842608,
+            "larger": "cengio"
+          },
+          "analytic_tag-60": {
+            "ferrania": 2.986236989e-08,
+            "cengio": 0.01914933987,
+            "difference_F_minus_C": -0.01914931000763011,
+            "larger": "cengio"
+          },
+          "anchor_tag-60": {
+            "ferrania": 6.77491066e-08,
+            "cengio": 0.02721678036,
+            "difference_F_minus_C": -0.027216712610893402,
+            "larger": "cengio"
+          },
+          "blend_tag-60": {
+            "ferrania": 4.624701288e-09,
+            "cengio": 0.01734137438,
+            "difference_F_minus_C": -0.01734136975529871,
+            "larger": "cengio"
+          },
+          "elevated_tag-60": {
+            "ferrania": 2.900235561e-08,
+            "cengio": 0.0256011207,
+            "difference_F_minus_C": -0.02560109169764439,
+            "larger": "cengio"
+          },
+          "host_tag-60": {
+            "ferrania": 1.065516542e-07,
+            "cengio": 0.02453101719,
+            "difference_F_minus_C": -0.0245309106383458,
+            "larger": "cengio"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 6.078624046e-07,
+            "cengio": 0.04594410901,
+            "difference_F_minus_C": -0.0459435011475954,
+            "larger": "cengio"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 1.358063165e-07,
+            "cengio": 0.04035324404,
+            "difference_F_minus_C": -0.0403531082336835,
+            "larger": "cengio"
+          },
+          "insulated_tag-60": {
+            "ferrania": 2.839234092e-08,
+            "cengio": 0.0261044955,
+            "difference_F_minus_C": -0.026104467107659082,
+            "larger": "cengio"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 5.791150131e-07,
+            "cengio": 0.01301175042,
+            "difference_F_minus_C": -0.0130111713049869,
+            "larger": "cengio"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 3.697220294e-07,
+            "cengio": 0.01844127908,
+            "difference_F_minus_C": -0.0184409093579706,
+            "larger": "cengio"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 1.225444808e-06,
+            "cengio": 0.04244909931,
+            "difference_F_minus_C": -0.042447873865192,
+            "larger": "cengio"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 1.697467528e-07,
+            "cengio": 0.01433127094,
+            "difference_F_minus_C": -0.0143311011932472,
+            "larger": "cengio"
+          },
+          "pbl_tag-60": {
+            "ferrania": 3.690858993e-07,
+            "cengio": 0.01857477841,
+            "difference_F_minus_C": -0.018574409324100698,
+            "larger": "cengio"
+          },
+          "rotate_tag-60": {
+            "ferrania": 2.875859348e-08,
+            "cengio": 0.02588646315,
+            "difference_F_minus_C": -0.02588643439140652,
+            "larger": "cengio"
+          },
+          "sc1_tag-60": {
+            "ferrania": 1.02536239e-08,
+            "cengio": 0.02885168251,
+            "difference_F_minus_C": -0.0288516722563761,
+            "larger": "cengio"
+          },
+          "stationary_tag-30": {
+            "ferrania": 1.562827895e-08,
+            "cengio": 0.0611014424,
+            "difference_F_minus_C": -0.06110142677172105,
+            "larger": "cengio"
+          },
+          "stationary_tag-60": {
+            "ferrania": 1.562952773e-08,
+            "cengio": 0.06110143556,
+            "difference_F_minus_C": -0.06110141993047227,
+            "larger": "cengio"
+          },
+          "tag-30": {
+            "ferrania": 2.838968315e-08,
+            "cengio": 0.02610241789,
+            "difference_F_minus_C": -0.02610238950031685,
+            "larger": "cengio"
+          },
+          "tag-60": {
+            "ferrania": 2.839234092e-08,
+            "cengio": 0.0261044955,
+            "difference_F_minus_C": -0.026104467107659082,
+            "larger": "cengio"
+          }
+        }
+      },
+      "Mazzucca": {
+        "summary": {
+          "ferrania": {
+            "reference": 1.391879616e-13,
+            "minimum": 1.080952969e-16,
+            "maximum": 4.557958126e-12,
+            "smallest_case": "stationary_tag-30",
+            "largest_case": "icon_surface_tag-60"
+          },
+          "cengio": {
+            "reference": 0.04296064735,
+            "minimum": 0.01482704083,
+            "maximum": 0.1599861354,
+            "smallest_case": "pbl_sc1_tag-60",
+            "largest_case": "icon_levels_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 0,
+            "cengio": 20,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 6.669336041e-14,
+            "cengio": 0.03504048298,
+            "difference_F_minus_C": -0.035040482979933306,
+            "larger": "cengio"
+          },
+          "analytic_tag-60": {
+            "ferrania": 1.131827326e-13,
+            "cengio": 0.02958159704,
+            "difference_F_minus_C": -0.029581597039886817,
+            "larger": "cengio"
+          },
+          "anchor_tag-60": {
+            "ferrania": 1.446282527e-13,
+            "cengio": 0.04944453833,
+            "difference_F_minus_C": -0.049444538329855375,
+            "larger": "cengio"
+          },
+          "blend_tag-60": {
+            "ferrania": 1.89263515e-16,
+            "cengio": 0.03038363573,
+            "difference_F_minus_C": -0.03038363572999981,
+            "larger": "cengio"
+          },
+          "elevated_tag-60": {
+            "ferrania": 1.512880771e-13,
+            "cengio": 0.04256610625,
+            "difference_F_minus_C": -0.04256610624984871,
+            "larger": "cengio"
+          },
+          "host_tag-60": {
+            "ferrania": 1.87993186e-13,
+            "cengio": 0.03965682033,
+            "difference_F_minus_C": -0.039656820329812006,
+            "larger": "cengio"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 1.887506378e-13,
+            "cengio": 0.1599861354,
+            "difference_F_minus_C": -0.15998613539981127,
+            "larger": "cengio"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 4.557958126e-12,
+            "cengio": 0.1107319481,
+            "difference_F_minus_C": -0.11073194809544205,
+            "larger": "cengio"
+          },
+          "insulated_tag-60": {
+            "ferrania": 1.391879616e-13,
+            "cengio": 0.04296064735,
+            "difference_F_minus_C": -0.04296064734986081,
+            "larger": "cengio"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 2.49194066e-14,
+            "cengio": 0.01536581867,
+            "difference_F_minus_C": -0.01536581866997508,
+            "larger": "cengio"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 2.233644288e-14,
+            "cengio": 0.02013412617,
+            "difference_F_minus_C": -0.020134126169977663,
+            "larger": "cengio"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 2.268912412e-13,
+            "cengio": 0.1141620687,
+            "difference_F_minus_C": -0.1141620686997731,
+            "larger": "cengio"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 4.083463168e-15,
+            "cengio": 0.01482704083,
+            "difference_F_minus_C": -0.014827040829995917,
+            "larger": "cengio"
+          },
+          "pbl_tag-60": {
+            "ferrania": 2.225027806e-14,
+            "cengio": 0.02013620775,
+            "difference_F_minus_C": -0.02013620774997775,
+            "larger": "cengio"
+          },
+          "rotate_tag-60": {
+            "ferrania": 1.399510724e-13,
+            "cengio": 0.0424722967,
+            "difference_F_minus_C": -0.04247229669986005,
+            "larger": "cengio"
+          },
+          "sc1_tag-60": {
+            "ferrania": 1.140490164e-14,
+            "cengio": 0.04269667601,
+            "difference_F_minus_C": -0.04269667600998859,
+            "larger": "cengio"
+          },
+          "stationary_tag-30": {
+            "ferrania": 1.080952969e-16,
+            "cengio": 0.0787869803,
+            "difference_F_minus_C": -0.07878698029999989,
+            "larger": "cengio"
+          },
+          "stationary_tag-60": {
+            "ferrania": 1.08096888e-16,
+            "cengio": 0.07878696766,
+            "difference_F_minus_C": -0.07878696765999989,
+            "larger": "cengio"
+          },
+          "tag-30": {
+            "ferrania": 1.391704919e-13,
+            "cengio": 0.04296006268,
+            "difference_F_minus_C": -0.04296006267986083,
+            "larger": "cengio"
+          },
+          "tag-60": {
+            "ferrania": 1.391879616e-13,
+            "cengio": 0.04296064735,
+            "difference_F_minus_C": -0.04296064734986081,
+            "larger": "cengio"
+          }
+        }
+      },
+      "Villa Sanguinetti": {
+        "summary": {
+          "ferrania": {
+            "reference": 2.019745778e-17,
+            "minimum": 2.312714973e-20,
+            "maximum": 5.088469117e-16,
+            "smallest_case": "stationary_tag-30",
+            "largest_case": "icon_levels_tag-60"
+          },
+          "cengio": {
+            "reference": 0.0002598098295,
+            "minimum": 3.768823042e-05,
+            "maximum": 0.002195623053,
+            "smallest_case": "host_tag-60",
+            "largest_case": "icon_levels_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 0,
+            "cengio": 20,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 9.732892658e-18,
+            "cengio": 0.0002392186684,
+            "difference_F_minus_C": -0.00023921866839999028,
+            "larger": "cengio"
+          },
+          "analytic_tag-60": {
+            "ferrania": 1.628132733e-17,
+            "cengio": 0.0001994393699,
+            "difference_F_minus_C": -0.0001994393698999837,
+            "larger": "cengio"
+          },
+          "anchor_tag-60": {
+            "ferrania": 8.269532838e-17,
+            "cengio": 0.0002736667591,
+            "difference_F_minus_C": -0.00027366675909991736,
+            "larger": "cengio"
+          },
+          "blend_tag-60": {
+            "ferrania": 1.931841073e-19,
+            "cengio": 4.261882363e-05,
+            "difference_F_minus_C": -4.2618823629999805e-05,
+            "larger": "cengio"
+          },
+          "elevated_tag-60": {
+            "ferrania": 2.152716824e-17,
+            "cengio": 0.0002588374175,
+            "difference_F_minus_C": -0.0002588374174999785,
+            "larger": "cengio"
+          },
+          "host_tag-60": {
+            "ferrania": 2.528938941e-17,
+            "cengio": 3.768823042e-05,
+            "difference_F_minus_C": -3.768823041997471e-05,
+            "larger": "cengio"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 5.088469117e-16,
+            "cengio": 0.002195623053,
+            "difference_F_minus_C": -0.0021956230529994914,
+            "larger": "cengio"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 4.041882194e-16,
+            "cengio": 0.0007952828812,
+            "difference_F_minus_C": -0.0007952828811995958,
+            "larger": "cengio"
+          },
+          "insulated_tag-60": {
+            "ferrania": 2.019745804e-17,
+            "cengio": 0.0002598098295,
+            "difference_F_minus_C": -0.0002598098294999798,
+            "larger": "cengio"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 5.259116792e-19,
+            "cengio": 8.521218102e-05,
+            "difference_F_minus_C": -8.521218101999947e-05,
+            "larger": "cengio"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 5.043992347e-19,
+            "cengio": 0.0001042479598,
+            "difference_F_minus_C": -0.0001042479597999995,
+            "larger": "cengio"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 3.072467608e-17,
+            "cengio": 0.001840535785,
+            "difference_F_minus_C": -0.0018405357849999692,
+            "larger": "cengio"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 4.833622431e-20,
+            "cengio": 7.593600296e-05,
+            "difference_F_minus_C": -7.593600295999995e-05,
+            "larger": "cengio"
+          },
+          "pbl_tag-60": {
+            "ferrania": 5.022570448e-19,
+            "cengio": 0.0001039624942,
+            "difference_F_minus_C": -0.0001039624941999995,
+            "larger": "cengio"
+          },
+          "rotate_tag-60": {
+            "ferrania": 2.025257237e-17,
+            "cengio": 0.0002818592649,
+            "difference_F_minus_C": -0.00028185926489997975,
+            "larger": "cengio"
+          },
+          "sc1_tag-60": {
+            "ferrania": 1.055839291e-18,
+            "cengio": 0.0002451474168,
+            "difference_F_minus_C": -0.00024514741679999895,
+            "larger": "cengio"
+          },
+          "stationary_tag-30": {
+            "ferrania": 2.312714973e-20,
+            "cengio": 0.0005648363112,
+            "difference_F_minus_C": -0.0005648363112,
+            "larger": "cengio"
+          },
+          "stationary_tag-60": {
+            "ferrania": 2.31284994e-20,
+            "cengio": 0.0005648382344,
+            "difference_F_minus_C": -0.0005648382344,
+            "larger": "cengio"
+          },
+          "tag-30": {
+            "ferrania": 2.019173054e-17,
+            "cengio": 0.0002598017311,
+            "difference_F_minus_C": -0.00025980173109997986,
+            "larger": "cengio"
+          },
+          "tag-60": {
+            "ferrania": 2.019745778e-17,
+            "cengio": 0.0002598098295,
+            "difference_F_minus_C": -0.0002598098294999798,
+            "larger": "cengio"
+          }
+        }
+      },
+      "Savona · Istituto Nautico": {
+        "summary": {
+          "ferrania": {
+            "reference": 0.001537818082,
+            "minimum": 0.0001848232072,
+            "maximum": 0.04720791137,
+            "smallest_case": "blend_tag-60",
+            "largest_case": "pbl_levels_tag-60"
+          },
+          "cengio": {
+            "reference": 0.0001314563202,
+            "minimum": 8.073727456e-06,
+            "maximum": 0.006425106468,
+            "smallest_case": "blend_tag-60",
+            "largest_case": "pbl_levels_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 20,
+            "cengio": 0,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 0.00212812335,
+            "cengio": 0.0001201032152,
+            "difference_F_minus_C": 0.0020080201348,
+            "larger": "ferrania"
+          },
+          "analytic_tag-60": {
+            "ferrania": 0.001634599117,
+            "cengio": 0.0001079102143,
+            "difference_F_minus_C": 0.0015266889027,
+            "larger": "ferrania"
+          },
+          "anchor_tag-60": {
+            "ferrania": 0.002076008595,
+            "cengio": 0.0001520864884,
+            "difference_F_minus_C": 0.0019239221066,
+            "larger": "ferrania"
+          },
+          "blend_tag-60": {
+            "ferrania": 0.0001848232072,
+            "cengio": 8.073727456e-06,
+            "difference_F_minus_C": 0.000176749479744,
+            "larger": "ferrania"
+          },
+          "elevated_tag-60": {
+            "ferrania": 0.001545649624,
+            "cengio": 0.0001311903872,
+            "difference_F_minus_C": 0.0014144592368,
+            "larger": "ferrania"
+          },
+          "host_tag-60": {
+            "ferrania": 0.001925491184,
+            "cengio": 0.0001331158412,
+            "difference_F_minus_C": 0.0017923753427999999,
+            "larger": "ferrania"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 0.02840252193,
+            "cengio": 0.002869147838,
+            "difference_F_minus_C": 0.025533374092000002,
+            "larger": "ferrania"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 0.00784919615,
+            "cengio": 0.0009843939969,
+            "difference_F_minus_C": 0.006864802153099999,
+            "larger": "ferrania"
+          },
+          "insulated_tag-60": {
+            "ferrania": 0.001537818082,
+            "cengio": 0.0001314563202,
+            "difference_F_minus_C": 0.0014063617617999999,
+            "larger": "ferrania"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 0.001781315657,
+            "cengio": 0.0001485435765,
+            "difference_F_minus_C": 0.0016327720805000001,
+            "larger": "ferrania"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 0.001312967869,
+            "cengio": 0.0001910253185,
+            "difference_F_minus_C": 0.0011219425504999999,
+            "larger": "ferrania"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 0.04720791137,
+            "cengio": 0.006425106468,
+            "difference_F_minus_C": 0.040782804902,
+            "larger": "ferrania"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 0.001435645659,
+            "cengio": 0.0002138197814,
+            "difference_F_minus_C": 0.0012218258775999998,
+            "larger": "ferrania"
+          },
+          "pbl_tag-60": {
+            "ferrania": 0.001302982229,
+            "cengio": 0.0001907817687,
+            "difference_F_minus_C": 0.0011122004603,
+            "larger": "ferrania"
+          },
+          "rotate_tag-60": {
+            "ferrania": 0.001508435876,
+            "cengio": 0.0001304071965,
+            "difference_F_minus_C": 0.0013780286795,
+            "larger": "ferrania"
+          },
+          "sc1_tag-60": {
+            "ferrania": 0.001798723958,
+            "cengio": 0.0002003086505,
+            "difference_F_minus_C": 0.0015984153075,
+            "larger": "ferrania"
+          },
+          "stationary_tag-30": {
+            "ferrania": 0.002428385653,
+            "cengio": 0.0005223688621,
+            "difference_F_minus_C": 0.0019060167909,
+            "larger": "ferrania"
+          },
+          "stationary_tag-60": {
+            "ferrania": 0.002428385642,
+            "cengio": 0.0005223688709,
+            "difference_F_minus_C": 0.0019060167711,
+            "larger": "ferrania"
+          },
+          "tag-30": {
+            "ferrania": 0.001537810275,
+            "cengio": 0.0001313609432,
+            "difference_F_minus_C": 0.0014064493318,
+            "larger": "ferrania"
+          },
+          "tag-60": {
+            "ferrania": 0.001537818082,
+            "cengio": 0.0001314563202,
+            "difference_F_minus_C": 0.0014063617617999999,
+            "larger": "ferrania"
+          }
+        }
+      }
+    },
+    "8": {
+      "Bragno": {
+        "summary": {
+          "ferrania": {
+            "reference": 0.1683274516,
+            "minimum": 0.1505340083,
+            "maximum": 0.4169561555,
+            "smallest_case": "pbl_sc1_tag-60",
+            "largest_case": "pbl_levels_tag-60"
+          },
+          "cengio": {
+            "reference": 0.0002490023514,
+            "minimum": 7.424105503e-08,
+            "maximum": 0.0004366896234,
+            "smallest_case": "pbl_sc1_tag-60",
+            "largest_case": "insulated_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 20,
+            "cengio": 0,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 0.2426700794,
+            "cengio": 0.0002595763228,
+            "difference_F_minus_C": 0.2424105030772,
+            "larger": "ferrania"
+          },
+          "analytic_tag-60": {
+            "ferrania": 0.1823925094,
+            "cengio": 0.0002636572917,
+            "difference_F_minus_C": 0.18212885210830002,
+            "larger": "ferrania"
+          },
+          "anchor_tag-60": {
+            "ferrania": 0.1788961095,
+            "cengio": 0.0002548527809,
+            "difference_F_minus_C": 0.1786412567191,
+            "larger": "ferrania"
+          },
+          "blend_tag-60": {
+            "ferrania": 0.1938571871,
+            "cengio": 0.0002214226682,
+            "difference_F_minus_C": 0.1936357644318,
+            "larger": "ferrania"
+          },
+          "elevated_tag-60": {
+            "ferrania": 0.1653857494,
+            "cengio": 0.0003232358648,
+            "difference_F_minus_C": 0.16506251353520002,
+            "larger": "ferrania"
+          },
+          "host_tag-60": {
+            "ferrania": 0.2915359273,
+            "cengio": 0.00026937903,
+            "difference_F_minus_C": 0.29126654827,
+            "larger": "ferrania"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 0.2567848692,
+            "cengio": 5.133668992e-05,
+            "difference_F_minus_C": 0.25673353251007996,
+            "larger": "ferrania"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 0.1732316428,
+            "cengio": 0.0002728756523,
+            "difference_F_minus_C": 0.1729587671477,
+            "larger": "ferrania"
+          },
+          "insulated_tag-60": {
+            "ferrania": 0.1685492268,
+            "cengio": 0.0004366896234,
+            "difference_F_minus_C": 0.16811253717660002,
+            "larger": "ferrania"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 0.2640882909,
+            "cengio": 1.537967233e-07,
+            "difference_F_minus_C": 0.2640881371032767,
+            "larger": "ferrania"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 0.1683736132,
+            "cengio": 1.885157399e-07,
+            "difference_F_minus_C": 0.1683734246842601,
+            "larger": "ferrania"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 0.4169561555,
+            "cengio": 2.300167254e-07,
+            "difference_F_minus_C": 0.4169559254832746,
+            "larger": "ferrania"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 0.1505340083,
+            "cengio": 7.424105503e-08,
+            "difference_F_minus_C": 0.15053393405894497,
+            "larger": "ferrania"
+          },
+          "pbl_tag-60": {
+            "ferrania": 0.1730169875,
+            "cengio": 9.45618183e-08,
+            "difference_F_minus_C": 0.1730168929381817,
+            "larger": "ferrania"
+          },
+          "rotate_tag-60": {
+            "ferrania": 0.1650498699,
+            "cengio": 0.0002508914124,
+            "difference_F_minus_C": 0.1647989784876,
+            "larger": "ferrania"
+          },
+          "sc1_tag-60": {
+            "ferrania": 0.1710411281,
+            "cengio": 0.0001747262309,
+            "difference_F_minus_C": 0.1708664018691,
+            "larger": "ferrania"
+          },
+          "stationary_tag-30": {
+            "ferrania": 0.1639415248,
+            "cengio": 0.0002430765443,
+            "difference_F_minus_C": 0.16369844825569999,
+            "larger": "ferrania"
+          },
+          "stationary_tag-60": {
+            "ferrania": 0.1639415489,
+            "cengio": 0.000243118928,
+            "difference_F_minus_C": 0.16369842997200001,
+            "larger": "ferrania"
+          },
+          "tag-30": {
+            "ferrania": 0.1683322601,
+            "cengio": 0.0002480945715,
+            "difference_F_minus_C": 0.1680841655285,
+            "larger": "ferrania"
+          },
+          "tag-60": {
+            "ferrania": 0.1683274516,
+            "cengio": 0.0002490023514,
+            "difference_F_minus_C": 0.16807844924860002,
+            "larger": "ferrania"
+          }
+        }
+      },
+      "Mazzucca": {
+        "summary": {
+          "ferrania": {
+            "reference": 0.06777140413,
+            "minimum": 0.06394692329,
+            "maximum": 0.1308567769,
+            "smallest_case": "icon_surface_tag-60",
+            "largest_case": "pbl_adaptive_tag-60"
+          },
+          "cengio": {
+            "reference": 0.0004199056072,
+            "minimum": 4.990679068e-07,
+            "maximum": 0.000643975987,
+            "smallest_case": "pbl_adaptive_tag-60",
+            "largest_case": "insulated_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 20,
+            "cengio": 0,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 0.0881930911,
+            "cengio": 0.0004662386669,
+            "difference_F_minus_C": 0.0877268524331,
+            "larger": "ferrania"
+          },
+          "analytic_tag-60": {
+            "ferrania": 0.07418174945,
+            "cengio": 0.0004721815116,
+            "difference_F_minus_C": 0.0737095679384,
+            "larger": "ferrania"
+          },
+          "anchor_tag-60": {
+            "ferrania": 0.06778852922,
+            "cengio": 0.0004293485366,
+            "difference_F_minus_C": 0.06735918068340001,
+            "larger": "ferrania"
+          },
+          "blend_tag-60": {
+            "ferrania": 0.07442878657,
+            "cengio": 0.0003672698865,
+            "difference_F_minus_C": 0.0740615166835,
+            "larger": "ferrania"
+          },
+          "elevated_tag-60": {
+            "ferrania": 0.06671425597,
+            "cengio": 0.0005052968824,
+            "difference_F_minus_C": 0.0662089590876,
+            "larger": "ferrania"
+          },
+          "host_tag-60": {
+            "ferrania": 0.09934981997,
+            "cengio": 0.0005391006143,
+            "difference_F_minus_C": 0.0988107193557,
+            "larger": "ferrania"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 0.07958672504,
+            "cengio": 0.0002069497154,
+            "difference_F_minus_C": 0.0793797753246,
+            "larger": "ferrania"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 0.06394692329,
+            "cengio": 0.0005732372473,
+            "difference_F_minus_C": 0.0633736860427,
+            "larger": "ferrania"
+          },
+          "insulated_tag-60": {
+            "ferrania": 0.06797604642,
+            "cengio": 0.000643975987,
+            "difference_F_minus_C": 0.067332070433,
+            "larger": "ferrania"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 0.1308567769,
+            "cengio": 4.990679068e-07,
+            "difference_F_minus_C": 0.1308562778320932,
+            "larger": "ferrania"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 0.08930450704,
+            "cengio": 6.9231274e-06,
+            "difference_F_minus_C": 0.0892975839126,
+            "larger": "ferrania"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 0.1238612875,
+            "cengio": 1.243443238e-05,
+            "difference_F_minus_C": 0.12384885306762,
+            "larger": "ferrania"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 0.08897348668,
+            "cengio": 4.367757171e-06,
+            "difference_F_minus_C": 0.08896911892282901,
+            "larger": "ferrania"
+          },
+          "pbl_tag-60": {
+            "ferrania": 0.09217376101,
+            "cengio": 6.037968676e-06,
+            "difference_F_minus_C": 0.09216772304132399,
+            "larger": "ferrania"
+          },
+          "rotate_tag-60": {
+            "ferrania": 0.06768487947,
+            "cengio": 0.000426376852,
+            "difference_F_minus_C": 0.067258502618,
+            "larger": "ferrania"
+          },
+          "sc1_tag-60": {
+            "ferrania": 0.07693261889,
+            "cengio": 0.0002704203337,
+            "difference_F_minus_C": 0.07666219855629999,
+            "larger": "ferrania"
+          },
+          "stationary_tag-30": {
+            "ferrania": 0.07860913929,
+            "cengio": 0.0002977931534,
+            "difference_F_minus_C": 0.0783113461366,
+            "larger": "ferrania"
+          },
+          "stationary_tag-60": {
+            "ferrania": 0.07860916441,
+            "cengio": 0.0002978357388,
+            "difference_F_minus_C": 0.0783113286712,
+            "larger": "ferrania"
+          },
+          "tag-30": {
+            "ferrania": 0.06777006786,
+            "cengio": 0.0004157951724,
+            "difference_F_minus_C": 0.06735427268760001,
+            "larger": "ferrania"
+          },
+          "tag-60": {
+            "ferrania": 0.06777140413,
+            "cengio": 0.0004199056072,
+            "difference_F_minus_C": 0.06735149852280001,
+            "larger": "ferrania"
+          }
+        }
+      },
+      "Villa Sanguinetti": {
+        "summary": {
+          "ferrania": {
+            "reference": 0.07069752892,
+            "minimum": 0.06292583173,
+            "maximum": 0.1317105667,
+            "smallest_case": "icon_surface_tag-60",
+            "largest_case": "pbl_adaptive_tag-60"
+          },
+          "cengio": {
+            "reference": 0.0005864194214,
+            "minimum": 1.249360646e-06,
+            "maximum": 0.02398197842,
+            "smallest_case": "pbl_adaptive_tag-60",
+            "largest_case": "pbl_levels_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 20,
+            "cengio": 0,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 0.08285589492,
+            "cengio": 0.0006995722357,
+            "difference_F_minus_C": 0.08215632268430001,
+            "larger": "ferrania"
+          },
+          "analytic_tag-60": {
+            "ferrania": 0.07416110042,
+            "cengio": 0.000705732474,
+            "difference_F_minus_C": 0.073455367946,
+            "larger": "ferrania"
+          },
+          "anchor_tag-60": {
+            "ferrania": 0.07246843854,
+            "cengio": 0.000596455345,
+            "difference_F_minus_C": 0.071871983195,
+            "larger": "ferrania"
+          },
+          "blend_tag-60": {
+            "ferrania": 0.08442924609,
+            "cengio": 0.0004766576316,
+            "difference_F_minus_C": 0.08395258845840001,
+            "larger": "ferrania"
+          },
+          "elevated_tag-60": {
+            "ferrania": 0.0702148428,
+            "cengio": 0.0006688441854,
+            "difference_F_minus_C": 0.0695459986146,
+            "larger": "ferrania"
+          },
+          "host_tag-60": {
+            "ferrania": 0.09176201005,
+            "cengio": 0.0008731205974,
+            "difference_F_minus_C": 0.0908888894526,
+            "larger": "ferrania"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 0.06960121374,
+            "cengio": 0.002614125119,
+            "difference_F_minus_C": 0.066987088621,
+            "larger": "ferrania"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 0.06292583173,
+            "cengio": 0.002210239134,
+            "difference_F_minus_C": 0.060715592596000005,
+            "larger": "ferrania"
+          },
+          "insulated_tag-60": {
+            "ferrania": 0.07090526078,
+            "cengio": 0.0007932940958,
+            "difference_F_minus_C": 0.0701119666842,
+            "larger": "ferrania"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 0.1317105667,
+            "cengio": 1.249360646e-06,
+            "difference_F_minus_C": 0.131709317339354,
+            "larger": "ferrania"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 0.1084172396,
+            "cengio": 8.452410137e-06,
+            "difference_F_minus_C": 0.108408787189863,
+            "larger": "ferrania"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 0.1184960032,
+            "cengio": 0.02398197842,
+            "difference_F_minus_C": 0.09451402478000001,
+            "larger": "ferrania"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 0.1083961028,
+            "cengio": 6.032728339e-06,
+            "difference_F_minus_C": 0.108390070071661,
+            "larger": "ferrania"
+          },
+          "pbl_tag-60": {
+            "ferrania": 0.1108236037,
+            "cengio": 8.098107777e-06,
+            "difference_F_minus_C": 0.110815505592223,
+            "larger": "ferrania"
+          },
+          "rotate_tag-60": {
+            "ferrania": 0.07022057478,
+            "cengio": 0.0006080591961,
+            "difference_F_minus_C": 0.0696125155839,
+            "larger": "ferrania"
+          },
+          "sc1_tag-60": {
+            "ferrania": 0.08311402592,
+            "cengio": 0.000380386711,
+            "difference_F_minus_C": 0.082733639209,
+            "larger": "ferrania"
+          },
+          "stationary_tag-30": {
+            "ferrania": 0.08664355128,
+            "cengio": 0.0003128723391,
+            "difference_F_minus_C": 0.08633067894089999,
+            "larger": "ferrania"
+          },
+          "stationary_tag-60": {
+            "ferrania": 0.08664357806,
+            "cengio": 0.0003129184036,
+            "difference_F_minus_C": 0.08633065965640001,
+            "larger": "ferrania"
+          },
+          "tag-30": {
+            "ferrania": 0.07069292774,
+            "cengio": 0.0005781527484,
+            "difference_F_minus_C": 0.0701147749916,
+            "larger": "ferrania"
+          },
+          "tag-60": {
+            "ferrania": 0.07069752892,
+            "cengio": 0.0005864194214,
+            "difference_F_minus_C": 0.0701111094986,
+            "larger": "ferrania"
+          }
+        }
+      },
+      "Savona · Istituto Nautico": {
+        "summary": {
+          "ferrania": {
+            "reference": 0.0001887364829,
+            "minimum": 9.513629879e-05,
+            "maximum": 0.008663927133,
+            "smallest_case": "stationary_tag-30",
+            "largest_case": "pbl_levels_tag-60"
+          },
+          "cengio": {
+            "reference": 3.923368726e-05,
+            "minimum": 1.518924021e-10,
+            "maximum": 0.0001124161179,
+            "smallest_case": "pbl_levels_tag-60",
+            "largest_case": "insulated_tag-60"
+          },
+          "paired": 20,
+          "larger_count": {
+            "ferrania": 20,
+            "cengio": 0,
+            "equal": 0
+          }
+        },
+        "results": {
+          "adaptive_tag-60": {
+            "ferrania": 0.0001895030781,
+            "cengio": 4.013161617e-05,
+            "difference_F_minus_C": 0.00014937146193,
+            "larger": "ferrania"
+          },
+          "analytic_tag-60": {
+            "ferrania": 0.0001920292055,
+            "cengio": 4.069555191e-05,
+            "difference_F_minus_C": 0.00015133365359,
+            "larger": "ferrania"
+          },
+          "anchor_tag-60": {
+            "ferrania": 0.0001894577736,
+            "cengio": 3.946882238e-05,
+            "difference_F_minus_C": 0.00014998895122,
+            "larger": "ferrania"
+          },
+          "blend_tag-60": {
+            "ferrania": 0.0001537622221,
+            "cengio": 3.434399783e-05,
+            "difference_F_minus_C": 0.00011941822427,
+            "larger": "ferrania"
+          },
+          "elevated_tag-60": {
+            "ferrania": 0.0002503101066,
+            "cengio": 7.313577946e-05,
+            "difference_F_minus_C": 0.00017717432713999998,
+            "larger": "ferrania"
+          },
+          "host_tag-60": {
+            "ferrania": 0.0001509581821,
+            "cengio": 4.015274692e-05,
+            "difference_F_minus_C": 0.00011080543518000001,
+            "larger": "ferrania"
+          },
+          "icon_levels_tag-60": {
+            "ferrania": 0.000132927254,
+            "cengio": 1.099722973e-05,
+            "difference_F_minus_C": 0.00012193002427000001,
+            "larger": "ferrania"
+          },
+          "icon_surface_tag-60": {
+            "ferrania": 0.0002979893445,
+            "cengio": 3.664971103e-05,
+            "difference_F_minus_C": 0.00026133963347,
+            "larger": "ferrania"
+          },
+          "insulated_tag-60": {
+            "ferrania": 0.000345439943,
+            "cengio": 0.0001124161179,
+            "difference_F_minus_C": 0.0002330238251,
+            "larger": "ferrania"
+          },
+          "pbl_adaptive_tag-60": {
+            "ferrania": 0.0004103875648,
+            "cengio": 3.163228339e-08,
+            "difference_F_minus_C": 0.00041035593251661004,
+            "larger": "ferrania"
+          },
+          "pbl_elevated_tag-60": {
+            "ferrania": 0.001022370105,
+            "cengio": 2.05878795e-08,
+            "difference_F_minus_C": 0.0010223495171205002,
+            "larger": "ferrania"
+          },
+          "pbl_levels_tag-60": {
+            "ferrania": 0.008663927133,
+            "cengio": 1.518924021e-10,
+            "difference_F_minus_C": 0.008663926981107599,
+            "larger": "ferrania"
+          },
+          "pbl_sc1_tag-60": {
+            "ferrania": 0.0009033776725,
+            "cengio": 4.374670327e-09,
+            "difference_F_minus_C": 0.000903373297829673,
+            "larger": "ferrania"
+          },
+          "pbl_tag-60": {
+            "ferrania": 0.0009904275414,
+            "cengio": 5.420680375e-09,
+            "difference_F_minus_C": 0.000990422120719625,
+            "larger": "ferrania"
+          },
+          "rotate_tag-60": {
+            "ferrania": 0.0002093275396,
+            "cengio": 3.953568118e-05,
+            "difference_F_minus_C": 0.00016979185842,
+            "larger": "ferrania"
+          },
+          "sc1_tag-60": {
+            "ferrania": 0.0002082264599,
+            "cengio": 3.80837046e-05,
+            "difference_F_minus_C": 0.00017014275529999998,
+            "larger": "ferrania"
+          },
+          "stationary_tag-30": {
+            "ferrania": 9.513629879e-05,
+            "cengio": 5.298318793e-05,
+            "difference_F_minus_C": 4.215311086e-05,
+            "larger": "ferrania"
+          },
+          "stationary_tag-60": {
+            "ferrania": 9.516978938e-05,
+            "cengio": 5.302250962e-05,
+            "difference_F_minus_C": 4.214727976e-05,
+            "larger": "ferrania"
+          },
+          "tag-30": {
+            "ferrania": 0.0001868051596,
+            "cengio": 3.92251762e-05,
+            "difference_F_minus_C": 0.0001475799834,
+            "larger": "ferrania"
+          },
+          "tag-60": {
+            "ferrania": 0.0001887364829,
+            "cengio": 3.923368726e-05,
+            "difference_F_minus_C": 0.00014950279564,
+            "larger": "ferrania"
+          }
+        }
+      }
+    }
+  }
+}

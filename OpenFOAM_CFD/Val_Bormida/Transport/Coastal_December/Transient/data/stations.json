@@ -1,0 +1,718 @@
+{
+  "inputs": [
+    {
+      "url": "https://opas.isprambiente.it/ws/rete_monitoraggio.json",
+      "sha256": "d154025d25625715b995f43cf9914c0a9c4a99ed3d13235caff459b8dfcb467d"
+    },
+    {
+      "url": "https://dati.regione.liguria.it/dataset/ds-659",
+      "sha256": "8a22d6b4cc8ae0eaed69f96703370d6ba53a86325c67942b1f323d325d6ca86b"
+    },
+    {
+      "url": "https://aria.ambiente.piemonte.it/ariaweb/awws/airdbService/stations/004201.800",
+      "sha256": "386aa6b2e3de64bb4ade177d3df8ed569d3286b32ff644f3420b5f258f5dabf8"
+    }
+  ],
+  "mapping": "EPSG:3003 (OPAS, comparison with regional annual-site geometry) to EPSG:32632. Saliceto uses published longitude and latitude. Its alternative treats the UTM fields as 32N on WGS84 for sensitivity only. Zero-based west / south indices.",
+  "sites": [
+    {
+      "id": "1043",
+      "name": "Mazzucca",
+      "kind": "air",
+      "opas_gb_m": [
+        1442977.0,
+        4914709.0
+      ],
+      "regional_id": "S150011",
+      "regional_gb_m": [
+        1442977.0,
+        4914709.0
+      ],
+      "main": {
+        "utm_m": [
+          442950.87,
+          4914690.95
+        ],
+        "lonlat": [
+          8.283809,
+          44.383255
+        ],
+        "cell": [
+          62,
+          59
+        ],
+        "centre_offset_m": 489.64,
+        "nearest_edge_m": 49.13
+      },
+      "alternative": {
+        "utm_m": [
+          442950.87,
+          4914690.95
+        ],
+        "lonlat": [
+          8.283809,
+          44.383255
+        ],
+        "cell": [
+          62,
+          59
+        ],
+        "centre_offset_m": 489.64,
+        "nearest_edge_m": 49.13
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1043"
+    },
+    {
+      "id": "1044",
+      "name": "Bragno",
+      "kind": "air",
+      "opas_gb_m": [
+        1444154.0,
+        4913776.0
+      ],
+      "regional_id": "S150012",
+      "regional_gb_m": [
+        1444154.0,
+        4913776.0
+      ],
+      "main": {
+        "utm_m": [
+          444127.85,
+          4913757.98
+        ],
+        "lonlat": [
+          8.298684,
+          44.374948
+        ],
+        "cell": [
+          64,
+          58
+        ],
+        "centre_offset_m": 452.82,
+        "nearest_edge_m": 127.85
+      },
+      "alternative": {
+        "utm_m": [
+          444127.85,
+          4913757.98
+        ],
+        "lonlat": [
+          8.298684,
+          44.374948
+        ],
+        "cell": [
+          64,
+          58
+        ],
+        "centre_offset_m": 452.82,
+        "nearest_edge_m": 127.85
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1044"
+    },
+    {
+      "id": "1187",
+      "name": "Villa Sanguinetti",
+      "kind": "air",
+      "opas_gb_m": [
+        1442776.0,
+        4916526.0
+      ],
+      "regional_id": "S150014",
+      "regional_gb_m": [
+        1442767.0,
+        4916517.0
+      ],
+      "main": {
+        "utm_m": [
+          442749.86,
+          4916507.92
+        ],
+        "lonlat": [
+          8.281085,
+          44.399596
+        ],
+        "cell": [
+          62,
+          61
+        ],
+        "centre_offset_m": 249.99,
+        "nearest_edge_m": 250.14
+      },
+      "alternative": {
+        "utm_m": [
+          442740.86,
+          4916498.92
+        ],
+        "lonlat": [
+          8.280973,
+          44.399514
+        ],
+        "cell": [
+          62,
+          61
+        ],
+        "centre_offset_m": 240.87,
+        "nearest_edge_m": 259.14
+      },
+      "address_difference_m": 12.73,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1187"
+    },
+    {
+      "id": "1045",
+      "name": "Carcare · Via Nazionale",
+      "kind": "air",
+      "opas_gb_m": [
+        1443462.0,
+        4912714.0
+      ],
+      "regional_id": "S180001",
+      "regional_gb_m": [
+        1443462.0,
+        4912714.0
+      ],
+      "main": {
+        "utm_m": [
+          443435.87,
+          4912695.99
+        ],
+        "lonlat": [
+          8.290114,
+          44.365334
+        ],
+        "cell": [
+          63,
+          57
+        ],
+        "centre_offset_m": 206.22,
+        "nearest_edge_m": 304.01
+      },
+      "alternative": {
+        "utm_m": [
+          443435.87,
+          4912695.99
+        ],
+        "lonlat": [
+          8.290114,
+          44.365334
+        ],
+        "cell": [
+          63,
+          57
+        ],
+        "centre_offset_m": 206.22,
+        "nearest_edge_m": 304.01
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1045"
+    },
+    {
+      "id": "1047",
+      "name": "Cengio · Rio Parasacco",
+      "kind": "air",
+      "opas_gb_m": [
+        1436798.0,
+        4916297.0
+      ],
+      "regional_id": "S230009",
+      "regional_gb_m": [
+        1436798.0,
+        4916297.0
+      ],
+      "main": {
+        "utm_m": [
+          436771.98,
+          4916278.9
+        ],
+        "lonlat": [
+          8.206053,
+          44.397037
+        ],
+        "cell": [
+          56,
+          61
+        ],
+        "centre_offset_m": 350.51,
+        "nearest_edge_m": 228.02
+      },
+      "alternative": {
+        "utm_m": [
+          436771.98,
+          4916278.9
+        ],
+        "lonlat": [
+          8.206053,
+          44.397037
+        ],
+        "cell": [
+          56,
+          61
+        ],
+        "centre_offset_m": 350.51,
+        "nearest_edge_m": 228.02
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1047"
+    },
+    {
+      "id": "1326",
+      "name": "Savona · Monte San Giorgio",
+      "kind": "air",
+      "opas_gb_m": [
+        1453053.0,
+        4913544.0
+      ],
+      "regional_id": "S560019",
+      "regional_gb_m": [
+        1453025.0,
+        4914000.0
+      ],
+      "main": {
+        "utm_m": [
+          453026.68,
+          4913526.02
+        ],
+        "lonlat": [
+          8.410398,
+          44.373491
+        ],
+        "cell": [
+          73,
+          58
+        ],
+        "centre_offset_m": 474.03,
+        "nearest_edge_m": 26.68
+      },
+      "alternative": {
+        "utm_m": [
+          452998.68,
+          4913982.01
+        ],
+        "lonlat": [
+          8.410005,
+          44.377594
+        ],
+        "cell": [
+          72,
+          58
+        ],
+        "centre_offset_m": 693.55,
+        "nearest_edge_m": 1.32
+      },
+      "address_difference_m": 456.86,
+      "cell_changed": true,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1326"
+    },
+    {
+      "id": "1041",
+      "name": "Albisola Superiore · Via VIII Maggio",
+      "kind": "air",
+      "opas_gb_m": [
+        1461118.0,
+        4908986.0
+      ],
+      "regional_id": "S040007",
+      "regional_gb_m": [
+        1461118.0,
+        4908985.0
+      ],
+      "main": {
+        "utm_m": [
+          461091.55,
+          4908968.14
+        ],
+        "lonlat": [
+          8.511963,
+          44.332936
+        ],
+        "cell": [
+          81,
+          53
+        ],
+        "centre_offset_m": 621.28,
+        "nearest_edge_m": 31.86
+      },
+      "alternative": {
+        "utm_m": [
+          461091.55,
+          4908967.14
+        ],
+        "lonlat": [
+          8.511963,
+          44.332926
+        ],
+        "cell": [
+          81,
+          53
+        ],
+        "centre_offset_m": 620.53,
+        "nearest_edge_m": 32.86
+      },
+      "address_difference_m": 1.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1041"
+    },
+    {
+      "id": "1048",
+      "name": "Quiliano · Mercato Generale",
+      "kind": "air",
+      "opas_gb_m": [
+        1454683.0,
+        4903936.0
+      ],
+      "regional_id": "S520003",
+      "regional_gb_m": [
+        1454683.0,
+        4903936.0
+      ],
+      "main": {
+        "utm_m": [
+          454656.69,
+          4903918.21
+        ],
+        "lonlat": [
+          8.431692,
+          44.2871
+        ],
+        "cell": [
+          74,
+          48
+        ],
+        "centre_offset_m": 446.6,
+        "nearest_edge_m": 81.79
+      },
+      "alternative": {
+        "utm_m": [
+          454656.69,
+          4903918.21
+        ],
+        "lonlat": [
+          8.431692,
+          44.2871
+        ],
+        "cell": [
+          74,
+          48
+        ],
+        "centre_offset_m": 446.6,
+        "nearest_edge_m": 81.79
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1048"
+    },
+    {
+      "id": "1049",
+      "name": "Savona · Corso Ricci",
+      "kind": "air",
+      "opas_gb_m": [
+        1457992.0,
+        4906757.0
+      ],
+      "regional_id": "S560007",
+      "regional_gb_m": [
+        1457992.0,
+        4906756.0
+      ],
+      "main": {
+        "utm_m": [
+          457965.62,
+          4906739.17
+        ],
+        "lonlat": [
+          8.472935,
+          44.312695
+        ],
+        "cell": [
+          77,
+          51
+        ],
+        "centre_offset_m": 523.45,
+        "nearest_edge_m": 34.38
+      },
+      "alternative": {
+        "utm_m": [
+          457965.62,
+          4906738.17
+        ],
+        "lonlat": [
+          8.472936,
+          44.312686
+        ],
+        "cell": [
+          77,
+          51
+        ],
+        "centre_offset_m": 522.99,
+        "nearest_edge_m": 34.38
+      },
+      "address_difference_m": 1.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1049"
+    },
+    {
+      "id": "1050",
+      "name": "Savona · Varaldo",
+      "kind": "air",
+      "opas_gb_m": [
+        1458991.0,
+        4906934.0
+      ],
+      "regional_id": "S560018",
+      "regional_gb_m": [
+        1458990.0,
+        4907050.0
+      ],
+      "main": {
+        "utm_m": [
+          458964.6,
+          4906916.17
+        ],
+        "lonlat": [
+          8.485447,
+          44.314345
+        ],
+        "cell": [
+          78,
+          51
+        ],
+        "centre_offset_m": 623.74,
+        "nearest_edge_m": 35.4
+      },
+      "alternative": {
+        "utm_m": [
+          458963.6,
+          4907032.17
+        ],
+        "lonlat": [
+          8.485425,
+          44.31539
+        ],
+        "cell": [
+          78,
+          52
+        ],
+        "centre_offset_m": 658.63,
+        "nearest_edge_m": 32.17
+      },
+      "address_difference_m": 116.0,
+      "cell_changed": true,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1050"
+    },
+    {
+      "id": "1051",
+      "name": "Vado Ligure · Via Aurelia",
+      "kind": "air",
+      "opas_gb_m": [
+        1455249.0,
+        4902314.0
+      ],
+      "regional_id": "S640009",
+      "regional_gb_m": [
+        1455249.0,
+        4902314.0
+      ],
+      "main": {
+        "utm_m": [
+          455222.69,
+          4902296.24
+        ],
+        "lonlat": [
+          8.438925,
+          44.272533
+        ],
+        "cell": [
+          75,
+          47
+        ],
+        "centre_offset_m": 344.12,
+        "nearest_edge_m": 222.69
+      },
+      "alternative": {
+        "utm_m": [
+          455222.69,
+          4902296.24
+        ],
+        "lonlat": [
+          8.438925,
+          44.272533
+        ],
+        "cell": [
+          75,
+          47
+        ],
+        "centre_offset_m": 344.12,
+        "nearest_edge_m": 222.69
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1051"
+    },
+    {
+      "id": "1052",
+      "name": "Vado Ligure · Via De Litta",
+      "kind": "air",
+      "opas_gb_m": [
+        1455778.0,
+        4901118.0
+      ],
+      "regional_id": "S640015",
+      "regional_gb_m": [
+        1455778.0,
+        4901118.0
+      ],
+      "main": {
+        "utm_m": [
+          455751.68,
+          4901100.27
+        ],
+        "lonlat": [
+          8.445654,
+          44.261798
+        ],
+        "cell": [
+          75,
+          46
+        ],
+        "centre_offset_m": 472.37,
+        "nearest_edge_m": 100.27
+      },
+      "alternative": {
+        "utm_m": [
+          455751.68,
+          4901100.27
+        ],
+        "lonlat": [
+          8.445654,
+          44.261798
+        ],
+        "cell": [
+          75,
+          46
+        ],
+        "centre_offset_m": 472.37,
+        "nearest_edge_m": 100.27
+      },
+      "address_difference_m": 0.0,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1052"
+    },
+    {
+      "id": "1324",
+      "name": "Bergeggi · Capo Vado",
+      "kind": "air",
+      "opas_gb_m": [
+        1455575.0,
+        4900195.0
+      ],
+      "regional_id": "S100003",
+      "regional_gb_m": [
+        1455525.0,
+        4900150.0
+      ],
+      "main": {
+        "utm_m": [
+          455548.69,
+          4900177.28
+        ],
+        "lonlat": [
+          8.44319,
+          44.253477
+        ],
+        "cell": [
+          75,
+          45
+        ],
+        "centre_offset_m": 326.37,
+        "nearest_edge_m": 177.28
+      },
+      "alternative": {
+        "utm_m": [
+          455498.69,
+          4900132.28
+        ],
+        "lonlat": [
+          8.442567,
+          44.253068
+        ],
+        "cell": [
+          75,
+          45
+        ],
+        "centre_offset_m": 367.72,
+        "nearest_edge_m": 132.28
+      },
+      "address_difference_m": 67.27,
+      "cell_changed": false,
+      "source": "https://opas.isprambiente.it/str_dataview_station/1324"
+    },
+    {
+      "id": "IT1519A",
+      "name": "Saliceto · Moizo",
+      "kind": "air",
+      "main": {
+        "utm_m": [
+          433728.71,
+          4918182.39
+        ],
+        "lonlat": [
+          8.1676,
+          44.4139
+        ],
+        "cell": [
+          53,
+          63
+        ],
+        "centre_offset_m": 391.39,
+        "nearest_edge_m": 182.39
+      },
+      "alternative": {
+        "utm_m": [
+          433879,
+          4917995
+        ],
+        "lonlat": [
+          8.169511,
+          44.412227
+        ],
+        "cell": [
+          53,
+          62
+        ],
+        "centre_offset_m": 623.43,
+        "nearest_edge_m": 5
+      },
+      "address_difference_m": 240.21,
+      "cell_changed": true,
+      "source": "https://webgis.arpa.piemonte.it/qualita_aria_webapp/dati_anagrafici/index.php?NUMCODICE=004201-800"
+    },
+    {
+      "id": "ME00045",
+      "name": "Savona · Istituto Nautico",
+      "kind": "weather",
+      "main": {
+        "utm_m": [
+          458767.73,
+          4906012.64
+        ],
+        "lonlat": [
+          8.48305,
+          44.3062
+        ],
+        "cell": [
+          78,
+          51
+        ],
+        "centre_offset_m": 556.05,
+        "nearest_edge_m": 12.64
+      },
+      "source": "../WRF/Network/data/stations.json"
+    }
+  ]
+}

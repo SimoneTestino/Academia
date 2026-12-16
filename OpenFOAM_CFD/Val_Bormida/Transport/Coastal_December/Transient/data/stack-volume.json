@@ -1,0 +1,37 @@
+{
+  "sha256": "e2c518bc85ad2eb7de09c4f5f0d32576c0269a6fbeb1d4a4bcd7e2742bd28917",
+  "volumes": {
+    "3": {
+      "speed": 3,
+      "source": "fine-800-3-damped",
+      "native_field_sha256": "958c744a7d4f7a373f1b711be74df659c784a7d68b9240d0d6117c00964581ac",
+      "mesh": "5e318afd41f2c55ee5b56a2d82b28828b22102a576315e5dcc612ae222933b53",
+      "cells": 240464,
+      "iteration": 3200,
+      "height_m": 98.60255705478063,
+      "plane_m": 150,
+      "native_min": -1.2968072041985579e-05,
+      "native_max": 0.9991656541824341,
+      "visual_fraction_l1": 0.01324220472864313,
+      "visual_thermal_weighted_l1": 0.008360665461916017,
+      "voxel_sha256": "9886ea5a4bc58f978b870896eef6ab304e1097a837e79f3cf7613c11b54bc6a0",
+      "bytes": 1609668
+    },
+    "6": {
+      "speed": 6,
+      "source": "fine-800-6-damped",
+      "native_field_sha256": "e1148c51cd59b41487f9ac593845d3486dae951760936fb1406ab6a87bb44a3e",
+      "mesh": "5e318afd41f2c55ee5b56a2d82b28828b22102a576315e5dcc612ae222933b53",
+      "cells": 240464,
+      "iteration": 3200,
+      "height_m": 63.38445055466014,
+      "plane_m": 150,
+      "native_min": 0.0,
+      "native_max": 0.9928264021873474,
+      "visual_fraction_l1": 0.013405845343923571,
+      "visual_thermal_weighted_l1": 0.008926627197109951,
+      "voxel_sha256": "28d245cb7b715138d711e1b61708f2de57b528a5e994fe18565d28c985f4043f",
+      "bytes": 841847
+    }
+  }
+}

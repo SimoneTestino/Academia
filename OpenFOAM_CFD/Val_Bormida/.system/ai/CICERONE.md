@@ -1,9 +1,11 @@
 # Val Bormida workspace map
 
-Reviewed on 12 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
+Reviewed on 16 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
 
 | Starting question | First read | Follow the calculation |
 | --- | --- | --- |
+| How do time-varying winds reach the tracer equation? | [Hourly projections and transfer](../../Transport/Coastal_December/Transient/) | [Independent budget audit](../../Transport/Coastal_December/Transient/scripts/check.py) |
+| Can a tracer percentage be interpreted as a health effect? | [Mass comparison](../../Transport/Coastal_December/Transient/Nitrogen/) | [Background, guidance and limitations](../../Observations/Cairo_Stations/Annual_Context/) |
 | What did the instruments record? | [Cairo monitoring stations](../../Observations/Cairo_Stations/) | [Frozen data and provenance](../../data/) |
 | How are terrain and valley winds reconstructed? | [Terrain inputs](../../Geography/) | [Monthly wind cases](../../Climatology/Monthly_Regimes/Neutral_Wind/) and [station checks](../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/) |
 | How does skill change with season or site? | [Twelve calendar blocks, 19 stations](../../Transport/Coastal_December/WRF/Verification/ICON/) | [Five later days and the Piedmont network](../../Transport/Coastal_December/WRF/Verification/) |

@@ -2,6 +2,16 @@ __pycache__/
 .venv/
 derived/
 runs/
+# Curated hourly verification records only
+!/Transport/Coastal_December/Transient/data/runs/
+/Transport/Coastal_December/Transient/data/runs/*
+!/Transport/Coastal_December/Transient/data/runs/*.json
+!/Transport/Coastal_December/Transient/Assimilation/data/runs/
+/Transport/Coastal_December/Transient/Assimilation/data/runs/*
+!/Transport/Coastal_December/Transient/Assimilation/data/runs/*.json
+!/Transport/Coastal_December/Transient/Continuous/data/runs/
+/Transport/Coastal_December/Transient/Continuous/data/runs/*
+!/Transport/Coastal_December/Transient/Continuous/data/runs/*.json
 captures/
 *.sqlite
 Thermal/checks/

@@ -1,0 +1,245 @@
+{
+  "provider": "Università degli Studi di Napoli Parthenope, WRF d02, IODL 2.0",
+  "crop_native_ij_exclusive": [
+    76,
+    106,
+    212,
+    244
+  ],
+  "hours": [
+    {
+      "utc": "2026-12-05T02:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0200.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186584308,
+      "etag": "\"6b126e2c-b1f0cf4\"",
+      "file": "05-02.npz",
+      "arrays_sha256": "ba52c4474095e7179530ba34e9c58032585e1f3cf7d66e6872101776a262c8e0"
+    },
+    {
+      "utc": "2026-12-05T03:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0300.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186716898,
+      "etag": "\"6b126e30-b2112e2\"",
+      "file": "05-03.npz",
+      "arrays_sha256": "05a40a922854c309705432bae7b7275e5f5762cc11b7aca761a89f19bee09546"
+    },
+    {
+      "utc": "2026-12-05T04:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0400.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186861101,
+      "etag": "\"6b126e2b-b23462d\"",
+      "file": "05-04.npz",
+      "arrays_sha256": "7bbc1c345c19286065d86823d124acaeabccc19a0e93506d6f206d6f78b430e4"
+    },
+    {
+      "utc": "2026-12-05T05:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0500.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 187005679,
+      "etag": "\"6b126e31-b257aef\"",
+      "file": "05-05.npz",
+      "arrays_sha256": "edbe346e687776ca2b6a4e1459893223c4d38e0194e28c6b9a6487042d4740d9"
+    },
+    {
+      "utc": "2026-12-05T06:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0600.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 187163523,
+      "etag": "\"6b126e23-b27e383\"",
+      "file": "05-06.npz",
+      "arrays_sha256": "09247864506d620bb7009056838e05914f789e42a4386f2a91789aa191c69e07"
+    },
+    {
+      "utc": "2026-12-05T07:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0700.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 187343649,
+      "etag": "\"6b126e2b-b2aa321\"",
+      "file": "05-07.npz",
+      "arrays_sha256": "a14ea12a66119d0b5be7e71bd9fbde81e35af2903f29968d19ea630969819092"
+    },
+    {
+      "utc": "2026-12-05T08:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0800.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 187172339,
+      "etag": "\"6b126e2c-b2805f3\"",
+      "file": "05-08.npz",
+      "arrays_sha256": "6c29ca0d057de561863df087da13e9b0e4ceeed152bba6180892cfd3150a5bbd"
+    },
+    {
+      "utc": "2026-12-05T09:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z0900.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186921928,
+      "etag": "\"6b126e30-b2433c8\"",
+      "file": "05-09.npz",
+      "arrays_sha256": "2564f3a4bd58eea29b0fca369417f8ba4e59384237d83c093ddc095335d8a6ae"
+    },
+    {
+      "utc": "2026-12-05T10:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z1000.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186654146,
+      "etag": "\"6b126e2c-b201dc2\"",
+      "file": "05-10.npz",
+      "arrays_sha256": "6e7a4b2710b45b9209dd903d9d796fff23d198769434a18c8ed642af1d3b52ed"
+    },
+    {
+      "utc": "2026-12-05T11:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z1100.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186345977,
+      "etag": "\"6b126e23-b1b69f9\"",
+      "file": "05-11.npz",
+      "arrays_sha256": "43af1931f603dfabf956464960b5ac3e05b2f0f978b6889b143a52df1ec8ca4b"
+    },
+    {
+      "utc": "2026-12-05T12:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z1200.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186171532,
+      "etag": "\"6b126e22-b18c08c\"",
+      "file": "05-12.npz",
+      "arrays_sha256": "c1d5b798def54a8c404d4b1565c208a4a345f2038cf7f23e21495d888bed546c"
+    },
+    {
+      "utc": "2026-12-05T13:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z1300.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186070888,
+      "etag": "\"6b126e2b-b173768\"",
+      "file": "05-13.npz",
+      "arrays_sha256": "c92515be1a161081b17ed1aafdeca1683fad731a52b64b13e0c1b74192e0eaaf"
+    },
+    {
+      "utc": "2026-12-05T14:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/05/wrf5_d02_20261205Z1400.nc",
+      "init": "2026-12-04_00:00:00",
+      "bytes": 186042852,
+      "etag": "\"6b126e2b-b16c9e4\"",
+      "file": "05-14.npz",
+      "arrays_sha256": "a74c0624d8f09a3d228e2af54800bbbba036baf17c003f7cd39b1073dbf9e963"
+    },
+    {
+      "utc": "2026-12-08T05:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z0500.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 191478405,
+      "etag": "\"6b1662a8-b69ba85\"",
+      "file": "08-05.npz",
+      "arrays_sha256": "eacf658c55b4e813b2468254de0ab253ce2b088e3a8261a9552f43520bdcdf49"
+    },
+    {
+      "utc": "2026-12-08T06:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z0600.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 192209763,
+      "etag": "\"6b1662a7-b74e363\"",
+      "file": "08-06.npz",
+      "arrays_sha256": "175a16e026f7de661337cce97383b963c780ff4338bb3e37826697482d6d6114"
+    },
+    {
+      "utc": "2026-12-08T07:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z0700.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 193346757,
+      "etag": "\"6b1662a8-b863cc5\"",
+      "file": "08-07.npz",
+      "arrays_sha256": "aeb03f556f86de3df9e8253627f6b5d778eaed260139c755346f20c8803048fa"
+    },
+    {
+      "utc": "2026-12-08T08:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z0800.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 193964846,
+      "etag": "\"6b1662b4-b8fab2e\"",
+      "file": "08-08.npz",
+      "arrays_sha256": "3ed09c9c6cb7a6c72b5fbdec8e97460fa7a61ea572caafaf2fb4ab049a1108f2"
+    },
+    {
+      "utc": "2026-12-08T09:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z0900.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 194365487,
+      "etag": "\"6b1662b3-b95c82f\"",
+      "file": "08-09.npz",
+      "arrays_sha256": "eb82fadd070580bdf65b81cd22b00f499aed034c499f00f89d710d81678599a6"
+    },
+    {
+      "utc": "2026-12-08T10:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1000.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 194785731,
+      "etag": "\"6b1662a9-b9c31c3\"",
+      "file": "08-10.npz",
+      "arrays_sha256": "f61081a165e7ec9b109c454c49eca2b8894597c337f0bcaaa83d57678329d98a"
+    },
+    {
+      "utc": "2026-12-08T11:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1100.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 195311601,
+      "etag": "\"6b1662b4-ba437f1\"",
+      "file": "08-11.npz",
+      "arrays_sha256": "fce9a231d47e2e4c970b728ed037992c28c3a97a7b6cd9814c0f42ea316b2260"
+    },
+    {
+      "utc": "2026-12-08T12:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1200.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 196055072,
+      "etag": "\"6b1662a9-baf9020\"",
+      "file": "08-12.npz",
+      "arrays_sha256": "3518426e5a7c6e566eb93c86832ee886bddc57d278f075285c85769e85ad43e9"
+    },
+    {
+      "utc": "2026-12-08T13:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1300.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 196742027,
+      "etag": "\"6b1662b4-bba0b8b\"",
+      "file": "08-13.npz",
+      "arrays_sha256": "eb449d4501ce8629fde9017aa0f0389ac7bc5a0f8bb34b52540e132e4d271ab0"
+    },
+    {
+      "utc": "2026-12-08T14:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1400.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 197102242,
+      "etag": "\"6b1662b3-bbf8aa2\"",
+      "file": "08-14.npz",
+      "arrays_sha256": "04d309c539772c2c038fe570a14ec093ea8ef18f0dd0b73c4a57a9b762ffb4b9"
+    },
+    {
+      "utc": "2026-12-08T15:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1500.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 197387972,
+      "etag": "\"6b1662b2-bc3e6c4\"",
+      "file": "08-15.npz",
+      "arrays_sha256": "c650a87078ea326fcf40186ae1a76cbedd6ed9c0876b584430e070e8368ae1dd"
+    },
+    {
+      "utc": "2026-12-08T16:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1600.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 197230245,
+      "etag": "\"6b1662a8-bc17ea5\"",
+      "file": "08-16.npz",
+      "arrays_sha256": "8b2ce53d551d142dfbe73068004e92d823efe11b19ebb3a4de71522b137e2770"
+    },
+    {
+      "utc": "2026-12-08T17:00:00Z",
+      "url": "https://data.meteo.uniparthenope.it/files/wrf5/d02/history/2026/12/08/wrf5_d02_20261208Z1700.nc",
+      "init": "2026-12-07_00:00:00",
+      "bytes": 197166511,
+      "etag": "\"6b1662b3-bc085af\"",
+      "file": "08-17.npz",
+      "arrays_sha256": "f2d79eb7cb50740a327ed7350c57055f8f10b083d0373119aed16e0147026064"
+    }
+  ]
+}

@@ -34,7 +34,8 @@ def seq(values):
     return "(" + " ".join(str(x) for x in values) + ")"
 
 
-def mesh(coarse=False):
+def mesh(coarse=False, high=False):
+    z_faces = Z + [800] if high else Z
     nx, ny, nz = [11, 10, 5, 5, 6, 12, 12, 16], [11, 5, 6, 5, 11], [6, 7, 6, 12, 12, 13]
     if coarse:
         nx, ny, nz = [
@@ -47,6 +48,9 @@ def mesh(coarse=False):
         [0.15, 0.4, 1, 2.5, 6.67],
         [1, 1, 0.55, 2.4, 1.8, 3],
     )
+    if high:
+        nz.append(16 if coarse else 22)
+        gz.append(1.7)
     vertices, ids, blocks, faces, arcs = [], {}, [], {}, {}
 
     def vert(pt):
@@ -79,7 +83,7 @@ def mesh(coarse=False):
     inner = square(RADIUS * 0.40)
     lip = square(RADIUS / math.sqrt(2))
     outer = square(5)
-    for k, (lo, hi) in enumerate(zip(Z, Z[1:])):
+    for k, (lo, hi) in enumerate(zip(z_faces, z_faces[1:])):
         for i, (xl, xr) in enumerate(zip(X, X[1:])):
             for j, (yl, yr) in enumerate(zip(Y, Y[1:])):
                 if xl == yl == -5:
@@ -129,7 +133,7 @@ def mesh(coarse=False):
             patch = "outlet"
         elif max(y) == min(y) and y[0] in (Y[0], Y[-1]):
             patch = "symmetrySides"
-        elif max(z) == min(z) == Z[-1]:
+        elif max(z) == min(z) == z_faces[-1]:
             patch = "top"
         elif max(z) == min(z) == H and all(
             math.hypot(a, b) <= RADIUS * 1.00001 for a, b in zip(x, y)
@@ -156,9 +160,12 @@ def mesh(coarse=False):
     )
 
 
-def generate(case, iterations, coarse=False):
+def generate(case, iterations, coarse=False, speed=3, high=False):
+    if not math.isfinite(speed) or speed <= 0 or iterations <= 0 or iterations % 2:
+        raise ValueError("A positive crosswind and paired half-run diagnostics are required")
+    inlet_speed = f"({speed:.15g} 0 0)"
     case.mkdir(parents=True, exist_ok=False)
-    write(case, "system", "blockMeshDict", mesh(coarse))
+    write(case, "system", "blockMeshDict", mesh(coarse, high))
     write(
         case,
         "system",
@@ -234,11 +241,11 @@ mixture {specie {molWeight 28.965;} thermodynamics {Cp 1005; Hf 0;} transport {m
     fld(
         "U",
         "0 1 -1 0 0 0 0",
-        "(3 0 0)",
+        inlet_speed,
         [
-            fixed("(3 0 0)"),
+            fixed(inlet_speed),
             fixed(f"(0 0 {UJ})"),
-            "type pressureInletOutletVelocity; value uniform (3 0 0);",
+            f"type pressureInletOutletVelocity; value uniform {inlet_speed};",
             "type noSlip;",
             "type slip;",
             "type slip;",
@@ -249,14 +256,14 @@ mixture {specie {molWeight 28.965;} thermodynamics {Cp 1005; Hf 0;} transport {m
         (
             "k",
             "0 2 -2 0 0 0 0",
-            1.5 * (3 * 0.07) ** 2,
+            1.5 * (speed * 0.07) ** 2,
             1.5 * (UJ * 0.05) ** 2,
             "kqRWallFunction",
         ),
         (
             "epsilon",
             "0 2 -3 0 0 0 0",
-            0.09**0.75 * (1.5 * (3 * 0.07) ** 2) ** 1.5 / 5,
+            0.09**0.75 * (1.5 * (speed * 0.07) ** 2) ** 1.5 / 5,
             0.09**0.75 * (1.5 * (UJ * 0.05) ** 2) ** 1.5 / (0.07 * 2 * RADIUS),
             "epsilonWallFunction",
         ),
@@ -299,10 +306,10 @@ mixture {specie {molWeight 28.965;} thermodynamics {Cp 1005; Hf 0;} transport {m
                 height_m=H,
                 radius_m=RADIUS,
                 halls_m=HALLS,
-                domain_m=[[X[0], X[-1]], [Y[0], Y[-1]], [Z[0], Z[-1]]],
+                domain_m=[[X[0], X[-1]], [Y[0], Y[-1]], [Z[0], 800 if high else Z[-1]]],
                 ambient_C=T0 - 273.15,
                 outlet_C=TJ - 273.15,
-                wind_m_s=3,
+                wind_m_s=speed,
                 outlet_m_s=UJ,
                 nominal_Nm3_h=100000,
                 actual_m3_s=Q,
@@ -364,8 +371,10 @@ if __name__ == "__main__":
         action="store_true",
         help="Use the companion grid for numerical sensitivity",
     )
+    cli.add_argument("--wind", type=float, default=3, help="Positive inlet speed in m/s")
+    cli.add_argument("--high", action="store_true", help="Extend the mesh from 300 to 800 m with the lower grid unchanged")
     args = cli.parse_args()
     if args.action == "build":
-        generate(args.case, args.iterations, args.coarse)
+        generate(args.case, args.iterations, args.coarse, args.wind, args.high)
     else:
         initialise(args.case)

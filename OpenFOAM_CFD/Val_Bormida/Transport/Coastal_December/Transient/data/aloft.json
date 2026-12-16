@@ -1,0 +1,219 @@
+{
+  "provider": "Università degli Studi di Napoli Parthenope, WRF d02, IODL 2.0",
+  "crop_native_ij_exclusive": [
+    76,
+    106,
+    212,
+    244
+  ],
+  "hours": [
+    {
+      "utc": "2026-12-05T02:00:00Z",
+      "arrays_sha256": "da2e95bef7217567e419badf8522d9f0241643da2475c9598f29e780fb67ef1f",
+      "original_sha256": "ba52c4474095e7179530ba34e9c58032585e1f3cf7d66e6872101776a262c8e0",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9538.325924499077
+    },
+    {
+      "utc": "2026-12-05T03:00:00Z",
+      "arrays_sha256": "7d40206fb956c203798dbcac88c87f53df0d5c31a296baa2bc4759866e25d3ac",
+      "original_sha256": "05a40a922854c309705432bae7b7275e5f5762cc11b7aca761a89f19bee09546",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9536.495205784911
+    },
+    {
+      "utc": "2026-12-05T04:00:00Z",
+      "arrays_sha256": "8d24017305c947a8257609d91df7ee1065b78bdffbc1413eb29762168b2593ed",
+      "original_sha256": "7bbc1c345c19286065d86823d124acaeabccc19a0e93506d6f206d6f78b430e4",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9530.016190181814
+    },
+    {
+      "utc": "2026-12-05T05:00:00Z",
+      "arrays_sha256": "1b4c22c371054932ff6e33a4e6e46e73c73065be221fecc25644d73a54c4c222",
+      "original_sha256": "edbe346e687776ca2b6a4e1459893223c4d38e0194e28c6b9a6487042d4740d9",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9524.157362693919
+    },
+    {
+      "utc": "2026-12-05T06:00:00Z",
+      "arrays_sha256": "3b4ad041f49b88364ba99fc69250c767d29994a721963fda1bfa1a9e9dee3a7e",
+      "original_sha256": "09247864506d620bb7009056838e05914f789e42a4386f2a91789aa191c69e07",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9521.88977287207
+    },
+    {
+      "utc": "2026-12-05T07:00:00Z",
+      "arrays_sha256": "10e5dbc7e2f9e7a597eae869768105b3f27a7b22cc8ac33db5b3bafbe8f76300",
+      "original_sha256": "a14ea12a66119d0b5be7e71bd9fbde81e35af2903f29968d19ea630969819092",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9520.401392323281
+    },
+    {
+      "utc": "2026-12-05T08:00:00Z",
+      "arrays_sha256": "a20338ea94866e19505d1a91633c7b958daa9ed41dc5ada18aa7864a9523e5c6",
+      "original_sha256": "6c29ca0d057de561863df087da13e9b0e4ceeed152bba6180892cfd3150a5bbd",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9521.622101670011
+    },
+    {
+      "utc": "2026-12-05T09:00:00Z",
+      "arrays_sha256": "ae25b82e672183abc363125e32518d689bc6ed84aaec9f58f4d8560712b7d16e",
+      "original_sha256": "2564f3a4bd58eea29b0fca369417f8ba4e59384237d83c093ddc095335d8a6ae",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9516.51222718965
+    },
+    {
+      "utc": "2026-12-05T10:00:00Z",
+      "arrays_sha256": "8a18b31b459714734cf0b81e44edcff0f15078ba6beda7d52438a06f327ddfee",
+      "original_sha256": "6e7a4b2710b45b9209dd903d9d796fff23d198769434a18c8ed642af1d3b52ed",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9511.948122730313
+    },
+    {
+      "utc": "2026-12-05T11:00:00Z",
+      "arrays_sha256": "ec9485a71444f0401c78ca8b14155164baa6ab727fc16709c498e34307a2eabc",
+      "original_sha256": "43af1931f603dfabf956464960b5ac3e05b2f0f978b6889b143a52df1ec8ca4b",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9507.636838207185
+    },
+    {
+      "utc": "2026-12-05T12:00:00Z",
+      "arrays_sha256": "d48e1a8050f698ea9d47ca7bcddcdb4b06ca9f94076960319fdd128cba74efb1",
+      "original_sha256": "c1d5b798def54a8c404d4b1565c208a4a345f2038cf7f23e21495d888bed546c",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9503.782054345054
+    },
+    {
+      "utc": "2026-12-05T13:00:00Z",
+      "arrays_sha256": "380e6a8455a5b6d669593d60a42c4b4d51e254bfa3dc991897836484f94738fa",
+      "original_sha256": "c92515be1a161081b17ed1aafdeca1683fad731a52b64b13e0c1b74192e0eaaf",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9497.984115802792
+    },
+    {
+      "utc": "2026-12-05T14:00:00Z",
+      "arrays_sha256": "d7a8befab841844bc50439fac81a032cadb110ad91e459f744efc12d3e37982b",
+      "original_sha256": "a74c0624d8f09a3d228e2af54800bbbba036baf17c003f7cd39b1073dbf9e963",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9494.111883103178
+    },
+    {
+      "utc": "2026-12-08T05:00:00Z",
+      "arrays_sha256": "d8b9a0beee7541a023f5f74b2ef8940d598f6aae4479232316d786791962146a",
+      "original_sha256": "eacf658c55b4e813b2468254de0ab253ce2b088e3a8261a9552f43520bdcdf49",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9503.780181604787
+    },
+    {
+      "utc": "2026-12-08T06:00:00Z",
+      "arrays_sha256": "a3f720c2d394ffb109a385eb4de6b84ac400861bcabb92f2c94d2c7f1402af0d",
+      "original_sha256": "175a16e026f7de661337cce97383b963c780ff4338bb3e37826697482d6d6114",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9508.715013976489
+    },
+    {
+      "utc": "2026-12-08T07:00:00Z",
+      "arrays_sha256": "035a859bdc6dc44506232a63946596198e1a647279cf2624ef2d54a70f03c4ef",
+      "original_sha256": "aeb03f556f86de3df9e8253627f6b5d778eaed260139c755346f20c8803048fa",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9513.457787812182
+    },
+    {
+      "utc": "2026-12-08T08:00:00Z",
+      "arrays_sha256": "8db06afc2ba43fd3a66bdc4785d0f7c0967c658e2b772cbff7257b709dc15754",
+      "original_sha256": "3ed09c9c6cb7a6c72b5fbdec8e97460fa7a61ea572caafaf2fb4ab049a1108f2",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9517.375448462186
+    },
+    {
+      "utc": "2026-12-08T09:00:00Z",
+      "arrays_sha256": "ca5d6fc81a77c5690e8ca8a1a0605d779e518e2c3091a95ad77be11a02c8e64e",
+      "original_sha256": "eb82fadd070580bdf65b81cd22b00f499aed034c499f00f89d710d81678599a6",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9517.62115696276
+    },
+    {
+      "utc": "2026-12-08T10:00:00Z",
+      "arrays_sha256": "75e9a2b33e657fe04ad97ed8b80d8a99146d74717296f012bdaa8de85efa10f4",
+      "original_sha256": "f61081a165e7ec9b109c454c49eca2b8894597c337f0bcaaa83d57678329d98a",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9517.01053164421
+    },
+    {
+      "utc": "2026-12-08T11:00:00Z",
+      "arrays_sha256": "da3a61dff3d3f892bd51cd4a2967fc85ddfd7e4357f175f74167d29cbb10a083",
+      "original_sha256": "fce9a231d47e2e4c970b728ed037992c28c3a97a7b6cd9814c0f42ea316b2260",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9517.971770026998
+    },
+    {
+      "utc": "2026-12-08T12:00:00Z",
+      "arrays_sha256": "179da92c506030067670c4eb8dd76515b1f6f8c32a0d31573fd19b7de8b0ea7a",
+      "original_sha256": "3518426e5a7c6e566eb93c86832ee886bddc57d278f075285c85769e85ad43e9",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9511.038182498725
+    },
+    {
+      "utc": "2026-12-08T13:00:00Z",
+      "arrays_sha256": "99d3ceebbf7de8cce4f277d71746a8fa27429a64f11577c9fd195f7055ace3bb",
+      "original_sha256": "eb449d4501ce8629fde9017aa0f0389ac7bc5a0f8bb34b52540e132e4d271ab0",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9506.011187663258
+    },
+    {
+      "utc": "2026-12-08T14:00:00Z",
+      "arrays_sha256": "b4cdf171932d77c7b107442de6a196c88f4004d6138931e8f79729697ee6d0ab",
+      "original_sha256": "04d309c539772c2c038fe570a14ec093ea8ef18f0dd0b73c4a57a9b762ffb4b9",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9503.371059406058
+    },
+    {
+      "utc": "2026-12-08T15:00:00Z",
+      "arrays_sha256": "608b537e63286ca3ee13635efaa57b40cddadae3aa1c7bccf7aaf507ade85fc0",
+      "original_sha256": "c650a87078ea326fcf40186ae1a76cbedd6ed9c0876b584430e070e8368ae1dd",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9497.740432474835
+    },
+    {
+      "utc": "2026-12-08T16:00:00Z",
+      "arrays_sha256": "876a5fbd81c8f77f1ad5f0bfb7f6acac37cd37953e76aaad3325f3ca7f5fd1c6",
+      "original_sha256": "8b2ce53d551d142dfbe73068004e92d823efe11b19ebb3a4de71522b137e2770",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9488.330149052705
+    },
+    {
+      "utc": "2026-12-08T17:00:00Z",
+      "arrays_sha256": "66cfe31e78c93edf4cc9c0176f8c0f712d96024291197b7cd1698ab38befd37f",
+      "original_sha256": "f2d79eb7cb50740a327ed7350c57055f8f10b083d0373119aed16e0147026064",
+      "nlev": 33,
+      "pbl": 1,
+      "min_upper_m": 9481.094770363467
+    }
+  ]
+}
