@@ -1,0 +1,52 @@
+{
+  "observations": "region-2025.json",
+  "year": 2025,
+  "as_of": "2026-12-16",
+  "annual": [
+    {
+      "code": "PM2.5",
+      "label": "PM₂.₅",
+      "unit": "µg/m³",
+      "who2021": 5,
+      "italy2030": 10
+    },
+    {
+      "code": "PM10",
+      "label": "PM₁₀",
+      "unit": "µg/m³",
+      "who2021": 15,
+      "italy2030": 20
+    },
+    {
+      "code": "NO2",
+      "label": "NO₂",
+      "unit": "µg/m³",
+      "who2021": 10,
+      "italy2030": 20
+    },
+    {
+      "code": "BaP",
+      "label": "BaP",
+      "unit": "ng/m³",
+      "who2021": null,
+      "italy2030": 1
+    }
+  ],
+  "sources": {
+    "region": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=78699%3Aqualita-aria-2025.pdf",
+    "who2021": "https://www.ncbi.nlm.nih.gov/books/NBK574582/table/fm-ch1.tab1/",
+    "whoHealth": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+    "italy": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg",
+    "lawAnnex": "https://www.gazzettaufficiale.it/eli/gu/2026/12/14/290/sg/pdf#page=23",
+    "reviewUK": "https://www.gov.uk/government/publications/municipal-waste-incinerators-emissions-impact-on-health/epidemiological-evidence-review-in-the-uk-and-eu-following-implementation-of-the-waste-incineration-directive",
+    "review2025": "https://pubmed.ncbi.nlm.nih.gov/40442661/"
+  },
+  "italy2030": {
+    "instrument": "D.Lgs. 11 novembre 2026, n. 229",
+    "location": "Allegato I, sezione 1, tabella 1, pp. 21–22 (PDF 23–24)",
+    "published": "2026-12-14",
+    "enters_into_force": "2026-12-29",
+    "general_limit_date": "2030-01-01",
+    "sha256": "8d6c01d65e5903ef7708f9484af7586693a08d44a2619c387fbd174e2ef52145"
+  }
+}

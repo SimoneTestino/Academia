@@ -1,0 +1,47 @@
+{
+  "unit": "ng/m³",
+  "source": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-QA-2025-valbormida.pdf",
+  "comparison_source": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=78699%3Aqualita-aria-2025.pdf",
+  "source_table": "A5",
+  "pdf_page": 41,
+  "target_annual": 1.0,
+  "values": {
+    "Bragno": {
+      "2017": 1.0,
+      "2018": 1.1,
+      "2019": 2.5,
+      "2020": 3.8,
+      "2021": 2.3,
+      "2022": 3.1,
+      "2023": 2.0,
+      "2024": 1.8,
+      "2025": 2.4
+    },
+    "Mazzucca": {
+      "2017": 1.1,
+      "2018": 0.8,
+      "2019": 2.2,
+      "2020": 2.7,
+      "2021": 2.1,
+      "2022": 2.5,
+      "2023": 1.7,
+      "2024": 1.2,
+      "2025": 1.4
+    },
+    "Villa Sanguinetti": {
+      "2021": 1.0,
+      "2022": 1.2,
+      "2023": 1.1,
+      "2024": 0.8,
+      "2025": 0.8
+    }
+  },
+  "discrepancy": {
+    "station": "Bragno",
+    "year": 2025,
+    "prose_pdf_10": 2.5,
+    "table6_pdf_26": 2.4,
+    "tableA5_pdf_41": 2.4,
+    "region_pdf_76": 2.4
+  }
+}

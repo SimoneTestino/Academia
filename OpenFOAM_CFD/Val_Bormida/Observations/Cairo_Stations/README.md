@@ -1,5 +1,7 @@
 # Cairo air monitoring stations
 
+Start with the [existing annual concentrations and health benchmarks](Annual_Context/) and the [paired November and December wind and pollutant observations](Wind_Pairing/). Both comparisons preserve the differences between data channels and time intervals.
+
 The observed series and two independent checks support the annual comparison for Bragno (OPAS 1044), Mazzucca (1043) and Villa Sanguinetti (1187).
 
 ## Rebuild annual air-quality observations
@@ -19,14 +21,14 @@ Run `python footprints.py` with PyProj from the project requirements. The script
 
 ## Comparing equal emitted masses on an urban driving cycle
 
-Download the original ISPRA workbook and run the extractor with Python 3.9 or later.
+Use one of the two identified ISPRA workbooks with Python 3.11 or later. The download URL is mutable.
 
 ```sh
 curl -fL 'https://fetransp.isprambiente.it/RESTfullEasy/rest/download/downloadExcel?nomeFile=fe.xlsx' -o fe.xlsx
 python road_mass.py fe.xlsx
 ```
 
-The program verifies the input SHA-256 and reads the 2022 `g/km U` columns for the Italian diesel passenger-car fleet and, separately, medium diesel Euro 3 passenger cars. Values in `road-factors.json` are in grams per vehicle-kilometre. For a mass in grams, divide by the matching factor for vehicle-kilometres. Divide again by a declared trip length for a count of trips. NOx and direct NO₂ are separate inventory indicators. The PM fractions overlap. An equal emitted mass from roads and an elevated source does not imply the same concentrations in street-level air. The workbook is distributed by ISPRA.
+The program verifies the input SHA-256 and reads the urban `g/km U` columns for the Italian diesel passenger-car fleet and, separately, medium diesel Euro 3 passenger cars. The 2022-labelled edition is reproduced in `road-factors.json`. The update captured on 16 December 2026 has undated factor headers and is stored in `road-factors-20261216.json`. Both files are in grams per vehicle-kilometre. For a mass in grams, divide by the matching factor for vehicle-kilometres. Divide again by a declared trip length for a count of trips. NOx and direct NO₂ are separate inventory indicators. The PM fractions overlap. An equal emitted mass from roads and an elevated source does not imply the same concentrations in street-level air. The workbook is distributed by ISPRA.
 
 Station coordinates come from the [project station catalogue](../../data/processed_data/stations.json). The [regional monitoring report for 2025](https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=78699%3Aqualita-aria-2025.pdf) and the [local air monitoring report](https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-QA-2025-valbormida.pdf) document annual measurements separately. Road inventory methodology and downloads are available from [ISPRA](https://emissioni.sina.isprambiente.it/fattori-di-emissione-trasporto-stradale/).
 

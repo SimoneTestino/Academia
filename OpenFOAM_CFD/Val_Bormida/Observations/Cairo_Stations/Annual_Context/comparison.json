@@ -1,0 +1,179 @@
+{
+  "year": 2025,
+  "as_of": "2026-12-16",
+  "sites": [
+    "Bragno",
+    "Mazzucca",
+    "Villa Sanguinetti"
+  ],
+  "annual": [
+    {
+      "code": "PM2.5",
+      "label": "PM₂.₅",
+      "unit": "µg/m³",
+      "who2021": 5,
+      "italy2030": 10,
+      "stations": {
+        "Bragno": {
+          "observed": 14,
+          "page": 65,
+          "minus_who": 9,
+          "minus_2030": 4
+        },
+        "Mazzucca": {
+          "observed": 13,
+          "page": 65,
+          "minus_who": 8,
+          "minus_2030": 3
+        },
+        "Villa Sanguinetti": {
+          "observed": 13,
+          "page": 65,
+          "minus_who": 8,
+          "minus_2030": 3
+        },
+        "Cengio–Rio Parasacco": {
+          "observed": 8,
+          "page": 66,
+          "minus_who": 3,
+          "minus_2030": -2
+        }
+      }
+    },
+    {
+      "code": "PM10",
+      "label": "PM₁₀",
+      "unit": "µg/m³",
+      "who2021": 15,
+      "italy2030": 20,
+      "stations": {
+        "Bragno": {
+          "observed": 21,
+          "page": 61,
+          "minus_who": 6,
+          "minus_2030": 1
+        },
+        "Mazzucca": {
+          "observed": 19,
+          "page": 61,
+          "minus_who": 4,
+          "minus_2030": -1
+        },
+        "Villa Sanguinetti": {
+          "observed": 20,
+          "page": 61,
+          "minus_who": 5,
+          "minus_2030": 0
+        },
+        "Cengio–Rio Parasacco": {
+          "observed": 11,
+          "page": 62,
+          "minus_who": -4,
+          "minus_2030": -9
+        }
+      }
+    },
+    {
+      "code": "NO2",
+      "label": "NO₂",
+      "unit": "µg/m³",
+      "who2021": 10,
+      "italy2030": 20,
+      "stations": {
+        "Bragno": {
+          "observed": 12,
+          "page": 37,
+          "minus_who": 2,
+          "minus_2030": -8
+        },
+        "Mazzucca": {
+          "observed": 9,
+          "page": 37,
+          "minus_who": -1,
+          "minus_2030": -11
+        },
+        "Villa Sanguinetti": {
+          "observed": 13,
+          "page": 37,
+          "minus_who": 3,
+          "minus_2030": -7
+        },
+        "Carcare": {
+          "observed": 23,
+          "page": 37,
+          "minus_who": 13,
+          "minus_2030": 3
+        },
+        "Cengio–Rio Parasacco": {
+          "observed": 4,
+          "page": 38,
+          "minus_who": -6,
+          "minus_2030": -16
+        }
+      }
+    },
+    {
+      "code": "BaP",
+      "label": "BaP",
+      "unit": "ng/m³",
+      "who2021": null,
+      "italy2030": 1,
+      "stations": {
+        "Bragno": {
+          "observed": 2.4,
+          "page": 76,
+          "minus_who": null,
+          "minus_2030": 1.4
+        },
+        "Mazzucca": {
+          "observed": 1.4,
+          "page": 76,
+          "minus_who": null,
+          "minus_2030": 0.3999999999999999
+        },
+        "Villa Sanguinetti": {
+          "observed": 0.8,
+          "page": 76,
+          "minus_who": null,
+          "minus_2030": -0.19999999999999996
+        },
+        "Carcare–Cornareto": {
+          "observed": 0.3,
+          "page": 76,
+          "minus_who": null,
+          "minus_2030": -0.7
+        }
+      }
+    }
+  ],
+  "bap_above_target_bragno_and_mazzucca": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "bap_source_discrepancy": {
+    "station": "Bragno",
+    "year": 2025,
+    "prose_pdf_10": 2.5,
+    "table6_pdf_26": 2.4,
+    "tableA5_pdf_41": 2.4,
+    "region_pdf_76": 2.4
+  },
+  "bragno_vs_villa": {
+    "pm10_difference_ug_m3": 1,
+    "bap_ratio": 2.9999999999999996
+  },
+  "sources": {
+    "region": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=78699%3Aqualita-aria-2025.pdf",
+    "who2021": "https://www.ncbi.nlm.nih.gov/books/NBK574582/table/fm-ch1.tab1/",
+    "whoHealth": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+    "italy": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/sg",
+    "lawAnnex": "https://www.gazzettaufficiale.it/eli/gu/2026/12/14/290/sg/pdf#page=23",
+    "reviewUK": "https://www.gov.uk/government/publications/municipal-waste-incinerators-emissions-impact-on-health/epidemiological-evidence-review-in-the-uk-and-eu-following-implementation-of-the-waste-incineration-directive",
+    "review2025": "https://pubmed.ncbi.nlm.nih.gov/40442661/"
+  }
+}

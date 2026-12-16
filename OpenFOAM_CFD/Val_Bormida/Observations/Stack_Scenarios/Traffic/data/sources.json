@@ -1,0 +1,56 @@
+{
+  "sources": {
+    "modena_2023": {
+      "url": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-monitoraggio-ambientale-report-vari/sintesidatifunzionamentoecontrolloinceneritore2023",
+      "loc": "ARPAE Modena, 2023, p. 9 (NOx as NO2), p. 11 (2014–23 annual mass flows), p. 12 (2023 reported totals vs limits)",
+      "sha256": "a14e74deaae5020b1781e0698bd3a3c316c16468b4d9cda1548de45f88300d53"
+    },
+    "modena_2022": {
+      "url": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-monitoraggio-ambientale-report-vari/inceneritore-modena-sintesi-dati-di-funzionamento-e-attivita-di-controllo-2022-2.pdf",
+      "loc": "ARPAE Modena, 2022, p. 11. Independent extraction of the overlapping table in the preceding edition (same monitoring series).",
+      "sha256": "6f05dd1b1bb99ce7627c6430553a0cb00cfaa0ec6cb1ef955755aa7c86f202ea"
+    },
+    "ispra": {
+      "url": "https://fetransp.isprambiente.it/RESTfullEasy/rest/download/downloadExcel?nomeFile=fe.xlsx",
+      "landing": "https://fetransp.isprambiente.it/",
+      "loc": "ISPRA FE, file captured 2026-12-16. Passenger Cars, TOTALE, g/km. categoria E2 and B2, categoria_alimentazione F5 and C5. No fleet year in the selected headers.",
+      "sha256": "1d81ddc854365a609497ef65fc1a9916666c8bdce85e664aea89138765a5696c"
+    },
+    "ispra_2022": {
+      "url": "https://fetransp.isprambiente.it/RESTfullEasy/rest/download/downloadExcel?nomeFile=fe.xlsx",
+      "loc": "Earlier object at the same mutable URL. Headers explicitly label 2022, same category cells. Used only for sensitivity.",
+      "sha256": "f357fee9477f9fc171384d8145d4c3d4b72699bff33c72118ec8206bf730acb1"
+    },
+    "istat": {
+      "url": "https://www.istat.it/wp-content/uploads/2026/09/FOCUS-Percorrenze-veicoli-2023.pdf",
+      "loc": "Istat, Le percorrenze dei veicoli stradali circolanti 2023, p. 3, prospetto 3 and p. 8, prospetto 6. M1 excluding motor caravans, total and diesel.",
+      "sha256": "af2b1514c6738976751e87a0d1d9771d4f4b3a227e649b490aa8a4f915cea3cb"
+    },
+    "nox": {
+      "url": "https://www.eea.europa.eu/publications/EMEPCORINAIR/group07.pdf#page=8",
+      "loc": "EEA, Road Transport, NOx mass convention"
+    },
+    "arlir": {
+      "url": "https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf#page=6",
+      "loc": "ARLIR, 15 April 2026. Minimum treatment capacity for the proposals, not measured throughput.",
+      "sha256": "376c34b2789b5663900edd7784efeb9a758240a004808d09bcc037cc6d283d12"
+    },
+    "parma": {
+      "url": "https://gruppoiren.it/content/dam/iren/documents/it/i-nostri-servizi/ambiente/recupero-energia/termovalorizzatore-parma/DA%20PAI%20PR%202024.pdf",
+      "loc": "Iren, Polo Ambientale Integrato di Parma, 8 May 2024, table 22, p. 42, E25–E26. Continuous monitoring, actual kg per year only. Excludes auxiliary heating boilers.",
+      "sha256": "dd7d8720eeb05064041623df5b8a143207e2bdd0fea592cbcfe9cab8369c5dd9"
+    },
+    "torino": {
+      "url": "https://www.trm.to.it/content/dam/trm/documents/chi-siamo/sistema-di-gestione/TRM_Dichiarazione%20ambientale%202025.pdf",
+      "loc": "TRM Torino, 6 May 2025, table 12, p. 26, lines E1-1 to E1-3 in tonnes per year. Table 1, p. 12, mass incinerated.",
+      "sha256": "987850a0744123ae7a5c5cc101b82248688e658f3068ffc9ea282370576324ec"
+    },
+    "stack_nox": {
+      "url": "https://eur-lex.europa.eu/eli/dir/2010/75/oj?locale=it",
+      "loc": "Annex VI Part 3 §1.1. Convention for the sum of NO and NO2 expressed as NO2."
+    }
+  },
+  "base_km": 10949,
+  "comparison_t": 220000,
+  "diesel_km": 13383
+}

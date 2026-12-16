@@ -1,0 +1,24 @@
+{
+  "period": null,
+  "captured": "2026-12-16",
+  "cycle": "urban (U)",
+  "unit": "g/vehicle-km",
+  "source": "https://fetransp.isprambiente.it/RESTfullEasy/rest/download/downloadExcel?nomeFile=fe.xlsx",
+  "source_sha256": "1d81ddc854365a609497ef65fc1a9916666c8bdce85e664aea89138765a5696c",
+  "profiles": {
+    "cars_diesel": {
+      "NOx": 0.6112179641853918,
+      "NO2": 0.2198531360119386,
+      "CO": 0.15407884158538537,
+      "PM10": 0.050829113948645796,
+      "PM2.5": 0.030937015923420488
+    },
+    "medium_diesel_euro3": {
+      "NOx": 0.8705541124767657,
+      "NO2": 0.21763852811919143,
+      "CO": 0.19212502438321316,
+      "PM10": 0.0881131117071764,
+      "PM2.5": 0.06797028330503349
+    }
+  }
+}

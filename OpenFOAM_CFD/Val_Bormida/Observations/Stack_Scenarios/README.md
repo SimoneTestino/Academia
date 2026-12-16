@@ -1,5 +1,7 @@
 # Emissioni al camino di un impianto di riferimento
 
+Il [confronto in massa con il traffico](Traffic/) usa i dati annuali di Modena, Parma e Torino per NOₓ e CO. Distingue la capacità minima dell’avviso ligure dalle tonnellate effettivamente trattate e permette di ricalcolare ogni equivalenza per percorrenza e tipo di auto.
+
 Verifica del 3 dicembre 2026. A Modena, in via Cavazza, opera una linea da 78 MW termici. ARPAE ne stima la potenzialità in 210.000–215.000 t/anno in base al potere calorifico recente dei rifiuti. L’avviso ligure richiede almeno 220.000 t/anno. La comparabilità riguarda questo ordine di grandezza. Lo stesso avviso segnala taglie dichiarate di 268.000–350.000 t/anno e varianti delle proposte. La tecnologia di abbattimento, la composizione dei rifiuti e la configurazione effettiva restano determinanti per il trasferimento di un dato. [ARPAE, dicembre 2025, pp. 3 e 7](https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-report-mensili/relazione_mensile_dicembre_2025/view) · [Avviso ARLIR, pp. 3 e 6](https://www.arlir.liguria.it/images/AMMtrasp/avvisi/avviso_15_4_26.pdf#page=3)
 
 | Inquinante | Massa effettiva 2023, kg/anno | Media annuale 2023, mg/Nm³ | Media dicembre 2025, mg/Nm³ | BAT-AEL giornaliero nuovo impianto, mg/Nm³ | Limite nazionale giornaliero, mg/Nm³ | AIA Modena, limite giornaliero dicembre 2025, mg/Nm³ |
