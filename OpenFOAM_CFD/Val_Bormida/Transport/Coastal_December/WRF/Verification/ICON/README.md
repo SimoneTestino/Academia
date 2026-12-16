@@ -22,9 +22,25 @@ Across 147,914 station-hours in the spatial comparison, the network correction r
 - [Piedmont check](data/piedmont.json). At Saliceto–Bergalli the archived ICON speed is closer than WRF on 88 paired time stamps. Mean absolute error falls from 1.77 to 0.53 m/s. Only one of five reported calms is detected and eleven additional calms are false alarms. The instruments in this comparison report point values rather than Ligurian hourly means.
 - [December surface comparison](../) and [3D experiment](../../../Conditioning/). The 3D fields are scored separately after projection. Station-specific corrections have not been extrapolated vertically.
 
+## Can we lower the error where a station is already operating?
+
+The [weak-flow experiment](WEAK_FLOW.md) adds seven months of prehistory and thermal and pressure predictors. We refit gradient-boosted trees before each of thirteen months, with a window of up to 365 earlier days. Each station has its own training record. Simultaneous wind observations from the three targets are excluded from the input features. Only the final column also uses the last available hour at the target, strictly one hour earlier. All four fitted models use the same local calendar information. These are exploratory retrospective tests, with no claim of operational forecast lead time.
+
+| December 2025 through November 2026 | Paired hours | Previous hour alone | Weather winds | Include thermal predictors | Include other stations | Also include previous hour |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Dego–Girini | 8,758 | 24.3% | 26.6% | 26.9% | 25.1% | 19.4% |
+| Colle di Cadibona | 8,760 | 14.2% | 20.1% | 19.7% | 16.6% | 12.0% |
+| Savona – Istituto Nautico | 8,760 | 15.1% | 21.4% | 21.4% | 19.1% | 13.9% |
+
+At Dego the paired change in mean absolute error against the previous hour alone is about −0.09 m/s. The 95% three-day block resampling interval is [−0.101, −0.077] m/s. This quantifies sampling variability conditional on the fitted models. On 1–15 December 2026 the most complete model scores 20.1% at Dego, just above the target.
+
+The Dego estimate falls within 20% for 5,073 of 8,735 hours with positive observed speed. It misses all 81 observations below 0.5 m/s. An independent binary prediction at probability 0.5 also misses all 81 and gives three false alarms. Carrying the last reading forward recognises 35 of the 81 events, at the cost of 46 false alarms. The other two sites report only two and one calm hours respectively. The point estimate is useful for speed at operating instruments but fails the joint test. In particular we cannot insert this correction into the 3D field and claim successful transport validation.
+
+[All paired results](data/weak-flow.json) · [Thermal input provenance](data/thermal-inputs.json) · [Station coverage](data/weak-inputs.json). The temperature difference between 2 m and the 925 hPa level is a model-derived proxy. We drop pressure surfaces beneath model terrain. These variables cannot establish a measured temperature inversion.
+
 ## Replication
 
-Run `python3 scripts/check.py` here for offline cross-checks of the derived tables. Recreating the primary panel requires Python 3.11+, NumPy, SciPy, pyproj, requests, fsspec with HTTP support and omfiles 1.2.0. Use a disposable cache outside the checkout. The project root in this example is Val_Bormida.
+Run `python3 scripts/check.py` here for offline cross-checks of the derived tables. Recreating the primary panel requires Python 3.11+, NumPy, SciPy, pyproj, requests, fsspec with HTTP support and omfiles 1.2.0. The optional weak-flow extension requires LightGBM 4.6.0. Use a disposable cache outside the checkout. The project root in this example is Val_Bormida.
 
 ```sh
 PROJECT=$(cd ../../../../.. && pwd)
@@ -40,6 +56,10 @@ python3 scripts/compare_piedmont.py "$PROJECT" "$CACHE" ../data "$OUT/piedmont.j
 python3 scripts/annual_input.py "$PROJECT" "$CACHE" "$OUT" local
 python3 scripts/annual_input.py "$PROJECT" "$CACHE" "$OUT" met
 python3 scripts/annual.py "$PROJECT" "$CACHE" "$OUT"
+python3 scripts/weak_inputs.py "$PROJECT" "$CACHE" "$OUT" local
+python3 scripts/weak_inputs.py "$PROJECT" "$CACHE" "$OUT" met
+python3 scripts/weak_flow.py "$PROJECT" "$CACHE" "$OUT"
+python3 scripts/check_weak.py
 ```
 
 [OMIRL / Regione Liguria and ARPAL](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp) provide the station measurements. The repository records hours and hashes rather than redistributing their raw archive. [Open-Meteo](https://github.com/open-meteo/open-data) distributes ItaliaMeteo / ARPAE ICON-2I output under CC BY 4.0. The cropped arrays use the published [regular grid definition](https://github.com/open-meteo/open-meteo/blob/main/Sources/App/ItaliaMeteoArpae/ItaliaMeteoArpaeDomain.swift). Hashes refer to the decoded crops and the data available on 16 December 2026. A later source revision can change them. [Arpa Piemonte](https://www.arpa.piemonte.it/rischi_naturali/snippets_arpa_graphs/tabella_velv/) supplies the separate cross-border observations. See the [data terms](../../../../../DATA-LICENCES.md).
