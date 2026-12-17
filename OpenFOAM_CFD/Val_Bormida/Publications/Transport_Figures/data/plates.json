@@ -1,0 +1,16 @@
+{
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.5",
+  "pillow": "12.3.0",
+  "python": "3.13.5",
+  "sha256": {
+    "columns-12h-en.pdf": "2ff60ea902b898d9791fdc4f0f1815d253eee7e395ee0b2e8ea964445a7e086d",
+    "columns-12h-it.pdf": "5f7625f437b30c484558a93f80f630a72af28055221546f5168673ecc181c2cf",
+    "jet-flow-en.pdf": "30d49439c01fbe34246e81e3e5b876537eae4d48e9f8e7154d63fbfa026e514c",
+    "jet-flow-it.pdf": "3fde7dce39b711fe03a00c11035305af1e17a959f592f9f50046c39dfad12d9f",
+    "survey-en.pdf": "01258751476e5191a5d9def3dc0f73324c44526e103a8b6baf8d14174929f8ab",
+    "survey-it.pdf": "dd8d517420f20c42e1ae243cf8dfe385b1d1ce6e0c319b73a65cbe5f8a511f47",
+    "wind-hours-en.pdf": "20be34c3a0b2477644f2e06b3484f650f56017f958e9da650f7c0a89e1a00317",
+    "wind-hours-it.pdf": "878b4ba9a66a8296e3c87e787671c03bc618637ffe5e33877440be5c541aa03e"
+  }
+}

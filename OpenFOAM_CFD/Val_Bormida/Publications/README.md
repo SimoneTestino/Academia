@@ -1,6 +1,8 @@
 # Reproduce figures in the Val Bormida technical report
 
-These three vector plates accompany Simone Testino’s independent terrain, wind and thermal-flow study. They show two terrain comparisons, 36 selected weather cases and three idealised tracer profiles. All plotted values and the fonts are available from the checkout.
+The [current four bilingual plates](Transport_Figures/) show terrain coverage, hourly winds, industrial stack flow and tracer transport through the valley. The [six-day study](../Transport/Coastal_December/Transient/Continuous/) provides the additional station values discussed in the report.
+
+The following tools reproduce the complementary checks in the notebook and the figures from previous editions. Use the date and experimental window printed on each figure when comparing results.
 
 ## Ferrania tracer columns for 5 and 8 December
 
