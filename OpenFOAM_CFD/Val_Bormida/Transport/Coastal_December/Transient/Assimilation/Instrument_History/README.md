@@ -34,6 +34,10 @@ The [2022 ARPAL inventory](https://www.arpal.liguria.it/files/GARE/2022/Manutenz
 
 To separate weather from measurement effects, compare raw sub-hourly observations with the averaging and quality-control settings on the dates identified. Ask for the mast configuration and service logs. A calibrated independent instrument at the same height and exposure would address low-speed response directly. No correction was applied to the archive or to any model score.
 
+## An independent daytime record
+
+The [wind tables for La Filippa](Independent_Wind/README.md) add 72 daytime windows in Cairo Montenotte. They let us test which station follows changes of the wind axis across dates. They provide no information about calm nights or individual hours in December 2026.
+
 ## Reproduction
 
 Run `python3 -B scripts/check.py` for a local check of the committed summaries. Full extraction uses Python 3.11 or later with NumPy, pyproj and PyMuPDF, plus curl. Use a private, persistent data directory outside the repository. The `--get` switches request missing records only. Omit them to repeat offline.
