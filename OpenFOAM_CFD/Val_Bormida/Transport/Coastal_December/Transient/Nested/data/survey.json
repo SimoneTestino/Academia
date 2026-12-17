@@ -1,0 +1,268 @@
+{
+  "125_sha256": "be3007427f983d7d3e49afd15a9e7f37d929448394ac4d1337bcc2698a6b9861",
+  "250_sha256": "d380baefe2a794ee611b438a773c09e05c259f7ee1052c1db583d5e7a876d6f9",
+  "backup": {
+    "above_1_m": 228,
+    "absolute_max_effect_m": 5.604014554703781,
+    "gaps": [
+      {
+        "count": 39,
+        "max_distance_m": 10.0,
+        "xy_m": [
+          432000.5,
+          4910388.5,
+          432055.5,
+          4910408.5
+        ]
+      },
+      {
+        "count": 958,
+        "max_distance_m": 65.0,
+        "xy_m": [
+          437320.5,
+          4925243.5,
+          437545.5,
+          4925458.5
+        ]
+      },
+      {
+        "count": 26,
+        "max_distance_m": 15.811388300841898,
+        "xy_m": [
+          455490.5,
+          4927588.5,
+          455510.5,
+          4927618.5
+        ]
+      }
+    ],
+    "rms_effect_m": 0.043228544224285424,
+    "sha256": "3838f816be042d16978f2cfa2bc92e54d063b1ec2744de3427e88e4fa84ac9d8",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E008_00_DEM/Copernicus_DSM_COG_10_N44_00_E008_00_DEM.tif"
+  },
+  "elevation_m": [
+    10.305800015632222,
+    1155.0102895046975
+  ],
+  "epsg": 32632,
+  "full_sha256": "bee6863f011dd204f23a8ea858c2050d2aeb9507ec9e8165e516109d7ceca052",
+  "halo_m": 500,
+  "minimum_valid_weight": 0.7046602751824369,
+  "missing_including_halo": {
+    "426748_4901171": 0,
+    "426748_4909171": 39,
+    "426748_4917171": 0,
+    "426748_4925171": 0,
+    "434748_4901171": 0,
+    "434748_4909171": 0,
+    "434748_4917171": 0,
+    "434748_4925171": 958,
+    "442748_4901171": 0,
+    "442748_4909171": 0,
+    "442748_4917171": 0,
+    "442748_4925171": 0,
+    "450748_4901171": 0,
+    "450748_4909171": 0,
+    "450748_4917171": 0,
+    "450748_4925171": 26
+  },
+  "missing_interior": 997,
+  "overlap_bins_m": [
+    1.60198974609375,
+    8.0577392578125,
+    54.032989501953125
+  ],
+  "precedence": "liguria",
+  "sigma_m": 100,
+  "sources": [
+    {
+      "name": "piemonte_426748_4901171.tif",
+      "overlap": 0,
+      "sha256": "39e0c77b70e1baee0cb4a4bb02f43420a23693f63dff4b4b7157667650a3457d",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=426748.00000%2C4901171.00000%2C434748.00000%2C4909171.00000&width=1600&height=1600",
+      "valid_in_window": 10647
+    },
+    {
+      "name": "liguria_426748_4901171.tif",
+      "overlap": 10647,
+      "sha256": "abfdef30f23c07117b05ba42b160e3fe40b63f78df2296f2e4cd362e8e18b163",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1426764.19189%2C4901179.40548%2C1434779.19189%2C4909194.40548&width=1603&height=1603",
+      "valid_in_window": 968724
+    },
+    {
+      "name": "piemonte_426748_4909171.tif",
+      "overlap": 0,
+      "sha256": "c11f2b16772034625e35de682ac2e5b2c82e6054de2470ab680bf92ad1525af9",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=426748.00000%2C4909171.00000%2C434748.00000%2C4917171.00000&width=1600&height=1600",
+      "valid_in_window": 719762
+    },
+    {
+      "name": "liguria_426748_4909171.tif",
+      "overlap": 103554,
+      "sha256": "9cc59d1e1e7ff34cd10910cc9716ef0ed59fde087eef573e9ac088dd966d0e14",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1426764.19189%2C4909179.40548%2C1434779.19189%2C4917194.40548&width=1603&height=1603",
+      "valid_in_window": 746953
+    },
+    {
+      "name": "piemonte_426748_4917171.tif",
+      "overlap": 0,
+      "sha256": "f3e9cccd9bb254990b554a797d3095466b0cd5a91ada8ff848336f1178230680",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=426748.00000%2C4917171.00000%2C434748.00000%2C4925171.00000&width=1600&height=1600",
+      "valid_in_window": 1363200
+    },
+    {
+      "name": "liguria_426748_4917171.tif",
+      "overlap": 0,
+      "sha256": "b705f4ead8ecbf8ea9f84d227340b5ea99703071b3cdf31fef8b74e0e78b5007",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1426764.19189%2C4917179.40548%2C1434779.19189%2C4925194.40548&width=1603&height=1603",
+      "valid_in_window": 0
+    },
+    {
+      "name": "piemonte_426748_4925171.tif",
+      "overlap": 0,
+      "sha256": "0adc0894c6db76f71e46463dcd81c0ec5be3f2738957154d0fa2a20a0a84df5d",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=426748.00000%2C4925171.00000%2C434748.00000%2C4933171.00000&width=1600&height=1600",
+      "valid_in_window": 569136
+    },
+    {
+      "name": "liguria_434748_4901171.tif",
+      "overlap": 0,
+      "sha256": "ea78fdd42179f01ce7bb064587b96141fb3341d77c56b534e78cf4946f8a206d",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1434764.19189%2C4901179.40548%2C1442779.19189%2C4909194.40548&width=1603&height=1603",
+      "valid_in_window": 1819200
+    },
+    {
+      "name": "piemonte_434748_4909171.tif",
+      "overlap": 0,
+      "sha256": "760461032ee1d52be9fa109729041ad50bf76e0ce266843dc4c764b8fb9ca499",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=434748.00000%2C4909171.00000%2C442748.00000%2C4917171.00000&width=1600&height=1600",
+      "valid_in_window": 74262
+    },
+    {
+      "name": "liguria_434748_4909171.tif",
+      "overlap": 26879,
+      "sha256": "bd325990085cb1943f0563ffc09056d0bce0fc957a4331b14d7beff430c42940",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1434764.19189%2C4909179.40548%2C1442779.19189%2C4917194.40548&width=1603&height=1603",
+      "valid_in_window": 2512617
+    },
+    {
+      "name": "piemonte_434748_4917171.tif",
+      "overlap": 0,
+      "sha256": "b865dcc96f7311f9eb486be05245e3f8ee040feb8176162efd00c8b9834091cd",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=434748.00000%2C4917171.00000%2C442748.00000%2C4925171.00000&width=1600&height=1600",
+      "valid_in_window": 844551
+    },
+    {
+      "name": "liguria_434748_4917171.tif",
+      "overlap": 105385,
+      "sha256": "0c3729a831944e8f7c84d874b5fca8fcb86986acaba9acd85fa4c00e4297bead",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1434764.19189%2C4917179.40548%2C1442779.19189%2C4925194.40548&width=1603&height=1603",
+      "valid_in_window": 1820834
+    },
+    {
+      "name": "piemonte_434748_4925171.tif",
+      "overlap": 0,
+      "sha256": "ca71a9b827bd5f6ea098c640e008f12a688cd94b42abc548cabd94ffaf5ee765",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=434748.00000%2C4925171.00000%2C442748.00000%2C4933171.00000&width=1600&height=1600",
+      "valid_in_window": 486184
+    },
+    {
+      "name": "liguria_434748_4925171.tif",
+      "overlap": 68552,
+      "sha256": "87ef6494762db686fdf499a911e58e3d9d34dfe41d3af1c5243befa6a0e6df4d",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1434764.19189%2C4925179.40548%2C1442784.19189%2C4933199.40548&width=1604&height=1604",
+      "valid_in_window": 650210
+    },
+    {
+      "name": "liguria_442748_4901171.tif",
+      "overlap": 0,
+      "sha256": "4eaf81a315b65b215e410866f355475aaf87f2c23adc059167f2d54f7a3a247d",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1442764.19189%2C4901179.40548%2C1450784.19189%2C4909194.40548&width=1604&height=1603",
+      "valid_in_window": 1819200
+    },
+    {
+      "name": "liguria_442748_4909171.tif",
+      "overlap": 0,
+      "sha256": "b4e99730201f61f215a1a8491de6b846284dad8fa2271ab06e76bbb9c6015017",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1442764.19189%2C4909179.40548%2C1450784.19189%2C4917194.40548&width=1604&height=1603",
+      "valid_in_window": 2560000
+    },
+    {
+      "name": "piemonte_442748_4917171.tif",
+      "overlap": 0,
+      "sha256": "33a52f4a787c4c3fd7d57fed95912c3c28925b8a34d398ad020ac19c9adc2850",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=442748.00000%2C4917171.00000%2C450748.00000%2C4925171.00000&width=1600&height=1600",
+      "valid_in_window": 127937
+    },
+    {
+      "name": "liguria_442748_4917171.tif",
+      "overlap": 42245,
+      "sha256": "7c31cbfa51d9a8d08060c5084542328c9f53e2415123f7ffaa8c5556714fe327",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1442764.19189%2C4917179.40548%2C1450784.19189%2C4925194.40548&width=1604&height=1603",
+      "valid_in_window": 2474308
+    },
+    {
+      "name": "piemonte_442748_4925171.tif",
+      "overlap": 0,
+      "sha256": "f1e0fc72551463b1d6cd2d7d794fdfa7b27fdf0aadbdfd767485ccdddc2686f7",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=442748.00000%2C4925171.00000%2C450748.00000%2C4933171.00000&width=1600&height=1600",
+      "valid_in_window": 710389
+    },
+    {
+      "name": "liguria_442748_4925171.tif",
+      "overlap": 83074,
+      "sha256": "1a5783da95b25bf5889c337cde6f6cb70ca44e18af79f51551795908e0d9c187",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1442764.19189%2C4925179.40548%2C1450784.19189%2C4933194.40548&width=1604&height=1603",
+      "valid_in_window": 441485
+    },
+    {
+      "name": "liguria_450748_4901171.tif",
+      "overlap": 0,
+      "sha256": "fd585a44061b77b4be1152b7386f9975bb18376e27bf8a76dec69d801a35a29d",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1450769.19189%2C4901179.40548%2C1458784.19189%2C4909194.40548&width=1603&height=1603",
+      "valid_in_window": 1083561
+    },
+    {
+      "name": "liguria_450748_4909171.tif",
+      "overlap": 0,
+      "sha256": "9d24ae179e9b898b3796986782f1df6c56fa7214189423e4954ec5d3aaf29001",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1450769.19189%2C4909179.40548%2C1458784.19189%2C4917194.40548&width=1603&height=1603",
+      "valid_in_window": 1524800
+    },
+    {
+      "name": "piemonte_450748_4917171.tif",
+      "overlap": 0,
+      "sha256": "1db59ee57995d35246045990930f51b49f55e6181ea962006ecf633ba5e8d8e2",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=450748.00000%2C4917171.00000%2C458748.00000%2C4925171.00000&width=1600&height=1600",
+      "valid_in_window": 19736
+    },
+    {
+      "name": "liguria_450748_4917171.tif",
+      "overlap": 18542,
+      "sha256": "8c4e6937508b9e304faafe47847384fd316fa5d97e4d19821bcc493948da6c84",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1450769.19189%2C4917179.40548%2C1458784.19189%2C4925194.40548&width=1603&height=1603",
+      "valid_in_window": 1523606
+    },
+    {
+      "name": "piemonte_450748_4925171.tif",
+      "overlap": 0,
+      "sha256": "f80f3eab502c33c7f34ad2ea3c50814daca78d19d23c9423449eee94e3e8f470",
+      "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=450748.00000%2C4925171.00000%2C458748.00000%2C4933171.00000&width=1600&height=1600",
+      "valid_in_window": 274741
+    },
+    {
+      "name": "liguria_450748_4925171.tif",
+      "overlap": 88128,
+      "sha256": "f0cee5a0829740d53e122ac7d7415d1c0536da8194b15560b55fd77e410c0551",
+      "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1450769.19189%2C4925179.40548%2C1458784.19189%2C4933194.40548&width=1603&height=1603",
+      "valid_in_window": 449965
+    }
+  ],
+  "spacing_m": 25,
+  "window": [
+    431000,
+    4904000,
+    455000,
+    4928000
+  ]
+}

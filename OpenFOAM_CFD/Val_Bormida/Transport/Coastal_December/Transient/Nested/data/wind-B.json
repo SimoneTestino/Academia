@@ -1,0 +1,3688 @@
+{
+  "bergalli": {
+    "2026-12-05T08:00:00Z": {
+      "direction_flag": "absent",
+      "from_deg": null,
+      "speed_flag": "absent",
+      "speed_m_s": null
+    },
+    "2026-12-08T11:00:00Z": {
+      "direction_flag": "MMM/1",
+      "from_deg": null,
+      "speed_flag": "MMM/1",
+      "speed_m_s": null
+    }
+  },
+  "configuration": "B",
+  "fields": [
+    {
+      "archive_sha256": "4554e1a99405a5966a9d8af091aab56e9a78fa9deab38e11c777c1e8279f9a9e",
+      "boundary_relative_closure": 3.307651164065781e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          29275159.9319,
+          28660698.006
+        ],
+        "ground": [
+          -4.94350067826e-10,
+          -4.94350067826e-10
+        ],
+        "north": [
+          -170334744.017,
+          -168708156.704
+        ],
+        "south": [
+          229977173.219,
+          228340161.814
+        ],
+        "top": [
+          -3532705.88403,
+          -2284626.19763
+        ],
+        "west": [
+          -85269677.6857,
+          -86008076.9182
+        ]
+      },
+      "common_forcing_sha256": "624c236ab0af929d9bd4fa6551d8a33d99e8998c148ed425c33a2357d4a87098",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "f2b1a4f4032eb398bcca88508db260a504301a3310f9bb1226f0f43a0fe0e480",
+        "Uwrf": "00864416c85f9991e9e2306e47515f09c640f62d40a7c73dbb7ca4b72f12eddc",
+        "phi": "3e45ba55a448cffd35b382e9cfdd16f6f6654d8c87f236b3bb8f553bd892e444"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T02:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 7.08086881787e-13,
+        "meanAbsDivergenceAfter": 1.6299860496e-16,
+        "meanAbsDivergenceBefore": 0.00015608673986,
+        "volumeWeightedRmsWindCorrection": 0.0956665884926
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 1949.203400849428,
+            "bias_m_s": 1.9492034008494281,
+            "dir_error_deg": null,
+            "from_deg": 299.8888162263896,
+            "speed_m_s": 2.049203400849428,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 1951.1867371514622,
+            "bias_m_s": 1.9511867371514624,
+            "dir_error_deg": null,
+            "from_deg": 301.4890037257158,
+            "speed_m_s": 2.0511867371514625,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 315.0,
+            "speed_m_s": 7.4
+          },
+          "pre_projection": {
+            "abs_pct": 35.47950265996637,
+            "bias_m_s": -2.6254831968375116,
+            "dir_error_deg": 1.695087542507224,
+            "from_deg": 316.6950875425072,
+            "speed_m_s": 4.774516803162489,
+            "vector_error_m_s": 2.6313654403029285
+          },
+          "projected": {
+            "abs_pct": 34.66346311861718,
+            "bias_m_s": -2.565096270777672,
+            "dir_error_deg": 2.601155088538576,
+            "from_deg": 317.6011550885386,
+            "speed_m_s": 4.8349037292223285,
+            "vector_error_m_s": 2.5794276173491033
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 1.2
+          },
+          "pre_projection": {
+            "abs_pct": 67.82994383012151,
+            "bias_m_s": -0.8139593259614581,
+            "dir_error_deg": null,
+            "from_deg": null,
+            "speed_m_s": 0.3860406740385418,
+            "vector_error_m_s": 0.8572293868781785
+          },
+          "projected": {
+            "abs_pct": 64.05932415623076,
+            "bias_m_s": -0.768711889874769,
+            "dir_error_deg": null,
+            "from_deg": null,
+            "speed_m_s": 0.43128811012523094,
+            "vector_error_m_s": 0.8744981470877187
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "624eaa419e2b3a161cb84cc602d6f0765e3ed6c8102f85de375f5f62bafe240f",
+      "boundary_relative_closure": 2.8789418452567767e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          18231282.7712,
+          17352295.4358
+        ],
+        "ground": [
+          -2.46533904402e-11,
+          -2.46533904402e-11
+        ],
+        "north": [
+          -169672342.74,
+          -168701692.494
+        ],
+        "south": [
+          227501302.976,
+          225788019.508
+        ],
+        "top": [
+          -3486432.36483,
+          -5654824.56014
+        ],
+        "west": [
+          -67862228.9584,
+          -68783797.8898
+        ]
+      },
+      "common_forcing_sha256": "9131274f6b1a0f75ba48f7dcd6a830c9beb12ae1e7c632172358cf94ceb63552",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "faf14cb764fcd73792cc19afa184972d6d93ce4202d3708837cad694c8736db3",
+        "Uwrf": "b395bdc946bee56407b4e33b6ed247e25a2cd5c658716dca418ebed19b22fd72",
+        "phi": "4dfaef6d7616e521810aa46265cc4758a2a7e83faf3c5a0fb76f2ac1c76e9431"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T03:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 6.57221535221e-13,
+        "meanAbsDivergenceAfter": 1.54834760384e-16,
+        "meanAbsDivergenceBefore": 0.00013870889496,
+        "volumeWeightedRmsWindCorrection": 0.0925176127182
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.0
+          },
+          "pre_projection": {
+            "abs_pct": null,
+            "bias_m_s": 2.13120552473102,
+            "dir_error_deg": null,
+            "from_deg": 311.50243520246175,
+            "speed_m_s": 2.13120552473102,
+            "vector_error_m_s": 2.13120552473102
+          },
+          "projected": {
+            "abs_pct": null,
+            "bias_m_s": 2.148967732078318,
+            "dir_error_deg": null,
+            "from_deg": 312.5512811035967,
+            "speed_m_s": 2.148967732078318,
+            "vector_error_m_s": 2.148967732078318
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 315.0,
+            "speed_m_s": 7.9
+          },
+          "pre_projection": {
+            "abs_pct": 36.744563858153356,
+            "bias_m_s": -2.902820544794115,
+            "dir_error_deg": 5.367718342825697,
+            "from_deg": 320.3677183428257,
+            "speed_m_s": 4.9971794552058855,
+            "vector_error_m_s": 2.961857556480232
+          },
+          "projected": {
+            "abs_pct": 35.874906404589005,
+            "bias_m_s": -2.8341176059625317,
+            "dir_error_deg": 6.10988565386333,
+            "from_deg": 321.10988565386333,
+            "speed_m_s": 5.065882394037469,
+            "vector_error_m_s": 2.913226318781841
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 0.9
+          },
+          "pre_projection": {
+            "abs_pct": 63.70659341649278,
+            "bias_m_s": -0.573359340748435,
+            "dir_error_deg": null,
+            "from_deg": null,
+            "speed_m_s": 0.3266406592515651,
+            "vector_error_m_s": 0.7482684948344105
+          },
+          "projected": {
+            "abs_pct": 70.33002640753429,
+            "bias_m_s": -0.6329702376678087,
+            "dir_error_deg": null,
+            "from_deg": null,
+            "speed_m_s": 0.26702976233219133,
+            "vector_error_m_s": 0.711483080150093
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "34ce334b90b73cf5e7bb2c18e7cde91055ba4f35d51028e1891d483fb44b5371",
+      "boundary_relative_closure": 4.3284268637391295e-14,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          9421171.73552,
+          7961742.3497
+        ],
+        "ground": [
+          -1.90108928599e-10,
+          -1.90108928599e-10
+        ],
+        "north": [
+          -169760207.071,
+          -169234915.408
+        ],
+        "south": [
+          224332897.996,
+          222985262.883
+        ],
+        "top": [
+          3226222.93858,
+          -1746073.97338
+        ],
+        "west": [
+          -58912856.4391,
+          -59966015.8513
+        ]
+      },
+      "common_forcing_sha256": "a742c5a4b4275a942d456cd2f97e33a3a6a63ab875f9ac5dfdfc282e5e466247",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "7469fb18d7d24d1d8e8add0790ce9e7d975b2db2c769151d60773af8316b6672",
+        "Uwrf": "8b7ce8661fad87f020a2707313fbc1bc199968569697e5a69bb8408a9ab681b4",
+        "phi": "2d6b4fa93c9ba2f2423af62af5aacad6b28eaf67f4f3f8efafd2950889f8421a"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T04:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 6.32127048448e-13,
+        "meanAbsDivergenceAfter": 1.52608173536e-16,
+        "meanAbsDivergenceBefore": 0.000136110919506,
+        "volumeWeightedRmsWindCorrection": 0.0960040232592
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 2089.6326160290046,
+            "bias_m_s": 2.0896326160290046,
+            "dir_error_deg": null,
+            "from_deg": 325.95233999044746,
+            "speed_m_s": 2.1896326160290047,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 2129.221268530863,
+            "bias_m_s": 2.1292212685308636,
+            "dir_error_deg": null,
+            "from_deg": 325.7047219019366,
+            "speed_m_s": 2.2292212685308637,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 8.4
+          },
+          "pre_projection": {
+            "abs_pct": 40.00409921773314,
+            "bias_m_s": -3.360344334289584,
+            "dir_error_deg": 30.932215612901643,
+            "from_deg": 323.93221561290164,
+            "speed_m_s": 5.039655665710416,
+            "vector_error_m_s": 4.83047409356292
+          },
+          "projected": {
+            "abs_pct": 39.04849828028663,
+            "bias_m_s": -3.280073855544077,
+            "dir_error_deg": 31.437789561503337,
+            "from_deg": 324.43778956150334,
+            "speed_m_s": 5.119926144455923,
+            "vector_error_m_s": 4.835829907358678
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 1.0
+          },
+          "pre_projection": {
+            "abs_pct": 24.427570863204583,
+            "bias_m_s": -0.24427570863204584,
+            "dir_error_deg": 78.30994005946764,
+            "from_deg": 11.69005994053236,
+            "speed_m_s": 0.7557242913679542,
+            "vector_error_m_s": 1.1246659091565918
+          },
+          "projected": {
+            "abs_pct": 33.13072177482687,
+            "bias_m_s": -0.33130721774826866,
+            "dir_error_deg": 75.16303517497036,
+            "from_deg": 14.83696482502964,
+            "speed_m_s": 0.6686927822517313,
+            "vector_error_m_s": 1.0510406460988602
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "c94cb17bf331d90ff6fe2c9f98e7f61ddb4d80bd909a92320351b18f5eec10d9",
+      "boundary_relative_closure": 8.900547455804776e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          4448853.7588,
+          2942718.97217
+        ],
+        "ground": [
+          -2.35940156301e-10,
+          -2.35940156301e-10
+        ],
+        "north": [
+          -183567690.959,
+          -182923364.232
+        ],
+        "south": [
+          237280427.129,
+          236982392.933
+        ],
+        "top": [
+          6036439.6534,
+          1635031.49546
+        ],
+        "west": [
+          -57846103.7204,
+          -58636779.1682
+        ]
+      },
+      "common_forcing_sha256": "eb0de0907cf847a5a62e9343031c74f583db438c5947a3f06d54637967f475ab",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "54ac18d0703418e7219ccd58a570ebbeaa7e5d9ecdf79522abe377e4716e4b1b",
+        "Uwrf": "bd0bf5c48573d1719ab5d4528f1ff19600c24c5f3ffa55880dc253a847026ecb",
+        "phi": "1d6a924549e46723642861a53043d337e8d7bf6a9aa0961a7f12fb18d96f271d"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T05:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 5.59350010008e-13,
+        "meanAbsDivergenceAfter": 1.37751574169e-16,
+        "meanAbsDivergenceBefore": 0.000144320032815,
+        "volumeWeightedRmsWindCorrection": 0.100518274137
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 2018.1840000563004,
+            "bias_m_s": 2.0181840000563005,
+            "dir_error_deg": null,
+            "from_deg": 333.3680177912532,
+            "speed_m_s": 2.1181840000563006,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 2063.5866545934755,
+            "bias_m_s": 2.0635866545934753,
+            "dir_error_deg": null,
+            "from_deg": 331.69584417903246,
+            "speed_m_s": 2.1635866545934754,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 8.5
+          },
+          "pre_projection": {
+            "abs_pct": 42.1478896346766,
+            "bias_m_s": -3.5825706189475115,
+            "dir_error_deg": 34.642214116833884,
+            "from_deg": 327.6422141168339,
+            "speed_m_s": 4.9174293810524885,
+            "vector_error_m_s": 5.258797435964975
+          },
+          "projected": {
+            "abs_pct": 41.125321151500145,
+            "bias_m_s": -3.4956522978775126,
+            "dir_error_deg": 34.97210462216782,
+            "from_deg": 327.9721046221678,
+            "speed_m_s": 5.004347702122487,
+            "vector_error_m_s": 5.251788153799262
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 1.2
+          },
+          "pre_projection": {
+            "abs_pct": 7.443870585308247,
+            "bias_m_s": -0.08932644702369896,
+            "dir_error_deg": 83.30749485325231,
+            "from_deg": 6.692505146747687,
+            "speed_m_s": 1.110673552976301,
+            "vector_error_m_s": 1.5371865880618207
+          },
+          "projected": {
+            "abs_pct": 15.125691656811972,
+            "bias_m_s": -0.18150829988174366,
+            "dir_error_deg": 81.30382290927147,
+            "from_deg": 8.696177090728519,
+            "speed_m_s": 1.0184917001182563,
+            "vector_error_m_s": 1.4518083986182042
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "3305bd9af85fc20073021769420641b061e411cdf0a6e2f8c5f8fef109a1694c",
+      "boundary_relative_closure": 1.8752110821701109e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -3986352.85517,
+          -4919890.45521
+        ],
+        "ground": [
+          -6.73033961895e-10,
+          -6.73033961895e-10
+        ],
+        "north": [
+          -209524430.758,
+          -208907416.173
+        ],
+        "south": [
+          265869515.371,
+          266649301.455
+        ],
+        "top": [
+          -3159457.60118,
+          -3761043.30779
+        ],
+        "west": [
+          -48499624.8031,
+          -49060951.5189
+        ]
+      },
+      "common_forcing_sha256": "a2a677184282bf5f9b8ca18c86d21b7eff919c6735256911a6e9f7c71e3cb5ca",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "0d2b934f06081d8ddfe7c136d507f6fe96b99aa67266342ab22dd6d8dae316a6",
+        "Uwrf": "3d0f7c795d999dfe53851529973924832a1f2b24072d643cada7afacbe1b9eef",
+        "phi": "7c98916dc9347d27054a809b1d41da7105ba8c380f806de82433b5372453e058"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T06:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 5.28295058757e-13,
+        "meanAbsDivergenceAfter": 1.28972768135e-16,
+        "meanAbsDivergenceBefore": 0.000156113765402,
+        "volumeWeightedRmsWindCorrection": 0.101436308569
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 2296.924541931325,
+            "bias_m_s": 2.2969245419313253,
+            "dir_error_deg": null,
+            "from_deg": 314.5518285183142,
+            "speed_m_s": 2.3969245419313254,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 2358.8720230916133,
+            "bias_m_s": 2.3588720230916134,
+            "dir_error_deg": null,
+            "from_deg": 313.2099302815314,
+            "speed_m_s": 2.4588720230916135,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 8.3
+          },
+          "pre_projection": {
+            "abs_pct": 36.04722939365273,
+            "bias_m_s": -2.991920039673176,
+            "dir_error_deg": 30.429762321584235,
+            "from_deg": 323.42976232158423,
+            "speed_m_s": 5.3080799603268245,
+            "vector_error_m_s": 4.592302850457614
+          },
+          "projected": {
+            "abs_pct": 35.036067370873766,
+            "bias_m_s": -2.907993591782523,
+            "dir_error_deg": 30.77907826070856,
+            "from_deg": 323.77907826070856,
+            "speed_m_s": 5.392006408217478,
+            "vector_error_m_s": 4.589533312203944
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 1.1
+          },
+          "pre_projection": {
+            "abs_pct": 35.46704758461798,
+            "bias_m_s": 0.3901375234307978,
+            "dir_error_deg": 123.39234727102104,
+            "from_deg": 326.60765272897896,
+            "speed_m_s": 1.4901375234307979,
+            "vector_error_m_s": 2.287965621392655
+          },
+          "projected": {
+            "abs_pct": 25.855511942349036,
+            "bias_m_s": 0.28441063136583944,
+            "dir_error_deg": 124.62839302018477,
+            "from_deg": 325.3716069798152,
+            "speed_m_s": 1.3844106313658395,
+            "vector_error_m_s": 2.2039325228164044
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "9baaacbbe0dc1fa6abbdba22ad28e7e3948161425a69f54bca92b860a9f4337a",
+      "boundary_relative_closure": 2.0413094874733819e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -30790049.3779,
+          -31534300.8486
+        ],
+        "ground": [
+          -5.1218496111e-10,
+          -5.1218496111e-10
+        ],
+        "north": [
+          -232730864.173,
+          -232299717.186
+        ],
+        "south": [
+          293028265.936,
+          293933605.663
+        ],
+        "top": [
+          -6659861.01896,
+          -3229810.90452
+        ],
+        "west": [
+          -26684925.1421,
+          -26869776.724
+        ]
+      },
+      "common_forcing_sha256": "6423538e6290572ac8530d7920d09b94756b93c4fa925600b28710fc10ed8a4e",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "a5eb3627400926eee1355425d6e92ca7d2e605aca4b5666a8a85a81199976966",
+        "Uwrf": "aeb2c6feac36706b608850996a5808c4e681fe353c372e1e496922a0ce5740c7",
+        "phi": "46ad8cfb3f6f3a1fdd3842f4c13dadaf147c94c6808251a3bacfdbe98cd036fe"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T07:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 6.47471752018e-13,
+        "meanAbsDivergenceAfter": 1.52398249708e-16,
+        "meanAbsDivergenceBefore": 0.000161493363892,
+        "volumeWeightedRmsWindCorrection": 0.106152255545
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.2
+          },
+          "pre_projection": {
+            "abs_pct": 1281.4468207570728,
+            "bias_m_s": 2.562893641514146,
+            "dir_error_deg": null,
+            "from_deg": 303.8054612402989,
+            "speed_m_s": 2.7628936415141463,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 1312.193332404208,
+            "bias_m_s": 2.624386664808416,
+            "dir_error_deg": null,
+            "from_deg": 303.2040278886174,
+            "speed_m_s": 2.8243866648084164,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 8.7
+          },
+          "pre_projection": {
+            "abs_pct": 36.30253619671463,
+            "bias_m_s": -3.158320649114172,
+            "dir_error_deg": 26.166703475018608,
+            "from_deg": 319.1667034750186,
+            "speed_m_s": 5.541679350885827,
+            "vector_error_m_s": 4.456136005888125
+          },
+          "projected": {
+            "abs_pct": 35.407729174379476,
+            "bias_m_s": -3.0804724381710145,
+            "dir_error_deg": 26.65592509820931,
+            "from_deg": 319.6559250982093,
+            "speed_m_s": 5.619527561828985,
+            "vector_error_m_s": 4.458885720954651
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 0.8
+          },
+          "pre_projection": {
+            "abs_pct": 129.60549460889695,
+            "bias_m_s": 1.0368439568711756,
+            "dir_error_deg": 135.07498217687225,
+            "from_deg": 314.92501782312775,
+            "speed_m_s": 1.8368439568711756,
+            "vector_error_m_s": 2.468778098153421
+          },
+          "projected": {
+            "abs_pct": 115.85762741824959,
+            "bias_m_s": 0.9268610193459967,
+            "dir_error_deg": 137.00703870487888,
+            "from_deg": 312.9929612951211,
+            "speed_m_s": 1.7268610193459968,
+            "vector_error_m_s": 2.3754987627915978
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "20ed602c595283378579c7d588bab0bbf3b9a184406beecad57ddce5c4d889ab",
+      "boundary_relative_closure": 1.813772155863357e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -50964943.8917,
+          -52260563.031
+        ],
+        "ground": [
+          -1.36220812408e-10,
+          -1.36220812408e-10
+        ],
+        "north": [
+          -236070366.28,
+          -235704290.927
+        ],
+        "south": [
+          301346527.286,
+          302044792.851
+        ],
+        "top": [
+          1054190.84578,
+          1247780.18021
+        ],
+        "west": [
+          -15532114.5079,
+          -15327719.0731
+        ]
+      },
+      "common_forcing_sha256": "e5b9d87d72c582e911e903a8bf26d6fd6cc8a182c15d731d2308930d4a337d28",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "55ea8577cf599bb1e03fae0a9690ff5c1e72b6d8d216f0c55d40c7663ce62d5d",
+        "Uwrf": "aa97d2cfb334e1b3a7e8f1ae7d929d513c1e00ae47fe88fb8de7213fa8e298ce",
+        "phi": "9171f8f81b13c3046546f8353b185736b1958d6f3837aa7cd580ba3b477ba8ec"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T08:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 8.60835425556e-13,
+        "meanAbsDivergenceAfter": 1.96861160759e-16,
+        "meanAbsDivergenceBefore": 0.000178673724154,
+        "volumeWeightedRmsWindCorrection": 0.120337100547
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 322.4,
+            "speed_m_s": 0.9
+          },
+          "pre_projection": {
+            "abs_pct": 196.1325146900464,
+            "bias_m_s": 1.7651926322104177,
+            "dir_error_deg": 6.932848193969448,
+            "from_deg": 315.46715180603053,
+            "speed_m_s": 2.6651926322104176,
+            "vector_error_m_s": 1.7751004967150572
+          },
+          "projected": {
+            "abs_pct": 202.17624615580013,
+            "bias_m_s": 1.8195862154022011,
+            "dir_error_deg": 7.415757670529047,
+            "from_deg": 314.98424232947093,
+            "speed_m_s": 2.719586215402201,
+            "vector_error_m_s": 1.830802928521167
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 8.1
+          },
+          "pre_projection": {
+            "abs_pct": 33.21825070735185,
+            "bias_m_s": -2.6906783072954994,
+            "dir_error_deg": 27.479555128401955,
+            "from_deg": 320.47955512840196,
+            "speed_m_s": 5.4093216927045,
+            "vector_error_m_s": 4.13843824013483
+          },
+          "projected": {
+            "abs_pct": 32.26831911299942,
+            "bias_m_s": -2.613733848152953,
+            "dir_error_deg": 28.076719266986856,
+            "from_deg": 321.07671926698686,
+            "speed_m_s": 5.486266151847047,
+            "vector_error_m_s": 4.15822945468302
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 0.8
+          },
+          "pre_projection": {
+            "abs_pct": 120.6913581154431,
+            "bias_m_s": 0.9655308649235448,
+            "dir_error_deg": 110.28703122152336,
+            "from_deg": 339.71296877847664,
+            "speed_m_s": 1.7655308649235448,
+            "vector_error_m_s": 2.1763594571074223
+          },
+          "projected": {
+            "abs_pct": 104.48334196878919,
+            "bias_m_s": 0.8358667357503136,
+            "dir_error_deg": 110.87371891686001,
+            "from_deg": 339.12628108314,
+            "speed_m_s": 1.6358667357503136,
+            "vector_error_m_s": 2.061227697448135
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "12564d6be729082ff36bbcfee934fe427a180ae61781dc85f6672db1930b29a5",
+      "boundary_relative_closure": 3.5202830621446127e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -50943665.9435,
+          -52942074.2608
+        ],
+        "ground": [
+          -5.44501110866e-11,
+          -5.44501110866e-11
+        ],
+        "north": [
+          -230090954.54,
+          -229537873.211
+        ],
+        "south": [
+          297582700.871,
+          298272836.033
+        ],
+        "top": [
+          6760831.49136,
+          -895980.20969
+        ],
+        "west": [
+          -14665160.0258,
+          -14896908.3513
+        ]
+      },
+      "common_forcing_sha256": "51f0caa63e429d77ba982aca23d3034aa8610eaca0cd9d4e3129c7df0bbf4d00",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "98fe8e6162e3581199232f0e59d7ba9f85e3cdcd294a7797fe6a26282e95631c",
+        "Uwrf": "656b33828d8dc26daad673aeaa78477d29970d1acd766a078970f55d31de65db",
+        "phi": "599240322117a16892abb58ef8f7f7245ff50cb79f58b871f3af3df69038d5bb"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T09:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 9.785592556e-13,
+        "meanAbsDivergenceAfter": 2.25775428541e-16,
+        "meanAbsDivergenceBefore": 0.000187370785475,
+        "volumeWeightedRmsWindCorrection": 0.131740530678
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 338.5,
+            "speed_m_s": 1.9
+          },
+          "pre_projection": {
+            "abs_pct": 48.351202922313576,
+            "bias_m_s": 0.9186728555239578,
+            "dir_error_deg": 0.9222524910364882,
+            "from_deg": 339.4222524910365,
+            "speed_m_s": 2.8186728555239577,
+            "vector_error_m_s": 0.9194277287694013
+          },
+          "projected": {
+            "abs_pct": 51.04942846623175,
+            "bias_m_s": 0.9699391408584033,
+            "dir_error_deg": 0.13577520767591977,
+            "from_deg": 338.3642247923241,
+            "speed_m_s": 2.869939140858403,
+            "vector_error_m_s": 0.9699549258282628
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 8.1
+          },
+          "pre_projection": {
+            "abs_pct": 31.41313591104946,
+            "bias_m_s": -2.544464008795006,
+            "dir_error_deg": 31.545095749249754,
+            "from_deg": 324.54509574924975,
+            "speed_m_s": 5.5555359912049935,
+            "vector_error_m_s": 4.446759613728693
+          },
+          "projected": {
+            "abs_pct": 30.35049313951247,
+            "bias_m_s": -2.45838994430051,
+            "dir_error_deg": 32.04046572489136,
+            "from_deg": 325.04046572489136,
+            "speed_m_s": 5.6416100556994895,
+            "vector_error_m_s": 4.468267065641232
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 360.0,
+            "speed_m_s": 1.4
+          },
+          "pre_projection": {
+            "abs_pct": 55.345215635007605,
+            "bias_m_s": 0.7748330188901065,
+            "dir_error_deg": 2.3766769065404105,
+            "from_deg": 2.3766769065404287,
+            "speed_m_s": 2.1748330188901064,
+            "vector_error_m_s": 0.7782059258481379
+          },
+          "projected": {
+            "abs_pct": 46.347940942689206,
+            "bias_m_s": 0.6488711731976489,
+            "dir_error_deg": 3.220990787892049,
+            "from_deg": 3.220990787892037,
+            "speed_m_s": 2.0488711731976488,
+            "vector_error_m_s": 0.6558174984936035
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "e6eea29ac57c1f6b90d6945e19ed098169f151fc050de755cf631e0bdf6ce244",
+      "boundary_relative_closure": 8.122811704974652e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -51469729.8952,
+          -53454373.7197
+        ],
+        "ground": [
+          -4.11521844379e-10,
+          -4.11521844379e-10
+        ],
+        "north": [
+          -235665854.517,
+          -234644252.712
+        ],
+        "south": [
+          306948909.387,
+          307786396.366
+        ],
+        "top": [
+          4495723.8869,
+          -4476679.9747
+        ],
+        "west": [
+          -14456111.8377,
+          -15211089.9601
+        ]
+      },
+      "common_forcing_sha256": "e61462afe2f470e969297293822de36a6c4fd388e1f73151e94fa0e0827cf816",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "84327344387ca22c1b21b9f3bdc37639505691e8398ef552dee6265409a26edd",
+        "Uwrf": "e1a12d7689843367ae21a2098321167c480c6a0de683828e6f6d3afd523b4786",
+        "phi": "463e593b7bc7be7a41fbb4662dabb85ebe9b7328a24c67de7699f8f54afcc94f"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T10:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.00861303508e-12,
+        "meanAbsDivergenceAfter": 2.34863467705e-16,
+        "meanAbsDivergenceBefore": 0.000191914643769,
+        "volumeWeightedRmsWindCorrection": 0.138569307794
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 333.2,
+            "speed_m_s": 2.9
+          },
+          "pre_projection": {
+            "abs_pct": 5.190673570636682,
+            "bias_m_s": 0.15052953354846377,
+            "dir_error_deg": 13.963469397275446,
+            "from_deg": 347.16346939727543,
+            "speed_m_s": 3.0505295335484637,
+            "vector_error_m_s": 0.7385752539506041
+          },
+          "projected": {
+            "abs_pct": 6.803259686137643,
+            "bias_m_s": 0.19729453089799165,
+            "dir_error_deg": 12.704488752738541,
+            "from_deg": 345.90448875273853,
+            "speed_m_s": 3.0972945308979916,
+            "vector_error_m_s": 0.6919101019291285
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 6.6
+          },
+          "pre_projection": {
+            "abs_pct": 10.355784088105738,
+            "bias_m_s": -0.6834817498149786,
+            "dir_error_deg": 32.37025297600121,
+            "from_deg": 325.3702529760012,
+            "speed_m_s": 5.916518250185021,
+            "vector_error_m_s": 3.550086470448294
+          },
+          "projected": {
+            "abs_pct": 8.929237393359085,
+            "bias_m_s": -0.5893296679616995,
+            "dir_error_deg": 32.83231993479848,
+            "from_deg": 325.8323199347985,
+            "speed_m_s": 6.0106703320383,
+            "vector_error_m_s": 3.6084824138669602
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 360.0,
+            "speed_m_s": 2.5
+          },
+          "pre_projection": {
+            "abs_pct": 0.8771611219130016,
+            "bias_m_s": -0.02192902804782504,
+            "dir_error_deg": 3.690104690109308,
+            "from_deg": 3.6901046901093073,
+            "speed_m_s": 2.478070971952175,
+            "vector_error_m_s": 0.16176898404742665
+          },
+          "projected": {
+            "abs_pct": 6.021517079949543,
+            "bias_m_s": -0.15053792699873858,
+            "dir_error_deg": 4.547746929360301,
+            "from_deg": 4.547746929360328,
+            "speed_m_s": 2.3494620730012614,
+            "vector_error_m_s": 0.24422704156678687
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "7b281f064e781f3fb892435195ae9b4ae817290c80ca7fd9363fc70d96e0f54a",
+      "boundary_relative_closure": 3.5590599423295625e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -50970165.3468,
+          -52445365.0209
+        ],
+        "ground": [
+          -8.82365291943e-11,
+          -8.82365291943e-11
+        ],
+        "north": [
+          -247950846.961,
+          -246804273.633
+        ],
+        "south": [
+          321983354.613,
+          323075167.804
+        ],
+        "top": [
+          5151239.56622,
+          -1797743.53333
+        ],
+        "west": [
+          -21259973.0629,
+          -22027785.617
+        ]
+      },
+      "common_forcing_sha256": "ba8e7d80b43d73d528fe8a719a50417b7f3e76122bce849dfc4f5114cd053e4f",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "1bff9a8f014701dc392ac0571c5ace23931bc86a1d46b5ed9ce9d222455fbf83",
+        "Uwrf": "274048597f85623384fe32926bc8de6770d65fe5e94e1fd68d3d59d2fd656527",
+        "phi": "85219fa965d7d2cfb00ac06791a91dc328c6be9ca4b87757c83d0f84029d0951"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T11:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.05465529487e-12,
+        "meanAbsDivergenceAfter": 2.41659291131e-16,
+        "meanAbsDivergenceBefore": 0.000196568179867,
+        "volumeWeightedRmsWindCorrection": 0.143254851487
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 323.1,
+            "speed_m_s": 2.8
+          },
+          "pre_projection": {
+            "abs_pct": 14.373013055771656,
+            "bias_m_s": 0.40244436556160634,
+            "dir_error_deg": 20.06505960282186,
+            "from_deg": 343.1650596028219,
+            "speed_m_s": 3.202444365561606,
+            "vector_error_m_s": 1.1182445631616356
+          },
+          "projected": {
+            "abs_pct": 16.106419106925248,
+            "bias_m_s": 0.45097973499390687,
+            "dir_error_deg": 19.253183906855725,
+            "from_deg": 342.35318390685575,
+            "speed_m_s": 3.2509797349939067,
+            "vector_error_m_s": 1.1052614497286546
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 7.3
+          },
+          "pre_projection": {
+            "abs_pct": 15.89099167714153,
+            "bias_m_s": -1.1600423924313317,
+            "dir_error_deg": 30.925023599273175,
+            "from_deg": 323.9250235992732,
+            "speed_m_s": 6.139957607568668,
+            "vector_error_m_s": 3.753578719177463
+          },
+          "projected": {
+            "abs_pct": 14.636688018047368,
+            "bias_m_s": -1.0684782253174578,
+            "dir_error_deg": 31.47937223066674,
+            "from_deg": 324.47937223066674,
+            "speed_m_s": 6.231521774682542,
+            "vector_error_m_s": 3.812002925345036
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 360.0,
+            "speed_m_s": 2.9
+          },
+          "pre_projection": {
+            "abs_pct": 6.06425780241877,
+            "bias_m_s": -0.17586347627014431,
+            "dir_error_deg": 1.7380163545707887,
+            "from_deg": 1.73801635457081,
+            "speed_m_s": 2.7241365237298556,
+            "vector_error_m_s": 0.19543963293335462
+          },
+          "projected": {
+            "abs_pct": 10.819659211418736,
+            "bias_m_s": -0.31377011713114333,
+            "dir_error_deg": 2.465012266304768,
+            "from_deg": 2.4650122663047753,
+            "speed_m_s": 2.5862298828688566,
+            "vector_error_m_s": 0.3351592706158361
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "413309d6221f63123c6ed8147292743ee3ed24f82cb66af74981fd6018f69d37",
+      "boundary_relative_closure": 2.773147029880554e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -50516891.5394,
+          -51806098.3574
+        ],
+        "ground": [
+          -5.52693835143e-10,
+          -5.52693835143e-10
+        ],
+        "north": [
+          -263869520.429,
+          -262741647.391
+        ],
+        "south": [
+          341623618.209,
+          342562100.893
+        ],
+        "top": [
+          -117715.435019,
+          -3736026.64929
+        ],
+        "west": [
+          -23478870.2406,
+          -24278328.4955
+        ]
+      },
+      "common_forcing_sha256": "325c4b2643de440229d0a7c0f05d89149c872a6bc414121b9e3a59d3212090dd",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "1bdea1e387906d27f44a24e80c822a3f9ce5d0d32c8bc99887cdc05e43a7f6ae",
+        "Uwrf": "c932ad6691b9424adba1040e21a354228e384d0546b59e7875ac6eab0057e7d0",
+        "phi": "bf587588880d5f6d8ccebb3a734c70fd4ee82b3efa4e887ee8e4ec67994dcb97"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T12:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.13626709208e-12,
+        "meanAbsDivergenceAfter": 2.57775609822e-16,
+        "meanAbsDivergenceBefore": 0.000205534663164,
+        "volumeWeightedRmsWindCorrection": 0.150609891218
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 323.2,
+            "speed_m_s": 2.8
+          },
+          "pre_projection": {
+            "abs_pct": 23.925625366826264,
+            "bias_m_s": 0.6699175102711354,
+            "dir_error_deg": 15.228572995307047,
+            "from_deg": 338.42857299530704,
+            "speed_m_s": 3.4699175102711353,
+            "vector_error_m_s": 1.0635392945858384
+          },
+          "projected": {
+            "abs_pct": 25.87364649665247,
+            "bias_m_s": 0.7244621019062691,
+            "dir_error_deg": 14.654009794604292,
+            "from_deg": 337.8540097946043,
+            "speed_m_s": 3.524462101906269,
+            "vector_error_m_s": 1.0802163171095074
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 7.3
+          },
+          "pre_projection": {
+            "abs_pct": 13.281212461144642,
+            "bias_m_s": -0.9695285096635589,
+            "dir_error_deg": 27.24587541019008,
+            "from_deg": 320.2458754101901,
+            "speed_m_s": 6.330471490336441,
+            "vector_error_m_s": 3.3458208408602403
+          },
+          "projected": {
+            "abs_pct": 12.051618661801305,
+            "bias_m_s": -0.8797681623114952,
+            "dir_error_deg": 27.834181282833356,
+            "from_deg": 320.83418128283336,
+            "speed_m_s": 6.420231837688505,
+            "vector_error_m_s": 3.408655738959071
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 23.0,
+            "speed_m_s": 2.6
+          },
+          "pre_projection": {
+            "abs_pct": 3.833674266723302,
+            "bias_m_s": 0.09967553093480586,
+            "dir_error_deg": 35.57259607824727,
+            "from_deg": 347.4274039217527,
+            "speed_m_s": 2.699675530934806,
+            "vector_error_m_s": 1.6216589967747048
+          },
+          "projected": {
+            "abs_pct": 2.0519901169603934,
+            "bias_m_s": -0.053351743040970234,
+            "dir_error_deg": 35.497586936342714,
+            "from_deg": 347.5024130636573,
+            "speed_m_s": 2.54664825695903,
+            "vector_error_m_s": 1.5697486998975427
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "d58f49ea509c50d09445f3f42a1ba46fd353f6310ccffad13b8ce5da46aea6f6",
+      "boundary_relative_closure": 9.958027564174006e-14,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -55367434.7815,
+          -56044314.9846
+        ],
+        "ground": [
+          -5.20771981094e-10,
+          -5.20771981094e-10
+        ],
+        "north": [
+          -291461939.068,
+          -289761499.215
+        ],
+        "south": [
+          365885740.492,
+          367144280.893
+        ],
+        "top": [
+          -2149313.38607,
+          67505.8274731
+        ],
+        "west": [
+          -20708565.6873,
+          -21405972.5208
+        ]
+      },
+      "common_forcing_sha256": "db97cdf3e3113ef54f6e63c7e72416ecbd65d1351d888c62a532490df2e07d28",
+      "donors": [
+        "ME00026",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "5d7790b31bee58507aa7c01f696671ae3d23abd6406bdf7a7946a26e5932bb6d",
+        "Uwrf": "15858f0beadf4ea8cd4645cdb217adf350aee8b7d0bc66dd699afa49c986fd94",
+        "phi": "0b77753ca74a5959e1d0399a4fdc5a02b26e94b9c12b3f124c41b7b79e9fcfb0"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-05T13:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.20354816318e-12,
+        "meanAbsDivergenceAfter": 2.72521305779e-16,
+        "meanAbsDivergenceBefore": 0.000220364004468,
+        "volumeWeightedRmsWindCorrection": 0.161203217805
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 314.6,
+            "speed_m_s": 2.7
+          },
+          "pre_projection": {
+            "abs_pct": 36.92971000235618,
+            "bias_m_s": 0.9971021700636169,
+            "dir_error_deg": 25.23893526305858,
+            "from_deg": 339.8389352630586,
+            "speed_m_s": 3.697102170063617,
+            "vector_error_m_s": 1.7029561198541394
+          },
+          "projected": {
+            "abs_pct": 39.16184371771987,
+            "bias_m_s": 1.0573697803784365,
+            "dir_error_deg": 24.823806723768826,
+            "from_deg": 339.42380672376885,
+            "speed_m_s": 3.7573697803784367,
+            "vector_error_m_s": 1.7299551631310532
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 293.0,
+            "speed_m_s": 6.9
+          },
+          "pre_projection": {
+            "abs_pct": 7.713202592985376,
+            "bias_m_s": -0.532210978915991,
+            "dir_error_deg": 30.590763471434173,
+            "from_deg": 323.5907634714342,
+            "speed_m_s": 6.367789021084009,
+            "vector_error_m_s": 3.5374285464103186
+          },
+          "projected": {
+            "abs_pct": 6.329181743135635,
+            "bias_m_s": -0.4367135402763589,
+            "dir_error_deg": 31.152443630958885,
+            "from_deg": 324.1524436309589,
+            "speed_m_s": 6.4632864597236415,
+            "vector_error_m_s": 3.612885429743677
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 360.0,
+            "speed_m_s": 3.0
+          },
+          "pre_projection": {
+            "abs_pct": 2.9282793516684467,
+            "bias_m_s": -0.0878483805500534,
+            "dir_error_deg": 7.047567844773198,
+            "from_deg": 352.9524321552268,
+            "speed_m_s": 2.9121516194499466,
+            "vector_error_m_s": 0.37380690851947235
+          },
+          "projected": {
+            "abs_pct": 8.496300576713253,
+            "bias_m_s": -0.25488901730139757,
+            "dir_error_deg": 6.6604690972953335,
+            "from_deg": 353.33953090270467,
+            "speed_m_s": 2.7451109826986024,
+            "vector_error_m_s": 0.4196789563300574
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "1be60d827e9d4abb8a68bb0bb4adcdb2c53f01a425ea89d7cbfc8b603db182d4",
+      "boundary_relative_closure": 5.504834639821927e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -115080799.173,
+          -115093535.612
+        ],
+        "ground": [
+          -1.2330403365e-10,
+          -1.2330403365e-10
+        ],
+        "north": [
+          -287476482.914,
+          -284579888.93
+        ],
+        "south": [
+          302885600.897,
+          302512943.312
+        ],
+        "top": [
+          -6899272.25988,
+          2327981.21506
+        ],
+        "west": [
+          93344592.947,
+          94832500.0145
+        ]
+      },
+      "common_forcing_sha256": "85de2386a6c11454c03b502ed53db80ad6e61f37712556985887b60d3a2e9bf8",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "54eaee27551f1544a6fcbe9aa1a8019e70088229d62f7723e8b8b404334ecbf7",
+        "Uwrf": "aa371ca8adb6f0c597293cd6c3c6621b599644f299aed3edf76f77017dd95f59",
+        "phi": "fe9c16459399573aee451e4d07a9a233feeb36abfff6a3483236cd91f0e9b5ed"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T05:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.20180047816e-12,
+        "meanAbsDivergenceAfter": 3.14927406028e-16,
+        "meanAbsDivergenceBefore": 0.000188542619727,
+        "volumeWeightedRmsWindCorrection": 0.118306604249
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 851.4618480089692,
+            "bias_m_s": 0.8514618480089693,
+            "dir_error_deg": null,
+            "from_deg": 354.5092432524081,
+            "speed_m_s": 0.9514618480089693,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 863.5441097690474,
+            "bias_m_s": 0.8635441097690474,
+            "dir_error_deg": null,
+            "from_deg": 352.7455353463706,
+            "speed_m_s": 0.9635441097690474,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 315.0,
+            "speed_m_s": 7.1
+          },
+          "pre_projection": {
+            "abs_pct": 49.76273221859627,
+            "bias_m_s": -3.533153987520335,
+            "dir_error_deg": 22.161444786347317,
+            "from_deg": 337.1614447863473,
+            "speed_m_s": 3.566846012479665,
+            "vector_error_m_s": 4.028015202923356
+          },
+          "projected": {
+            "abs_pct": 50.05527024874105,
+            "bias_m_s": -3.5539241876606145,
+            "dir_error_deg": 21.05579974598112,
+            "from_deg": 336.0557997459811,
+            "speed_m_s": 3.546075812339385,
+            "vector_error_m_s": 3.9990602865556486
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 90.0,
+            "speed_m_s": 1.1
+          },
+          "pre_projection": {
+            "abs_pct": 64.61289096761924,
+            "bias_m_s": -0.7107418006438116,
+            "dir_error_deg": null,
+            "from_deg": null,
+            "speed_m_s": 0.38925819935618844,
+            "vector_error_m_s": 1.4892268650467704
+          },
+          "projected": {
+            "abs_pct": 65.46627853639787,
+            "bias_m_s": -0.7201290639003766,
+            "dir_error_deg": null,
+            "from_deg": null,
+            "speed_m_s": 0.3798709360996235,
+            "vector_error_m_s": 1.4766767557541343
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "9cc269bb917ef520f313f243582c6e7c9dfe4e4dd67e07959e293af85caf9340",
+      "boundary_relative_closure": 5.339983524677987e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -74279543.5883,
+          -74245892.1322
+        ],
+        "ground": [
+          1.40255584924e-10,
+          1.40255584924e-10
+        ],
+        "north": [
+          -254463131.134,
+          -251177816.907
+        ],
+        "south": [
+          263691026.104,
+          262899309.778
+        ],
+        "top": [
+          -10078263.7217,
+          -2280460.10935
+        ],
+        "west": [
+          63492974.0592,
+          64804859.3709
+        ]
+      },
+      "common_forcing_sha256": "698e29f3963604cc0e50b9b0f2215144957672e331a48bf67c749afd6e14745a",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "c33e664e6af97a5ae74383366b4c2a13502914f705cbbcb80c6843c36a17e6ec",
+        "Uwrf": "d2ffc4843b78a0fc08c01c30ad920ecc15b40612ae3a1a8aa4c407385cd568d1",
+        "phi": "cc6164b276daeacb4c1b061d7c3c1f63e2b83507399c3a0927b001e1599ed2cc"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T06:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 6.34635798633e-13,
+        "meanAbsDivergenceAfter": 1.70116316302e-16,
+        "meanAbsDivergenceBefore": 0.000187412141702,
+        "volumeWeightedRmsWindCorrection": 0.111728844192
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.3
+          },
+          "pre_projection": {
+            "abs_pct": 144.32353335103554,
+            "bias_m_s": 0.43297060005310656,
+            "dir_error_deg": null,
+            "from_deg": 134.12810870644753,
+            "speed_m_s": 0.7329706000531065,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 136.75190551093846,
+            "bias_m_s": 0.4102557165328153,
+            "dir_error_deg": null,
+            "from_deg": 134.79824540085653,
+            "speed_m_s": 0.7102557165328153,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 315.0,
+            "speed_m_s": 6.6
+          },
+          "pre_projection": {
+            "abs_pct": 76.97799216414275,
+            "bias_m_s": -5.0805474828334205,
+            "dir_error_deg": 18.573710917481208,
+            "from_deg": 333.5737109174812,
+            "speed_m_s": 1.519452517166579,
+            "vector_error_m_s": 5.182337947754982
+          },
+          "projected": {
+            "abs_pct": 77.54422056396652,
+            "bias_m_s": -5.11791855722179,
+            "dir_error_deg": 16.35975174111809,
+            "from_deg": 331.3597517411181,
+            "speed_m_s": 1.4820814427782099,
+            "vector_error_m_s": 5.19472568219529
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 113.0,
+            "speed_m_s": 0.8
+          },
+          "pre_projection": {
+            "abs_pct": 90.47265866716153,
+            "bias_m_s": 0.7237812693372923,
+            "dir_error_deg": 50.9491310712784,
+            "from_deg": 163.9491310712784,
+            "speed_m_s": 1.5237812693372923,
+            "vector_error_m_s": 1.1941160631924603
+          },
+          "projected": {
+            "abs_pct": 91.68499918174344,
+            "bias_m_s": 0.7334799934539475,
+            "dir_error_deg": 51.55926586186672,
+            "from_deg": 164.55926586186672,
+            "speed_m_s": 1.5334799934539476,
+            "vector_error_m_s": 1.2108533884413866
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "312f8c3c8ae5102612f64b4f27a92261a7cfc16ce95ee594420f1054e29c6cd2",
+      "boundary_relative_closure": 7.037448338110068e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -41532840.2989,
+          -41294697.1432
+        ],
+        "ground": [
+          5.77567160764e-12,
+          5.77567160764e-12
+        ],
+        "north": [
+          -217345518.341,
+          -214478462.057
+        ],
+        "south": [
+          212367213.421,
+          211702531.749
+        ],
+        "top": [
+          -2698826.36705,
+          4621702.63684
+        ],
+        "west": [
+          38794300.6485,
+          39448924.814
+        ]
+      },
+      "common_forcing_sha256": "43ebe4c6ea7b422e52a66a4fa6496c3da37e18f00a6bb963afc677e9875b937c",
+      "donors": [
+        "ME00026",
+        "ME00041",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "0c275eff0d751fd3737ab2a82cdcd836510e16389f540812a4e19482cf7c7f67",
+        "Uwrf": "3882b34d7dc20921e85727a6085ed8a9a36aab185d75a7effd3b6cc93f82e3c1",
+        "phi": "cd89a4c52fa7cf5874e3b3536fa4831afb8dc2944fc8409a169668e35935b905"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T07:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.25506194308e-12,
+        "meanAbsDivergenceAfter": 2.85872292053e-16,
+        "meanAbsDivergenceBefore": 0.000215294444949,
+        "volumeWeightedRmsWindCorrection": 0.121019646049
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.2
+          },
+          "pre_projection": {
+            "abs_pct": 1008.4452046520872,
+            "bias_m_s": 2.0168904093041746,
+            "dir_error_deg": null,
+            "from_deg": 156.81572784220825,
+            "speed_m_s": 2.216890409304175,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 1017.4541193953476,
+            "bias_m_s": 2.0349082387906954,
+            "dir_error_deg": null,
+            "from_deg": 156.55547647407013,
+            "speed_m_s": 2.2349082387906956,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 338.0,
+            "speed_m_s": 4.5
+          },
+          "pre_projection": {
+            "abs_pct": 78.47641669618521,
+            "bias_m_s": -3.5314387513283343,
+            "dir_error_deg": 148.9907860138533,
+            "from_deg": 189.0092139861467,
+            "speed_m_s": 0.9685612486716659,
+            "vector_error_m_s": 5.3534437590362565
+          },
+          "projected": {
+            "abs_pct": 76.84063142115056,
+            "bias_m_s": -3.457828413951775,
+            "dir_error_deg": 148.88618907302055,
+            "from_deg": 189.11381092697945,
+            "speed_m_s": 1.0421715860482246,
+            "vector_error_m_s": 5.419072667942128
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 113.0,
+            "speed_m_s": 0.9
+          },
+          "pre_projection": {
+            "abs_pct": 226.68802101399058,
+            "bias_m_s": 2.040192189125915,
+            "dir_error_deg": 40.93425660192875,
+            "from_deg": 153.93425660192875,
+            "speed_m_s": 2.940192189125915,
+            "vector_error_m_s": 2.3359290537188886
+          },
+          "projected": {
+            "abs_pct": 220.91059079708123,
+            "bias_m_s": 1.988195317173731,
+            "dir_error_deg": 41.12538005869351,
+            "from_deg": 154.1253800586935,
+            "speed_m_s": 2.888195317173731,
+            "vector_error_m_s": 2.288142817523853
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "3590bb299f477d363bee71d94e1a933d07368bf304cfb082d580e0a5f16612b2",
+      "boundary_relative_closure": 1.3182930622419255e-12,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -11092720.4402,
+          -11002751.2843
+        ],
+        "ground": [
+          1.93604576815e-10,
+          1.93604576815e-10
+        ],
+        "north": [
+          -181420249.735,
+          -178631929.61
+        ],
+        "south": [
+          158213886.908,
+          157240675.097
+        ],
+        "top": [
+          4057798.80102,
+          13484848.6143
+        ],
+        "west": [
+          18435192.342,
+          18909157.1835
+        ]
+      },
+      "common_forcing_sha256": "b94af434e675c5d7fd1a5f864a167c4c0d5d1c09a2aefdab322f26ef063e322e",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "84a145bf8821ec90991ff7014e2f48117b76efcdc6b40ed30c35cef447b6ffe4",
+        "Uwrf": "3d9543c07d70618a5966af385220c52729e20fd4e85668de82f9f7da8bec9ab5",
+        "phi": "8aae9bda7574e9657c172bf3619e0cebfa24e4c8c89b057b7742e8fdb3e6c504"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T08:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.69630162418e-12,
+        "meanAbsDivergenceAfter": 3.87784193603e-16,
+        "meanAbsDivergenceBefore": 0.000244680064268,
+        "volumeWeightedRmsWindCorrection": 0.137687188427
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 3445.7369847994755,
+            "bias_m_s": 3.4457369847994754,
+            "dir_error_deg": null,
+            "from_deg": 147.937037875466,
+            "speed_m_s": 3.5457369847994755,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 3492.5765529961404,
+            "bias_m_s": 3.4925765529961406,
+            "dir_error_deg": null,
+            "from_deg": 147.5391395388969,
+            "speed_m_s": 3.5925765529961406,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 360.0,
+            "speed_m_s": 1.6
+          },
+          "pre_projection": {
+            "abs_pct": 69.12712997286918,
+            "bias_m_s": 1.106034079565907,
+            "dir_error_deg": 151.54627148124916,
+            "from_deg": 151.54627148124914,
+            "speed_m_s": 2.706034079565907,
+            "vector_error_m_s": 4.182810513347133
+          },
+          "projected": {
+            "abs_pct": 74.00792805180761,
+            "bias_m_s": 1.1841268488289218,
+            "dir_error_deg": 152.74060686700557,
+            "from_deg": 152.74060686700557,
+            "speed_m_s": 2.784126848828922,
+            "vector_error_m_s": 4.26979276039698
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.6
+          },
+          "pre_projection": {
+            "abs_pct": 650.9126260187263,
+            "bias_m_s": 3.905475756112358,
+            "dir_error_deg": null,
+            "from_deg": 152.80344331111004,
+            "speed_m_s": 4.505475756112358,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 633.1426379593661,
+            "bias_m_s": 3.798855827756196,
+            "dir_error_deg": null,
+            "from_deg": 152.8243248327871,
+            "speed_m_s": 4.398855827756196,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "fe53c882af60b968502561a051d3f47f8533c13aa640be69ce623c3fd791e101",
+      "boundary_relative_closure": 3.002479394655983e-14,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          24764321.3269,
+          24562487.7257
+        ],
+        "ground": [
+          -2.57842913687e-11,
+          -2.57842913687e-11
+        ],
+        "north": [
+          -165128963.037,
+          -162364867.433
+        ],
+        "south": [
+          132588546.598,
+          131173154.43
+        ],
+        "top": [
+          179838.328448,
+          10686526.9521
+        ],
+        "west": [
+          -4933460.35735,
+          -4057301.67481
+        ]
+      },
+      "common_forcing_sha256": "2ba84212437556dd6cabcc87759ff4ec43994c430bea0b6ee749c6077aa07b37",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00305",
+        "ME00309",
+        "ME00331",
+        "ME00334"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "5543d90297fd8bd2992dab40ab74e2b8c345489e20420bb99cb85d3875298cdf",
+        "Uwrf": "7df858014d9b9cb4dc316ee18940727f11344ce30ebd798c3616142cbd031f2a",
+        "phi": "b6d2839e922eba46f67898afe52519466eaeecb64124c49d0cb9f719e9bf4c08"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T09:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.97757035494e-12,
+        "meanAbsDivergenceAfter": 4.50936428328e-16,
+        "meanAbsDivergenceBefore": 0.000268116730406,
+        "volumeWeightedRmsWindCorrection": 0.146221598555
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.1
+          },
+          "pre_projection": {
+            "abs_pct": 4373.862816024092,
+            "bias_m_s": 4.373862816024093,
+            "dir_error_deg": null,
+            "from_deg": 140.03236311589697,
+            "speed_m_s": 4.473862816024092,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 4414.482673712875,
+            "bias_m_s": 4.414482673712875,
+            "dir_error_deg": null,
+            "from_deg": 139.75709583434843,
+            "speed_m_s": 4.514482673712875,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 124.0,
+            "speed_m_s": 3.7
+          },
+          "pre_projection": {
+            "abs_pct": 12.10448209481836,
+            "bias_m_s": -0.44786583750827935,
+            "dir_error_deg": 7.263479350609572,
+            "from_deg": 131.26347935060957,
+            "speed_m_s": 3.252134162491721,
+            "vector_error_m_s": 0.6274601131953798
+          },
+          "projected": {
+            "abs_pct": 10.395765882262237,
+            "bias_m_s": -0.38464333764370284,
+            "dir_error_deg": 8.900933341847889,
+            "from_deg": 132.9009333418479,
+            "speed_m_s": 3.3153566623562973,
+            "vector_error_m_s": 0.6658833537549096
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 248.0,
+            "speed_m_s": 0.7
+          },
+          "pre_projection": {
+            "abs_pct": 627.2833707929794,
+            "bias_m_s": 4.390983595550856,
+            "dir_error_deg": 95.34088377313171,
+            "from_deg": 152.6591162268683,
+            "speed_m_s": 5.090983595550856,
+            "vector_error_m_s": 5.203031601700279
+          },
+          "projected": {
+            "abs_pct": 608.9478611324272,
+            "bias_m_s": 4.26263502792699,
+            "dir_error_deg": 95.23495289397104,
+            "from_deg": 152.76504710602896,
+            "speed_m_s": 4.96263502792699,
+            "vector_error_m_s": 5.074608776360963
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "88ce85d48ab93c405970b310868ff2b7536dd644cf699fd52aed32e1ed20bd32",
+      "boundary_relative_closure": 1.7485797523399565e-12,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          46148288.3852,
+          45534489.3841
+        ],
+        "ground": [
+          1.70894853824e-10,
+          1.70894853824e-10
+        ],
+        "north": [
+          -176170863.479,
+          -173408518.398
+        ],
+        "south": [
+          147770060.718,
+          145962518.457
+        ],
+        "top": [
+          -3118913.01747,
+          5800734.86909
+        ],
+        "west": [
+          -25120479.4159,
+          -23889224.3115
+        ]
+      },
+      "common_forcing_sha256": "d1496f476b7918f570f219a9be8dc6ed104d6380d355254855267908999b5073",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "56d9b2c9f9629ac42a3291b316cde2207ff32877aaa93993ce2cf83edbad3fb6",
+        "Uwrf": "252154f7c6650e1c1d396a86059f19f78f5c365660626ec57182e0ce7a44ba5f",
+        "phi": "68ba152ef295211912c4a5b1d23c9d6db4de45c930b8eaedbe7848c7491916e1"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T10:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 2.40394379944e-12,
+        "meanAbsDivergenceAfter": 5.24151495395e-16,
+        "meanAbsDivergenceBefore": 0.000291068252493,
+        "volumeWeightedRmsWindCorrection": 0.154366829054
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.3
+          },
+          "pre_projection": {
+            "abs_pct": 1580.6336188589546,
+            "bias_m_s": 4.741900856576864,
+            "dir_error_deg": null,
+            "from_deg": 141.15086388222446,
+            "speed_m_s": 5.041900856576864,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 1592.8521908983935,
+            "bias_m_s": 4.77855657269518,
+            "dir_error_deg": null,
+            "from_deg": 140.94864560735863,
+            "speed_m_s": 5.07855657269518,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 113.0,
+            "speed_m_s": 4.2
+          },
+          "pre_projection": {
+            "abs_pct": 17.969196995636413,
+            "bias_m_s": -0.7547062738167294,
+            "dir_error_deg": 12.296991427038904,
+            "from_deg": 125.2969914270389,
+            "speed_m_s": 3.445293726183271,
+            "vector_error_m_s": 1.1106618160485717
+          },
+          "projected": {
+            "abs_pct": 16.669773406039933,
+            "bias_m_s": -0.7001304830536772,
+            "dir_error_deg": 13.871465567991919,
+            "from_deg": 126.87146556799192,
+            "speed_m_s": 3.499869516946323,
+            "vector_error_m_s": 1.1608498362090196
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": null,
+            "speed_m_s": 0.6
+          },
+          "pre_projection": {
+            "abs_pct": 761.5249815554956,
+            "bias_m_s": 4.569149889332974,
+            "dir_error_deg": null,
+            "from_deg": 153.3683204925117,
+            "speed_m_s": 5.1691498893329735,
+            "vector_error_m_s": null
+          },
+          "projected": {
+            "abs_pct": 740.1712716746626,
+            "bias_m_s": 4.441027630047976,
+            "dir_error_deg": null,
+            "from_deg": 153.55570221218804,
+            "speed_m_s": 5.041027630047975,
+            "vector_error_m_s": null
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "32cab86b43a6268e939ea442388eb39ed66132467ca5594dfda185e898c945e6",
+      "boundary_relative_closure": 1.9806215840135393e-12,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          27876257.1208,
+          27290960.4469
+        ],
+        "ground": [
+          3.6156588834e-10,
+          3.6156588834e-10
+        ],
+        "north": [
+          -204164059.181,
+          -201195030.75
+        ],
+        "south": [
+          190622180.079,
+          188511075.976
+        ],
+        "top": [
+          -5520209.11613,
+          1304327.54006
+        ],
+        "west": [
+          -17024497.9683,
+          -15911333.2121
+        ]
+      },
+      "common_forcing_sha256": "5ded6ba57c309fb8a926fd3de1746500f93e853205167ddb3e2ce526a4286eb1",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "a7ea7c250e33cf8fbe7e3d3e9f224cc3afd4281c94100dab487ea52993bc45a2",
+        "Uwrf": "23606bb85c4a7567e0cee89d773ec061122df8682db02959cb3876b3c7495524",
+        "phi": "33cf8240cd88b00389b5c24cd53e41bc75ced9dda05f8b1ed736f7b04630b615"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T11:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 2.27605458349e-12,
+        "meanAbsDivergenceAfter": 5.30811082982e-16,
+        "meanAbsDivergenceBefore": 0.000304446604486,
+        "volumeWeightedRmsWindCorrection": 0.159735903974
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 138.1,
+            "speed_m_s": 3.7
+          },
+          "pre_projection": {
+            "abs_pct": 45.902655750053064,
+            "bias_m_s": 1.6983982627519634,
+            "dir_error_deg": 4.029559336604734,
+            "from_deg": 142.12955933660473,
+            "speed_m_s": 5.3983982627519635,
+            "vector_error_m_s": 1.7272264735736778
+          },
+          "projected": {
+            "abs_pct": 46.596710565890966,
+            "bias_m_s": 1.7240782909379657,
+            "dir_error_deg": 4.056548931364119,
+            "from_deg": 142.1565489313641,
+            "speed_m_s": 5.424078290937966,
+            "vector_error_m_s": 1.7529984151099796
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 4.9
+          },
+          "pre_projection": {
+            "abs_pct": 22.35570556653682,
+            "bias_m_s": -1.0954295727603043,
+            "dir_error_deg": 9.684849754707443,
+            "from_deg": 125.31515024529254,
+            "speed_m_s": 3.804570427239696,
+            "vector_error_m_s": 1.3158074586152946
+          },
+          "projected": {
+            "abs_pct": 21.292176860179996,
+            "bias_m_s": -1.04331666614882,
+            "dir_error_deg": 8.41390684716049,
+            "from_deg": 126.58609315283951,
+            "speed_m_s": 3.8566833338511803,
+            "vector_error_m_s": 1.2228280327817844
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 113.0,
+            "speed_m_s": 3.4
+          },
+          "pre_projection": {
+            "abs_pct": 61.04955525955417,
+            "bias_m_s": 2.0756848788248417,
+            "dir_error_deg": 39.255055538076874,
+            "from_deg": 152.25505553807687,
+            "speed_m_s": 5.475684878824842,
+            "vector_error_m_s": 3.56524320221955
+          },
+          "projected": {
+            "abs_pct": 57.64022666371527,
+            "bias_m_s": 1.959767706566319,
+            "dir_error_deg": 39.40016253815088,
+            "from_deg": 152.40016253815088,
+            "speed_m_s": 5.359767706566319,
+            "vector_error_m_s": 3.481925159181864
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "6ba13dc7bcca8686d6213074559161c7645343979d7e465717597549744d4fe5",
+      "boundary_relative_closure": 4.3756784548063167e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -13480449.3351,
+          -14156298.3652
+        ],
+        "ground": [
+          1.77954206926e-10,
+          1.77954206926e-10
+        ],
+        "north": [
+          -228976138.568,
+          -225794153.104
+        ],
+        "south": [
+          226554425.015,
+          224214396.804
+        ],
+        "top": [
+          -2291258.96619,
+          2160838.45421
+        ],
+        "west": [
+          12428534.4222,
+          13575216.2112
+        ]
+      },
+      "common_forcing_sha256": "9feda4de3e2f4e7f211057957cdf295fccbf1ef2a7144e00484ed9d91b0e7884",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "86249819d8b05ae30efc2cabc6999feefe68302319576780c442beb7751f12cf",
+        "Uwrf": "199681bc3c89b30e4e0a094304219c4c5e531c53de16587c013abac9e4ab0a11",
+        "phi": "705f6cb2033ae751e7f77ea5a0e2720b01446c6fb4ca4cf1ed08d70702df6150"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T12:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 2.10718484595e-12,
+        "meanAbsDivergenceAfter": 5.02325598332e-16,
+        "meanAbsDivergenceBefore": 0.000306190940902,
+        "volumeWeightedRmsWindCorrection": 0.157919074423
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 135.8,
+            "speed_m_s": 4.5
+          },
+          "pre_projection": {
+            "abs_pct": 17.534286644820774,
+            "bias_m_s": 0.7890428990169349,
+            "dir_error_deg": 6.143495066281105,
+            "from_deg": 141.94349506628112,
+            "speed_m_s": 5.289042899016935,
+            "vector_error_m_s": 0.9465537347101847
+          },
+          "projected": {
+            "abs_pct": 17.65965713647838,
+            "bias_m_s": 0.7946845711415271,
+            "dir_error_deg": 6.588496606656804,
+            "from_deg": 142.38849660665682,
+            "speed_m_s": 5.294684571141527,
+            "vector_error_m_s": 0.9727419666774257
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 5.5
+          },
+          "pre_projection": {
+            "abs_pct": 34.23780467847627,
+            "bias_m_s": -1.883079257316195,
+            "dir_error_deg": 10.024768528606614,
+            "from_deg": 124.9752314713934,
+            "speed_m_s": 3.616920742683805,
+            "vector_error_m_s": 2.0379937322790154
+          },
+          "projected": {
+            "abs_pct": 33.4388094796783,
+            "bias_m_s": -1.8391345213823063,
+            "dir_error_deg": 8.782501739865523,
+            "from_deg": 126.21749826013448,
+            "speed_m_s": 3.6608654786176937,
+            "vector_error_m_s": 1.9633068008295578
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 113.0,
+            "speed_m_s": 4.0
+          },
+          "pre_projection": {
+            "abs_pct": 31.148965588810217,
+            "bias_m_s": 1.2459586235524087,
+            "dir_error_deg": 38.99731425820522,
+            "from_deg": 151.99731425820522,
+            "speed_m_s": 5.245958623552409,
+            "vector_error_m_s": 3.3020962172515147
+          },
+          "projected": {
+            "abs_pct": 28.740797930688554,
+            "bias_m_s": 1.1496319172275422,
+            "dir_error_deg": 39.04139780793733,
+            "from_deg": 152.04139780793733,
+            "speed_m_s": 5.149631917227542,
+            "vector_error_m_s": 3.2436591107897756
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "6d93a5733706437976030dbe5358f01ccbf8f683dd341b20ecda848bf3c3c1cf",
+      "boundary_relative_closure": 8.981343966802826e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -49754472.4024,
+          -51331485.9699
+        ],
+        "ground": [
+          1.16726517341e-10,
+          1.16726517341e-10
+        ],
+        "north": [
+          -243878477.237,
+          -239827916.092
+        ],
+        "south": [
+          252976226.978,
+          251215254.907
+        ],
+        "top": [
+          -2951619.77694,
+          475084.568177
+        ],
+        "west": [
+          37486992.253,
+          39469062.5862
+        ]
+      },
+      "common_forcing_sha256": "c9d7eb5a26c1e0e5a8dc7c1920348dbac73ccaf59840b45948f896d9d4b91afc",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00058",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "39bd6b4465bbda5b5c944c80070ee339f7b90f89b352d211c990f6a7fb136602",
+        "Uwrf": "29cc3fcc2578fe9de3f820664d60924640d7e8d3f2fd5503a8e7ef755054d57d",
+        "phi": "de30ffcb18efef29472793905effd89e494ff1fdeba2e82db144cc0125ace12c"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T13:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.91150000319e-12,
+        "meanAbsDivergenceAfter": 4.71538620148e-16,
+        "meanAbsDivergenceBefore": 0.000308870655653,
+        "volumeWeightedRmsWindCorrection": 0.157076337999
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 139.2,
+            "speed_m_s": 4.7
+          },
+          "pre_projection": {
+            "abs_pct": 9.788883046787173,
+            "bias_m_s": 0.4600775031989972,
+            "dir_error_deg": 0.5242042464394672,
+            "from_deg": 139.72420424643946,
+            "speed_m_s": 5.160077503198997,
+            "vector_error_m_s": 0.4622784437170609
+          },
+          "projected": {
+            "abs_pct": 9.428056515665542,
+            "bias_m_s": 0.44311865623628055,
+            "dir_error_deg": 1.394653042313422,
+            "from_deg": 140.5946530423134,
+            "speed_m_s": 5.143118656236281,
+            "vector_error_m_s": 0.45899422044812344
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 5.2
+          },
+          "pre_projection": {
+            "abs_pct": 28.67112466532748,
+            "bias_m_s": -1.490898482597029,
+            "dir_error_deg": 13.687893612725475,
+            "from_deg": 121.31210638727454,
+            "speed_m_s": 3.709101517402971,
+            "vector_error_m_s": 1.821628840404857
+          },
+          "projected": {
+            "abs_pct": 28.16859538429514,
+            "bias_m_s": -1.4647669599833475,
+            "dir_error_deg": 12.294229890395172,
+            "from_deg": 122.70577010960481,
+            "speed_m_s": 3.7352330400166527,
+            "vector_error_m_s": 1.7425287308573305
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 4.4
+          },
+          "pre_projection": {
+            "abs_pct": 14.8432939588317,
+            "bias_m_s": 0.6531049341885948,
+            "dir_error_deg": 14.100781046828928,
+            "from_deg": 149.10078104682893,
+            "speed_m_s": 5.053104934188595,
+            "vector_error_m_s": 1.3290615380294823
+          },
+          "projected": {
+            "abs_pct": 12.769048319836848,
+            "bias_m_s": 0.5618381260728214,
+            "dir_error_deg": 13.995842852593995,
+            "from_deg": 148.995842852594,
+            "speed_m_s": 4.961838126072822,
+            "vector_error_m_s": 1.2696095389499966
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "79e82e20b01b6ab16cf2f3f34b520970764a773dffcc945059fa3de98f1d0cda",
+      "boundary_relative_closure": 1.7392367780188503e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -63723477.5628,
+          -65803342.6299
+        ],
+        "ground": [
+          2.41487163599e-10,
+          2.41487163599e-10
+        ],
+        "north": [
+          -253568596.702,
+          -248785918.903
+        ],
+        "south": [
+          272167867.35,
+          271129809.646
+        ],
+        "top": [
+          -9527436.78691,
+          -1727503.01529
+        ],
+        "west": [
+          42325203.7151,
+          45186954.9023
+        ]
+      },
+      "common_forcing_sha256": "2c893cc638b45a91644ce0385832bd3830572e1591519566376f0bc199b2786f",
+      "donors": [
+        "ME00026",
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00331",
+        "ME00334"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "afbe9c0559e58916c26244120e1860801961c25a9c4043f227674c777740f306",
+        "Uwrf": "7fd317df5ff90fa7d7d2c34ea94453c3074c6acbdaf911e00a087ea4934205d5",
+        "phi": "85cc30483f9365b497bed29cb9824544308ae1e8616440d38b8b6c25382165ec"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T14:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.78391812369e-12,
+        "meanAbsDivergenceAfter": 4.50787082157e-16,
+        "meanAbsDivergenceBefore": 0.000317025905845,
+        "volumeWeightedRmsWindCorrection": 0.158692599025
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 144.0,
+            "speed_m_s": 4.2
+          },
+          "pre_projection": {
+            "abs_pct": 14.286344148787636,
+            "bias_m_s": 0.6000264542490807,
+            "dir_error_deg": 7.1802610836033125,
+            "from_deg": 136.8197389163967,
+            "speed_m_s": 4.800026454249081,
+            "vector_error_m_s": 0.8223321413834933
+          },
+          "projected": {
+            "abs_pct": 13.446707185283628,
+            "bias_m_s": 0.5647617017819124,
+            "dir_error_deg": 5.99232090967277,
+            "from_deg": 138.00767909032723,
+            "speed_m_s": 4.764761701781913,
+            "vector_error_m_s": 0.7332469384425805
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 124.0,
+            "speed_m_s": 4.8
+          },
+          "pre_projection": {
+            "abs_pct": 28.976179684190633,
+            "bias_m_s": -1.3908566248411502,
+            "dir_error_deg": 7.60383150575899,
+            "from_deg": 116.396168494241,
+            "speed_m_s": 3.4091433751588496,
+            "vector_error_m_s": 1.4907271756298062
+          },
+          "projected": {
+            "abs_pct": 28.664800970842155,
+            "bias_m_s": -1.3759104466004235,
+            "dir_error_deg": 5.932868140968367,
+            "from_deg": 118.06713185903162,
+            "speed_m_s": 3.4240895533995763,
+            "vector_error_m_s": 1.4384708385736888
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 3.5
+          },
+          "pre_projection": {
+            "abs_pct": 45.54637504416824,
+            "bias_m_s": 1.5941231265458882,
+            "dir_error_deg": 11.506325583188953,
+            "from_deg": 146.50632558318895,
+            "speed_m_s": 5.094123126545888,
+            "vector_error_m_s": 1.804958674374561
+          },
+          "projected": {
+            "abs_pct": 42.60104605429235,
+            "bias_m_s": 1.491036611900232,
+            "dir_error_deg": 11.291113254972316,
+            "from_deg": 146.29111325497232,
+            "speed_m_s": 4.991036611900232,
+            "vector_error_m_s": 1.702762292738207
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "c5f8376fd8ecb492a89255bd11772f815173bb74f4e2b4b891f2f96ee7129424",
+      "boundary_relative_closure": 7.146255430354834e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -52847193.7801,
+          -54111502.9553
+        ],
+        "ground": [
+          -1.62592606046e-10,
+          -1.62592606046e-10
+        ],
+        "north": [
+          -272674169.016,
+          -267727286.181
+        ],
+        "south": [
+          275127300.171,
+          274389766.381
+        ],
+        "top": [
+          -11927968.4124,
+          5900757.18776
+        ],
+        "west": [
+          39056896.8547,
+          41548265.568
+        ]
+      },
+      "common_forcing_sha256": "5735e8ee4a6a8978673f84cc3925cb296276f7e436edd916af28d598b6bcb314",
+      "donors": [
+        "ME00027",
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "bdd9247712879edc2b99a4ff75510b11ae6fff991fb0c60acbaf60c6426cf3ab",
+        "Uwrf": "e7ba3e1c1b3d9880f42d5edbe829566e22f60328e7328e34ddc154c9da8fb5b1",
+        "phi": "0930724d85874c812ba767434d3b2a433b50ca3d168bbc9cad61e781245834c4"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T15:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.72540312633e-12,
+        "meanAbsDivergenceAfter": 4.32936851584e-16,
+        "meanAbsDivergenceBefore": 0.00032064367232,
+        "volumeWeightedRmsWindCorrection": 0.156709124011
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 145.4,
+            "speed_m_s": 3.8
+          },
+          "pre_projection": {
+            "abs_pct": 19.793136077621146,
+            "bias_m_s": 0.7521391709496035,
+            "dir_error_deg": 12.03389545489867,
+            "from_deg": 133.36610454510134,
+            "speed_m_s": 4.552139170949603,
+            "vector_error_m_s": 1.1515145495097463
+          },
+          "projected": {
+            "abs_pct": 18.68863958069242,
+            "bias_m_s": 0.710168304066312,
+            "dir_error_deg": 10.768057737354354,
+            "from_deg": 134.63194226264565,
+            "speed_m_s": 4.510168304066312,
+            "vector_error_m_s": 1.052572249086409
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 124.0,
+            "speed_m_s": 4.3
+          },
+          "pre_projection": {
+            "abs_pct": 31.653269001031912,
+            "bias_m_s": -1.3610905670443723,
+            "dir_error_deg": 24.705165113112173,
+            "from_deg": 99.29483488688783,
+            "speed_m_s": 2.9389094329556276,
+            "vector_error_m_s": 2.0410636610114348
+          },
+          "projected": {
+            "abs_pct": 32.248133191560235,
+            "bias_m_s": -1.38666972723709,
+            "dir_error_deg": 22.764899288677327,
+            "from_deg": 101.23510071132266,
+            "speed_m_s": 2.91333027276291,
+            "vector_error_m_s": 1.9684003419538805
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 2.9
+          },
+          "pre_projection": {
+            "abs_pct": 94.15390392803667,
+            "bias_m_s": 2.730463213913063,
+            "dir_error_deg": 11.75076797373194,
+            "from_deg": 146.75076797373194,
+            "speed_m_s": 5.630463213913063,
+            "vector_error_m_s": 2.853037669245899
+          },
+          "projected": {
+            "abs_pct": 90.12162581563956,
+            "bias_m_s": 2.613527148653547,
+            "dir_error_deg": 11.503664768825274,
+            "from_deg": 146.50366476882527,
+            "speed_m_s": 5.513527148653547,
+            "vector_error_m_s": 2.733662193900787
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    },
+    {
+      "archive_sha256": "65e8df55ddb970ddc6cbf5fa5c5b99e4439a80ff99c2f4f6264d57fce06b88dc",
+      "boundary_relative_closure": 6.665145729814786e-13,
+      "boundary_volume_flux_before_after_m3_s": {
+        "east": [
+          -65961835.2309,
+          -66461337.9981
+        ],
+        "ground": [
+          1.69730340893e-11,
+          1.69730340893e-11
+        ],
+        "north": [
+          -275012106.161,
+          -271098348.648
+        ],
+        "south": [
+          279254101.596,
+          278023357.048
+        ],
+        "top": [
+          -5295410.28135,
+          5184170.42345
+        ],
+        "west": [
+          53797460.873,
+          54352159.1751
+        ]
+      },
+      "common_forcing_sha256": "49c38ec96becbc0df237f74b64443827ba6c44c73120ce6b91428a1331967346",
+      "donors": [
+        "ME00041",
+        "ME00055",
+        "ME00197",
+        "ME00199",
+        "ME00205",
+        "ME00214",
+        "ME00270",
+        "ME00305",
+        "ME00309",
+        "ME00310",
+        "ME00331",
+        "ME00334",
+        "ME00349"
+      ],
+      "excluded": [
+        "ME00338",
+        "ME00200",
+        "ME00045"
+      ],
+      "sha256": {
+        "U": "98c75e9c9bc1ffb9faaa3c9d65088204dbc4a2cc173a69661a58fc52cb4a575c",
+        "Uwrf": "0c0eb228413c47dac18c28e7e3dbc5531b7e13fc8bbcd5c3b189a94b57cd0eab",
+        "phi": "8cc79bc1cc6e3e9a6891fe531a220f4c8b2059b88854b6662ed6ec306e7c020d"
+      },
+      "spacing_m": 250,
+      "utc": "2026-12-08T16:00:00Z",
+      "volume_projection": {
+        "maxAbsDivergenceAfter": 1.96703942493e-12,
+        "meanAbsDivergenceAfter": 4.7701476852e-16,
+        "meanAbsDivergenceBefore": 0.000315269180532,
+        "volumeWeightedRmsWindCorrection": 0.157694624983
+      },
+      "withheld": {
+        "1043": {
+          "edge_m": 10690.4066542387,
+          "ground_m": 358.62336010806797,
+          "observed": {
+            "from_deg": 153.4,
+            "speed_m_s": 2.9
+          },
+          "pre_projection": {
+            "abs_pct": 59.54452787522246,
+            "bias_m_s": 1.726791308381451,
+            "dir_error_deg": 19.93632616361856,
+            "from_deg": 133.46367383638145,
+            "speed_m_s": 4.626791308381451,
+            "vector_error_m_s": 2.142427563432598
+          },
+          "projected": {
+            "abs_pct": 57.851617824674456,
+            "bias_m_s": 1.6776969169155591,
+            "dir_error_deg": 18.521895237088017,
+            "from_deg": 134.878104762912,
+            "speed_m_s": 4.577696916915559,
+            "vector_error_m_s": 2.046931446423097
+          },
+          "xy_m": [
+            442950.9719652949,
+            4914690.406654239
+          ]
+        },
+        "ME00200": {
+          "edge_m": 4198.733054506942,
+          "ground_m": 304.15191150028136,
+          "observed": {
+            "from_deg": 124.0,
+            "speed_m_s": 4.3
+          },
+          "pre_projection": {
+            "abs_pct": 30.00994775544417,
+            "bias_m_s": -1.2904277534840993,
+            "dir_error_deg": 36.28927522559172,
+            "from_deg": 87.71072477440826,
+            "speed_m_s": 3.0095722465159005,
+            "vector_error_m_s": 2.585606809202349
+          },
+          "projected": {
+            "abs_pct": 31.36551632710354,
+            "bias_m_s": -1.348717202065452,
+            "dir_error_deg": 34.4859960622627,
+            "from_deg": 89.51400393773731,
+            "speed_m_s": 2.9512827979345477,
+            "vector_error_m_s": 2.505869880924213
+          },
+          "xy_m": [
+            450801.26694549306,
+            4909041.325094036
+          ]
+        },
+        "ME00338": {
+          "edge_m": 5736.977127196267,
+          "ground_m": 428.0603924687239,
+          "observed": {
+            "from_deg": 135.0,
+            "speed_m_s": 2.5
+          },
+          "pre_projection": {
+            "abs_pct": 134.34098912883985,
+            "bias_m_s": 3.3585247282209965,
+            "dir_error_deg": 11.463455588819016,
+            "from_deg": 146.46345558881902,
+            "speed_m_s": 5.8585247282209965,
+            "vector_error_m_s": 3.444419745651455
+          },
+          "projected": {
+            "abs_pct": 129.52836928102846,
+            "bias_m_s": 3.238209232025711,
+            "dir_error_deg": 11.081953943253865,
+            "from_deg": 146.08195394325386,
+            "speed_m_s": 5.738209232025711,
+            "vector_error_m_s": 3.3197882040516675
+          },
+          "xy_m": [
+            447439.68278976565,
+            4922263.022872804
+          ]
+        }
+      }
+    }
+  ],
+  "mesh": {
+    "bottom_centroid_agl_range_m": [
+      9.986622317382796,
+      10.012231888671863
+    ],
+    "bounds_m": [
+      431000,
+      4904000,
+      455000,
+      4928000
+    ],
+    "counts": {
+      "cells": 119808,
+      "faces": 371136,
+      "internal faces": 347712,
+      "points": 131726
+    },
+    "ground": {
+      "crop_m": [
+        431000,
+        4904000,
+        455000,
+        4928000
+      ],
+      "smoothing_m": 400,
+      "step_m": 250,
+      "terrain_sha256": "5de0080b084d3467dbe211bed046433a33e279b9cf36afeba3b9ebd7b54aedcc"
+    },
+    "maximum_nonorthogonality_deg": 16.1524643,
+    "maximum_skewness": 0.513448587,
+    "mean_nonorthogonality_deg": 3.41175985,
+    "native_check": "Mesh OK.",
+    "native_sha256": {
+      "0/C": "78173cba6a8d5350c8d2d226f6d7e6d758034f7458712fac882b736278ce5047",
+      "0/V": "112ea081efe37e6d1216e123d4d2d33c0249ec8610d22bb3445ce688fc49599c",
+      "constant/polyMesh/faces": "13f3dc7717847320eb12cf29f7a57b97aab28c8d295c74108f5b4595a98588d3",
+      "constant/polyMesh/neighbour": "1d88808d3a1523363a38b550cb1dddcc792a1c0f4eb4a6d0544954642d4d611c",
+      "constant/polyMesh/owner": "2b96e1714ed57acbf99ef9314073db92537a747874a96dfe609087e08fab89f3",
+      "constant/polyMesh/points": "3a89cb3412b60f00966abce71e1ffd6044ee0740fea8d989ed8a46a3f2cb6c51"
+    },
+    "ordered_mesh_npz_sha256": "ac62167640f0156369395fdfa74b3be48be13df0ce7855edad214faae0c66c10"
+  },
+  "smoothing_m": 400,
+  "spacing_m": 250
+}

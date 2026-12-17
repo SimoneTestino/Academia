@@ -23,6 +23,10 @@ Unit for this table is µg/m³ of a **passive tracer per 1 g/s**. Each site is r
 * **Initial rise.** A separate 3D calculation uses a 60 m outlet, about 2.61 m internal diameter, 140 °C gas and 10 °C surroundings. The cross-section 150 m downstream carries 1.7% of the tracer flux below outlet height at 3 m/s, versus 31.2% at 6 m/s on the finer mesh. This material is still airborne. [Flux shares](data/plane-flow.json) · [Release protocol](COUPLING.md).
 * **Health and air measurements.** These hours cannot predict annual exposure or illness. The [nitrogen comparison](Nitrogen/) relates a tracer to measured mass solely to show scale. Read the [annual observations](../../../Observations/Cairo_Stations/Annual_Context/) for observed air quality.
 
+## Does finer terrain help?
+
+A [matched comparison on four local grids](Nested/) separates the footprint of the simulation, mesh spacing and terrain smoothing. In the two twelve-hour windows the absolute speed error relative to total observed speed falls from 33.7% to 26.0% at the exposed pass. It rises from 73.4% to 84.4% at Dego. At Bragno the response to the Cengio release on 5 December changes by a factor of about 21 at the same one-square-kilometre support. This rules out a precise receptor-level forecast from the current runs.
+
 ## Can station observations constrain the three-dimensional flow?
 
 The [station-denial experiment](Assimilation/) follows the measurements into the pressure equation and then into the transport solver. It compares all 576 hours of four fixed periods and a [further 288 hours](Assimilation/Post_Projection/). The [survey of 43 locations](Assimilation/Exposure/) tests whether fine-scale terrain alone helps at an unseen station.

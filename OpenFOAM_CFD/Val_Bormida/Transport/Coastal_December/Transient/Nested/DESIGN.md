@@ -1,0 +1,16 @@
+# A local terrain experiment within the extended wind and tracer study
+
+17 December 2026. Recorded after the 1 km / 500 m comparison, the station survey and the unsuccessful point exposure regression. The extended weather, coast and mass accounts remain the primary domains. This is a deliberately bounded resolution test, not a second choice of regional domain.
+
+## Why this test
+
+The 500 m wind test sampled vertices from a surface already smoothed with a Gaussian standard deviation of 400 m. A finer grid does not restore a summit or a valley floor removed from that input. Use the two native 5 m regional terrain products including the divide and surroundings. Compare a change in resolution alone with a change in the terrain itself. Do not shift the surface to fit any instrument height.
+
+## Matched design
+
+* Area 431–455 km E, 4904–4928 km N, EPSG:32632. The window includes both hypothetical stack sites, the three Cairo sites, Dego, the exposed pass at Cadibona and Bergalli. The coast and distant transport remain in the full 121 × 130 km simulation. These local runs have open lateral faces, no incoming tracer and no exchange back to the full domain.
+* A. Keep the 1 km vertex surface and trial area fixed. B. Linearly interpolate the same vertices to 250 m. C. Use the 5 m native terrain averaged at 25 m, smoothed with a 100 m Gaussian and sampled every 250 m. D. Refine the same new surface to 125 m. Retain all four if numerically admissible, even if they deteriorate local estimates. Keep the bottom layer 20 m thick and the same 13 layers and lid throughout.
+* All 24 hours in the two existing 5 and 8 December windows. Match the *pre*-projection, pre-existing WRF analysis byte for byte, interpolate in space and height above ground and reproject on each new mesh. This isolates terrain and boundary truncation effects. The meteorological input itself is not made more detailed. The result is a diagnostic pressure correction, not a non-neutral weather forecast.
+* Observe wind at the unchanged sensor coordinates. Use Dego and Cadibona on the common hours and check the independent Mazzucca series with the same clock policy as in the wider station test. State any missing stations or gaps. Do not assimilate these contemporaneous measurements. Report individual speed, direction, vector and calm-event errors, not an average over the best sites. For input sensitivity, compare with the original wide-domain values too.
+* Use a constant passive source under identical heat handoff and diffusivity conventions to the 1 km receptor comparison. Compare the recipient cell, a common 1 km square and a common 3 km square for each station within the local bounds, with the original source footprint conserved. Separate a sensitivity allowing a more compact source on the finer grid. Report numerical balances, changes and top and side losses. Interpret only receptors inside the test area, never a distant return from the coast. If a method fails a numerical check, report the failure.
+* The 20% target concerns hourly wind, not vertical elevation differences or mass conservation, and is not an allowance to tune the ground. No claim of independent plume verification follows from these episodes.

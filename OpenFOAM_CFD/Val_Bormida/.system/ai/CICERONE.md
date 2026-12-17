@@ -6,6 +6,7 @@ Reviewed on 17 December 2026 against the public project tree. This map covers th
 | --- | --- | --- |
 | Is the drop in recorded calms specific to Dego? | [Matched calendars at 19 sites](../../Transport/Coastal_December/Transient/Assimilation/Instrument_History/) | [Comparison at equal maxima](../../Transport/Coastal_December/Transient/Assimilation/Instrument_History/MAXIMA.md) |
 | Does local information improve the wind farther away? | [Withheld instruments](../../Transport/Coastal_December/Transient/Assimilation/) | [Pressure response](../../Transport/Coastal_December/Transient/Assimilation/Post_Projection/) and [terrain exposure](../../Transport/Coastal_December/Transient/Assimilation/Exposure/) |
+| Does refining the terrain reduce the error? | [Four local grids](../../Transport/Coastal_December/Transient/Nested/) | [Matched tracer tests](../../Transport/Coastal_December/Transient/Nested/data/tracer-scores.json) |
 | How do time-varying winds reach the tracer equation? | [Hourly projections and transfer](../../Transport/Coastal_December/Transient/) | [Independent budget audit](../../Transport/Coastal_December/Transient/scripts/check.py) |
 | Can a tracer percentage be interpreted as a health effect? | [Mass comparison](../../Transport/Coastal_December/Transient/Nitrogen/) | [Background, guidance and limitations](../../Observations/Cairo_Stations/Annual_Context/) |
 | What did the instruments record? | [Cairo monitoring stations](../../Observations/Cairo_Stations/) | [Frozen data and provenance](../../data/) |
