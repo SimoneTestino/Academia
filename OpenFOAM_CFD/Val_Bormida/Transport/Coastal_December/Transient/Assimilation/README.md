@@ -1,6 +1,6 @@
 # Can you reconstruct a sheltered station without reading its anemometer?
 
-[Changing winds and transport](../) · [Observation network](../../WRF/Verification/) · [Terrain survey](Exposure/) · [Pressure-aware transfer](Post_Projection/)
+[Changing winds and transport](../) · [Observation network](../../WRF/Verification/) · [Terrain survey](Exposure/) · [Pressure-aware transfer](Post_Projection/) · [Local thermometers and calm hours](Valley_Weather/)
 
 A better estimate at a station can coincide with very little improvement a few kilometres away. Our strongest test of this distinction withholds the current readings at Dego–Girini, Colle di Cadibona and Savona–Istituto Nautico together. It covers every hour of 5–7 February, May and August and 1–15 December 2026 in UTC. Those 24 days overrepresent December. The weather service that produced the upstream analysis may itself use observations.
 
