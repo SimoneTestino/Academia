@@ -44,6 +44,8 @@ For Ferrania on 8 December, the 12 h Bragno cell mean changes from 0.257 under P
 
 ## Verify the published results
 
+The [twenty run records](data/runs/) include four independent repeats of the unadjusted ICON control, labelled `panelP`. These records intentionally match the parent transport results except for the run, variant and wind labels. This makes it possible to verify the reductions against a completed working directory with `python scripts/transport.py "$project" --stage "$stage"`, without running the four controls again. Keep `--stage` off when checking the summaries alone.
+
 Use a clean Python environment with NumPy and SciPy. Run in this directory.
 
 ```bash
