@@ -1,5 +1,7 @@
 # Data attribution
 
+The [Bolzano reconstruction](Observations/Bolzano_Transport/) uses observations by Falocchi et al. from [PANGAEA.898761](https://doi.org/10.1594/PANGAEA.898761). See the [experiment-specific terms and terrain credits](Observations/Bolzano_Transport/README.md#sources-and-rights), in particular the CC BY-NC 4.0 licence on the tracer measurements. This repository provides model output and aggregate diagnostics. Obtain original observations from each provider under its terms.
+
 | File or result | Producer, origin and transformation | Terms |
 | --- | --- | --- |
 | `data/processed_data/overview_100m.tif` | Derived regional terrain mosaic, resampled from the Regione Liguria 2023 DTM and Regione Piemonte ICE 2009–2011 DTM at 100 m spacing. Liguria takes precedence on overlapping cells. The model samples only the declared window plus its smoothing halo. Original WCS requests and response hashes are in the manifest. | Regione Liguria states CC BY without a version on the product page. Regione Piemonte specifies CC BY 4.0. Preserve both attributions and the transformation description. [Liguria record](https://geodati.gov.it/geoportale/visualizzazione-metadati/scheda-metadati?metadataid=r_liguri:D.2056), [regional terms](https://www.regione.liguria.it/homepage-opendata/opendata-per-tipo/opendata-cartografia/item/22047-dtm-modello-digitale-terre-edizione-liguria-2017.html), [Piemonte record](https://www.geoportale.piemonte.it/geonetwork/auth/api/records/r_piemon:224de2ac-023e-441c-9ae0-ea493b217a8e). |

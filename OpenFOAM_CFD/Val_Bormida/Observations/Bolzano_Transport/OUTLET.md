@@ -1,0 +1,9 @@
+# Sensitivity to the half-hour plant record
+
+17 December 2026. This comparison was defined after the sample discrepancies and the published outlet data were examined. The standard block experiment has 1/14 morning and 29/51 afternoon quantified samples above the campaign threshold. These outcomes stay in the report regardless of this sensitivity.
+
+Use the 250 m grid, both releases, a 15 s step and exactly the same projected block wind, diffusivity, sample times and receptor treatment. Replace the Table 3 outlet temperature and velocity in the rise calculation with the time-matched half-hour outlet records from PANGAEA. The file metadata in section 2 label the end of the averaging interval in UTC+1. Check both versions, location, outlet altitude, end times and reliability columns. Widen neither thermal bounds nor the range of resolved bearings to improve sample counts.
+
+Calculate exit speed using the reference cross section, volume at normal conditions and the measured temperature, holding absolute pressure equal to normal pressure and ignoring moisture correction as in the original design. The diameter was inferred from a nominal operating point, so these speeds are computed sensitivities. Keep the two SF₆ mass rates fixed. Where wind at stack height is below 0.5 m/s the model retains the same unresolved injection. Report the resulting mass with and without a rise correction. No local wind, receptor or source parameter is optimised.
+
+Check all 66 incoming flux hashes and all step budgets. Compare predicted mixing ratios before and after the change at all 79 table windows and at the two original-file supports. Report the mean and maximum absolute change, detections above the quantification threshold and absolute errors. Ask whether the source specification plausibly explains the morning deficit. The test does not address wind direction, exit wake, deposition or chemical transformation.

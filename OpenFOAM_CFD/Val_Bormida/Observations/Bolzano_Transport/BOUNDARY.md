@@ -1,0 +1,11 @@
+# Open southern boundary and residual tracer
+
+This follow-up was designed after observing the coarser-grid results, including the negligible computed residual of the first pulse at 12:40. It is an explanatory test, not a second independent validation. The field experiment describes concentrations consistent with earlier emissions in [section 4 and Fig. 10](https://essd.copernicus.org/articles/12/277/2020/). The origin of an individual sample cannot be assigned from that observation alone.
+
+Test whether clipping the southern branch can account for the disappearance. At 250 m spacing, extend the mesh south by 20 km, west by 8 km and east by 6 km. Keep the same northern limit, lid, time step, layers, five in-domain weather stations, stack physics and sampling. Preserve **every terrain vertex** of the earlier box. The new pressure projection is free to change the wind and hence the stack transfer. Compare upper and lower bounds on the effect by retaining the afternoon-only control. Compute the tracer still in the air before the second pulse, how much exited the computational boundary and the fraction attributable to the first pulse in the later samples by linear subtraction. Use all observations and publish results even if they deteriorate.
+
+Keep the reference 10 m terrain extraction. In the added strip, use a second provincial extraction at about 33 m, with gaps filled by the public Copernicus GLO-30 product. This is a surface model. Do not equate buildings or vegetation with bare-earth elevation. The overlap is fixed exactly. New elevations are smoothed, and tapered into those of the original boundary only in the added cells. Test both continuity of the mesh and the source/receptor cells.
+
+A re-entry from farther south may remain unrepresented. Meteorology still extrapolates one local column. A failure to improve is not evidence that recirculation did not occur. Additional stations outside the earlier box are an independent wind check only. No tracer values or concentration residuals are used to change the forcing.
+
+Copernicus DEM GLO-30 data obtained from the [AWS Registry of Open Data](https://registry.opendata.aws/copernicus-dem/). No original elevation tile is redistributed. The source and derived-use acknowledgement in the study README applies here.

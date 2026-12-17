@@ -1,0 +1,382 @@
+{
+  "eligible": 6477,
+  "lidar": "866ba10d5c0b4d2bb8970e7baf81f256896a9081829d9dfa706c361d98ce050c",
+  "panels": {
+    "13am": {
+      "circular_mae_degrees": {
+        "flip_u": 128.69923,
+        "flip_v": 51.30077,
+        "opposite": 68.10108,
+        "quarter_ccw": 21.89892,
+        "quarter_cw": 158.10108,
+        "supplied": 111.89892,
+        "swap": 141.30077,
+        "swap_negatives": 38.69923
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.99871,
+        "day_13_angle_mae_deg": 3.02779,
+        "n": 1229,
+        "n_maroon": 0,
+        "quarter_mean_angle_deg": 21.90305,
+        "raw_mean_angle_deg": 111.90305,
+        "signed_rotation_deg": 111.90129,
+        "speed_on_maroon": null
+      },
+      "n_speed": 929,
+      "n_vector": 883,
+      "speed_mae_display_capped": 0.39238,
+      "vector_speed": 5.73693
+    },
+    "13pm": {
+      "circular_mae_degrees": {
+        "flip_u": 152.83651,
+        "flip_v": 27.16349,
+        "opposite": 72.47125,
+        "quarter_ccw": 21.23149,
+        "quarter_cw": 158.76851,
+        "supplied": 107.52875,
+        "swap": 115.11426,
+        "swap_negatives": 64.88574
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.96036,
+        "day_13_angle_mae_deg": 12.17537,
+        "n": 479,
+        "n_maroon": 0,
+        "quarter_mean_angle_deg": 19.338,
+        "raw_mean_angle_deg": 101.72821,
+        "signed_rotation_deg": 101.90659,
+        "speed_on_maroon": null
+      },
+      "n_speed": 1205,
+      "n_vector": 315,
+      "speed_mae_display_capped": 0.35452,
+      "vector_speed": 5.09125
+    },
+    "14am": {
+      "circular_mae_degrees": {
+        "flip_u": 144.63568,
+        "flip_v": 35.36432,
+        "opposite": 67.83369,
+        "quarter_ccw": 22.16631,
+        "quarter_cw": 157.83369,
+        "supplied": 112.16631,
+        "swap": 125.36432,
+        "swap_negatives": 54.63568
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.99946,
+        "day_13_angle_mae_deg": 2.98298,
+        "n": 1322,
+        "n_maroon": 376,
+        "quarter_mean_angle_deg": 22.09012,
+        "raw_mean_angle_deg": 112.09012,
+        "signed_rotation_deg": 112.09005,
+        "speed_on_maroon": 10.53934
+      },
+      "n_speed": 196,
+      "n_vector": 187,
+      "speed_mae_display_capped": 0.44537,
+      "vector_speed": 6.13619
+    },
+    "14pm": {
+      "circular_mae_degrees": {
+        "flip_u": 134.19136,
+        "flip_v": 45.80864,
+        "opposite": 68.42928,
+        "quarter_ccw": 21.57072,
+        "quarter_cw": 158.42928,
+        "supplied": 111.57072,
+        "swap": 135.80864,
+        "swap_negatives": 44.19136
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.99934,
+        "day_13_angle_mae_deg": 2.85998,
+        "n": 493,
+        "n_maroon": 0,
+        "quarter_mean_angle_deg": 21.84978,
+        "raw_mean_angle_deg": 111.84978,
+        "signed_rotation_deg": 111.84976,
+        "speed_on_maroon": null
+      },
+      "n_speed": 314,
+      "n_vector": 314,
+      "speed_mae_display_capped": 0.40524,
+      "vector_speed": 5.84637
+    },
+    "campaign": {
+      "circular_mae_degrees": {
+        "flip_u": 135.94343,
+        "flip_v": 44.05657,
+        "opposite": 68.94255,
+        "quarter_ccw": 21.74395,
+        "quarter_cw": 158.25605,
+        "supplied": 111.05745,
+        "swap": 133.67664,
+        "swap_negatives": 46.32336
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.99212,
+        "day_13_angle_mae_deg": 4.23123,
+        "n": 3523,
+        "n_maroon": 376,
+        "quarter_mean_angle_deg": 21.61704,
+        "raw_mean_angle_deg": 110.58239,
+        "signed_rotation_deg": 110.65652,
+        "speed_on_maroon": 10.53934
+      },
+      "n_speed": 2644,
+      "n_vector": 1699,
+      "speed_mae_display_capped": 0.38058,
+      "vector_speed": 5.68139
+    },
+    "day_13": {
+      "circular_mae_degrees": {
+        "flip_u": 135.04584,
+        "flip_v": 44.95416,
+        "opposite": 69.25017,
+        "quarter_ccw": 21.72343,
+        "quarter_cw": 158.27657,
+        "supplied": 110.74983,
+        "swap": 134.41533,
+        "swap_negatives": 45.58467
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.98498,
+        "day_13_angle_mae_deg": 5.59318,
+        "n": 1708,
+        "n_maroon": 0,
+        "quarter_mean_angle_deg": 21.1837,
+        "raw_mean_angle_deg": 109.04957,
+        "signed_rotation_deg": 109.18119,
+        "speed_on_maroon": null
+      },
+      "n_speed": 2134,
+      "n_vector": 1198,
+      "speed_mae_display_capped": 0.371,
+      "vector_speed": 5.56716
+    },
+    "day_14": {
+      "circular_mae_degrees": {
+        "flip_u": 138.08974,
+        "flip_v": 41.91026,
+        "opposite": 68.20697,
+        "quarter_ccw": 21.79303,
+        "quarter_cw": 158.20697,
+        "supplied": 111.79303,
+        "swap": 131.91026,
+        "swap_negatives": 48.08974
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.99943,
+        "day_13_angle_mae_deg": 2.94957,
+        "n": 1815,
+        "n_maroon": 376,
+        "quarter_mean_angle_deg": 22.02484,
+        "raw_mean_angle_deg": 112.02484,
+        "signed_rotation_deg": 112.02479,
+        "speed_on_maroon": 10.53934
+      },
+      "n_speed": 510,
+      "n_vector": 501,
+      "speed_mae_display_capped": 0.42066,
+      "vector_speed": 5.95454
+    },
+    "first": {
+      "circular_mae_degrees": {
+        "flip_u": null,
+        "flip_v": null,
+        "opposite": null,
+        "quarter_ccw": null,
+        "quarter_cw": null,
+        "supplied": null,
+        "swap": null,
+        "swap_negatives": null
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": 0.99952,
+        "day_13_angle_mae_deg": 3.80278,
+        "n": 112,
+        "n_maroon": 93,
+        "quarter_mean_angle_deg": 22.98397,
+        "raw_mean_angle_deg": 112.98397,
+        "signed_rotation_deg": 112.98402,
+        "speed_on_maroon": 10.43392
+      },
+      "n_speed": 0,
+      "n_vector": 0,
+      "speed_mae_display_capped": null,
+      "vector_speed": null
+    },
+    "second": {
+      "circular_mae_degrees": {
+        "flip_u": null,
+        "flip_v": null,
+        "opposite": null,
+        "quarter_ccw": null,
+        "quarter_cw": null,
+        "supplied": null,
+        "swap": null,
+        "swap_negatives": null
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.18119,
+        "concentration": null,
+        "day_13_angle_mae_deg": null,
+        "n": 0,
+        "n_maroon": 0,
+        "quarter_mean_angle_deg": null,
+        "raw_mean_angle_deg": null,
+        "signed_rotation_deg": null,
+        "speed_on_maroon": null
+      },
+      "n_speed": 0,
+      "n_vector": 0,
+      "speed_mae_display_capped": null,
+      "vector_speed": null
+    }
+  },
+  "paper": "5d7e5e558a2cec987a54b59154ecfc140366b04e6bd9373f42d43cc05eba380a",
+  "pixels": {
+    "capped_speed": 10,
+    "fig7d": [
+      147.5,
+      1773.5,
+      1385,
+      1669
+    ],
+    "fig7e": [
+      147.5,
+      1773.5,
+      1836,
+      2120
+    ],
+    "max_rgb_distance": 24,
+    "vertical_range": [
+      200,
+      1400
+    ]
+  },
+  "profiles": 42821,
+  "register_shift": {
+    "-2,0": {
+      "circular_mae_degrees": {
+        "flip_u": 136.44728,
+        "flip_v": 43.55272,
+        "opposite": 69.14205,
+        "quarter_ccw": 21.56155,
+        "quarter_cw": 158.43845,
+        "supplied": 110.85795,
+        "swap": 133.14449,
+        "swap_negatives": 46.85551
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 108.93502,
+        "concentration": 0.99211,
+        "day_13_angle_mae_deg": 4.37876,
+        "n": 3498,
+        "n_maroon": 378,
+        "quarter_mean_angle_deg": 21.50531,
+        "raw_mean_angle_deg": 110.46427,
+        "signed_rotation_deg": 110.53841,
+        "speed_on_maroon": 10.53616
+      },
+      "n_speed": 2634,
+      "n_vector": 1685,
+      "speed_mae_display_capped": 0.37433,
+      "vector_speed": 5.68196
+    },
+    "0,-2": {
+      "circular_mae_degrees": {
+        "flip_u": 135.88076,
+        "flip_v": 44.11924,
+        "opposite": 68.94661,
+        "quarter_ccw": 21.70377,
+        "quarter_cw": 158.29623,
+        "supplied": 111.05339,
+        "swap": 133.79685,
+        "swap_negatives": 46.20315
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.10609,
+        "concentration": 0.99148,
+        "day_13_angle_mae_deg": 4.71865,
+        "n": 3510,
+        "n_maroon": 370,
+        "quarter_mean_angle_deg": 21.62519,
+        "raw_mean_angle_deg": 110.61883,
+        "signed_rotation_deg": 110.69298,
+        "speed_on_maroon": 10.53465
+      },
+      "n_speed": 2677,
+      "n_vector": 1726,
+      "speed_mae_display_capped": 0.37003,
+      "vector_speed": 5.73035
+    },
+    "0,2": {
+      "circular_mae_degrees": {
+        "flip_u": 135.88024,
+        "flip_v": 44.11976,
+        "opposite": 68.82933,
+        "quarter_ccw": 21.81519,
+        "quarter_cw": 158.18481,
+        "supplied": 111.17067,
+        "swap": 133.78735,
+        "swap_negatives": 46.21265
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 109.40293,
+        "concentration": 0.99165,
+        "day_13_angle_mae_deg": 4.35912,
+        "n": 3531,
+        "n_maroon": 380,
+        "quarter_mean_angle_deg": 21.6836,
+        "raw_mean_angle_deg": 110.66509,
+        "signed_rotation_deg": 110.7389,
+        "speed_on_maroon": 10.52661
+      },
+      "n_speed": 2636,
+      "n_vector": 1703,
+      "speed_mae_display_capped": 0.41856,
+      "vector_speed": 5.66777
+    },
+    "2,0": {
+      "circular_mae_degrees": {
+        "flip_u": 135.59434,
+        "flip_v": 44.40566,
+        "opposite": 68.35204,
+        "quarter_ccw": 22.27308,
+        "quarter_cw": 157.72692,
+        "supplied": 111.64796,
+        "swap": 133.90669,
+        "swap_negatives": 46.09331
+      },
+      "direction_only": {
+        "alignment_day_13_deg": 108.33413,
+        "concentration": 0.98667,
+        "day_13_angle_mae_deg": 6.16071,
+        "n": 3591,
+        "n_maroon": 332,
+        "quarter_mean_angle_deg": 21.48346,
+        "raw_mean_angle_deg": 110.0047,
+        "signed_rotation_deg": 110.12222,
+        "speed_on_maroon": 10.58039
+      },
+      "n_speed": 2524,
+      "n_vector": 1719,
+      "speed_mae_display_capped": 0.50313,
+      "vector_speed": 5.7941
+    }
+  },
+  "selection": "Gate 335–685 m ASL, paired fraction >= 0.5. Direction requires mean speed >= 2 m/s and readable pixels in both panels."
+}
