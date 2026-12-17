@@ -2,6 +2,10 @@
 
 [Val Bormida](../../../) · [Wind observations](../WRF/Verification/) · [Industrial crosswind](../../../Thermal/Industrial_Crosswind/) · [Marine boundary](../)
 
+**Start with the [six-day experiment](Continuous/).** The calculation keeps the source on, with 48 hours for the tracer to accumulate and 96 hours for comparison. At Mazzucca, the order of the two sites reverses when the wind reconstruction changes. [Independent wind checks](Continuous/data/wind-check.json) and a [separate test of previous readings](Assimilation/Local_History/) explain why this matters. The shorter experiments below isolate individual changes in the transport.
+
+## Two twelve-hour episodes
+
 A site 7.37 km from Bragno can put more tracer in its model cell than one 2.36 km away. In the 5 December case, Cengio gives the larger 12 h mean there. On 8 December, Ferrania does. The comparison holds the source rate fixed. Neither site has a measured stack release in this study.
 
 | At Bragno, lowest 20 m of a 1 km cell | Ferrania | Cengio | Higher signal in the surrounding nine cells |

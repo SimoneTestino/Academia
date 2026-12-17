@@ -1,0 +1,9 @@
+# A four-day comparison with the mass scale actually observed
+
+17 December 2026. Defined after the continuous tracer calculation, its 12-hour comparisons and the tests on the shorter windows. The sign of the released-mass contrast is known. No calibration uses the observed pollutant record.
+
+Use the 96 complete UTC intervals beginning 5 December at 00 and ending on 9 December at 00. Like the short comparison, treat the OPAS timestamp as the CET start of an interval, then repeat at both adjacent labels. Match every hour of NO, NO₂ and the separate NOₓ channel at each of the three Cairo addresses. Check the NO₂ channel against the public archive. Re-evaluate the assumed gas units on this longer record. Use all nine-cell means only as spatial sensitivity and keep cell results as the primary sampling. Normalise both supports at the station cell. Ratios compare a mean converted mass concentration with the mean local NOₓ mass expressed as NO₂, never the average of hourly percentages.
+
+Keep the same constant mass flow inferred from Modena's reported 2023 total and operating time. For context also report the ten individual annual rates. These are comparison rates from another plant, not expected rates or legal limits in the valley. Include both carriers and both stack locations. Only display percentages for entries above the existing relevance floor. Withhold the comparison if channels, individual hours or required numerical controls fail. Compare the embedded 12-hour subsets with the independent earlier calculation before releasing the full matched record.
+
+The ratio is an indicator of scale. A passive tracer has no chemistry, background feedback or deposition. Values are not predictions for NO₂, a percentage increase in measured air pollution, a dose or a health-risk ratio. The weather and transport are uncertain, in particular during weak winds. Do not select whichever carrier or sampling area produces the most persuasive estimate.

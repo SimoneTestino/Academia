@@ -16,12 +16,30 @@ WINDOW = [420000, 4885000, 480000, 4945000]
 RESOLUTIONS = (1000, 500)
 
 
+def footprint(base, window):
+    """Parent-grid window, using the original 1 km cell addresses."""
+    west, south, east, north = window
+    i, j = int((west - base.x[0] + 500) // 1000), int((south - base.y[0] + 500) // 1000)
+    ni, nj = (east - west) // 1000, (north - south) // 1000
+    assert min(i, j) >= 0 and i + ni <= len(base.x) and j + nj <= len(base.y)
+    assert (
+        base.x[i] == west + 500
+        and base.x[i + ni - 1] == east - 500
+        and base.y[j] == south + 500
+        and base.y[j + nj - 1] == north - 500
+    )
+    return np.s_[j : j + nj, i : i + ni]
+
+
 @contextmanager
-def grid(rr, dx):
+def grid(rr, dx, window=WINDOW):
     original = (rr.NX, rr.NY, rr.NZ, rr.N, rr.BOUNDS, rr.CELL)
     rr.CELL = dx
-    rr.BOUNDS = WINDOW
-    rr.NX = rr.NY = 60000 // dx
+    rr.BOUNDS = window
+    assert (window[2] - window[0]) == (window[3] - window[1]) and (
+        window[2] - window[0]
+    ) % dx == 0
+    rr.NX = rr.NY = (window[2] - window[0]) // dx
     rr.N = rr.NX * rr.NY * rr.NZ
     try:
         yield
@@ -30,26 +48,30 @@ def grid(rr, dx):
 
 
 def setup(rr, c, project, base, native, output, dx):
-    from diagnostics import native_centres
-
-    sys.path.insert(0, str(project / "scripts"))
-    import solve
-
-    target = output / f"mesh-{dx}"
     file = project / "Geography/Basin_Flow/terrain.npz"
     j, i = (WINDOW[1] - rr.BOUNDS[1]) // 500, (WINDOW[0] - rr.BOUNDS[0]) // 500
     with np.load(file) as r:
         z = r["ground_m"][j : j + 121 : dx // 500, i : i + 121 : dx // 500].astype(
             float
         )
-    expected = 60000 // dx
+    return mesh(rr, c, project, base, native, output, dx, WINDOW, file, z, 400)
+
+
+def mesh(rr, c, project, base, native, output, dx, window, file, z, sigma):
+    from diagnostics import native_centres
+
+    sys.path.insert(0, str(project / "scripts"))
+    import solve
+
+    target = output / f"mesh-{dx}"
+    expected = (window[2] - window[0]) // dx
     assert z.shape == (expected + 1, expected + 1) and np.isfinite(z).all()
     if dx == 1000:
         np.testing.assert_array_equal(
             (z[1:, 1:] + z[1:, :-1] + z[:-1, 1:] + z[:-1, :-1]) / 4,
-            base.ground[j // 2 : j // 2 + 60, i // 2 : i // 2 + 60],
+            base.ground[footprint(base, window)],
         )
-    with grid(rr, dx):
+    with grid(rr, dx, window):
         if not target.exists():
             with tempfile.TemporaryDirectory(dir=output) as temp:
                 path = Path(temp) / "build"
@@ -60,10 +82,10 @@ def setup(rr, c, project, base, native, output, dx):
                 src = {
                     "terrain_sha256": w.digest(file),
                     "step_m": dx,
-                    "crop_m": WINDOW,
-                    "smoothing_m": 400,
+                    "crop_m": window,
+                    "smoothing_m": sigma,
                 }
-                cfg = dict(ground=z, receipt=src, bounds=WINDOW, lid_m=4000.0)
+                cfg = dict(ground=z, receipt=src, bounds=window, lid_m=4000.0)
                 solve.setup(
                     case,
                     expected,
@@ -94,7 +116,7 @@ def setup(rr, c, project, base, native, output, dx):
         check = rr.read(target / "data/mesh-check.json")
         assert check["ground"]["terrain_sha256"] == w.digest(file)
         with np.load(target / "data/mesh.npz") as mesh:
-            np.testing.assert_array_equal(z, mesh["ground_m"])
+            np.testing.assert_array_equal(z.astype("f4"), mesh["ground_m"])
             np.testing.assert_allclose(mesh["thickness_m"][..., 0], 20, atol=0.001)
         # A terrain-following hexahedron's volume centroid differs from the
         # mean of the four corner heights plus half its thickness on warped
@@ -156,7 +178,23 @@ def common(a, rr, c, base, stations, work, records, day, h):
     return mod, rows, donors, expected
 
 
-def one(a, rr, c, base, work, dx, geo, mod, rows, donors, expected, stem):
+def one(
+    a,
+    rr,
+    c,
+    base,
+    work,
+    dx,
+    geo,
+    mod,
+    rows,
+    donors,
+    expected,
+    stem,
+    *,
+    window=WINDOW,
+    samples_at=None,
+):
     target = a.output / f"series-{dx}"
     target.mkdir(exist_ok=True)
     file = target / (stem + ".json")
@@ -169,10 +207,10 @@ def one(a, rr, c, base, work, dx, geo, mod, rows, donors, expected, stem):
             and r["common_forcing_sha256"] == expected["projection"]["sha256"]["Uwrf"]
         )
         return r
-    with grid(rr, dx):
+    with grid(rr, dx, window):
         field = resample(base, mod, geo)
         if dx == 1000:
-            np.testing.assert_allclose(field, mod[30:90, 40:100], atol=1e-5)
+            np.testing.assert_allclose(field, mod[footprint(base, window)], atol=1e-5)
         # Reuse the unaltered slip and open BC templates on the new geometry.
         dest = work / str(dx)
         dest.mkdir()
@@ -182,9 +220,13 @@ def one(a, rr, c, base, work, dx, geo, mod, rows, donors, expected, stem):
         checks = c.project(case, dest, "5", geo, field, donors, c.HOLDOUT)
         projected = geo.read(case / "0/U")
         samples = {}
-        for code in c.HOLDOUT:
-            xy = c.position(rows[code])
-            obs = rows[code]["observed"]
+        if samples_at is None:
+            samples_at = {
+                k: (c.position(rows[k]), rows[k]["observed"]) for k in c.HOLDOUT
+            }
+        if set(samples_at) & set(donors):
+            raise ValueError("A donor appears in the station checks")
+        for code, (xy, obs) in samples_at.items():
             samples[code] = dict(
                 observed=obs,
                 pre_projection=c.diagnostics(geo.wind(field, xy), obs),
@@ -192,10 +234,10 @@ def one(a, rr, c, base, work, dx, geo, mod, rows, donors, expected, stem):
                 ground_m=float(geo.sample(geo.ground, xy)),
                 xy_m=[xy.real, xy.imag],
                 edge_m=min(
-                    xy.real - WINDOW[0],
-                    xy.imag - WINDOW[1],
-                    WINDOW[2] - xy.real,
-                    WINDOW[3] - xy.imag,
+                    xy.real - window[0],
+                    xy.imag - window[1],
+                    window[2] - xy.real,
+                    window[3] - xy.imag,
                 ),
             )
         with (

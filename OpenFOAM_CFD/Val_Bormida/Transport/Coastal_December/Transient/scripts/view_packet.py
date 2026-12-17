@@ -27,14 +27,16 @@ def pack(x):
     return code
 
 
-def volume(a, dz, stock):
-    if not np.isfinite(a).all() or a.max() > 1e-5 or a.min() < -1e-12:
+def volume(a, dz, stock, decades=8):
+    if decades not in (8,10):
+        raise ValueError("Unsupported logarithmic coding")
+    if not np.isfinite(a).all() or a.max() > 10.0**(decades-13) or a.min() < -1e-12:
         raise ValueError(f"Display support exceeded {a.min()} {a.max()}")
-    norm = (np.log10(np.maximum(a, 1.0e-13)) + 13.0) * 254.0 / 8.0
+    norm = (np.log10(np.maximum(a, 1.0e-13)) + 13.0) * 254.0 / decades
     code = np.where(a < 1.0e-13, 0, 1 + np.rint(norm)).astype("u1")
     # Transfer is log-quantised, never used for receptor or mass arithmetic.
     equivalent = np.where(
-        code, 10.0 ** ((code.astype(float) - 1.0) * 8.0 / 254.0 - 13.0), 0.0
+        code, 10.0 ** ((code.astype(float) - 1.0) * decades / 254.0 - 13.0), 0.0
     )
     native = float(np.sum(a * dz) * 1.0e6)
     np.testing.assert_allclose(native, stock, rtol=3e-7)

@@ -26,13 +26,25 @@ def require(test, reason):
         raise ValueError(reason)
 
 
-def series(directory, day, source, test, stations):
+def series(
+    directory,
+    day,
+    source,
+    test,
+    stations,
+    *,
+    folder="relief",
+    step_s=60,
+    scheme="upwind",
+):
     task = f"{day}-{source}-{test}"
-    a = read(directory / "relief" / (task + ".json"))
+    a = read(directory / folder / (task + ".json"))
+    require(step_s in (60, 30) and scheme in ("upwind", "blend"), task)
     require(
         a["id"] == task
         and a["resolution_m"] == int(test.split("-")[0])
-        and a["step_s"] == 60
+        and a["step_s"] == step_s
+        and a.get("scheme", "upwind") == scheme
         and a["day"] == day
         and a["site"] == source
         and a["inputs"]["mode"] == test.split("-")[1],
@@ -46,8 +58,8 @@ def series(directory, day, source, test, stations):
         require(t["utc"] == f"2026-12-{day:02d}T{DAY[day] + j:02d}:00:00Z", task)
         b = t["budget"]
         require(
-            b["steps"] == 60
-            and b["dt_s"] == 60
+            b["steps"] == 3600 // step_s
+            and b["dt_s"] == step_s
             and abs(b["source_per_s"] - 1) < 1e-8
             and abs(b["initial_s"] - inventory) < 1e-4
             and max(

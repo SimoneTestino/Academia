@@ -9,7 +9,7 @@ import shutil
 import numpy as np
 from wind_sequence import CENTRES, setup, stamp, digest
 from advance import case_setup, ledger
-from terrain_test import WINDOW, setup as make_grid, grid
+from terrain_test import WINDOW, footprint, setup as make_grid, grid
 from boundary_layer import write_field, addressing
 from moving_source import distribute
 
@@ -17,12 +17,14 @@ from moving_source import distribute
 def adapt(a, cc, rr, base, geo, dx, work, reference, obs, mode):
     from diagnostics import field
 
+    parent_cells = footprint(base, getattr(a, "window", WINDOW))
+
     def read(key):
         path = reference / "0" / key
         if digest(path) != obs[key + "_sha256"]:
             raise ValueError(f"Unexpected regional {key}")
         return field(path.read_text(), "internalField", base.ids.size)[base.ids][
-            30:90, 40:100
+            parent_cells
         ]
 
     def prolong(arr):
@@ -41,7 +43,7 @@ def adapt(a, cc, rr, base, geo, dx, work, reference, obs, mode):
         read("source")
         * field((a.native / "wind-5/0/V").read_text(), "internalField", base.ids.size)[
             base.ids
-        ][30:90, 40:100]
+        ][parent_cells]
     )
     np.testing.assert_allclose(float(amount.sum()), 1.0, rtol=0, atol=2.0e-8)
     if mode == "split":
@@ -79,18 +81,21 @@ def adapt(a, cc, rr, base, geo, dx, work, reference, obs, mode):
     )
 
 
-def receptors(surface, dx, stations):
+def receptors(surface, dx, stations, window=WINDOW):
     # Compare identical squares (original cell and its eight neighbours).
     # Retain the nearest cell separately to expose local variability.
     cells = {}
     for s in stations:
         x, y = s["main"]["utm_m"]
-        i, j = (int((q - b) // dx) for q, b in zip([x, y], WINDOW[:2]))
+        i, j = (int((q - b) // dx) for q, b in zip([x, y], window[:2]))
         if not (0 <= i < surface.shape[1] and 0 <= j < surface.shape[0]):
             continue
         parent = 1000 // dx
         u, v = i // parent * parent, j // parent * parent
-        assert [u // parent + 40, v // parent + 30] == s["main"]["cell"]
+        assert [
+            u // parent + (window[0] - 380000) // 1000,
+            v // parent + (window[1] - 4855000) // 1000,
+        ] == s["main"]["cell"]
 
         def avg(n):
             x0, x1 = u - n * parent, u + (n + 1) * parent
@@ -105,11 +110,32 @@ def receptors(surface, dx, stations):
     return cells
 
 
-def simulate(a, cc, rr, c, base, geo, proof, stations, dx, mode, day, site):
+def simulate(
+    a,
+    cc,
+    rr,
+    c,
+    base,
+    geo,
+    proof,
+    stations,
+    dx,
+    mode,
+    day,
+    site,
+    *,
+    scheme="upwind",
+    step_s=60,
+):
     from diagnostics import field
 
     k = f"{day}-{site}-{dx}-{mode}"
-    output = a.data / "relief" / f"{k}.json"
+    if scheme not in ("upwind", "blend") or step_s not in (30, 60):
+        raise ValueError("Unregistered discretisation")
+    extra = scheme != "upwind" or step_s != 60
+    if extra:
+        k += f"-{scheme}-{step_s}"
+    output = getattr(a, "receptor_folder", a.data / "relief") / f"{k}.json"
     if output.exists():
         r = rr.read(output)
         assert (
@@ -130,13 +156,15 @@ def simulate(a, cc, rr, c, base, geo, proof, stations, dx, mode, day, site):
             id=k,
             day=day,
             site=site,
-            step_s=60,
+            step_s=step_s,
             resolution_m=dx,
             inputs=inputs,
             mesh_sha256=proof["mesh"]["ordered_mesh_npz_sha256"],
             columns=["nearest_s_m3", "shared_1km_s_m3", "shared_3km_s_m3"],
             hours=[],
         )
+        if extra:
+            result["scheme"] = scheme
         current = cache / "last-T"
         state = cache / "restart.json"
         initial = reference / "0/T"
@@ -169,8 +197,8 @@ def simulate(a, cc, rr, c, base, geo, proof, stations, dx, mode, day, site):
                     case,
                     reference,
                     mesh.resolve(),
-                    60,
-                    "tag",
+                    step_s,
+                    "tag" if scheme == "upwind" else "blend_tag",
                     initial,
                     remapped_inputs=True,
                 )
@@ -186,7 +214,7 @@ def simulate(a, cc, rr, c, base, geo, proof, stations, dx, mode, day, site):
                 assert digest(case / "0/phi") == wind["sha256"]["phi"]
                 log = cache / (label + ".log")
                 c.run_solver("hourlyTracer", case, str(log))
-                b = ledger(log, 60)
+                b = ledger(log, step_s)
                 prev = result["hours"][-1]["budget"]["final_s"] if n else 0
                 np.testing.assert_allclose(
                     prev, b["initial_s"], rtol=2e-11, atol=1.0e-8
@@ -208,7 +236,9 @@ def simulate(a, cc, rr, c, base, geo, proof, stations, dx, mode, day, site):
                         raise ValueError("Nonphysical negative inventory")
                     row[name + "_neg_fraction"] = neg
                     if name == "mean":
-                        row["cells"] = receptors(scalar[:, :, 0], dx, stations)
+                        row["cells"] = receptors(
+                            scalar[:, :, 0], dx, stations, getattr(a, "window", WINDOW)
+                        )
                 result["hours"].append(row)
                 nxt = case / "3600/T"
                 rr.save(
