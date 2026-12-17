@@ -1,0 +1,15 @@
+# Correct the field at the right stage
+
+The original 576 h panel shows that the speed estimates made at an instrument can be better than the same estimates transferred to an incompressible field. At Dego the nMAE on those dates is 24.2% for the local estimate and 26.3% after transfer. Test the order of the operations, without adjusting observations or rescaling a completed field.
+
+## Fixed comparisons
+
+Use the original 576 hours for diagnosis. For a separate comparison, add all 72 hours beginning at 00 UTC on 5 March, 5 June, 5 September and 5 November 2026. These are new projection dates selected by calendar, not the most favourable conditions. The measurement record and earlier point model tests were previously inspected. These are historical replays. No claim is made of prospective independent observations.
+
+1. Preserve the ICON-2I levels, ground, mesh, station locations, pressure boundary conditions, measurement times, 1 km exclusion, covariance lengths and noise ratios of [the parent experiment](../DESIGN.md). Withhold all current Dego, Cadibona and Savona observations together. Estimate the local wind with the same monthly lagged model L. Also compare with no local reading, regional pressure columns P, earlier virtual observations H and direct previous speed.
+2. Diagnose the two changes separately. First measure how much the unprojected interpolation misses the point estimate. Then measure what the pressure solution changes. Test an alternative transfer using the *projected* response for the observation operator. Minimise a quadratic objective on the same 38 Gaussian basis amplitudes. Keep the covariance norm and background scale fixed. Apply no independent rotation or scaling after the pressure projection. Repeat without any virtual observations and with H.
+3. Before pressure correction and after each solve check every cell, boundary flux, true vector rotation and grid sampling. Include an independent native OpenFOAM replay for the first, middle and last intervals of each additional block. Include an independent receptor (Mazzucca) only where actual concurrent records exist. A constrained location never counts as independent evidence of flow elsewhere.
+4. Keep every observed speed including zeros in absolute and normalised scores. Use the same directional support for all velocity methods. Report the 20% per-hour count separately from normalised absolute error. Evaluate calm identification below 0.5 m/s, false alarms, bias and vector error. Report the signs of daily paired changes, individual sites and pooled scores. Do not select either method by choosing a favourable season or receptor.
+5. The point estimate is a diagnostic control. The comparison of wind and mass-conserving tracer transport remains separate. No plume is made more accurate by declaration.
+
+A positive result requires lower normalised and vector error at the three check locations without losing calm detection or increasing false alarms on the additional panel. The separate 20% goal must be examined at each site. No statistical confidence is assigned from only twelve days.

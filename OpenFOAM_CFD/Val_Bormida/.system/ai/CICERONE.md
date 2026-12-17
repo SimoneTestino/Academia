@@ -1,9 +1,10 @@
 # Val Bormida workspace map
 
-Reviewed on 16 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
+Reviewed on 17 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
 
 | Starting question | First read | Follow the calculation |
 | --- | --- | --- |
+| Does local information improve the wind farther away? | [Withheld instruments](../../Transport/Coastal_December/Transient/Assimilation/) | [Pressure response](../../Transport/Coastal_December/Transient/Assimilation/Post_Projection/) and [terrain exposure](../../Transport/Coastal_December/Transient/Assimilation/Exposure/) |
 | How do time-varying winds reach the tracer equation? | [Hourly projections and transfer](../../Transport/Coastal_December/Transient/) | [Independent budget audit](../../Transport/Coastal_December/Transient/scripts/check.py) |
 | Can a tracer percentage be interpreted as a health effect? | [Mass comparison](../../Transport/Coastal_December/Transient/Nitrogen/) | [Background, guidance and limitations](../../Observations/Cairo_Stations/Annual_Context/) |
 | What did the instruments record? | [Cairo monitoring stations](../../Observations/Cairo_Stations/) | [Frozen data and provenance](../../data/) |

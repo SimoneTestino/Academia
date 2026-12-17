@@ -1,0 +1,4179 @@
+{
+  "bounds": "EPSG:32632, nearest native centre, distances in metres, mean slope 100–1000 m from local 25 m mean, bearings 0° to 337.5° clockwise from grid north, no fill",
+  "geography_sha256": "3fc2ce5a8b090ba8e05d718ef92eb2b36cb31a3b38b9f869c4a69f8d9d2db375",
+  "mesh_sha256": "5de0080b084d3467dbe211bed046433a33e279b9cf36afeba3b9ebd7b54aedcc",
+  "sites": {
+    "1041": {
+      "centre_m": 3.0,
+      "flow_corners_m": 12.6384,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 0.79126,
+        "mean_m": 17.096,
+        "std_m": 18.999
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 3.215,
+        "std_m": 0.411
+      },
+      "name": "Albisola Superiore · Via VIII Maggio",
+      "offset_m": 1.5919,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -13.881,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.9472
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.9526
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.071
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.7322
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.8313
+        },
+        {
+          "coverage": 0.73534,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.30891,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.21078,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.20872,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.32096,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.84204,
+          "mean_deg": -0.0924
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3261
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.9982
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.7108
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3263
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.8415
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 41183,
+        "sha256": "470dbd82ce8ab6b37298673994c8c1d4afffff4a02641cb572b8d502d2641d2b",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1460094.19189%2C4907964.40548%2C1462134.19189%2C4910004.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        461091.55,
+        4908968.14
+      ]
+    },
+    "1043": {
+      "centre_m": 338.0,
+      "flow_corners_m": 355.7931,
+      "flow_station_m": 370.96202794667585,
+      "group": "mazzucca",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 357.365,
+        "std_m": 26.421
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 337.628,
+        "std_m": 1.156
+      },
+      "name": "SV-MAZZUCCA-MONTENOTTE",
+      "offset_m": 1.6021,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -19.737,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.1091
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.6723
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2353
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.6752
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2731
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.3738
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4896
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.2639
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3152
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.5215
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.0787
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0962
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3715
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.3715
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.1065
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.6951
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "170ba5f0677f5cead1e3bdf398a6e3f1cb3345f1c1bfb077c874620f6d5afe47",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1441954.19189%2C4913684.40548%2C1443994.19189%2C4915724.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        442950.972,
+        4914690.407
+      ]
+    },
+    "1044": {
+      "centre_m": 345.0,
+      "flow_corners_m": 369.1018,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 359.295,
+        "std_m": 22.025
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 345.051,
+        "std_m": 0.219
+      },
+      "name": "Bragno",
+      "offset_m": 2.4789,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -14.244,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.5029
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.6184
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.6151
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.9739
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.7668
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6316
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.9014
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6103
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.5693
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.0453
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4382
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.5293
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4499
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0246
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.2229
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2379
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "dee38116545ac060f417f48d378e68cda7ac39a7bd761f1cc35730fca1ccca92",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1443129.19189%2C4912754.40548%2C1445169.19189%2C4914794.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        444127.85,
+        4913757.98
+      ]
+    },
+    "1045": {
+      "centre_m": 344.0,
+      "flow_corners_m": 371.1313,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 363.606,
+        "std_m": 24.971
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 344.19,
+        "std_m": 0.858
+      },
+      "name": "Carcare · Via Nazionale",
+      "offset_m": 2.1142,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -19.416,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4876
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4328
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.2549
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.2527
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.1524
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.5517
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.1616
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.5704
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3847
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.806
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.7922
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.2816
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2087
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.0909
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.7267
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2157
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "8ad8564bec65b699c0204c30c76616cbb5b529022e49cb269923b5413ef69fe2",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1442439.19189%2C4911689.40548%2C1444479.19189%2C4913729.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        443435.87,
+        4912695.99
+      ]
+    },
+    "1047": {
+      "centre_m": 442.0,
+      "flow_corners_m": 493.3948,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 0.95091,
+        "mean_m": 490.44,
+        "std_m": 53.609
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 441.961,
+        "std_m": 3.906
+      },
+      "name": "Cengio · Rio Parasacco",
+      "offset_m": 1.3139,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -48.479,
+      "sectors": [
+        {
+          "coverage": 0.70989,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.94961,
+          "mean_deg": 1.6546
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.3113
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.1038
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.8965
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.6486
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.6076
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.2161
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.6108
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.0229
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0295
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.1378
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.2182
+        },
+        {
+          "coverage": 0.98521,
+          "mean_deg": 9.5951
+        },
+        {
+          "coverage": 0.84839,
+          "mean_deg": 13.0371
+        },
+        {
+          "coverage": 0.71335,
+          "mean_deg": null
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 16432,
+        "sha256": "13bd9b00e67cfcc8c29a58f89a2fbdb29c17f8a0b661918e8df9a4e70e8a9dda",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1435774.19189%2C4915274.40548%2C1437814.19189%2C4917314.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        436771.98,
+        4916278.9
+      ]
+    },
+    "1048": {
+      "centre_m": 10.0,
+      "flow_corners_m": 37.614,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 36.603,
+        "std_m": 38.683
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 9.215,
+        "std_m": 0.837
+      },
+      "name": "Quiliano · Mercato Generale",
+      "offset_m": 1.5887,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -27.388,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.5505
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.8282
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.3205
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.0518
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.1191
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.1003
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4231
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3165
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1744
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.7032
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.3159
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6874
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3716
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2831
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.7625
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.8087
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 653,
+        "sha256": "c3c35af76e9f63a79e7b29c470551f75cef20416944357a7ac989a85d776b53c",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1453659.19189%2C4902914.40548%2C1455699.19189%2C4904954.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        454656.69,
+        4903918.21
+      ]
+    },
+    "1049": {
+      "centre_m": 10.0,
+      "flow_corners_m": 41.0558,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 44.98,
+        "std_m": 46.791
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 10.133,
+        "std_m": 0.34
+      },
+      "name": "Savona · Corso Ricci",
+      "offset_m": 0.3269,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -34.847,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.38
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.7628
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.1678
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.5545
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.3561
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.042
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3707
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.251
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1759
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6913
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.2126
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.4486
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 8.9127
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.7741
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.9494
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.8014
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 584,
+        "sha256": "47cb80e740887ac36b21617208a5eeb7fd9f187c9a00bcc0a19dd59849df9b38",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1456969.19189%2C4905734.40548%2C1459009.19189%2C4907774.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        457965.62,
+        4906739.17
+      ]
+    },
+    "1050": {
+      "centre_m": 51.0,
+      "flow_corners_m": 41.1427,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 0.8535,
+        "mean_m": 38.785,
+        "std_m": 37.371
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 49.418,
+        "std_m": 3.03
+      },
+      "name": "Savona · Varaldo",
+      "offset_m": 2.2064,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": 10.633,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.4974
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0769
+        },
+        {
+          "coverage": 0.978,
+          "mean_deg": -0.8091
+        },
+        {
+          "coverage": 0.48399,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.34525,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.58511,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.65017,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.7508,
+          "mean_deg": -3.7021
+        },
+        {
+          "coverage": 0.83886,
+          "mean_deg": -3.7912
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.0934
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.5382
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.9585
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.4583
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1573
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.4253
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.4666
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 30973,
+        "sha256": "b41bd4559e969edef582b923e720c169f259c1b378ca6e354382f598edd38717",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1457969.19189%2C4905909.40548%2C1460009.19189%2C4907949.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        458964.6,
+        4906916.17
+      ]
+    },
+    "1051": {
+      "centre_m": 2.0,
+      "flow_corners_m": 8.9256,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 0.65259,
+        "mean_m": 8.595,
+        "std_m": 6.876
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 2.38,
+        "std_m": 0.535
+      },
+      "name": "Vado Ligure · Via Aurelia",
+      "offset_m": 3.1191,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.187
+        },
+        {
+          "coverage": 0.73888,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.02712,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.00541,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.01055,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.01747,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.066,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.52054,
+          "mean_deg": null
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4682
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.5183
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.5551
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.0028
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.2889
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.8137
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4853
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3598
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 60276,
+        "sha256": "847f93a9c0cf815d9b16feb24c7d1833e8c731b916c75cb9f4621cbd7dcba028",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1454224.19189%2C4901289.40548%2C1456264.19189%2C4903329.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        455222.69,
+        4902296.24
+      ]
+    },
+    "1052": {
+      "centre_m": 4.0,
+      "flow_corners_m": 44.4794,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 0.69522,
+        "mean_m": 66.772,
+        "std_m": 64.967
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 3.278,
+        "std_m": 0.795
+      },
+      "name": "Vado Ligure · Via De Litta",
+      "offset_m": 1.7075,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 0.08061,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.06938,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.11789,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.23588,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.42492,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.80581,
+          "mean_deg": 3.0398
+        },
+        {
+          "coverage": 0.94571,
+          "mean_deg": 5.4236
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.9157
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 10.9909
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 13.3535
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 12.1458
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.5186
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.5236
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0613
+        },
+        {
+          "coverage": 0.99858,
+          "mean_deg": 0.1362
+        },
+        {
+          "coverage": 0.39663,
+          "mean_deg": null
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 57360,
+        "sha256": "5218010850e3ba5d6d2cd6d8e7644bb7822e4819d069e5f5d0b4aba4da31bf3b",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1454754.19189%2C4900094.40548%2C1456794.19189%2C4902134.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        455751.68,
+        4901100.27
+      ]
+    },
+    "1187": {
+      "centre_m": 329.0,
+      "flow_corners_m": 354.0865,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 343.625,
+        "std_m": 22.321
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 329.377,
+        "std_m": 0.485
+      },
+      "name": "Villa Sanguinetti",
+      "offset_m": 1.1402,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -14.248,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1921
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.546
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.7899
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.1576
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.8684
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.0218
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.4783
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.7346
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1938
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.1322
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.2603
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.2149
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.1894
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.6819
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.5697
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4358
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "d774b324eaace322fbe5d7dc0eb8884267e0ddd9005e9beb80777ea8deade61e",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1441754.19189%2C4915504.40548%2C1443794.19189%2C4917544.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        442749.86,
+        4916507.92
+      ]
+    },
+    "1324": {
+      "centre_m": 225.0,
+      "flow_corners_m": 107.8286,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 0.84602,
+        "mean_m": 131.075,
+        "std_m": 81.653
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 224.605,
+        "std_m": 1.193
+      },
+      "name": "Bergeggi · Capo Vado",
+      "offset_m": 2.549,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": 93.53,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.1747
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.4297
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.8784
+        },
+        {
+          "coverage": 0.95074,
+          "mean_deg": -13.7138
+        },
+        {
+          "coverage": 0.57158,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.31486,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.27981,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.44948,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.94432,
+          "mean_deg": -12.7532
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.2616
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.7967
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.4796
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.2519
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.1837
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.7432
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.4676
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 32010,
+        "sha256": "7b5ebdfe1e19d76e70e397a2fb43e455efb79bbbb910fd0206ba2cde80389b7e",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1454554.19189%2C4899174.40548%2C1456594.19189%2C4901214.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        455548.69,
+        4900177.28
+      ]
+    },
+    "1326": {
+      "centre_m": 725.0,
+      "flow_corners_m": 673.1804,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 666.287,
+        "std_m": 85.862
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 724.173,
+        "std_m": 3.058
+      },
+      "name": "Savona · Monte San Giorgio",
+      "offset_m": 2.4706,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": 57.886,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.07
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.1628
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.5341
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.0929
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.0422
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0627
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.8171
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.0528
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.4895
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.6348
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.5881
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.8331
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.7585
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.0036
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.7416
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.8301
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "ee790819708b5df35b02ab1d99958ef29f1500b0bf21caab0faa3b15f7ba067d",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1452029.19189%2C4912519.40548%2C1454069.19189%2C4914559.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        453026.68,
+        4913526.02
+      ]
+    },
+    "IT1519A": {
+      "centre_m": 388.214,
+      "flow_corners_m": 438.4386,
+      "flow_station_m": null,
+      "group": "air",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 426.526,
+        "std_m": 53.447
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 388.199,
+        "std_m": 0.135
+      },
+      "name": "Saliceto · Moizo",
+      "offset_m": 2.1062,
+      "provider": "piedmont",
+      "registered_m": null,
+      "relative_m": -38.327,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.7818
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.0171
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.0576
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.2609
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 8.007
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.8418
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.603
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2811
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0524
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.1879
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.4599
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.6385
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.6417
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.1328
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.2397
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.9962
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "a166e9bc7b4c94bb6be87fe19084bd7a61711d8a57f3d961171e7cd3dfc01123",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=432708.00000%2C4917161.00000%2C434748.00000%2C4919201.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        433728.71,
+        4918182.39
+      ]
+    },
+    "ME00026": {
+      "centre_m": 338.0,
+      "flow_corners_m": 303.4847,
+      "flow_station_m": 297.7983921211653,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 270.448,
+        "std_m": 109.092
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 337.974,
+        "std_m": 3.282
+      },
+      "name": "Ranzo",
+      "offset_m": 1.4675,
+      "provider": "liguria",
+      "registered_m": 343,
+      "relative_m": 67.526,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.167
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.6431
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.5984
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.5994
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.8346
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.7253
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.1158
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.5963
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.3291
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.2322
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.6355
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.343
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0561
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.4749
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.6246
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.2502
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "d59d3ea0f17b14775697b51ee78d1da7a5c261f711586a0ca2d55a9d10cca5b2",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1419264.19189%2C4878614.40548%2C1421304.19189%2C4880654.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        420260.67,
+        4879620.821
+      ]
+    },
+    "ME00027": {
+      "centre_m": 486.0,
+      "flow_corners_m": 532.464,
+      "flow_station_m": 554.4657858571614,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 493.877,
+        "std_m": 87.915
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 485.481,
+        "std_m": 4.625
+      },
+      "name": "Pornassio",
+      "offset_m": 1.7105,
+      "provider": "liguria",
+      "registered_m": 475,
+      "relative_m": -8.396,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 10.0171
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.2215
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.8059
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.1666
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.773
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.3383
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.3119
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.6605
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.2206
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.321
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.2677
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.8431
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.8031
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.5039
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.6893
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.5546
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "bba0d6878bf61666f758fadb5b9bc48e66925129fe29e33bd97a329abb274ff0",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1408219.19189%2C4878594.40548%2C1410259.19189%2C4880634.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        409215.274,
+        4879598.051
+      ]
+    },
+    "ME00041": {
+      "centre_m": 359.0,
+      "flow_corners_m": 207.9683,
+      "flow_station_m": 191.27197891820362,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 202.433,
+        "std_m": 75.958
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 357.35,
+        "std_m": 3.388
+      },
+      "name": "Genova - Castellaccio",
+      "offset_m": 2.1408,
+      "provider": "liguria",
+      "registered_m": 360,
+      "relative_m": 154.917,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.0484
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.517
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -17.0949
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -19.6047
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -18.8915
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -18.7389
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.9788
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.8753
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.9822
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -16.5874
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -16.3642
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.5572
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.8035
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.2756
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.6972
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.1693
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "2d35ebf7b0dd7ee11b74a427a50651f243f7988abfc8d36a512775f81cb95f1d",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1493779.19189%2C4918404.40548%2C1495819.19189%2C4920444.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        494772.959,
+        4919410.41
+      ]
+    },
+    "ME00045": {
+      "centre_m": 4.0,
+      "flow_corners_m": 11.1979,
+      "flow_station_m": 15.986939643863757,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.66067,
+        "mean_m": 11.654,
+        "std_m": 15.308
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 4.237,
+        "std_m": 0.506
+      },
+      "name": "Savona - Istituto Nautico",
+      "offset_m": 2.8283,
+      "provider": "liguria",
+      "registered_m": 24,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.8327
+        },
+        {
+          "coverage": 0.74364,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.4935,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.79763,
+          "mean_deg": -0.0727
+        },
+        {
+          "coverage": 0.45796,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.2036,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.14715,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.15554,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.1822,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.39949,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.93624,
+          "mean_deg": -0.0405
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0166
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.1731
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2498
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2489
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.3566
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 62796,
+        "sha256": "293770160d665e8c33da6ca1ac3ea5d31252fc660ad05325363814586b7ba544",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1457769.19189%2C4905009.40548%2C1459809.19189%2C4907049.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        458767.726,
+        4906012.643
+      ]
+    },
+    "ME00055": {
+      "centre_m": 96.0,
+      "flow_corners_m": 93.3886,
+      "flow_station_m": 100.37522244083493,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.99543,
+        "mean_m": 84.56,
+        "std_m": 65.573
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 96.872,
+        "std_m": 4.118
+      },
+      "name": "Castellari",
+      "offset_m": 1.3437,
+      "provider": "liguria",
+      "registered_m": 91,
+      "relative_m": 12.312,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.1055
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.5032
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.1438
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.7846
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.5883
+        },
+        {
+          "coverage": 0.99588,
+          "mean_deg": -7.3009
+        },
+        {
+          "coverage": 0.93094,
+          "mean_deg": -7.5608
+        },
+        {
+          "coverage": 0.99949,
+          "mean_deg": -7.0371
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.9209
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.7138
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4618
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.9211
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.4281
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.6179
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.5438
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.1918
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 8939,
+        "sha256": "01a6bafb0ae599f95a6e908dd5e0b5cdec3263fb2ff9a5918ca3cccb0dea788c",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1440009.19189%2C4887419.40548%2C1442049.19189%2C4889459.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        441005.38,
+        4888425.653
+      ]
+    },
+    "ME00058": {
+      "centre_m": 145.0,
+      "flow_corners_m": 184.5513,
+      "flow_station_m": 172.98943856115383,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 184.769,
+        "std_m": 71.129
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 144.221,
+        "std_m": 4.924
+      },
+      "name": "Cenesi",
+      "offset_m": 0.713,
+      "provider": "liguria",
+      "registered_m": 110,
+      "relative_m": -40.548,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 8.0199
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.0002
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.4524
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.3463
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.9859
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.8715
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.5497
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.658
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.2247
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3911
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.039
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.3079
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.5542
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.4426
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 13.5269
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.6845
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "03c0954dcabecdcaf06dd42de98a449dc0b5ae1e6bb9b17ff66679f7a41f1586",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1429679.19189%2C4879759.40548%2C1431719.19189%2C4881799.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        430675.545,
+        4880765.049
+      ]
+    },
+    "ME00197": {
+      "centre_m": 7.0,
+      "flow_corners_m": 40.7982,
+      "flow_station_m": 67.91405595911893,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.69548,
+        "mean_m": 54.359,
+        "std_m": 53.503
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 7.436,
+        "std_m": 0.942
+      },
+      "name": "Alassio",
+      "offset_m": 1.7246,
+      "provider": "liguria",
+      "registered_m": 25,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.5649
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.3843
+        },
+        {
+          "coverage": 0.99447,
+          "mean_deg": 0.5165
+        },
+        {
+          "coverage": 0.36395,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.12603,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.09434,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.08255,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.12131,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.31936,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.97723,
+          "mean_deg": -0.2711
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.8344
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0293
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2916
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.941
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.2818
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.7986
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 51408,
+        "sha256": "bf7e2ecc1eebe01b6623d38e4b841679c0b6762c2d877ced81fabe0d55df20f8",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1432409.19189%2C4871894.40548%2C1434449.19189%2C4873934.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        433406.262,
+        4872901.302
+      ]
+    },
+    "ME00199": {
+      "centre_m": 584.0,
+      "flow_corners_m": 528.2146,
+      "flow_station_m": 522.2058648920878,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 517.928,
+        "std_m": 73.378
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 582.282,
+        "std_m": 4.951
+      },
+      "name": "Passo del Turchino",
+      "offset_m": 1.5107,
+      "provider": "liguria",
+      "registered_m": 590,
+      "relative_m": 64.354,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.6207
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.4014
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.9301
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.2441
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2064
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0994
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.4549
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.8741
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.716
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.9789
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.9664
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.1024
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.2741
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6658
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.0111
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -11.8485
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "2300130ab9e7f43c573153ae934dbb0a2cd50edf2972acaed87361cf418839db",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1478014.19189%2C4924899.40548%2C1480054.19189%2C4926939.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        479009.208,
+        4925902.42
+      ]
+    },
+    "ME00200": {
+      "centre_m": 379.0,
+      "flow_corners_m": 305.5454,
+      "flow_station_m": 298.2879252443847,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 298.089,
+        "std_m": 46.022
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 378.43,
+        "std_m": 5.589
+      },
+      "name": "Colle di Cadibona",
+      "offset_m": 2.4705,
+      "provider": "liguria",
+      "registered_m": 385,
+      "relative_m": 80.341,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.0301
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.6398
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.3219
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.1208
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.2267
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.6045
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.1966
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.9071
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.8646
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.367
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.7828
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.0966
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.6871
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.9413
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.86
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.9824
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "b5c7b9be79d97e2f685859e761e40f4e8f8cc3f3c8dad85441f66a3e814bfca6",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1449804.19189%2C4908034.40548%2C1451844.19189%2C4910074.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        450801.267,
+        4909041.325
+      ]
+    },
+    "ME00205": {
+      "centre_m": 6.0,
+      "flow_corners_m": 23.1652,
+      "flow_station_m": 24.3209832994214,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.90236,
+        "mean_m": 19.012,
+        "std_m": 15.503
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 6.354,
+        "std_m": 0.552
+      },
+      "name": "Genova - Centro Funzionale",
+      "offset_m": 2.9306,
+      "provider": "liguria",
+      "registered_m": 30,
+      "relative_m": -12.658,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.5659
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2439
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.1042
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4068
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.1911
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.5736
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.4622
+        },
+        {
+          "coverage": 0.82344,
+          "mean_deg": 0.1573
+        },
+        {
+          "coverage": 0.40568,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.52226,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.70658,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.96438,
+          "mean_deg": 2.043
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.218
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.5511
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.0894
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4553
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 20978,
+        "sha256": "26e50ecb89255ae8047664866ce83d4985fb42acc9a1151a219a5a67fa34314a",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1494699.19189%2C4915339.40548%2C1496739.19189%2C4917379.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        495692.649,
+        4916341.82
+      ]
+    },
+    "ME00214": {
+      "centre_m": 1362.0,
+      "flow_corners_m": 1196.8935,
+      "flow_station_m": 1134.751994781485,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 1208.198,
+        "std_m": 88.312
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 1360.912,
+        "std_m": 5.604
+      },
+      "name": "Monte Settepani",
+      "offset_m": 2.385,
+      "provider": "liguria",
+      "registered_m": 1375,
+      "relative_m": 152.714,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.177
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.4155
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -11.4471
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.9818
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.1449
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.1424
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.4583
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -15.3804
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -17.673
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.3988
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.8525
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.686
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.3813
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.7395
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -19.8833
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -15.4574
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "84494887991b17f8bbcc16a314153b31510aa8c4e8489dfe2e0684bb52b9a4a6",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1434794.19189%2C4898279.40548%2C1436834.19189%2C4900319.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        435789.52,
+        4899286.159
+      ]
+    },
+    "ME00270": {
+      "centre_m": 0.0,
+      "flow_corners_m": 8.369,
+      "flow_station_m": 15.43077641947198,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.45616,
+        "mean_m": 14.719,
+        "std_m": 16.549
+      },
+      "local25": {
+        "coverage": 0.53165,
+        "mean_m": 0.0,
+        "std_m": 0.0
+      },
+      "name": "Marina Loano",
+      "offset_m": 2.3654,
+      "provider": "liguria",
+      "registered_m": 25,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 0.89379,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.35032,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.01428,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.03471,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.03486,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0307,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.02573,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.02406,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.03177,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.24678,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.85956,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.92394,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.97518,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.97119,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.97263,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.95974,
+          "mean_deg": null
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 89371,
+        "sha256": "0cb942a83cc3ba84b64b98ffdccccaf015c7160c83d1a1560478a5c8405e6af6",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1440379.19189%2C4885994.40548%2C1442419.19189%2C4888034.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        441375.013,
+        4887001.64
+      ]
+    },
+    "ME00305": {
+      "centre_m": 980.0,
+      "flow_corners_m": 881.3601,
+      "flow_station_m": 792.1962908100356,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 864.366,
+        "std_m": 82.886
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 980.538,
+        "std_m": 0.851
+      },
+      "name": "Monte Pennello",
+      "offset_m": 2.4351,
+      "provider": "liguria",
+      "registered_m": 980,
+      "relative_m": 116.172,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.9644
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.865
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.5944
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.6968
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -15.0185
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.9157
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.6655
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.6018
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.994
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.7079
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.4524
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.1137
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.7233
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.7742
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.1288
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.8469
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 925,
+        "sha256": "84477546f211528cdf04bfc1e7b9e5bec8e0eebbe8db4270876fa53068b1c1b6",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1482994.19189%2C4924219.40548%2C1485034.19189%2C4926259.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        483989.293,
+        4925226.225
+      ]
+    },
+    "ME00309": {
+      "centre_m": 3.0,
+      "flow_corners_m": 17.1889,
+      "flow_station_m": 27.734816349809797,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.59083,
+        "mean_m": 11.46,
+        "std_m": 13.83
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 3.0,
+        "std_m": 0.0
+      },
+      "name": "Genova - Porto Antico",
+      "offset_m": 2.6358,
+      "provider": "liguria",
+      "registered_m": 25,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 0.76572,
+          "mean_deg": 0.6495
+        },
+        {
+          "coverage": 0.78385,
+          "mean_deg": 1.1065
+        },
+        {
+          "coverage": 0.87696,
+          "mean_deg": 1.1204
+        },
+        {
+          "coverage": 0.89719,
+          "mean_deg": 0.8657
+        },
+        {
+          "coverage": 0.98547,
+          "mean_deg": 0.6833
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.1152
+        },
+        {
+          "coverage": 0.89798,
+          "mean_deg": 0.474
+        },
+        {
+          "coverage": 0.47061,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.10738,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0901,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.64817,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.42429,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.25743,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.14595,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.3824,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.65719,
+          "mean_deg": null
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 61213,
+        "sha256": "705e87a7ef50fd4d575a4a4a119f46fc03c67edd6a71030dd557ebb532bb19df",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1492889.19189%2C4916204.40548%2C1494929.19189%2C4918244.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        493882.608,
+        4917210.769
+      ]
+    },
+    "ME00310": {
+      "centre_m": 1.0,
+      "flow_corners_m": 18.5117,
+      "flow_station_m": 23.82279914764148,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.35477,
+        "mean_m": 40.302,
+        "std_m": 32.26
+      },
+      "local25": {
+        "coverage": 0.70886,
+        "mean_m": 1.304,
+        "std_m": 0.73
+      },
+      "name": "Arenzano-Porto",
+      "offset_m": 1.7024,
+      "provider": "liguria",
+      "registered_m": 3,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 0.55228,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.01324,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.29694,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.99987,
+          "mean_deg": null
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.98546,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.84591,
+          "mean_deg": null
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 109053,
+        "sha256": "384e441dea6b51eb7ed91e7184bf8556b9c19f37d373a755a3d1f232bca40041",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1474139.19189%2C4915134.40548%2C1476179.19189%2C4917174.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        475133.629,
+        4916137.884
+      ]
+    },
+    "ME00331": {
+      "centre_m": 11.0,
+      "flow_corners_m": 57.9445,
+      "flow_station_m": 65.61610247190524,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 51.86,
+        "std_m": 51.728
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 11.346,
+        "std_m": 0.713
+      },
+      "name": "Genova - Certosa",
+      "offset_m": 3.1093,
+      "provider": "liguria",
+      "registered_m": 30,
+      "relative_m": -40.514,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3257
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.656
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.4098
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.7999
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.7866
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.8996
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.8452
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.9876
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.4444
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1139
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3048
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0341
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.1168
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.4837
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0862
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.2899
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "e2c2d2494da97037e9153bd1496ca987690ac122927ae9780b2d5652a7f05320",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1490244.19189%2C4918014.40548%2C1492284.19189%2C4920054.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        491241.565,
+        4919016.548
+      ]
+    },
+    "ME00334": {
+      "centre_m": 610.0,
+      "flow_corners_m": 519.5079,
+      "flow_station_m": 506.41890116825317,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 533.355,
+        "std_m": 100.55
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 610.782,
+        "std_m": 3.161
+      },
+      "name": "Stella - Burdone",
+      "offset_m": 1.546,
+      "provider": "liguria",
+      "registered_m": 570,
+      "relative_m": 77.427,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.7853
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.6599
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.2062
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.5319
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.308
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.3172
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.2515
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.8654
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.9315
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.8516
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -16.1209
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -15.2697
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -15.4383
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.6523
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.7307
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.7995
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "51b46477e340fe6d349a180d81ca0d480f474131840f87efbd3d2e3ea8ce9b08",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1459384.19189%2C4916094.40548%2C1461424.19189%2C4918134.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        460381.656,
+        4917099.456
+      ]
+    },
+    "ME00338": {
+      "centre_m": 445.0,
+      "flow_corners_m": 428.0604,
+      "flow_station_m": 432.44183853331594,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 423.539,
+        "std_m": 24.849
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 444.165,
+        "std_m": 0.934
+      },
+      "name": "Dego - Girini",
+      "offset_m": 1.0403,
+      "provider": "liguria",
+      "registered_m": 450,
+      "relative_m": 20.626,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.3153
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.9776
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.8191
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4158
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.1919
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.6275
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.7305
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.1718
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.9114
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.9033
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.084
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.6867
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.4121
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.2899
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.2919
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.4759
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "96c2b67cb50f026aad3c6d980b4fd15ef1c828d02a68880fc63be786bb07bd69",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1446444.19189%2C4921259.40548%2C1448484.19189%2C4923299.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        447439.683,
+        4922263.023
+      ]
+    },
+    "ME00349": {
+      "centre_m": 20.0,
+      "flow_corners_m": 45.746,
+      "flow_station_m": 53.368983363574216,
+      "group": "liguria",
+      "local1000": {
+        "coverage": 0.72929,
+        "mean_m": 53.753,
+        "std_m": 34.26
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 19.628,
+        "std_m": 1.562
+      },
+      "name": "Arenzano - Cambiaso",
+      "offset_m": 1.242,
+      "provider": "liguria",
+      "registered_m": 24,
+      "relative_m": null,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.9092
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.2362
+        },
+        {
+          "coverage": 0.8939,
+          "mean_deg": -0.9599
+        },
+        {
+          "coverage": 0.19558,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.0795,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.09502,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.26885,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.40419,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.68801,
+          "mean_deg": null
+        },
+        {
+          "coverage": 0.99974,
+          "mean_deg": 4.4313
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.553
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.256
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.3071
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0022
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.5866
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.7213
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 47662,
+        "sha256": "8473db29c0796c9ea3a12a87fc3088bbbf5f2c84c2c216bb897d409ab49da34a",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1473704.19189%2C4915564.40548%2C1475744.19189%2C4917604.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        474698.886,
+        4916568.315
+      ]
+    },
+    "PIE-004010900": {
+      "centre_m": 270.291,
+      "flow_corners_m": 301.2092,
+      "flow_station_m": 303.9741446040462,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 296.761,
+        "std_m": 32.092
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 270.32,
+        "std_m": 0.582
+      },
+      "name": "BALDISSERO D'ALBA",
+      "offset_m": 2.8467,
+      "provider": "piedmont",
+      "registered_m": 265.0,
+      "relative_m": -26.441,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.869
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.5096
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.5597
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.0193
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.9531
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0821
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.4477
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2416
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3946
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6576
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.3982
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.9549
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.1329
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.1027
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.6877
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.0097
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "988108a0c86a0e7581bb27fcee707a572caee3db9076f0113a99b32373f2e842",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=413603.00000%2C4954971.00000%2C415643.00000%2C4957011.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        414623.381,
+        4955991.599
+      ]
+    },
+    "PIE-004089900": {
+      "centre_m": 403.562,
+      "flow_corners_m": 396.5993,
+      "flow_station_m": 394.541433332068,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 401.221,
+        "std_m": 3.732
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 403.635,
+        "std_m": 0.173
+      },
+      "name": "FOSSANO",
+      "offset_m": 0.8002,
+      "provider": "piedmont",
+      "registered_m": 403.0,
+      "relative_m": 2.414,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1768
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.0882
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1331
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4964
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1835
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.2558
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1427
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.0429
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1026
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.182
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.0829
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.1702
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.2618
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3005
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.3205
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.2859
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "39de874575791fbcf8a26551bf1a2274797e339a291150b248989bdcf7a65153",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=402628.00000%2C4931421.00000%2C404668.00000%2C4933461.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        403650.703,
+        4932444.274
+      ]
+    },
+    "PIE-004091900": {
+      "centre_m": 1736.515,
+      "flow_corners_m": 1516.7767,
+      "flow_station_m": 1491.923904606506,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 1540.96,
+        "std_m": 99.391
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 1735.346,
+        "std_m": 2.209
+      },
+      "name": "MONTE MALANOTTE",
+      "offset_m": 2.0404,
+      "provider": "piedmont",
+      "registered_m": 1735.0,
+      "relative_m": 194.386,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.4288
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -20.3469
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -21.351
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -18.6694
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -23.3328
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -21.0441
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -17.5253
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -16.2373
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.5062
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.2241
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.8077
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.5607
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -20.4259
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -23.9256
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -16.4568
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.1808
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "b738ffef645297abf51bb1ba5f04aed01ccea9155937bc02a69a00887de2bb3c",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=402678.00000%2C4900376.00000%2C404718.00000%2C4902416.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        403701.02,
+        4901396.527
+      ]
+    },
+    "PIE-004095901": {
+      "centre_m": 972.469,
+      "flow_corners_m": 907.0492,
+      "flow_station_m": 883.4006243953071,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 890.691,
+        "std_m": 76.059
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 970.081,
+        "std_m": 2.069
+      },
+      "name": "COLLE SAN BERNARDO",
+      "offset_m": 2.8248,
+      "provider": "piedmont",
+      "registered_m": 980.0,
+      "relative_m": 79.39,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.6704
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.156
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.5626
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.4259
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.4227
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.8189
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -11.299
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.175
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.862
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.4429
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.991
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.438
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.6576
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -13.5592
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -15.6634
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -11.6497
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "ec83a86b5aa7d18b957fea16f5ca09e758833aacb2ae093bfc609233042285eb",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=422883.00000%2C4891066.00000%2C424923.00000%2C4893106.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        423907.572,
+        4892090.42
+      ]
+    },
+    "PIE-004201900": {
+      "centre_m": 386.349,
+      "flow_corners_m": 458.6328,
+      "flow_station_m": 472.24590435104994,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 454.054,
+        "std_m": 59.5
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 386.701,
+        "std_m": 0.665
+      },
+      "name": "BERGALLI",
+      "offset_m": 1.2515,
+      "provider": "piedmont",
+      "registered_m": 385.0,
+      "relative_m": -67.353,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 8.8829
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.8412
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.7188
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 14.4041
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.3094
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.7353
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.4137
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.724
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.2336
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.6687
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.6444
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.1765
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.0307
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.0795
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.9455
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.8711
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "d470f2613d02e9e0b413e3ff0fc010b33b52f76f247449cd09237011636aaf92",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=433863.00000%2C4916346.00000%2C435903.00000%2C4918386.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        434884.657,
+        4917367.575
+      ]
+    },
+    "PIE-005074900": {
+      "centre_m": 292.26,
+      "flow_corners_m": 215.5348,
+      "flow_station_m": 208.92232958450597,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 218.696,
+        "std_m": 29.161
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 287.32,
+        "std_m": 4.964
+      },
+      "name": "MONTALDO SCARAMPI",
+      "offset_m": 1.613,
+      "provider": "piedmont",
+      "registered_m": 289.0,
+      "relative_m": 68.624,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.3025
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.2074
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.8767
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.9898
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.1778
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.6996
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.2688
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.6185
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.779
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.9531
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.996
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.2845
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.1402
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.7208
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.201
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.3358
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "137bf45185154b61877a51db80e449a4706cc68042f3f80702006ccebaebf094",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=440403.00000%2C4963231.00000%2C442443.00000%2C4965271.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        441425.493,
+        4964255.113
+      ]
+    },
+    "PIE-006022901": {
+      "centre_m": 409.05,
+      "flow_corners_m": 357.4521,
+      "flow_station_m": 357.30399578095285,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 351.58,
+        "std_m": 48.481
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 406.929,
+        "std_m": 1.422
+      },
+      "name": "BRIC CASTELLARO",
+      "offset_m": 2.3482,
+      "provider": "piedmont",
+      "registered_m": 415.0,
+      "relative_m": 55.349,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.9674
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.8748
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.0971
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.5845
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.5397
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.8745
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.5753
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.0232
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.2524
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.4357
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.6235
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -6.9865
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.5925
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.5955
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -10.7739
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.2885
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 0,
+        "sha256": "9b86a164b809eede80888a28f3a9899e1141df6dce738d6ae35fe6a136f3d705",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=482433.00000%2C4942481.00000%2C484473.00000%2C4944521.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        483454.671,
+        4943505.697
+      ]
+    },
+    "PIE-006136900": {
+      "centre_m": 770.668,
+      "flow_corners_m": 671.9441,
+      "flow_station_m": 666.9623719735871,
+      "group": "piedmont",
+      "local1000": {
+        "coverage": 0.98667,
+        "mean_m": 680.808,
+        "std_m": 59.286
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 769.797,
+        "std_m": 2.762
+      },
+      "name": "PONZONE BRIC BERTON",
+      "offset_m": 1.024,
+      "provider": "piedmont",
+      "registered_m": 773.0,
+      "relative_m": 88.989,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": -11.8033
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.0755
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -14.6998
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -12.7268
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.2784
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.5103
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.6405
+        },
+        {
+          "coverage": 0.99627,
+          "mean_deg": -5.1495
+        },
+        {
+          "coverage": 0.85898,
+          "mean_deg": -2.9395
+        },
+        {
+          "coverage": 0.92921,
+          "mean_deg": -6.0583
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -8.8991
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.1606
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -5.0221
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.814
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -7.1306
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -9.1089
+        }
+      ],
+      "terrain": {
+        "epsg": 32632,
+        "nodata": 3225,
+        "sha256": "fd6aa5a7d783b468fb3c635ac3227551767e65b3f7f29425077c356cbb25baa4",
+        "url": "https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&format=GEOTIFF_16&crs=EPSG%3A32632&bbox=462353.00000%2C4928526.00000%2C464393.00000%2C4930566.00000&width=408&height=408"
+      },
+      "utm32_m": [
+        463376.524,
+        4929548.5
+      ]
+    },
+    "cengio": {
+      "centre_m": 455.0,
+      "flow_corners_m": 469.2881,
+      "flow_station_m": null,
+      "group": "scenario",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 461.627,
+        "std_m": 42.595
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 454.625,
+        "std_m": 5.853
+      },
+      "name": "Cengio",
+      "offset_m": 3.5351,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -7.002,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.8135
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.1611
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 3.0796
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 5.3574
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.1208
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.6903
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -1.1932
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -0.8756
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -3.1578
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.4982
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.4785
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -2.3745
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": -4.5964
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.0603
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.7414
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.9696
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "0f6316469953c06da3d897ec83632e0d2505a5b5764f55844cea3079f4451ed2",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1436004.19189%2C4914604.40548%2C1438044.19189%2C4916644.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        436998.168,
+        4915606.317
+      ]
+    },
+    "ferrania": {
+      "centre_m": 360.0,
+      "flow_corners_m": 418.2595,
+      "flow_station_m": null,
+      "group": "scenario",
+      "local1000": {
+        "coverage": 1.0,
+        "mean_m": 409.905,
+        "std_m": 45.263
+      },
+      "local25": {
+        "coverage": 1.0,
+        "mean_m": 359.475,
+        "std_m": 1.049
+      },
+      "name": "Ferrania",
+      "offset_m": 3.5352,
+      "provider": "liguria",
+      "registered_m": null,
+      "relative_m": -50.43,
+      "sectors": [
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.5457
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.3998
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 1.0491
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.9798
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.0287
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 9.9755
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 11.5885
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.8484
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 2.7334
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6834
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 0.6669
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.3863
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.0335
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 7.2735
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 6.757
+        },
+        {
+          "coverage": 1.0,
+          "mean_deg": 4.0527
+        }
+      ],
+      "terrain": {
+        "epsg": 3003,
+        "nodata": 0,
+        "sha256": "6060b0ca0066983916ff0f41f8401b6652a450858e33e3175697f9a69023c9e4",
+        "url": "https://geoservizi.regione.liguria.it/geoserver/M2056/wcs?service=WCS&version=1.0.0&request=GetCoverage&coverage=M2056%3AL6952&format=GeoTIFF&crs=EPSG%3A3003&bbox=1444899.19189%2C4911189.40548%2C1446939.19189%2C4913229.40548&width=408&height=408"
+      },
+      "utm32_m": [
+        445893.014,
+        4912191.419
+      ]
+    }
+  },
+  "stations_sha256": "5798b1146dfab8ce7ee6c6c603446dc379f338cc718774e015af6ed4fb15251c"
+}

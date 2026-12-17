@@ -2,10 +2,11 @@
 
 How would a hypothetical stack at Ferrania or Cengio affect what the air-quality stations in Cairo Montenotte measure? This repository contains the terrain reconstruction, wind observations, OpenFOAM cases and tracer calculations behind the [technical handbook](https://colivingliguria.pages.dev/library/environment/incinerator/handbook?lang=en). Explore the [interactive station comparison](https://colivingliguria.pages.dev/library/environment/incinerator/quality?lang=en#terrain-scenarios) to see how the results depend on the assumed site and wind regime.
 
-The terrain simulations compare the transport of a continuous release per unit emission. The neutral model overestimates weak winds at Dego–Girini, and the estimated tracer concentration at Bragno changes with grid resolution in the tested Cengio case. These limitations matter when interpreting station-level results or estimating annual pollutant concentrations.
+The wind can reverse which of the two sources gives the larger tracer response at Bragno. The station is nearer to Ferrania, yet Cengio produces the larger response there on 5 December. The comparison reverses on 8 December. Matching local winds remains difficult. A reconstruction using the preceding hour identifies only one of 26 calms at Dego over four observation periods. Treat the results as conditional transport tests. The study cannot establish a future annual concentration or a health effect.
 
 | To investigate | Start here |
 | --- | --- |
+| Can a station be reproduced without its current reading? | [576 hours at three stations](Transport/Coastal_December/Transient/Assimilation/) · [288 further hours](Transport/Coastal_December/Transient/Assimilation/Post_Projection/) · [43 terrain surveys](Transport/Coastal_December/Transient/Assimilation/Exposure/) |
 | Does the nearer site always give the higher response? | [Changing winds over twelve hours](Transport/Coastal_December/Transient/) · [Cell size and sampling](Transport/Coastal_December/Transient/TERRAIN_TEST.md) |
 | What does 1.27% mean at Bragno? | [Measured NOₓ and simulated tracer](Transport/Coastal_December/Transient/Nitrogen/) |
 | When were local benzene concentrations higher? | [Paired hours at Cairo](Observations/Cairo_Stations/Wind_Pairing/) · [Annual background and health guidance](Observations/Cairo_Stations/Annual_Context/) |
