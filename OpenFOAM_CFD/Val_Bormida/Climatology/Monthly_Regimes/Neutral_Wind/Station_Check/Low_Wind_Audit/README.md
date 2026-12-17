@@ -1,5 +1,7 @@
 # Low winds at Dego–Girini
 
+The [extended station comparison](../../../../../Transport/Coastal_December/Transient/Assimilation/Instrument_History/) checks 19 wind records through November 2026. Its calendar extends the January–October comparison below by one month.
+
 This audit asks whether the sharp reduction in reported low winds is visible in the original observations, whether other stations changed at the same time and which overnight conditions the archived neutral model reproduces. A calm hour means an accepted hourly mean wind **strictly below 0.5 m/s** at Dego. Speed counts include observations without a usable direction.
 
 ![Observed monthly calm frequencies and exact low-speed bins](assets/dego-wind-record-en.png)

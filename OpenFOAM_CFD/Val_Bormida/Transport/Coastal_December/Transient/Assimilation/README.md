@@ -6,6 +6,8 @@ A better estimate at a station can coincide with very little improvement a few k
 
 ## Which information made the difference?
 
+The [19-station record check](Instrument_History/) shows how often low speeds appear at Dego in different years, including a separate comparison at equal hourly maxima. This matters when comparing model performance over time.
+
 Each row below covers 576 hours. The last row uses the sums over all three stations. The metric is 100 × the sum of absolute speed errors divided by the sum of observed speeds. Every observation including zero contributes. Compare the [complete scores](data/performance.json), [design](DESIGN.md) and [time splits](data/prior.json).
 
 | Station | P | S | H | L | Individual hours within ±20% under L | Calms found / observed | False calm alarms |

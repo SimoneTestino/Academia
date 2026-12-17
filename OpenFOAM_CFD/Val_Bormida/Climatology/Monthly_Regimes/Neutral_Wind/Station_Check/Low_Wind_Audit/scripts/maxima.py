@@ -86,6 +86,7 @@ def parse(path, site, year):
     seen = {f: set() for f in values}
     footer = {f: {} for f in values}
     flags = {f: Counter() for f in values}
+    empty = set()
     f = None
     for row in csv.reader(io.StringIO(body.decode('cp1252'))):
         if not row:
@@ -95,6 +96,10 @@ def parse(path, site, year):
                 raise ValueError(f'Unexpected name in {path.name}')
         elif row[0] == 'Parametro':
             f = PARAMETERS[row[1]]
+        elif row == ['Nessun dato presente']:
+            if f is None or f in empty:
+                raise ValueError(f'Unexpected empty channel in {path.name}')
+            empty.add(f)
         elif row[0] in ('Dati letti', 'Dati validi'):
             footer[f][row[0]] = int(row[1])
         elif len(row) == 5 and row[0] != 'Inizio rilevazione':
@@ -109,6 +114,11 @@ def parse(path, site, year):
                 if math.isfinite(value) and value >= 0:
                     values[f][start] = value
     for f in values:
+        if f in empty:
+            if seen[f] or footer[f]:
+                raise ValueError(f'Inconsistent empty channel in {path.name}')
+            footer[f] = {'Dati letti': 0, 'Dati validi': 0, 'explicitly_empty': True}
+            continue
         if footer[f] != {'Dati letti': len(seen[f]), 'Dati validi': flags[f]['Sì']}:
             raise ValueError(f'CSV footer mismatch in {path.name}')
     return values, {'sha256': receipt['sha256'], 'bytes': receipt['bytes'], 'provider_rows': footer,
